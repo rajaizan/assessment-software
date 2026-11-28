@@ -40,10 +40,17 @@
       ]
     },
     "ch01-ex-a06": {
-      "needs_izan": "The book (page 2) says collenchyma cells support the shoot during active growth and sclerenchyma cells support it where growth has ceased. It never says which cells are 'flexible' or 'hard and stiff', or which keep the stem from breaking when bent. Which option is right, or should this MCQ be left out?"
+      "answer": "Collenchyma-flexible",
+      "answer_sources": [
+        {"page": 2, "excerpt": "cells support the shoot when there is active growth"}
+      ],
+      "check_note": "Answer chosen by Izan (2026-11-28). Page 2 says collenchyma cells support the shoot during active growth; the book does not use the word 'flexible'."
     },
     "ch01-ex-a07": {
-      "needs_izan": "Page 15 says pyruvic acid 'enters into [mitochondri?]' — the end of the word is cut off by the scan. Please read the word in the physical book (page 15, line 3)."
+      "answer": "Mitochondrion",
+      "answer_sources": [
+        {"page": 15, "excerpt": "this pyruvic acid enters into mitochondrion for the second phase of aerobic respiration called Krebs cycle"}
+      ]
     },
     "ch01-ex-a08": {
       "answer": "it provides energy.",
@@ -141,7 +148,12 @@
       ]
     },
     "ch01-ex-b08": {
-      "needs_izan": "Page 9 lists the root system's branches as 'secondary, [?tiary], quaternary roots' — the start of 'tertiary' is cut off, and so are two words in that line ('[?d]' and 'root [?irs]'). Please read that line in the physical book (page 9, box 'Root system'). Even then the book only lists tertiary roots as branches after secondary roots; it gives no full definition."
+      "answer": "Tertiary roots are branches of the root system after the secondary roots. The branches of the tap root are called secondary roots, and so on.",
+      "answer_sources": [
+        {"page": 9, "excerpt": "Its organs are primary root and its branches i.e. secondary, tertiary, quaternary roots and root hairs."},
+        {"page": 5, "excerpt": "The subsequent branches of tap root"}
+      ],
+      "check_note": "Page 9 line read by Izan (2026-11-28). The book lists tertiary roots but gives no full definition."
     },
     "ch01-ex-b09": {
       "answer": "Stomata are present for gaseous exchange. Their opening and closing regulates the flow of carbon dioxide and keeps a check on water loss.",

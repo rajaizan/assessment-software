@@ -38,12 +38,13 @@ def test_chapter_1_answered_questions_all_pass(chapter_1):
     assert len(questions) >= 25
 
 
-def test_chapter_1_open_items_are_listed_not_built(chapter_1):
+def test_chapter_1_keeps_every_exercise_question(chapter_1):
+    # Izan (2026-11-28): no exercise question is ever left out of the bank
     questions, open_items, _ = chapter_1
-    built = {q["id"] for q in questions}
-    for qid, item_id in (("ch01-q006", "ch01-ex-a06"), ("ch01-q007", "ch01-ex-a07"), ("ch01-q108", "ch01-ex-b08")):
-        if any(o.startswith(item_id) for o in open_items):
-            assert qid not in built
+    assert open_items == []
+    exercise_ids = {q["id"] for q in questions if q["source"] == "exercise"}
+    assert len(exercise_ids) == 28
+    assert {"ch01-q006", "ch01-q007", "ch01-q108"} <= exercise_ids
 
 
 def test_chapter_1_short_5_keeps_its_figure(chapter_1):

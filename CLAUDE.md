@@ -20,12 +20,15 @@ Plan and status: docs/PLAN.md. Big decisions: docs/adr/ (latest: ADR 0004).
    SLO list; codes and cognitive levels from the client's coded SLO list (the book prints
    none). One code can cover several book SLOs (Ch1: S-07-A-06 = book SLOs 6 + 7).
    Level groups for difficulty: data/levels.json.
-4. If text is cut off, blurry or unclear, write UNREADABLE. Never guess.
+4. If text is cut off, blurry or unclear, write UNREADABLE. Never guess. Before asking
+   Izan about a [?...] word, read the page image (data/pages/pNNN.png) yourself.
 5. Page numbers = printed book page numbers; also store the PDF page index.
 6. If unsure, stop and ask Izan.
 
 ## Question-bank rules (per chapter)
 1. The bank starts from the chapter's own exercise (MCQ, short, long), copied exactly.
+   Every exercise question stays in the bank; never leave one out (Izan, 2026-11-28).
+   If an answer is unclear, ask Izan which option is right.
 2. Map every exercise question to the SLO(s) it covers (slo_ids[]). Write a coverage
    report: question → SLO table, plus uncovered SLOs.
 3. If the exercise covers ALL SLOs: keep all exercise questions and add 1 extra MCQ

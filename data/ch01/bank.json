@@ -157,6 +157,60 @@
       ]
     },
     {
+      "id": "ch01-q006",
+      "chapter": 1,
+      "type": "mcq",
+      "text": "Which cells keep the stem from breaking when bent? Choose the cell and reason",
+      "options": [
+        "Parenchyma-photosynthetic",
+        "Sclerenchyma-hard and stiff",
+        "Collenchyma-flexible",
+        "Xylem-long cells"
+      ],
+      "answer": "Collenchyma-flexible",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-01"
+      ],
+      "cognitive_level": "Evaluate",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 18,
+      "answer_sources": [
+        {
+          "page": 2,
+          "excerpt": "cells support the shoot when there is active growth"
+        }
+      ]
+    },
+    {
+      "id": "ch01-q007",
+      "chapter": 1,
+      "type": "mcq",
+      "text": "In which organelle of the plant cell, process of respiration takes places?",
+      "options": [
+        "Nucleus",
+        "Mitochondrion",
+        "Chloroplast",
+        "Vacoule"
+      ],
+      "answer": "Mitochondrion",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-06"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 18,
+      "answer_sources": [
+        {
+          "page": 15,
+          "excerpt": "this pyruvic acid enters into mitochondrion for the second phase of aerobic respiration called Krebs cycle"
+        }
+      ]
+    },
+    {
       "id": "ch01-q008",
       "chapter": 1,
       "type": "mcq",
@@ -521,6 +575,32 @@
         {
           "page": 12,
           "excerpt": "Supportive cells: These cells are sclerenchyma in nature."
+        }
+      ]
+    },
+    {
+      "id": "ch01-q108",
+      "chapter": 1,
+      "type": "short",
+      "text": "Define tertiary roots.",
+      "options": [],
+      "answer": "Tertiary roots are branches of the root system after the secondary roots. The branches of the tap root are called secondary roots, and so on.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-A-01"
+      ],
+      "cognitive_level": "Evaluate",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 19,
+      "answer_sources": [
+        {
+          "page": 9,
+          "excerpt": "Its organs are primary root and its branches i.e. secondary, tertiary, quaternary roots and root hairs."
+        },
+        {
+          "page": 5,
+          "excerpt": "The subsequent branches of tap root"
         }
       ]
     },

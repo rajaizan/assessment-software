@@ -720,7 +720,7 @@
       "pdf_page": 12,
       "part": "content",
       "kind": "box",
-      "text": "[BOX Fig. 1.9 label] [?] Root system: Lies below the [?und]. Its organs are primary root [?d] its branches i.e. secondary, [?tiary], quaternary roots and root [?irs].",
+      "text": "[BOX Fig. 1.9 label] [?] Root system: Lies below the [?und]. Its organs are primary root and its branches i.e. secondary, tertiary, quaternary roots and root hairs.",
       "has_gaps": true
     },
     {
@@ -1278,7 +1278,7 @@
       "pdf_page": 18,
       "part": "content",
       "kind": "paragraph",
-      "text": "In the presence of oxygen, this pyruvic acid enters into [mitochondri?] for the second phase of aerobic respiration called Krebs cycle; it involves [?] series of the chemical reactions and releases energy in the form of [34-?] ATP molecules.",
+      "text": "In the presence of oxygen, this pyruvic acid enters into mitochondrion for the second phase of aerobic respiration called Krebs cycle; it involves [?] series of the chemical reactions and releases energy in the form of [34-?] ATP molecules.",
       "has_gaps": true
     },
     {
