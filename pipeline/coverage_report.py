@@ -66,7 +66,9 @@ def check(exercise: ChapterExercise, mapping: ChapterMapping, slos: ChapterSlos)
     return Coverage(codes=codes, uncovered=uncovered, problems=problems)
 
 
-def report(chapter: int, exercise: ChapterExercise, mapping: ChapterMapping, cov: Coverage) -> str:
+def report(chapter: int, exercise: ChapterExercise, mapping: ChapterMapping, cov: Coverage,
+           generated: list[dict] | None = None) -> str:
+    generated = generated or []
     lines = [f"# Chapter {chapter} – exercise coverage report", "",
              f"Mapping status: **{mapping.status}**. First code = main code (sets the level).", "",
              "## Question → SLO", "",
@@ -98,8 +100,16 @@ def report(chapter: int, exercise: ChapterExercise, mapping: ChapterMapping, cov
                   f"Rule: keep all exercise questions and add **1 extra MCQ per code** "
                   f"({len(cov.codes)} in total). No new short or long questions."]
 
+    lines += ["", "## Generated questions", ""]
+    if generated:
+        lines += ["| Id | Code | Level | Question | Note |", "|---|---|---|---|---|"]
+        lines += [f"| {q['id']} | {', '.join(q['slo_ids'])} | {q['cognitive_level']} | {q['text']} | "
+                  f"{q['generated_note']} |" for q in generated]
+    else:
+        lines.append("None yet.")
+
     risky = [(item, mapping.items[item.id].answer_risk) for item in exercise.items if mapping.items[item.id].answer_risk]
-    lines += ["", "## ⚠ Answers that may be hard to quote from the book (task 1.5)", ""]
+    lines += ["", "## ⚠ Answers flagged during mapping (see answers.json for how each was answered)", ""]
     lines += [f"- **{i.section}{i.number}** {i.text} – {risk}" for i, risk in risky] or ["None."]
     return "\n".join(lines) + "\n"
 
@@ -115,7 +125,9 @@ def main() -> int:
         for p in cov.problems:
             print(f"FAIL {p}")
         return 1
-    (folder / "coverage.md").write_text(report(chapter, exercise, mapping, cov), encoding="utf-8")
+    gen_path = folder / "generated.json"
+    generated = read_json(gen_path)["questions"] if gen_path.exists() else []
+    (folder / "coverage.md").write_text(report(chapter, exercise, mapping, cov, generated), encoding="utf-8")
     print(f"Chapter {chapter}: {len(exercise.items)} items mapped; uncovered codes: {cov.uncovered or 'none'} -> coverage.md")
     return 0
 

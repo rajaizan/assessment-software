@@ -56,7 +56,20 @@ None: the exercise covers every code.
 
 Rule: keep all exercise questions and add **1 extra MCQ per code** (8 in total). No new short or long questions.
 
-## ⚠ Answers that may be hard to quote from the book (task 1.5)
+## Generated questions
+
+| Id | Code | Level | Question | Note |
+|---|---|---|---|---|
+| ch01-q901 | S-07-A-01 | Evaluate | What are the two major organ systems of a plant? | (Newly generated - SLO S-07-A-01, extra MCQ) |
+| ch01-q902 | S-07-A-02 | Understanding | What do xylem tissues conduct? | (Newly generated - SLO S-07-A-02, extra MCQ) |
+| ch01-q903 | S-07-A-03 | Knowledge | Which green pigment is found in the chloroplast? | (Newly generated - SLO S-07-A-03, extra MCQ) |
+| ch01-q904 | S-07-A-04 | Knowledge | In which form do mineral elements from the soil enter the roots? | (Newly generated - SLO S-07-A-04, extra MCQ) |
+| ch01-q905 | S-07-A-05 | Understanding | How does the broad shape of leaves help in photosynthesis? | (Newly generated - SLO S-07-A-05, extra MCQ) |
+| ch01-q906 | S-07-A-06 | Understanding | The process that makes 2 molecules of pyruvic acid from 1 molecule of glucose is called: | (Newly generated - SLO S-07-A-06, extra MCQ) |
+| ch01-q907 | S-07-A-07 | Evaluate | Which process lowers the temperature around the plants and causes cooling? | (Newly generated - SLO S-07-A-07, extra MCQ) |
+| ch01-q908 | S-07-A-08 | Evaluate | For water to flow upward, the pressure in leaves must be: | (Newly generated - SLO S-07-A-08, extra MCQ) |
+
+## ⚠ Answers flagged during mapping (see answers.json for how each was answered)
 
 - **A4** The process of photosynthesis takes place in: – No sentence says in plain words that photosynthesis takes place in the mesophyll; the answer must be built from pages 13-14.
 - **A6** Which cells keep the stem from breaking when bent? Choose the cell and reason – The chapter names the three cell types but never says which is flexible or hard and stiff, or which keeps the stem from breaking.

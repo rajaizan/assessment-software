@@ -47,6 +47,14 @@ def test_chapter_1_keeps_every_exercise_question(chapter_1):
     assert {"ch01-q006", "ch01-q007", "ch01-q108"} <= exercise_ids
 
 
+def test_chapter_1_has_one_extra_mcq_per_code(chapter_1):
+    generated = [q for q in chapter_1[0] if q["source"] == "generated"]
+    assert all(q["type"] == "mcq" for q in generated)
+    assert sorted(q["slo_ids"][0] for q in generated) == [f"S-07-A-0{n}" for n in range(1, 9)]
+    # the right answer is not always in the same place
+    assert len({q["options"].index(q["answer"]) for q in generated}) >= 3
+
+
 def test_chapter_1_short_5_keeps_its_figure(chapter_1):
     q105 = next(q for q in chapter_1[0] if q["id"] == "ch01-q105")
     assert q105["figure"] == "figures/ch01-short05.png"

@@ -1,0 +1,242 @@
+{
+  "chapter": 1,
+  "note": "Extra MCQs (1 per SLO code) written by Claude from the chapter text; every code is covered by the exercise (task 1.6).",
+  "questions": [
+    {
+      "id": "ch01-q901",
+      "chapter": 1,
+      "type": "mcq",
+      "text": "What are the two major organ systems of a plant?",
+      "options": [
+        "Dermal system and ground system",
+        "Root system and shoot system",
+        "Xylem system and phloem system",
+        "Leaf system and flower system"
+      ],
+      "answer": "Root system and shoot system",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-01"
+      ],
+      "cognitive_level": "Evaluate",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-A-01, extra MCQ)",
+      "question_page": 8,
+      "answer_sources": [
+        {
+          "page": 8,
+          "excerpt": "A plant has two major organ systems: root system and shoot system."
+        }
+      ],
+      "review_status": "pending",
+      "review_note": "Reused from the self-checked v1 bank (ch01-q007)."
+    },
+    {
+      "id": "ch01-q902",
+      "chapter": 1,
+      "type": "mcq",
+      "text": "What do xylem tissues conduct?",
+      "options": [
+        "Food only",
+        "Carbon dioxide",
+        "Glucose",
+        "Water and minerals"
+      ],
+      "answer": "Water and minerals",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-02"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-A-02, extra MCQ)",
+      "question_page": 3,
+      "answer_sources": [
+        {
+          "page": 3,
+          "excerpt": "Xylem tissues conduct water and dissolve"
+        },
+        {
+          "page": 3,
+          "excerpt": "One-way only / Water and minerals"
+        }
+      ],
+      "review_status": "pending",
+      "review_note": "Reused from the self-checked v1 bank (ch01-q023)."
+    },
+    {
+      "id": "ch01-q903",
+      "chapter": 1,
+      "type": "mcq",
+      "text": "Which green pigment is found in the chloroplast?",
+      "options": [
+        "Chlorophyll",
+        "Cytoplasm",
+        "Cuticle",
+        "Nucleus"
+      ],
+      "answer": "Chlorophyll",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-03"
+      ],
+      "cognitive_level": "Knowledge",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-A-03, extra MCQ)",
+      "question_page": 13,
+      "answer_sources": [
+        {
+          "page": 13,
+          "excerpt": "The chloroplast contains a green pigment called chlorophyll."
+        }
+      ],
+      "review_status": "pending",
+      "review_note": "Reused from the self-checked v1 bank (ch01-q043)."
+    },
+    {
+      "id": "ch01-q904",
+      "chapter": 1,
+      "type": "mcq",
+      "text": "In which form do mineral elements from the soil enter the roots?",
+      "options": [
+        "In the form of glucose",
+        "In the form of oxygen",
+        "In the form of solution",
+        "In the form of protein"
+      ],
+      "answer": "In the form of solution",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-04"
+      ],
+      "cognitive_level": "Knowledge",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-A-04, extra MCQ)",
+      "question_page": 16,
+      "answer_sources": [
+        {
+          "page": 16,
+          "excerpt": "Mineral elements from the soil enter the roots of plants in the form of solution."
+        }
+      ],
+      "review_status": "pending",
+      "review_note": "Reused from the self-checked v1 bank (ch01-q064)."
+    },
+    {
+      "id": "ch01-q905",
+      "chapter": 1,
+      "type": "mcq",
+      "text": "How does the broad shape of leaves help in photosynthesis?",
+      "options": [
+        "It provides a thick waxy layer that prevents loss of water",
+        "It provides stomata that keep a check on water loss",
+        "It provides large intercellular spaces that store food",
+        "It provides large surface area that receives maximum sunlight"
+      ],
+      "answer": "It provides large surface area that receives maximum sunlight",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-05"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-A-05, extra MCQ)",
+      "question_page": 13,
+      "answer_sources": [
+        {
+          "page": 13,
+          "excerpt": "The broad shape of leaves provide large surface area that receives maximum sunlight."
+        }
+      ],
+      "review_status": "pending",
+      "review_note": "Reused from the self-checked v1 bank (ch01-q081)."
+    },
+    {
+      "id": "ch01-q906",
+      "chapter": 1,
+      "type": "mcq",
+      "text": "The process that makes 2 molecules of pyruvic acid from 1 molecule of glucose is called:",
+      "options": [
+        "Krebs cycle",
+        "Glycolysis",
+        "Photosynthesis",
+        "Transpiration"
+      ],
+      "answer": "Glycolysis",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-06"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-A-06, extra MCQ)",
+      "question_page": 14,
+      "answer_sources": [
+        {
+          "page": 14,
+          "excerpt": "and 2 molecules of pyruvic acid from 1 molecule of glucose."
+        }
+      ],
+      "review_status": "pending",
+      "review_note": "Reused from the self-checked v1 bank (ch01-q102)."
+    },
+    {
+      "id": "ch01-q907",
+      "chapter": 1,
+      "type": "mcq",
+      "text": "Which process lowers the temperature around the plants and causes cooling?",
+      "options": [
+        "Respiration",
+        "Photosynthesis",
+        "Transpiration",
+        "Glycolysis"
+      ],
+      "answer": "Transpiration",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-07"
+      ],
+      "cognitive_level": "Evaluate",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-A-07, extra MCQ)",
+      "question_page": 11,
+      "answer_sources": [
+        {
+          "page": 11,
+          "excerpt": "Transpiration lowers the temperature of around the plants and causes cooling."
+        }
+      ],
+      "review_status": "pending",
+      "review_note": "Reused from the self-checked v1 bank (ch01-q143)."
+    },
+    {
+      "id": "ch01-q908",
+      "chapter": 1,
+      "type": "mcq",
+      "text": "For water to flow upward, the pressure in leaves must be:",
+      "options": [
+        "Lower than that of roots",
+        "More than that of roots",
+        "The same as that of roots",
+        "Lower than that of soil"
+      ],
+      "answer": "Lower than that of roots",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-08"
+      ],
+      "cognitive_level": "Evaluate",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-A-08, extra MCQ)",
+      "question_page": 11,
+      "answer_sources": [
+        {
+          "page": 11,
+          "excerpt": "Pressure in leaves must be lower than that of roots for water to flow upward."
+        }
+      ],
+      "review_status": "pending",
+      "review_note": "Reused from the self-checked v1 bank (ch01-q161)."
+    }
+  ]
+}
