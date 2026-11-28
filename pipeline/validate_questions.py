@@ -13,7 +13,8 @@ Rules checked (CLAUDE.md "Question-bank rules"):
     answer use only chapter words (or data/common_words.txt) in short sentences
   - every answer source: page is one of the question's codes' pages, excerpt found word
     for word on that page in content / key_points, with no cut-off/UNREADABLE marks
-  - answers use only chapter words (except an exercise MCQ answer, which is a book option)
+  - answers use only chapter words (except an exercise MCQ answer, which is a book option);
+    an exercise answer may also repeat words of its own printed question
   - figure (if any) exists in web/public/
   - bank level: no duplicate ids or text; generated questions follow the coverage rules
     (all codes covered → only MCQs, at most 1 per code; else only for uncovered codes)
@@ -193,6 +194,8 @@ def check_question(raw: dict, ctx: Context) -> list[str]:
             if len(words(sentence)) > MAX_SENTENCE_WORDS:
                 problems.append(f"sentence too long ({len(words(sentence))} words, max {MAX_SENTENCE_WORDS})")
     unknown = unknown_words(texts, ctx)
+    if q.source == "exercise":  # an answer may repeat the words of its own printed question
+        unknown = [w for w in unknown if w not in set(words(q.text))]
     if unknown:
         problems.append(f"words not in chapter or common list: {', '.join(unknown)}")
 

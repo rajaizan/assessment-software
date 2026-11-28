@@ -106,6 +106,18 @@ def test_rejects_outside_word_in_any_answer(ctx):
     assert any("enzymes" in p for p in problems)
 
 
+def test_exercise_answer_may_repeat_its_question_words(ctx):
+    q = changed(EX_SHORT, text="How will the following conditions affect the rate of transpiration? a. Rainy season "
+                               "b. A hot afternoon c. Cold winds", question_page=19,
+                slo_ids=["S-07-A-07"], cognitive_level="Evaluate",
+                answer="Rainy season: the rate of transpiration decreases.",
+                answer_sources=[{"page": 11, "excerpt": "Rate of transpiration decreases with increase of humidity in the air."}])
+    assert check_question(q, ctx) == []
+    # but a generated question gets no such allowance
+    assert any("rainy" in p for p in check_question(changed(GEN_MCQ, answer="Phloem tissues",
+                                                                   text="Which tissues conduct food in the rainy season?"), ctx))
+
+
 def test_exercise_mcq_keeps_the_book_options_as_printed(ctx):
     # "Vacoule" is the book's own spelling in exercise MCQ 7; it must be copied, not checked
     q = changed(EX_MCQ, text="In which organelle of the plant cell, process of respiration takes places?",

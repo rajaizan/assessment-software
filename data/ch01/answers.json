@@ -1,0 +1,225 @@
+{
+  "chapter": 1,
+  "note": "Answers to the exercise, written by Claude only from the chapter text (task 1.5). Each source = printed page + exact words. needs_izan = cannot be answered from the scan; Izan decides.",
+  "answers": {
+    "ch01-ex-a01": {
+      "answer": "Photosynthesis",
+      "answer_sources": [
+        {"page": 14, "excerpt": "Cellular respiration is the production of energy from the"},
+        {"page": 14, "excerpt": "The oxygen produced in photosynthesis or"}
+      ],
+      "check_note": "The book shows glucose and oxygen for respiration come from photosynthesis. It does not say diffusion gives raw material, so 'a and b' was not chosen."
+    },
+    "ch01-ex-a02": {
+      "answer": "root hair",
+      "answer_sources": [
+        {"page": 5, "excerpt": "It gives rise to root hair."},
+        {"page": 2, "excerpt": "Trichomes are very thin and small hair like extensions"}
+      ]
+    },
+    "ch01-ex-a03": {
+      "answer": "Waxy cuticle",
+      "answer_sources": [
+        {"page": 14, "excerpt": "Thick waxy cuticle above epidermis prevents excess loss of"}
+      ]
+    },
+    "ch01-ex-a04": {
+      "answer": "mesophyll tissues",
+      "answer_sources": [
+        {"page": 13, "excerpt": "It takes place in leaves mainly, where chloroplast is present."},
+        {"page": 13, "excerpt": "carbon dioxide quickly diffuses into the mesophyll cells."},
+        {"page": 14, "excerpt": "Therefore, such plants have more thick layers of palisade"}
+      ],
+      "check_note": "The book also says 'The mesophyll is ground tissue' (page 7), so 'ground tissues' is not fully wrong. Mesophyll was chosen as the more exact option."
+    },
+    "ch01-ex-a05": {
+      "answer": "Phloem",
+      "answer_sources": [
+        {"page": 3, "excerpt": "Phloem tissues conduct food throughout the"},
+        {"page": 17, "excerpt": "Phloem cells transport food produced by the leaves throughout the plant (translocation)."}
+      ]
+    },
+    "ch01-ex-a06": {
+      "needs_izan": "The book (page 2) says collenchyma cells support the shoot during active growth and sclerenchyma cells support it where growth has ceased. It never says which cells are 'flexible' or 'hard and stiff', or which keep the stem from breaking when bent. Which option is right, or should this MCQ be left out?"
+    },
+    "ch01-ex-a07": {
+      "needs_izan": "Page 15 says pyruvic acid 'enters into [mitochondri?]' — the end of the word is cut off by the scan. Please read the word in the physical book (page 15, line 3)."
+    },
+    "ch01-ex-a08": {
+      "answer": "it provides energy.",
+      "answer_sources": [
+        {"page": 14, "excerpt": "Cellular respiration is the production of energy from the"},
+        {"page": 17, "excerpt": "Respiration is a process in living organisms involving the production of energy"}
+      ],
+      "check_note": "Respiration uses oxygen (page 15 table), so 'it provides oxygen' and 'all of the above' are wrong."
+    },
+    "ch01-ex-a09": {
+      "answer": "to conduct photosynthesis",
+      "answer_sources": [
+        {"page": 7, "excerpt": "Leaves are the food factories. Their structures facilitate them in making food."},
+        {"page": 13, "excerpt": "It takes place in leaves mainly, where chloroplast is present."}
+      ]
+    },
+    "ch01-ex-a10": {
+      "answer": "Carbon dioxide",
+      "answer_sources": [
+        {"page": 15, "excerpt": "During Photosynthesis plant utilizes carbon dioxide and water and releases oxygen."},
+        {"page": 15, "excerpt": "They maintain the oxygen-carbon dioxide balance in nature together."}
+      ]
+    },
+    "ch01-ex-a11": {
+      "answer": "Glucose",
+      "answer_sources": [
+        {"page": 13, "excerpt": "Glucose is the food of plants."}
+      ]
+    },
+    "ch01-ex-a12": {
+      "answer": "Magnesium",
+      "answer_sources": [
+        {"page": 17, "excerpt": "Magnesium is required by the plant cells to capture energy needed"}
+      ]
+    },
+    "ch01-ex-b01": {
+      "answer": "Chlorophyll traps light from the sun. Light triggers the reaction. Carbon dioxide and water react and make glucose and oxygen. Carbon dioxide + water —(Light / Chlorophyll)→ glucose + oxygen.",
+      "answer_sources": [
+        {"page": 13, "excerpt": "It traps heat and light from the sun rays falling over it."},
+        {"page": 13, "excerpt": "It just triggers the reaction."},
+        {"page": 13, "excerpt": "Carbon dioxide + water —(Light / Chlorophyll)→ glucose + oxygen."}
+      ]
+    },
+    "ch01-ex-b02": {
+      "answer": "a. Rainy season: there is more water vapour in the air, so humidity is high. The rate of transpiration decreases. b. A hot afternoon: increase in temperature decreases the humidity and opens the stomata. Light also opens the stomata. The rate of transpiration increases. c. Cold winds: with wind, the saturated air around the leaves is removed, so the rate increases. But the low temperature lowers the rate.",
+      "answer_sources": [
+        {"page": 11, "excerpt": "Rate of transpiration decreases with increase of humidity in the air."},
+        {"page": 11, "excerpt": "Increase in temperature decreases the humidity and opens the stomata. As a result, rate of transpiration increases."},
+        {"page": 11, "excerpt": "Light increases the rate of transpiration by opening the stomata."},
+        {"page": 11, "excerpt": "Rate of transpiration increases with wind speed because the saturated air around the leaves is removed."}
+      ],
+      "check_note": "Part c is worked out from two book facts (wind raises the rate; higher temperature raises it). The book does not talk about cold winds directly."
+    },
+    "ch01-ex-b03": {
+      "answer": "The sieve tubes of phloem have perforations to filter impurities and regulate the smooth flow of the food.",
+      "answer_sources": [
+        {"page": 12, "excerpt": "They conduct food and have perforations to filter impurities and regulate the smooth flow of the food."}
+      ]
+    },
+    "ch01-ex-b04": {
+      "answer": "a. Cohesion: water molecules join together and drag themselves up in the xylem. Adhesion: the force of attraction between xylem walls and water causes capillary action. These two factors along with suction pressure (due to transpiration) develop a continuous column of water in the xylem vessel. b. Transpiration is the loss of water from the aerial parts of the plants, such as leaves and stems.",
+      "answer_sources": [
+        {"page": 10, "excerpt": "Cohesion: Due to forces of attraction, water molecules join"},
+        {"page": 10, "excerpt": "Adhesion: the force of attraction between xylem walls and"},
+        {"page": 10, "excerpt": "These two factors along with suction pressure (due to transpiration) develop a continuous column of water in the xylem vessel."},
+        {"page": 9, "excerpt": "Transpiration is the loss of water from the aerial parts of the plants"}
+      ]
+    },
+    "ch01-ex-b05": {
+      "answer": "a. The upper and lower epidermis of the leaf are dermal tissues. Their cells are epidermal cells, stomata and trichomes. b. Dermal tissues form the protective covering of the plant organs. In leaves, they control gaseous exchange through stomata. c. Without dermal tissues the leaf would have no protective covering and no waxy cuticle. It could not control gaseous exchange.",
+      "answer_sources": [
+        {"page": 2, "excerpt": "are epidermal cells, stomata and trichomes."},
+        {"page": 2, "excerpt": "Dermal tissues form the protective covering of the plant organs."},
+        {"page": 2, "excerpt": "In leaves, they control"},
+        {"page": 7, "excerpt": "It is protected by a waxy layer called the cuticle."}
+      ],
+      "check_note": "Part c is worked out from the functions in part b; the book does not describe removing dermal tissues."
+    },
+    "ch01-ex-b06": {
+      "answer": "a. In absence of oxygen, pyruvic acid breaks down into lactic acid and produces 2 ATP molecules. It is an anaerobic respiration. b. It takes place in the cytoplasm. c. Glucose → 2 Pyruvic acid → Lactic acid + 2 ATP.",
+      "answer_sources": [
+        {"page": 15, "excerpt": "In absence of oxygen, pyruvic acid breaks down into lactic acid and produces 2 ATP molecules. It is an anaerobic respiration."},
+        {"page": 14, "excerpt": "The process of cellular respiration begins in the cytoplasm"},
+        {"page": 15, "excerpt": "2 Pyruvic acid → Lactic acid + + 2 ATP."}
+      ],
+      "check_note": "Part b: the book says respiration begins in the cytoplasm and only aerobic respiration moves on to the next phase; it does not name the place of anaerobic respiration in one sentence."
+    },
+    "ch01-ex-b07": {
+      "answer": "a. In translocation, food is distributed from leaves to all other parts of the plant. b. Sieve tubes, companion cells and supportive cells.",
+      "answer_sources": [
+        {"page": 9, "excerpt": "It distributes food from leaves to all other parts. It is called translocation."},
+        {"page": 12, "excerpt": "They conduct food and have perforations to filter impurities"},
+        {"page": 12, "excerpt": "Companion cells: They are attached to sieve tubes."},
+        {"page": 12, "excerpt": "Supportive cells: These cells are sclerenchyma in nature."}
+      ]
+    },
+    "ch01-ex-b08": {
+      "needs_izan": "Page 9 lists the root system's branches as 'secondary, [?tiary], quaternary roots' — the start of 'tertiary' is cut off, and so are two words in that line ('[?d]' and 'root [?irs]'). Please read that line in the physical book (page 9, box 'Root system'). Even then the book only lists tertiary roots as branches after secondary roots; it gives no full definition."
+    },
+    "ch01-ex-b09": {
+      "answer": "Stomata are present for gaseous exchange. Their opening and closing regulates the flow of carbon dioxide and keeps a check on water loss.",
+      "answer_sources": [
+        {"page": 14, "excerpt": "For gaseous exchange, stomata are present."},
+        {"page": 14, "excerpt": "stomata keep a check on water loss and intake of"}
+      ]
+    },
+    "ch01-ex-b10": {
+      "answer": "Food prepared by leaves is transported through phloem. This is called translocation. Phloem vessels build up pressure inside and force the dissolved food to move to other parts.",
+      "answer_sources": [
+        {"page": 17, "excerpt": "Phloem cells transport food produced by the leaves throughout the plant (translocation)."},
+        {"page": 12, "excerpt": "Phloem vessels build up pressure inside"}
+      ]
+    },
+    "ch01-ex-b11": {
+      "answer": "Plants absorb nitrates from the soil and utilize them to make proteins.",
+      "answer_sources": [
+        {"page": 17, "excerpt": "and utilize them to make proteins."},
+        {"page": 17, "excerpt": "nitrates are used by plants to produce protein."}
+      ]
+    },
+    "ch01-ex-b12": {
+      "answer": "Photosynthesis makes glucose, which is the food of plants. Oxygen is released from the plants as a by-product. If photosynthesis would stop, there would be very few organisms on the Earth.",
+      "answer_sources": [
+        {"page": 13, "excerpt": "Glucose is the food of plants."},
+        {"page": 13, "excerpt": "a by-product of this reaction and is released from the plants"},
+        {"page": 13, "excerpt": "If photosynthesis would stop,"}
+      ],
+      "check_note": "The book does not say directly why photosynthesis matters for humans; this answer uses the oxygen and 'very few organisms' facts."
+    },
+    "ch01-ex-c01": {
+      "answer": "1. The broad shape of leaves provides large surface area that receives maximum sunlight. 2. Due to the thin leaf-width, carbon dioxide quickly diffuses into the mesophyll cells. 3. Chlorophyll is arranged in thylakoid stacks for receiving maximum energy from sunlight. 4. Stomata are present for gaseous exchange. 5. The large intercellular spaces among spongy mesophyll cells are for gaseous exchange. 6. Thick waxy cuticle above epidermis prevents excess loss of water. 7. Plants growing in sunny environment have more thick layers of palisade mesophyll cells.",
+      "answer_sources": [
+        {"page": 13, "excerpt": "The broad shape of leaves provide large surface area that receives maximum sunlight."},
+        {"page": 13, "excerpt": "Due to the thin leaf-width, carbon dioxide quickly diffuses into the mesophyll cells."},
+        {"page": 13, "excerpt": "Inside the leaf, chlorophyll is arranged in thylakoid stacks for receiving maximum energy from sunlight."},
+        {"page": 14, "excerpt": "For gaseous exchange, stomata are present."},
+        {"page": 14, "excerpt": "The large intercellular spaces among spongy mesophyll cells,"},
+        {"page": 14, "excerpt": "Thick waxy cuticle above epidermis prevents excess loss of"},
+        {"page": 14, "excerpt": "Therefore, such plants have more thick layers of palisade"}
+      ]
+    },
+    "ch01-ex-c02": {
+      "answer": "Cellular respiration is the production of energy from the glucose produced during photosynthesis. It begins in the cytoplasm: 1 molecule of glucose makes 2 molecules of pyruvic acid and 2 ATP molecules. This process is called glycolysis. In the presence of oxygen, pyruvic acid goes to the second phase of aerobic respiration, called Krebs cycle, and releases energy in the form of ATP molecules. Word equation: Glucose + Oxygen → Carbon dioxide + Water + energy (ATP).",
+      "answer_sources": [
+        {"page": 14, "excerpt": "Cellular respiration is the production of energy from the"},
+        {"page": 14, "excerpt": "The process of cellular respiration begins in the cytoplasm, produces 2 ATP"},
+        {"page": 14, "excerpt": "process is called glycolysis."},
+        {"page": 15, "excerpt": "for the second phase of aerobic respiration called Krebs cycle"},
+        {"page": 15, "excerpt": "Glucose + Oxygen → Carbon dioxide + Water +"}
+      ]
+    },
+    "ch01-ex-c03": {
+      "answer": "Photosynthesis takes place in plants only; respiration takes place in all the living organisms. In photosynthesis, carbon dioxide and water are raw materials and oxygen is released; in respiration, oxygen is used and carbon dioxide and water are the waste products. Photosynthesis occurs in the presence of sunlight in day time only; respiration occurs all the time in cells. Photosynthesis requires energy to make carbohydrates (sugar); respiration releases energy by using the carbohydrates. In photosynthesis the dry weight of plants increases; in respiration it decreases. Together they maintain the oxygen-carbon dioxide balance in nature.",
+      "answer_sources": [
+        {"page": 15, "excerpt": "This process takes place in plants only."},
+        {"page": 15, "excerpt": "During Photosynthesis plant utilizes carbon dioxide and water and releases oxygen."},
+        {"page": 15, "excerpt": "So, carbon dioxide and water are the waste products."},
+        {"page": 15, "excerpt": "The process occurs in the presence of sunlight in day time only."},
+        {"page": 15, "excerpt": "The process occurs all the time in cells."},
+        {"page": 15, "excerpt": "The process requires energy to make carbohydrates (sugar)."},
+        {"page": 15, "excerpt": "In plants, the dry weight increases due to synthesis of food (sugars)."},
+        {"page": 15, "excerpt": "They maintain the oxygen-carbon dioxide balance in nature together."}
+      ]
+    },
+    "ch01-ex-c04": {
+      "answer": "Roots: the epidermis gives rise to root hair. The cortex conducts water from the epidermis to the inner layers. The endodermis controls water transport. Stem: vascular tissues are arranged in a ring around the pith. Xylem conducts water and minerals; phloem conducts food. Leaves: vascular bundles are long tubes of xylem and phloem from the vascular bundles of the stem. The lower epidermis contains stomata for gaseous exchange.",
+      "answer_sources": [
+        {"page": 5, "excerpt": "It gives rise to root hair."},
+        {"page": 5, "excerpt": "Cortex is a region that contains multiple layers of cells that"},
+        {"page": 5, "excerpt": "It controls water transport."},
+        {"page": 7, "excerpt": "Vascular Tissue: They are arranged in a ring around the pith."},
+        {"page": 3, "excerpt": "Xylem tissues: Xylem tissues conduct water and dissolve"},
+        {"page": 3, "excerpt": "Phloem tissues conduct food throughout the"},
+        {"page": 8, "excerpt": "are the long tubes of the xylem and phloem extending from the"},
+        {"page": 7, "excerpt": "The lower epidermis contains stomata (special openings for gaseous exchange) surrounded by two guard cells."}
+      ]
+    }
+  }
+}

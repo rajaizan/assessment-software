@@ -195,6 +195,33 @@ class ChapterMapping(BaseModel):
     items: dict[str, MappingEntry]
 
 
+class AnswerEntry(BaseModel):
+    """data/chXX/answers.json: the answer to one exercise item, or why Izan must decide."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    answer: str = ""
+    answer_sources: list[AnswerSource] = Field(default_factory=list)
+    check_note: str = ""  # a judgment call Izan should look at in the spot-check
+    needs_izan: str = ""  # cannot be answered from the scan; question for Izan
+
+    @model_validator(mode="after")
+    def answered_or_open(self) -> "AnswerEntry":
+        if self.needs_izan and (self.answer or self.answer_sources):
+            raise ValueError("an entry is either answered or needs_izan, not both")
+        if not self.needs_izan and (not self.answer or not self.answer_sources):
+            raise ValueError("an answered entry needs answer and answer_sources")
+        return self
+
+
+class ChapterAnswers(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    chapter: int = Field(ge=1, le=12)
+    note: str = ""
+    answers: dict[str, AnswerEntry]
+
+
 class FigureCrop(BaseModel):
     """data/chXX/figures.json entry: which page image and pixel box a figure is cut from."""
 
