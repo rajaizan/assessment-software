@@ -21,3 +21,6 @@ out/
 !.env.example
 .DS_Store
 Thumbs.db
+
+# Claude Code local settings (machine-specific)
+.claude/
