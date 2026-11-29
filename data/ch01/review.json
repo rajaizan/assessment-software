@@ -1,0 +1,150 @@
+{
+  "chapter": 1,
+  "note": "Review status per question (task 1.8). build_bank.py copies it into bank.json.",
+  "questions": {
+    "ch01-q001": {
+      "status": "approved",
+      "note": "Spot-check 2026-11-29: checked OK by Izan"
+    },
+    "ch01-q002": {
+      "status": "approved",
+      "note": "Self-checked by Claude against the book quotes"
+    },
+    "ch01-q003": {
+      "status": "approved",
+      "note": "Spot-check 2026-11-29: on the list, not flagged by Izan"
+    },
+    "ch01-q004": {
+      "status": "approved",
+      "note": "Spot-check 2026-11-29: checked OK by Izan"
+    },
+    "ch01-q005": {
+      "status": "approved",
+      "note": "Self-checked by Claude against the book quotes"
+    },
+    "ch01-q006": {
+      "status": "approved",
+      "note": "Answer chosen by Izan"
+    },
+    "ch01-q007": {
+      "status": "approved",
+      "note": "Word read from the book by Izan"
+    },
+    "ch01-q008": {
+      "status": "approved",
+      "note": "Spot-check 2026-11-29: checked OK by Izan"
+    },
+    "ch01-q009": {
+      "status": "approved",
+      "note": "Spot-check 2026-11-29: on the list, not flagged by Izan"
+    },
+    "ch01-q010": {
+      "status": "approved",
+      "note": "Self-checked by Claude against the book quotes"
+    },
+    "ch01-q011": {
+      "status": "approved",
+      "note": "Self-checked by Claude against the book quotes"
+    },
+    "ch01-q012": {
+      "status": "approved",
+      "note": "Self-checked by Claude against the book quotes"
+    },
+    "ch01-q101": {
+      "status": "approved",
+      "note": "Self-checked by Claude against the book quotes"
+    },
+    "ch01-q102": {
+      "status": "approved",
+      "note": "Spot-check 2026-11-29: checked OK by Izan"
+    },
+    "ch01-q103": {
+      "status": "approved",
+      "note": "Self-checked by Claude against the book quotes"
+    },
+    "ch01-q104": {
+      "status": "approved",
+      "note": "Spot-check 2026-11-29: on the list, not flagged by Izan"
+    },
+    "ch01-q105": {
+      "status": "approved",
+      "note": "Spot-check 2026-11-29: checked OK by Izan"
+    },
+    "ch01-q106": {
+      "status": "approved",
+      "note": "Spot-check 2026-11-29: checked OK by Izan"
+    },
+    "ch01-q107": {
+      "status": "approved",
+      "note": "Self-checked by Claude against the book quotes"
+    },
+    "ch01-q108": {
+      "status": "approved",
+      "note": "Line read from the book by Izan"
+    },
+    "ch01-q109": {
+      "status": "approved",
+      "note": "Spot-check 2026-11-29: on the list, not flagged by Izan"
+    },
+    "ch01-q110": {
+      "status": "approved",
+      "note": "Self-checked by Claude against the book quotes"
+    },
+    "ch01-q111": {
+      "status": "approved",
+      "note": "Self-checked by Claude against the book quotes"
+    },
+    "ch01-q112": {
+      "status": "approved",
+      "note": "Spot-check 2026-11-29: checked OK by Izan"
+    },
+    "ch01-q201": {
+      "status": "approved",
+      "note": "Spot-check 2026-11-29: on the list, not flagged by Izan"
+    },
+    "ch01-q202": {
+      "status": "approved",
+      "note": "Self-checked by Claude against the book quotes"
+    },
+    "ch01-q203": {
+      "status": "approved",
+      "note": "Self-checked by Claude against the book quotes"
+    },
+    "ch01-q204": {
+      "status": "approved",
+      "note": "Self-checked by Claude against the book quotes"
+    },
+    "ch01-q901": {
+      "status": "approved",
+      "note": "Spot-check 2026-11-29: on the list, not flagged by Izan"
+    },
+    "ch01-q902": {
+      "status": "approved",
+      "note": "Spot-check 2026-11-29: on the list, not flagged by Izan"
+    },
+    "ch01-q903": {
+      "status": "approved",
+      "note": "Spot-check 2026-11-29: on the list, not flagged by Izan"
+    },
+    "ch01-q904": {
+      "status": "approved",
+      "note": "Spot-check 2026-11-29: on the list, not flagged by Izan"
+    },
+    "ch01-q905": {
+      "status": "approved",
+      "note": "Spot-check 2026-11-29: on the list, not flagged by Izan"
+    },
+    "ch01-q906": {
+      "status": "approved",
+      "note": "Spot-check 2026-11-29: on the list, not flagged by Izan"
+    },
+    "ch01-q907": {
+      "status": "approved",
+      "note": "Spot-check 2026-11-29: on the list, not flagged by Izan"
+    },
+    "ch01-q908": {
+      "status": "approved",
+      "note": "Spot-check 2026-11-29: on the list, not flagged by Izan"
+    }
+  }
+}

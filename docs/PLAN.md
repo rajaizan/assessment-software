@@ -35,7 +35,7 @@ Owner is Claude unless marked "Izan". Status: todo / doing / done / dropped.
 | 1.5 | Answers for exercise questions, each from the chapter text with its page and quote (MCQ: correct option; Short/Long: model answer) | Validator passes; every answer has a page and a quote | M | done (2026-11-28: all 28 answered in `answers.json` and pass; A6 answer chosen by Izan, A7 and B8 words read from the book; `pipeline/build_bank.py` writes `bank.json`; 77 tests) |
 | 1.6 | Extra questions by the rules: all SLOs covered → **1 extra MCQ per SLO code** (8; reuse the best of the 57); SLO uncovered → new questions for that SLO only. Each with its bracketed note | Validator passes; coverage report updated | M | done (2026-11-28: 8 MCQs in `generated.json` (q901-q908), answers moved off option (a); bank = 36 questions, all pass; 78 tests) |
 | 1.7 | `pipeline/build_bank.py N` → `data/chNN/bank.json` + coverage report; works for any chapter with no code changes | Running it for chapter 1 gives the bank; a dry run on chapter 2's folder fails only for missing data, not missing code | M | done (2026-11-29: `pipeline/run_chapter.py N` runs all steps; Ch1 rebuilt from scratch with no changes; Ch2 stops with "missing data/ch02/slos.txt…") |
-| 1.8 | Izan spot-checks the bank (all generated questions + 5 exercise answers) | Problems fixed | M (Izan) | doing (list in `data/ch01/spot_check.md`: 8 extras + 7 judgment calls + 5 random; `pipeline/spot_check.py`) |
+| 1.8 | Izan spot-checks the bank (all generated questions + 5 exercise answers) | Problems fixed | M (Izan) | done (2026-11-29: 20 listed in `data/ch01/spot_check.md`, none flagged; all 36 marked approved in `data/ch01/review.json`) |
 
 ## Phase 2 – Backend (server-side TypeScript in the Next.js app)
 | # | Task | Done when | Pri | Status |
@@ -66,7 +66,9 @@ Owner is Claude unless marked "Izan". Status: todo / doing / done / dropped.
 
 ## Phase 5 – After stakeholder approval
 Add chapters one at a time: Izan types SLOs (with codes and levels) → transcribe →
-exercise → mapping → bank, using the Phase 1 pipeline unchanged. Later still: Classes
+exercise → mapping → answers → extras → bank (`pipeline/run_chapter.py N`), using the
+Phase 1 pipeline unchanged. Claude verifies answers itself (page images, web check);
+Izan is asked only for real confusion or decisions (Izan, 2026-11-29). Later still: Classes
 8-9, more subjects, Urdu RTL, Term Exam mode, offline install (if approved).
 
 ## Design

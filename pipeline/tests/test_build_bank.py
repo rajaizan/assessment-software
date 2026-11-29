@@ -60,6 +60,18 @@ def test_chapter_1_short_5_keeps_its_figure(chapter_1):
     assert q105["figure"] == "figures/ch01-short05.png"
 
 
+def test_chapter_1_bank_is_reviewed(chapter_1):
+    assert {q["review_status"] for q in chapter_1[0]} == {"approved"}
+
+
+def test_unreviewed_question_stays_pending(tmp_path):
+    from build_bank import apply_review
+    (tmp_path / "review.json").write_text('{"questions": {"ch01-q001": {"status": "approved", "note": "ok"}}}')
+    qs = [{"id": "ch01-q001"}, {"id": "ch01-q002"}]
+    apply_review(qs, tmp_path / "review.json")
+    assert [q["review_status"] for q in qs] == ["approved", "pending"]
+
+
 def test_every_question_has_a_level_and_quotes(chapter_1):
     for q in chapter_1[0]:
         assert q["cognitive_level"] and q["answer_sources"], q["id"]

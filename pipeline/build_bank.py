@@ -8,6 +8,7 @@ Inputs (data only, the same code works for every chapter):
   - answers.json    item -> answer + page quotes, or needs_izan (task 1.5)
   - slos.json       code -> cognitive level
   - generated.json  optional: generated questions (task 1.6)
+  - review.json     optional: review status per question id (task 1.8); unlisted = pending
 
 Question ids are stable: section A item 5 -> chNN-q005, B5 -> q105, C3 -> q203;
 generated questions use q901 and up. Items that still need Izan are left out and listed.
@@ -85,7 +86,17 @@ def build(chapter: int) -> tuple[list[dict], list[str], dict[str, list[str]]]:
     generated = folder / "generated.json"
     if generated.exists():
         questions += read_json(generated)["questions"]
+    apply_review(questions, folder / "review.json")
     return questions, open_items, check_bank(questions, load_context(chapter))
+
+
+def apply_review(questions: list[dict], path: Path) -> None:
+    """Copy review status from review.json; questions not listed stay 'pending'."""
+    review = read_json(path)["questions"] if path.exists() else {}
+    for q in questions:
+        entry = review.get(q["id"])
+        q["review_status"] = entry["status"] if entry else "pending"
+        q["review_note"] = entry["note"] if entry else ""
 
 
 def main() -> int:

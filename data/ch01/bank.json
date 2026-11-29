@@ -30,7 +30,9 @@
           "page": 14,
           "excerpt": "The oxygen produced in photosynthesis or"
         }
-      ]
+      ],
+      "review_status": "approved",
+      "review_note": "Spot-check 2026-11-29: checked OK by Izan"
     },
     {
       "id": "ch01-q002",
@@ -61,7 +63,9 @@
           "page": 2,
           "excerpt": "Trichomes are very thin and small hair like extensions"
         }
-      ]
+      ],
+      "review_status": "approved",
+      "review_note": "Self-checked by Claude against the book quotes"
     },
     {
       "id": "ch01-q003",
@@ -88,7 +92,9 @@
           "page": 14,
           "excerpt": "Thick waxy cuticle above epidermis prevents excess loss of"
         }
-      ]
+      ],
+      "review_status": "approved",
+      "review_note": "Spot-check 2026-11-29: on the list, not flagged by Izan"
     },
     {
       "id": "ch01-q004",
@@ -123,7 +129,9 @@
           "page": 14,
           "excerpt": "Therefore, such plants have more thick layers of palisade"
         }
-      ]
+      ],
+      "review_status": "approved",
+      "review_note": "Spot-check 2026-11-29: checked OK by Izan"
     },
     {
       "id": "ch01-q005",
@@ -154,7 +162,9 @@
           "page": 17,
           "excerpt": "Phloem cells transport food produced by the leaves throughout the plant (translocation)."
         }
-      ]
+      ],
+      "review_status": "approved",
+      "review_note": "Self-checked by Claude against the book quotes"
     },
     {
       "id": "ch01-q006",
@@ -181,7 +191,9 @@
           "page": 2,
           "excerpt": "cells support the shoot when there is active growth"
         }
-      ]
+      ],
+      "review_status": "approved",
+      "review_note": "Answer chosen by Izan"
     },
     {
       "id": "ch01-q007",
@@ -208,7 +220,9 @@
           "page": 15,
           "excerpt": "this pyruvic acid enters into mitochondrion for the second phase of aerobic respiration called Krebs cycle"
         }
-      ]
+      ],
+      "review_status": "approved",
+      "review_note": "Word read from the book by Izan"
     },
     {
       "id": "ch01-q008",
@@ -239,7 +253,9 @@
           "page": 17,
           "excerpt": "Respiration is a process in living organisms involving the production of energy"
         }
-      ]
+      ],
+      "review_status": "approved",
+      "review_note": "Spot-check 2026-11-29: checked OK by Izan"
     },
     {
       "id": "ch01-q009",
@@ -270,7 +286,9 @@
           "page": 13,
           "excerpt": "It takes place in leaves mainly, where chloroplast is present."
         }
-      ]
+      ],
+      "review_status": "approved",
+      "review_note": "Spot-check 2026-11-29: on the list, not flagged by Izan"
     },
     {
       "id": "ch01-q010",
@@ -302,7 +320,9 @@
           "page": 15,
           "excerpt": "They maintain the oxygen-carbon dioxide balance in nature together."
         }
-      ]
+      ],
+      "review_status": "approved",
+      "review_note": "Self-checked by Claude against the book quotes"
     },
     {
       "id": "ch01-q011",
@@ -329,7 +349,9 @@
           "page": 13,
           "excerpt": "Glucose is the food of plants."
         }
-      ]
+      ],
+      "review_status": "approved",
+      "review_note": "Self-checked by Claude against the book quotes"
     },
     {
       "id": "ch01-q012",
@@ -356,7 +378,9 @@
           "page": 17,
           "excerpt": "Magnesium is required by the plant cells to capture energy needed"
         }
-      ]
+      ],
+      "review_status": "approved",
+      "review_note": "Self-checked by Claude against the book quotes"
     },
     {
       "id": "ch01-q101",
@@ -386,7 +410,9 @@
           "page": 13,
           "excerpt": "Carbon dioxide + water —(Light / Chlorophyll)→ glucose + oxygen."
         }
-      ]
+      ],
+      "review_status": "approved",
+      "review_note": "Self-checked by Claude against the book quotes"
     },
     {
       "id": "ch01-q102",
@@ -420,7 +446,9 @@
           "page": 11,
           "excerpt": "Rate of transpiration increases with wind speed because the saturated air around the leaves is removed."
         }
-      ]
+      ],
+      "review_status": "approved",
+      "review_note": "Spot-check 2026-11-29: checked OK by Izan"
     },
     {
       "id": "ch01-q103",
@@ -442,7 +470,9 @@
           "page": 12,
           "excerpt": "They conduct food and have perforations to filter impurities and regulate the smooth flow of the food."
         }
-      ]
+      ],
+      "review_status": "approved",
+      "review_note": "Self-checked by Claude against the book quotes"
     },
     {
       "id": "ch01-q104",
@@ -477,7 +507,9 @@
           "page": 9,
           "excerpt": "Transpiration is the loss of water from the aerial parts of the plants"
         }
-      ]
+      ],
+      "review_status": "approved",
+      "review_note": "Spot-check 2026-11-29: on the list, not flagged by Izan"
     },
     {
       "id": "ch01-q105",
@@ -512,7 +544,9 @@
           "excerpt": "It is protected by a waxy layer called the cuticle."
         }
       ],
-      "figure": "figures/ch01-short05.png"
+      "figure": "figures/ch01-short05.png",
+      "review_status": "approved",
+      "review_note": "Spot-check 2026-11-29: checked OK by Izan"
     },
     {
       "id": "ch01-q106",
@@ -542,7 +576,9 @@
           "page": 15,
           "excerpt": "2 Pyruvic acid → Lactic acid + + 2 ATP."
         }
-      ]
+      ],
+      "review_status": "approved",
+      "review_note": "Spot-check 2026-11-29: checked OK by Izan"
     },
     {
       "id": "ch01-q107",
@@ -576,7 +612,9 @@
           "page": 12,
           "excerpt": "Supportive cells: These cells are sclerenchyma in nature."
         }
-      ]
+      ],
+      "review_status": "approved",
+      "review_note": "Self-checked by Claude against the book quotes"
     },
     {
       "id": "ch01-q108",
@@ -602,7 +640,9 @@
           "page": 5,
           "excerpt": "The subsequent branches of tap root"
         }
-      ]
+      ],
+      "review_status": "approved",
+      "review_note": "Line read from the book by Izan"
     },
     {
       "id": "ch01-q109",
@@ -629,7 +669,9 @@
           "page": 14,
           "excerpt": "stomata keep a check on water loss and intake of"
         }
-      ]
+      ],
+      "review_status": "approved",
+      "review_note": "Spot-check 2026-11-29: on the list, not flagged by Izan"
     },
     {
       "id": "ch01-q110",
@@ -655,7 +697,9 @@
           "page": 12,
           "excerpt": "Phloem vessels build up pressure inside"
         }
-      ]
+      ],
+      "review_status": "approved",
+      "review_note": "Self-checked by Claude against the book quotes"
     },
     {
       "id": "ch01-q111",
@@ -681,7 +725,9 @@
           "page": 17,
           "excerpt": "nitrates are used by plants to produce protein."
         }
-      ]
+      ],
+      "review_status": "approved",
+      "review_note": "Self-checked by Claude against the book quotes"
     },
     {
       "id": "ch01-q112",
@@ -711,7 +757,9 @@
           "page": 13,
           "excerpt": "If photosynthesis would stop,"
         }
-      ]
+      ],
+      "review_status": "approved",
+      "review_note": "Spot-check 2026-11-29: checked OK by Izan"
     },
     {
       "id": "ch01-q201",
@@ -757,7 +805,9 @@
           "page": 14,
           "excerpt": "Therefore, such plants have more thick layers of palisade"
         }
-      ]
+      ],
+      "review_status": "approved",
+      "review_note": "Spot-check 2026-11-29: on the list, not flagged by Izan"
     },
     {
       "id": "ch01-q202",
@@ -795,7 +845,9 @@
           "page": 15,
           "excerpt": "Glucose + Oxygen → Carbon dioxide + Water +"
         }
-      ]
+      ],
+      "review_status": "approved",
+      "review_note": "Self-checked by Claude against the book quotes"
     },
     {
       "id": "ch01-q203",
@@ -845,7 +897,9 @@
           "page": 15,
           "excerpt": "They maintain the oxygen-carbon dioxide balance in nature together."
         }
-      ]
+      ],
+      "review_status": "approved",
+      "review_note": "Self-checked by Claude against the book quotes"
     },
     {
       "id": "ch01-q204",
@@ -896,7 +950,9 @@
           "page": 7,
           "excerpt": "The lower epidermis contains stomata (special openings for gaseous exchange) surrounded by two guard cells."
         }
-      ]
+      ],
+      "review_status": "approved",
+      "review_note": "Self-checked by Claude against the book quotes"
     },
     {
       "id": "ch01-q901",
@@ -924,8 +980,8 @@
           "excerpt": "A plant has two major organ systems: root system and shoot system."
         }
       ],
-      "review_status": "pending",
-      "review_note": "Reused from the self-checked v1 bank (ch01-q007)."
+      "review_status": "approved",
+      "review_note": "Spot-check 2026-11-29: on the list, not flagged by Izan"
     },
     {
       "id": "ch01-q902",
@@ -957,8 +1013,8 @@
           "excerpt": "One-way only / Water and minerals"
         }
       ],
-      "review_status": "pending",
-      "review_note": "Reused from the self-checked v1 bank (ch01-q023)."
+      "review_status": "approved",
+      "review_note": "Spot-check 2026-11-29: on the list, not flagged by Izan"
     },
     {
       "id": "ch01-q903",
@@ -986,8 +1042,8 @@
           "excerpt": "The chloroplast contains a green pigment called chlorophyll."
         }
       ],
-      "review_status": "pending",
-      "review_note": "Reused from the self-checked v1 bank (ch01-q043)."
+      "review_status": "approved",
+      "review_note": "Spot-check 2026-11-29: on the list, not flagged by Izan"
     },
     {
       "id": "ch01-q904",
@@ -1015,8 +1071,8 @@
           "excerpt": "Mineral elements from the soil enter the roots of plants in the form of solution."
         }
       ],
-      "review_status": "pending",
-      "review_note": "Reused from the self-checked v1 bank (ch01-q064)."
+      "review_status": "approved",
+      "review_note": "Spot-check 2026-11-29: on the list, not flagged by Izan"
     },
     {
       "id": "ch01-q905",
@@ -1044,8 +1100,8 @@
           "excerpt": "The broad shape of leaves provide large surface area that receives maximum sunlight."
         }
       ],
-      "review_status": "pending",
-      "review_note": "Reused from the self-checked v1 bank (ch01-q081)."
+      "review_status": "approved",
+      "review_note": "Spot-check 2026-11-29: on the list, not flagged by Izan"
     },
     {
       "id": "ch01-q906",
@@ -1073,8 +1129,8 @@
           "excerpt": "and 2 molecules of pyruvic acid from 1 molecule of glucose."
         }
       ],
-      "review_status": "pending",
-      "review_note": "Reused from the self-checked v1 bank (ch01-q102)."
+      "review_status": "approved",
+      "review_note": "Spot-check 2026-11-29: on the list, not flagged by Izan"
     },
     {
       "id": "ch01-q907",
@@ -1102,8 +1158,8 @@
           "excerpt": "Transpiration lowers the temperature of around the plants and causes cooling."
         }
       ],
-      "review_status": "pending",
-      "review_note": "Reused from the self-checked v1 bank (ch01-q143)."
+      "review_status": "approved",
+      "review_note": "Spot-check 2026-11-29: on the list, not flagged by Izan"
     },
     {
       "id": "ch01-q908",
@@ -1131,8 +1187,8 @@
           "excerpt": "Pressure in leaves must be lower than that of roots for water to flow upward."
         }
       ],
-      "review_status": "pending",
-      "review_note": "Reused from the self-checked v1 bank (ch01-q161)."
+      "review_status": "approved",
+      "review_note": "Spot-check 2026-11-29: on the list, not flagged by Izan"
     }
   ]
 }

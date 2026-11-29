@@ -56,6 +56,9 @@ Plan and status: docs/PLAN.md. Big decisions: docs/adr/ (latest: ADR 0004).
   notes. Levels show on the review screen; levels, notes and codes go in the answer key.
 
 ## How to work
+- Fact checks are Claude's job, not Izan's (Izan, 2026-11-29): verify answers yourself
+  (page images first; a web search may confirm an answer is scientifically right, but
+  content still comes only from the book). Ask Izan only for real confusion or decisions.
 - One task from docs/PLAN.md at a time. Check its "done when" test before calling it done.
 - After each task: update docs/PLAN.md status, then commit and push.
 - Vertical slice: finish Chapter 1 fully before other chapters.
