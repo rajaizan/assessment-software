@@ -29,3 +29,17 @@ export const generateRequestSchema = z.strictObject({
 });
 
 export type GenerateRequest = z.infer<typeof generateRequestSchema>;
+
+export const swapRequestSchema = z.strictObject({
+  book: z.string().min(1),
+  chapter: z.number().int().min(1),
+  slos: z.array(z.string()),
+  paper: z.array(z.string()).min(1),
+  swap: z.string().min(1),
+  seed: z
+    .number()
+    .int()
+    .min(1)
+    .max(2 ** 31)
+    .optional(),
+});

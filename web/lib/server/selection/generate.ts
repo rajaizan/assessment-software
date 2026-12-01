@@ -6,6 +6,7 @@ import { BadRequestError } from "../errors";
 import { availability, checkSelection, groupOf, pool } from "./availability";
 import { GROUP_LABELS, nearestGroups, percentagesFor, targetCounts, type Difficulty } from "./difficulty";
 import { newSeed, pickOne, seededRng, shuffled, type Rng } from "./rng";
+import { swapOptions } from "./swap";
 
 /**
  * Build a paper from the bank (task 2.4). Pure and seeded: the same input and seed
@@ -48,6 +49,8 @@ export interface Paper {
   notes: string[];
   /** problems the teacher should know about, e.g. an SLO with no question */
   warnings: string[];
+  /** how many replacements each question has (0 = Swap is disabled) */
+  swapOptions: Record<string, number>;
 }
 
 export const CANT_GENERATE_MORE = "Can't generate more questions from the selected SLOs.";
@@ -224,5 +227,6 @@ export function generatePaper(input: GenerateInput, data: ChapterData): Paper {
     actual: have,
     notes,
     warnings,
+    swapOptions: swapOptions(chosen, slos, data),
   };
 }
