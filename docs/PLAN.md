@@ -43,7 +43,7 @@ Owner is Claude unless marked "Izan". Status: todo / doing / done / dropped.
 | 2.1 | Next.js skeleton in `web/`; bank loader validates `bank.json` with Zod at start | Bad bank file → clear error; lint + typecheck pass | M | done (2026-11-29: Next.js 16.4.6, `web/lib/server/bank/` Zod loader, error panel checked in the browser; 9 Vitest tests; Node 22.23.5 portable in `%LOCALAPPDATA%\Programs\nodejs`) |
 | 2.2 | `GET /api/books`, `/api/books/{book}/chapters` (only Ch1 active, term-exam flag), `/api/books/{book}/chapters/1/slos` | Vitest route tests pass | M | done (2026-12-01: `web/lib/server/catalog.ts`; a chapter is active when its `bank.json` exists; only approved questions counted; 404/500 JSON errors; 21 tests; checked live) |
 | 2.3 | `POST /api/availability`: for chosen SLOs → available count per type and per type × level | Vitest: counts match bank; questions shared by two SLOs counted once | M | done (2026-12-01: `web/lib/server/selection/availability.ts`; pool = approved questions with any selected code, level group = first code's; 400 for empty/unknown/repeated SLOs or bad body; 32 tests; checked live) |
-| 2.4 | `POST /api/generate`: every selected SLO first, then difficulty target with nearest-level fallback + notes, random, no duplicates, seeded | Vitest: coverage, fallback, caps, no duplicates, same seed = same paper | M | todo |
+| 2.4 | `POST /api/generate`: every selected SLO first, then difficulty target with nearest-level fallback + notes, random, no duplicates, seeded | Vitest: coverage, fallback, caps, no duplicates, same seed = same paper | M | done (2026-12-01: `web/lib/server/selection/generate.ts`; coverage uses the most plentiful type, then fill toward target with nearest-level fallback, then a rebalance pass; locked questions supported; 47 tests incl. 50-seed checks; live: Balanced/Challenging hit target exactly, Easy limited by the bank's 7 lower-level questions) |
 | 2.5 | `POST /api/swap` and regenerate with locked questions (stateless: browser sends the current paper and locks) | Vitest: swap keeps type + SLO + level, none left → disabled; locked stay on regenerate | M | todo |
 | 2.6 | Validation errors from the server: count above max, count below number of SLOs (warning), Custom % not 100 | Vitest: each message returned | M | todo |
 | 2.7 | Print views: paper and answer key as separate A4 pages (print CSS → browser "Save as PDF") | Chrome print preview correct for both | M | todo |
@@ -90,8 +90,11 @@ Schema: `pipeline/schemas.py` (`Question`); checks: `pipeline/validate_questions
 1. Pool = questions linked to at least one selected SLO.
 2. Coverage first: for each selected SLO with no question yet, pick one random
    question of a requested type. If total count < number of SLOs → warning.
+   Coverage prefers the question type with the most free slots, so scarce slots stay free.
 3. Fill the rest of each type's count at random, aiming at the difficulty target.
    If a level runs short, take from the nearest level (lower ↔ middle ↔ higher) and add a note.
+   A rebalance pass then swaps same-type questions toward the target without losing coverage.
+   Papers are seeded: the same request and seed give the same paper.
 4. No duplicate questions. Locked questions are kept on regenerate.
 5. Swap: another unused question with the same type, SLO and level; disabled if none.
 
