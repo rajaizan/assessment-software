@@ -24,3 +24,26 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Print pages (task 2.7): A4, black on white, questions never split across pages. */
+@page {
+  size: A4;
+  margin: 14mm 14mm 16mm;
+}
+
+@media print {
+  html,
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+}
+
+.avoid-break {
+  break-inside: avoid;
+}
+
+/* A section heading stays on the same page as its first question. */
+.keep-with-next {
+  break-after: avoid;
+}
