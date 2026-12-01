@@ -5,6 +5,7 @@ import path from "node:path";
 
 import { defaultDataDir, getChapter, loadChapter, parse, type ChapterData } from "./bank/load";
 import { bookSchema, QUESTION_TYPES, type LevelGroup, type Question, type QuestionType } from "./bank/schema";
+import { NotFoundError } from "./errors";
 
 /**
  * What the teacher can choose from: books, chapters, SLO codes (task 2.2).
@@ -51,10 +52,7 @@ export interface SloList {
   codes: SloCodeSummary[];
 }
 
-/** A request the catalog cannot answer (unknown book, inactive chapter). */
-export class NotFoundError extends Error {
-  name = "NotFoundError";
-}
+export { NotFoundError };
 
 function readBook(dataDir: string) {
   return parse(bookSchema, path.join(dataDir, "book.json"));
@@ -85,12 +83,16 @@ export function listChapters(bookId: string, dataDir: string = defaultDataDir())
   return { book, chapters, termExam: { available: false, note: "Coming soon" } };
 }
 
-export function listSloCodes(bookId: string, chapter: number, dataDir: string = defaultDataDir()): SloList {
+/** Check the book and chapter exist and are active, then load the chapter's bank. */
+export function openChapter(bookId: string, chapter: number, dataDir: string = defaultDataDir()): ChapterData {
   const entry = listChapters(bookId, dataDir).chapters.find((c) => c.number === chapter);
   if (!entry) throw new NotFoundError(`Book ${bookId} has no chapter ${chapter}`);
   if (!entry.active) throw new NotFoundError(`Chapter ${chapter} is not available yet`);
+  return dataDir === defaultDataDir() ? getChapter(chapter) : loadChapter(chapter, dataDir);
+}
 
-  const data = dataDir === defaultDataDir() ? getChapter(chapter) : loadChapter(chapter, dataDir);
+export function listSloCodes(bookId: string, chapter: number, dataDir: string = defaultDataDir()): SloList {
+  const data = openChapter(bookId, chapter, dataDir);
   const questions = usableQuestions(data);
   const codes = data.codes.map((code) => {
     const mine = questions.filter((q) => q.slo_ids.includes(code.code));
