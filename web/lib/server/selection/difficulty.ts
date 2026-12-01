@@ -27,10 +27,10 @@ export function percentagesFor(difficulty: Difficulty): Percentages | null {
     const { custom } = difficulty;
     const values = LEVEL_GROUPS.map((g) => custom[g]);
     if (values.some((v) => !Number.isInteger(v) || v < 0 || v > 100)) {
-      throw new BadRequestError("Custom percentages must be whole numbers from 0 to 100.");
+      throw BadRequestError.of("custom_bad_number");
     }
     const total = values.reduce((a, b) => a + b, 0);
-    if (total !== 100) throw new BadRequestError(`Custom percentages must add up to 100% (now ${total}%).`);
+    if (total !== 100) throw BadRequestError.of("custom_not_100", { total });
     return custom;
   }
   return PRESETS[difficulty.preset];
@@ -56,4 +56,3 @@ export function nearestGroups(group: LevelGroup): LevelGroup[] {
   return [...LEVEL_GROUPS].sort((a, b) => Math.abs(LEVEL_GROUPS.indexOf(a) - index) - Math.abs(LEVEL_GROUPS.indexOf(b) - index));
 }
 
-export const GROUP_LABELS: Record<LevelGroup, string> = { lower: "lower-level", middle: "middle-level", higher: "higher-level" };

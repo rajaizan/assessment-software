@@ -2,7 +2,6 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 
 import { loadChapter } from "../bank/load";
-import { BadRequestError } from "../errors";
 import { availability, pool } from "./availability";
 
 const data = loadChapter(1, path.resolve(import.meta.dirname, "../../../../data"));
@@ -50,7 +49,7 @@ describe("availability (task 2.3)", () => {
   });
 
   it("rejects an empty, unknown or repeated selection", () => {
-    expect(() => availability([], data)).toThrow(new BadRequestError("Select at least one SLO."));
+    expect(() => availability([], data)).toThrow("Select at least one SLO.");
     expect(() => availability(["S-07-A-99"], data)).toThrow(/Unknown SLO code\(s\) for this chapter: S-07-A-99/);
     expect(() => availability(["S-07-A-01", "S-07-A-01"], data)).toThrow(/selected twice/);
   });

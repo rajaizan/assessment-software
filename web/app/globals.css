@@ -1,28 +1,61 @@
 @import "tailwindcss";
 
+/* Direction B "Board Green" (docs/design/direction-b-board-green.html), chosen by Izan. */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f3f5f4;
+  --foreground: #14201b;
+  --card: #ffffff;
+  --muted: #5f6b66;
+  --line: #dfe5e2;
+  --accent: #0b6e4f;
+  --accent-soft: #e3f1eb;
+  --side: #0f2a20;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-card: var(--card);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-side: var(--side);
+  /* Order matters (ADR 0005, Izan: Nastaliq for Urdu). Latin letters match Plus Jakarta Sans
+     first; Urdu letters are not in it, so they go to Noto Nastaliq Urdu BEFORE the Arial-based
+     "Fallback" fonts that next/font adds (Arial has Arabic letters and would win otherwise).
+     The names are the @font-face families that lib/fonts.ts loads. */
+  --font-sans: "Plus Jakarta Sans", "Noto Nastaliq Urdu", "Plus Jakarta Sans Fallback", "Noto Nastaliq Urdu Fallback",
+    system-ui, sans-serif;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+}
+
+/* Urdu pages (ADR 0005): Latin letters use Plus Jakarta Sans, Urdu letters fall through to
+   Noto Nastaliq Urdu (see lib/fonts.ts). Nastaliq is tall: give it more line height. */
+html[lang="ur"] body {
+  line-height: 2;
+}
+
+/* Tailwind's text sizes carry their own tight line heights; loosen them on Urdu pages. */
+html[lang="ur"] {
+  --text-xs--line-height: 2.1;
+  --text-sm--line-height: 2.1;
+  --text-base--line-height: 2.1;
+  --text-lg--line-height: 2;
+  --text-xl--line-height: 2;
+  --text-2xl--line-height: 1.9;
+  --text-3xl--line-height: 1.8;
+}
+
+/* Keep codes like S-07-A-01 and English book text left-to-right inside Urdu pages. */
+.ltr {
+  direction: ltr;
+  unicode-bidi: isolate;
 }
 
 /* Print pages (task 2.7): A4, black on white, questions never split across pages. */

@@ -30,7 +30,7 @@ describe("API routes (task 2.2)", () => {
     expect((await ok.json()).chapters).toHaveLength(12);
     const missing = await getChapters(request, ctx({ bookId: "nope" }));
     expect(missing.status).toBe(404);
-    expect(await missing.json()).toEqual({ error: "Unknown book nope" });
+    expect(await missing.json()).toEqual({ error: "Unknown book nope", code: "unknown_book", params: { book: "nope" } });
   });
 
   it("GET .../chapters/1/slos, and 404 for a bad or inactive chapter", async () => {

@@ -4,36 +4,52 @@ import path from "node:path";
 
 import { z } from "zod";
 
+import type { Params } from "../i18n";
 import { BankLoadError } from "./bank/load";
 import { BadRequestError, NotFoundError } from "./errors";
+import { notice, type Notice } from "./notice";
 
-/** JSON body of every API error: a message the UI can show, plus details for data problems. */
+/**
+ * JSON body of every API error: the English message, its code and values (the screens
+ * show it in the teacher's language, ADR 0005), and details for data problems.
+ */
 export interface ApiError {
   error: string;
-  file?: string;
+  code: Notice["code"];
+  params?: Params;
+  /** further messages, each with its own code */
+  details?: Notice[];
+  /** technical detail in English (wrong request fields, broken data file) */
   problems?: string[];
+  file?: string;
+}
+
+function body(main: Notice, extra: Partial<ApiError> = {}): ApiError {
+  const out: ApiError = { error: main.text, code: main.code, ...extra };
+  if (main.params) out.params = main.params;
+  return out;
 }
 
 /** Run a handler body and turn known errors into JSON responses with the right status. */
-export async function respond(body: () => unknown | Promise<unknown>): Promise<Response> {
+export async function respond(run: () => unknown | Promise<unknown>): Promise<Response> {
   try {
-    return Response.json(await body());
+    return Response.json(await run());
   } catch (error) {
     if (error instanceof NotFoundError) {
-      return Response.json({ error: error.message } satisfies ApiError, { status: 404 });
+      return Response.json(body(error.notice), { status: 404 });
     }
     if (error instanceof BadRequestError) {
-      const detail: ApiError = { error: error.message };
-      if (error.problems.length > 0) detail.problems = error.problems;
-      return Response.json(detail, { status: 400 });
+      const extra: Partial<ApiError> = {};
+      if (error.details.length > 0) {
+        extra.details = error.details;
+        extra.problems = error.problems;
+      }
+      return Response.json(body(error.notice, extra), { status: 400 });
     }
     if (error instanceof BankLoadError) {
-      const detail: ApiError = {
-        error: "The question bank could not be loaded.",
-        file: path.basename(error.file),
-        problems: error.problems,
-      };
-      return Response.json(detail, { status: 500 });
+      return Response.json(body(notice("bank_broken"), { file: path.basename(error.file), problems: error.problems }), {
+        status: 500,
+      });
     }
     throw error;
   }
@@ -45,13 +61,15 @@ export async function readBody<T extends z.ZodType>(request: Request, schema: T)
   try {
     raw = await request.json();
   } catch {
-    throw new BadRequestError("The request body must be JSON.");
+    throw BadRequestError.of("body_not_json");
   }
   const result = schema.safeParse(raw);
   if (!result.success) {
+    const fields = result.error.issues.map((issue) => `${issue.path.join(".") || "(body)"}: ${issue.message}`);
+    // field problems are technical (the screens never send a malformed body); kept in English
     throw new BadRequestError(
-      "The request is missing or has wrong fields.",
-      result.error.issues.map((issue) => `${issue.path.join(".") || "(body)"}: ${issue.message}`),
+      notice("bad_fields"),
+      fields.map((text) => ({ code: "bad_fields", text })),
     );
   }
   return result.data;

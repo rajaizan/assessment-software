@@ -27,8 +27,13 @@ describe("POST /api/check", () => {
     expect(res.status).toBe(200);
     expect((await res.json()).errors[0]).toEqual({
       field: "counts.mcq",
-      message: "Can't generate more questions from the selected SLOs.",
-      detail: "mcq: asked for 5, the selected SLOs have 2",
+      code: "cant_generate_more",
+      text: "Can't generate more questions from the selected SLOs.",
+      detail: {
+        code: "count_over",
+        text: "MCQ: asked for 5, the selected SLOs have 2",
+        params: { type: "mcq", asked: 5, has: 2 },
+      },
     });
   });
 

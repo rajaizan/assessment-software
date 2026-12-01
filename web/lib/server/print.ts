@@ -87,12 +87,12 @@ export interface PrintRequest {
 }
 
 function loadQuestions({ book, chapter, ids }: PrintRequest, dataDir: string) {
-  if (ids.length === 0) throw new BadRequestError("The paper has no questions.");
-  if (new Set(ids).size !== ids.length) throw new BadRequestError("The paper lists a question twice.");
+  if (ids.length === 0) throw BadRequestError.of("no_questions");
+  if (new Set(ids).size !== ids.length) throw BadRequestError.of("paper_twice");
   const data = openChapter(book, chapter, dataDir);
   const byId = new Map(usableQuestions(data).map((q) => [q.id, q]));
   const missing = ids.filter((id) => !byId.has(id));
-  if (missing.length > 0) throw new BadRequestError(`These questions are not in the approved bank: ${missing.join(", ")}`);
+  if (missing.length > 0) throw BadRequestError.of("not_in_bank", { ids: missing });
   const questions = ids.map((id) => byId.get(id)!);
   const meta = listChapters(book, dataDir);
   const info: PrintInfo = {
@@ -160,7 +160,7 @@ export function readPrintQuery(query: Record<string, string | string[] | undefin
   };
   const chapter = Number(one("chapter"));
   if (!one("book") || !Number.isInteger(chapter) || chapter < 1) {
-    throw new BadRequestError("The print link is missing the book or chapter.");
+    throw BadRequestError.of("print_link");
   }
   return {
     request: { book: one("book"), chapter, ids: one("q").split(",").map((s) => s.trim()).filter(Boolean) },

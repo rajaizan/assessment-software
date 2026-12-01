@@ -5,7 +5,8 @@ import { LEVEL_GROUPS, MARKS, QUESTION_TYPES, type LevelGroup, type Question, ty
 import { BadRequestError } from "../errors";
 import { checkSelection, groupOf, pool } from "./availability";
 import { assertNoErrors, checkRequest, type Counts } from "./check";
-import { GROUP_LABELS, nearestGroups, type Difficulty } from "./difficulty";
+import { nearestGroups, type Difficulty } from "./difficulty";
+import { notice, type Notice } from "../notice";
 import { newSeed, pickOne, seededRng, shuffled, type Rng } from "./rng";
 import { swapOptions } from "./swap";
 
@@ -48,9 +49,9 @@ export interface Paper {
   target: Record<LevelGroup, number> | null;
   actual: Record<LevelGroup, number>;
   /** short notes shown to the teacher, e.g. a level filled from the nearest level */
-  notes: string[];
+  notes: Notice[];
   /** problems the teacher should know about, e.g. an SLO with no question */
-  warnings: string[];
+  warnings: Notice[];
   /** how many replacements each question has (0 = Swap is disabled) */
   swapOptions: Record<string, number>;
 }
@@ -68,8 +69,8 @@ export function generatePaper(input: GenerateInput, data: ChapterData): Paper {
   const byId = new Map(available.map((q) => [q.id, q]));
   const group = new Map(available.map((q) => [q.id, groupOf(q, data)]));
   const { target } = check;
-  const warnings: string[] = [...check.warnings];
-  const notes: string[] = [];
+  const warnings: Notice[] = [...check.warnings];
+  const notes: Notice[] = [];
 
   const chosen: Question[] = [];
   const used = new Set<string>();
@@ -86,9 +87,9 @@ export function generatePaper(input: GenerateInput, data: ChapterData): Paper {
   const locked = new Set(input.locked ?? []);
   for (const id of locked) {
     const q = byId.get(id);
-    if (!q) throw new BadRequestError(`Locked question ${id} is not available for the selected SLOs.`);
+    if (!q) throw BadRequestError.of("locked_not_available", { id });
     if (free[q.type] === 0) {
-      throw new BadRequestError(`More ${q.type} questions are locked than the paper asks for (${input.counts[q.type]}).`);
+      throw BadRequestError.of("too_many_locked", { type: q.type, count: input.counts[q.type] });
     }
     take(q);
   }
@@ -128,7 +129,7 @@ export function generatePaper(input: GenerateInput, data: ChapterData): Paper {
     if (options.length === 0) {
       // codes already reported by checkRequest (no question of the chosen types) are not repeated
       for (const code of open.filter((c) => !check.uncoverable.includes(c))) {
-        warnings.push(`${code} has no question in this paper: the question types and counts you chose leave no room for it.`);
+        warnings.push(notice("slo_no_room", { code }));
       }
       break;
     }
@@ -179,10 +180,7 @@ export function generatePaper(input: GenerateInput, data: ChapterData): Paper {
   if (target) {
     for (const g of LEVEL_GROUPS) {
       if (have[g] < target[g]) {
-        notes.push(
-          `Wanted ${target[g]} ${GROUP_LABELS[g]} question(s); the selected SLOs gave only ${have[g]}, ` +
-            `so ${target[g] - have[g]} came from the nearest level.`,
-        );
+        notes.push(notice("level_filled", { wanted: target[g], group: g, got: have[g], missing: target[g] - have[g] }));
       }
     }
   }

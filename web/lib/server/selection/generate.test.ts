@@ -54,10 +54,12 @@ describe("generatePaper (task 2.4)", () => {
 
   it("warns when there are fewer questions than SLOs", () => {
     const paper = generatePaper(input({ counts: { mcq: 3, short: 0, long: 0 } }), data);
-    expect(paper.warnings[0]).toBe(
-      "You asked for 3 question(s) but selected 8 SLOs, so not every SLO can have a question.",
-    );
-    expect(paper.warnings.filter((w) => w.includes("has no question"))).toHaveLength(5);
+    expect(paper.warnings[0]).toEqual({
+      code: "fewer_than_slos",
+      text: "You asked for 3 question(s) but selected 8 SLOs, so not every SLO can have a question.",
+      params: { total: 3, slos: 8 },
+    });
+    expect(paper.warnings.filter((w) => w.code === "slo_no_room")).toHaveLength(5);
   });
 
   it("is the same paper for the same seed, and returns its seed", () => {
@@ -80,7 +82,7 @@ describe("generatePaper (task 2.4)", () => {
       const paper = generatePaper(input({ seed, slos, counts: { mcq: 10, short: 0, long: 0 } }), data);
       expect(paper.target).toEqual({ lower: 4, middle: 4, higher: 2 });
       expect(paper.actual.lower).toBe(lowerMcqs); // every lower-level MCQ is used
-      expect(paper.notes.some((n) => n.startsWith("Wanted 4 lower-level"))).toBe(true);
+      expect(paper.notes.some((n) => n.code === "level_filled" && n.text.startsWith("Wanted 4 lower-level"))).toBe(true);
     }
   });
 
@@ -92,7 +94,7 @@ describe("generatePaper (task 2.4)", () => {
         data,
       );
       expect(ids(paper)).toEqual(["ch01-q109"]);
-      expect(paper.notes).toEqual([
+      expect(paper.notes.map((n) => n.text)).toEqual([
         "Wanted 1 lower-level question(s); the selected SLOs gave only 0, so 1 came from the nearest level.",
       ]);
     }
@@ -124,7 +126,7 @@ describe("generatePaper (task 2.4)", () => {
     } catch (error) {
       expect(error).toBeInstanceOf(BadRequestError);
       expect((error as BadRequestError).message).toBe(CANT_GENERATE_MORE);
-      expect((error as BadRequestError).problems).toEqual(["mcq: asked for 2, the selected SLOs have 1"]);
+      expect((error as BadRequestError).problems).toEqual(["MCQ: asked for 2, the selected SLOs have 1"]);
     }
   });
 
@@ -144,6 +146,6 @@ describe("generatePaper (task 2.4)", () => {
     expect(() => generatePaper(input({ locked: ["ch01-q999"] }), data)).toThrow(/not available/);
     expect(() =>
       generatePaper(input({ counts: { mcq: 1, short: 0, long: 0 }, locked: ["ch01-q901", "ch01-q902"] }), data),
-    ).toThrow(/More mcq questions are locked/);
+    ).toThrow(/More MCQ questions are locked/);
   });
 });

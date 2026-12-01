@@ -76,9 +76,11 @@ lint, tests for validator, selection, swap and regenerate, conventional commits
 (feat:, fix:, docs:, chore:).
 
 ## UI standards
-Izan chooses the look: show design options before building screens. Every interface
-string comes from the English/Urdu message files (no hard-coded text); test each screen
-in English (LTR) and Urdu (RTL). Step-by-step wizard (ADR 0005).
+Izan chooses the look: show design options before building screens. Chosen: Direction B
+"Board Green" (docs/design/), Noto Nastaliq Urdu for Urdu. Every interface string comes
+from web/lib/i18n/messages/{en,ur}.ts (no hard-coded text); backend messages carry a
+`code`; after changing texts run `npm run i18n:review` (updates docs/urdu-review.md).
+Test each screen in English (LTR) and Urdu (RTL). Step-by-step wizard (ADR 0005).
 Established component library (shadcn/ui), neutral palette, one accent colour,
 real loading/empty/error states. No gradients, emoji icons, lorem ipsum or dead
 buttons. Every visible control must work; "coming soon" items are visibly disabled.

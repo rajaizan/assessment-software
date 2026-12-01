@@ -3,6 +3,7 @@ import "server-only";
 import type { ChapterData } from "../bank/load";
 import type { Question } from "../bank/schema";
 import { BadRequestError } from "../errors";
+import { notice } from "../notice";
 import { checkSelection, groupOf, pool } from "./availability";
 import type { PaperQuestion } from "./generate";
 import { newSeed, pickOne, seededRng } from "./rng";
@@ -16,7 +17,7 @@ import { newSeed, pickOne, seededRng } from "./rng";
  *  - keep every SLO the paper covered still covered.
  */
 
-export const NO_SWAP = "No other question of the same type, SLO and level is available.";
+export const NO_SWAP = notice("no_swap").text;
 
 function coveredCodes(questions: Question[], selected: Set<string>): Set<string> {
   return new Set(questions.flatMap((q) => q.slo_ids).filter((c) => selected.has(c)));
@@ -25,7 +26,7 @@ function coveredCodes(questions: Question[], selected: Set<string>): Set<string>
 export function swapCandidates(outId: string, paper: Question[], slos: string[], data: ChapterData): Question[] {
   const selected = new Set(slos);
   const out = paper.find((q) => q.id === outId);
-  if (!out) throw new BadRequestError(`Question ${outId} is not in this paper.`);
+  if (!out) throw BadRequestError.of("not_in_paper", { id: outId });
   const inPaper = new Set(paper.map((q) => q.id));
   const before = coveredCodes(paper, selected);
   const rest = paper.filter((q) => q.id !== outId);
@@ -45,11 +46,11 @@ export function swapOptions(paper: Question[], slos: string[], data: ChapterData
 /** Turn the ids the browser sends into questions, checking they belong to this selection. */
 export function paperFromIds(ids: string[], slos: string[], data: ChapterData): Question[] {
   checkSelection(slos, data);
-  if (new Set(ids).size !== ids.length) throw new BadRequestError("The paper lists a question twice.");
+  if (new Set(ids).size !== ids.length) throw BadRequestError.of("paper_twice");
   const byId = new Map(pool(slos, data).map((q) => [q.id, q]));
   const missing = ids.filter((id) => !byId.has(id));
   if (missing.length > 0) {
-    throw new BadRequestError(`These questions are not available for the selected SLOs: ${missing.join(", ")}`);
+    throw BadRequestError.of("not_available", { ids: missing });
   }
   return ids.map((id) => byId.get(id)!);
 }
@@ -73,7 +74,7 @@ export interface SwapResult {
 export function swapQuestion(input: SwapInput, data: ChapterData): SwapResult {
   const paper = paperFromIds(input.paper, input.slos, data);
   const candidates = swapCandidates(input.swap, paper, input.slos, data);
-  if (candidates.length === 0) throw new BadRequestError(NO_SWAP);
+  if (candidates.length === 0) throw BadRequestError.of("no_swap");
   const incoming = pickOne(candidates, seededRng(input.seed ?? newSeed()));
   const next = paper.map((q) => (q.id === input.swap ? incoming : q));
   return {

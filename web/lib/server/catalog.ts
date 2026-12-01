@@ -73,7 +73,7 @@ export function listBooks(dataDir: string = defaultDataDir()): BookSummary[] {
 
 export function listChapters(bookId: string, dataDir: string = defaultDataDir()): ChapterList {
   const [book] = listBooks(dataDir).filter((b) => b.id === bookId);
-  if (!book) throw new NotFoundError(`Unknown book ${bookId}`);
+  if (!book) throw new NotFoundError("unknown_book", { book: bookId });
   const chapters = readBook(dataDir).chapters.map((c) => ({
     number: c.number,
     title: c.title,
@@ -86,8 +86,8 @@ export function listChapters(bookId: string, dataDir: string = defaultDataDir())
 /** Check the book and chapter exist and are active, then load the chapter's bank. */
 export function openChapter(bookId: string, chapter: number, dataDir: string = defaultDataDir()): ChapterData {
   const entry = listChapters(bookId, dataDir).chapters.find((c) => c.number === chapter);
-  if (!entry) throw new NotFoundError(`Book ${bookId} has no chapter ${chapter}`);
-  if (!entry.active) throw new NotFoundError(`Chapter ${chapter} is not available yet`);
+  if (!entry) throw new NotFoundError("no_chapter", { book: bookId, chapter });
+  if (!entry.active) throw new NotFoundError("chapter_not_available", { chapter });
   return dataDir === defaultDataDir() ? getChapter(chapter) : loadChapter(chapter, dataDir);
 }
 

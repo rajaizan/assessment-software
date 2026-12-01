@@ -30,7 +30,9 @@ describe("POST /api/generate", () => {
     const body = await res.json();
     expect(body.error).toBe("Can't generate more questions from the selected SLOs.");
     // only Long Q4 covers S-07-A-01 / S-07-A-02 (it covers both, counted once)
-    expect(body.problems).toEqual(["long: asked for 3, the selected SLOs have 1"]);
+    expect(body.code).toBe("cant_generate_more");
+    expect(body.problems).toEqual(["Long: asked for 3, the selected SLOs have 1"]);
+    expect(body.details[0]).toMatchObject({ code: "count_over", params: { type: "long", asked: 3, has: 1 } });
   });
 
   it("answers 400 for an unknown preset", async () => {

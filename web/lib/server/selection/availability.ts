@@ -34,11 +34,11 @@ export function groupOf(question: Question, data: ChapterData): LevelGroup {
 
 /** Check the chosen codes: at least one, no repeats, all in this chapter. */
 export function checkSelection(codes: string[], data: ChapterData): string[] {
-  if (codes.length === 0) throw new BadRequestError("Select at least one SLO.");
+  if (codes.length === 0) throw BadRequestError.of("select_slo");
   const known = new Set(data.codes.map((c) => c.code));
   const unknown = codes.filter((c) => !known.has(c));
-  if (unknown.length > 0) throw new BadRequestError(`Unknown SLO code(s) for this chapter: ${unknown.join(", ")}`);
-  if (new Set(codes).size !== codes.length) throw new BadRequestError("An SLO code is selected twice.");
+  if (unknown.length > 0) throw BadRequestError.of("unknown_slo", { codes: unknown });
+  if (new Set(codes).size !== codes.length) throw BadRequestError.of("slo_twice");
   return codes;
 }
 

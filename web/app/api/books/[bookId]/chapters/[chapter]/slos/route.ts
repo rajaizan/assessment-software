@@ -6,7 +6,7 @@ export async function GET(_request: Request, ctx: RouteContext<"/api/books/[book
   const { bookId, chapter } = await ctx.params;
   return respond(() => {
     const number = Number(chapter);
-    if (!Number.isInteger(number) || number < 1) throw new NotFoundError(`Chapter ${chapter} does not exist`);
+    if (!Number.isInteger(number) || number < 1) throw new NotFoundError("no_chapter", { book: bookId, chapter });
     return listSloCodes(bookId, number);
   });
 }
