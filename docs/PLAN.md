@@ -51,7 +51,9 @@ Owner is Claude unless marked "Izan". Status: todo / doing / done / dropped.
 ## Phase 3 – UI (shadcn/ui), wired to the backend
 | # | Task | Done when | Pri | Status |
 |---|---|---|---|---|
-| 3.1 | Book → chapter(s); only Ch1 active; selecting all chapters of a term shows "Term Exam – coming soon" (disabled) | Clicks work; disabled items explain why | M | todo |
+| 3.0a | 3 design directions as pictures (laptop EN + phone Urdu RTL); Izan picks or mixes one | Izan approves a direction | M | doing |
+| 3.0b | Language setup: EN/UR message files, switch, RTL layout, Urdu font; backend messages get a `code` | Switch flips every string and the direction; Izan checks the Urdu | M | todo |
+| 3.1 | Wizard shell (progress, Next/Back) + step 1: book → chapter(s); only Ch1 active; selecting all chapters of a term shows "Term Exam – coming soon" (disabled) | Clicks work; disabled items explain why | M | todo |
 | 3.2 | SLO list (8 codes) with Select all, code and cognitive-level tag | Works on phone and laptop | M | todo |
 | 3.3 | Difficulty preset (Balanced / Easy / Challenging / Custom); Custom shows % per level with availability and a running total | Generate blocked until total = 100% | M | todo |
 | 3.4 | MCQ / Short / Long count rows with live max; over max → "Can't generate more questions from the selected SLOs." | Messages come from the backend | M | todo |
@@ -69,7 +71,8 @@ Add chapters one at a time: Izan types SLOs (with codes and levels) → transcri
 exercise → mapping → answers → extras → bank (`pipeline/run_chapter.py N`), using the
 Phase 1 pipeline unchanged. Claude verifies answers itself (page images, web check);
 Izan is asked only for real confusion or decisions (Izan, 2026-11-29). Later still: Classes
-8-9, more subjects, Urdu RTL, Term Exam mode, offline install (if approved).
+8-9, more subjects, Urdu papers, Term Exam mode, offline install (if approved).
+(The Urdu interface is in the prototype: ADR 0005.)
 
 ## Design
 

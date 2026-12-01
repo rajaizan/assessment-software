@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Direction A – Exam Hall</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root { --paper:#f6f1e6; --card:#fffdf8; --ink:#1f2a44; --muted:#6b6457; --rule:#ddd3bf; --accent:#1d3a8a; --accent-soft:#e6ebf7; }
+  * { box-sizing:border-box; margin:0; }
+  body { background:#cfc8b8; font-family:"IBM Plex Sans",sans-serif; color:var(--ink); padding:28px; display:flex; gap:28px; align-items:flex-start; }
+  .label { position:absolute; top:-22px; left:0; font:600 12px "IBM Plex Sans"; color:#3a3326; letter-spacing:.04em; text-transform:uppercase; }
+  .frame { position:relative; background:var(--paper); border-radius:10px; overflow:hidden; box-shadow:0 1px 0 #b9b09c; }
+  .laptop { width:980px; height:640px; }
+  .phone { width:380px; height:760px; border-radius:28px; border:8px solid #2b2b2b; }
+  .top { display:flex; align-items:center; justify-content:space-between; padding:16px 28px; border-bottom:2px solid var(--ink); }
+  .brand { font:700 20px "Source Serif 4",serif; letter-spacing:.01em; }
+  .brand small { display:block; font:500 12px "IBM Plex Sans"; color:var(--muted); letter-spacing:.06em; text-transform:uppercase; }
+  .lang { display:flex; border:1.5px solid var(--ink); border-radius:6px; overflow:hidden; font-size:13px; }
+  .lang span { padding:5px 12px; display:flex; align-items:center; }
+  .lang span.ur { padding:0 12px; line-height:1.4; }
+  .lang .on { background:var(--ink); color:var(--card); }
+  .steps { display:flex; gap:0; padding:18px 28px 8px; }
+  .step { display:flex; align-items:center; gap:8px; font-size:13px; color:var(--muted); flex:1; }
+  .stamp { width:28px; height:28px; border-radius:50%; border:1.5px solid var(--muted); display:grid; place-items:center; font:700 13px "Source Serif 4"; }
+  .step.done .stamp { background:var(--ink); border-color:var(--ink); color:var(--card); }
+  .step.now { color:var(--ink); font-weight:600; }
+  .step.now .stamp { border:2px solid var(--accent); color:var(--accent); box-shadow:0 0 0 3px var(--accent-soft); }
+  .step .line { flex:1; border-top:1.5px dashed var(--rule); margin:0 10px; }
+  main { padding:10px 28px 0; }
+  h1 { font:700 26px "Source Serif 4",serif; margin-top:8px; }
+  .sub { color:var(--muted); font-size:14px; margin-top:4px; }
+  .sheet { margin-top:16px; background:var(--card); border:1px solid var(--rule); border-radius:4px; }
+  .sheet-head { display:flex; justify-content:space-between; align-items:center; padding:10px 16px; border-bottom:2px solid var(--ink); font-size:13px; }
+  .row { display:grid; grid-template-columns:28px 92px 1fr 120px 84px; gap:12px; align-items:center; padding:10px 16px; border-bottom:1px solid var(--rule); font-size:14px; }
+  .box { width:18px; height:18px; border:1.5px solid var(--ink); border-radius:2px; display:grid; place-items:center; font-size:13px; }
+  .row.sel { background:var(--accent-soft); }
+  .row.sel .box { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .code { font:600 13px "IBM Plex Sans"; letter-spacing:.02em; }
+  .lvl { font-size:12px; border:1px solid var(--ink); border-radius:999px; padding:2px 10px; justify-self:start; }
+  .count { color:var(--muted); font-size:13px; text-align:right; }
+  .bar { position:absolute; bottom:0; left:0; right:0; display:flex; justify-content:space-between; align-items:center; padding:14px 28px; background:var(--card); border-top:2px solid var(--ink); font-size:14px; }
+  .btn { padding:10px 22px; border-radius:6px; font-weight:600; font-size:14px; border:1.5px solid var(--ink); background:transparent; }
+  .btn.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+  /* phone (Urdu) */
+  .phone .top { padding:14px 16px; }
+  .phone .steps { padding:12px 16px 4px; }
+  .phone .step span.t { display:none; }
+  .phone .step.now span.t { display:inline; }
+  .phone main { padding:6px 16px 0; }
+  .ur { font-family:"Noto Nastaliq Urdu",serif; }
+  .phone h1 { font:600 21px "Noto Nastaliq Urdu",serif; line-height:2; margin-top:0; }
+  .phone .sub { font-family:"Noto Nastaliq Urdu"; font-size:13px; line-height:2.1; }
+  .phone .brand { font:600 17px "Noto Nastaliq Urdu"; line-height:1.9; }
+  .phone .brand small { font:500 11px "IBM Plex Sans"; }
+  .card { background:var(--card); border:1px solid var(--rule); border-radius:4px; padding:10px 12px; margin-top:8px; display:grid; grid-template-columns:22px 1fr; gap:4px 10px; }
+  .card.sel { background:var(--accent-soft); border-color:var(--accent); }
+  .card.sel .box { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .card .meta { display:flex; gap:8px; align-items:center; font-size:12px; }
+  .card .stmt { grid-column:2; font-size:12.5px; color:var(--muted); direction:ltr; text-align:left; }
+  .phone .bar { padding:12px 16px; }
+  .phone .bar .ur { font-size:13px; line-height:2; }
+  bdi { unicode-bidi:isolate; }
+</style>
+</head>
+<body>
+<div style="position:relative">
+<div class="label">Direction A · Exam Hall — laptop, English</div>
+<div class="frame laptop">
+  <div class="top">
+    <div class="brand">Paper Maker<small>Class 7 · General Science</small></div>
+    <div class="lang"><span class="on">English</span><span class="ur" style="font-size:12px">اردو</span></div>
+  </div>
+  <div class="steps">
+    <div class="step done"><div class="stamp">✓</div>Chapter<div class="line"></div></div>
+    <div class="step now"><div class="stamp">2</div>SLOs<div class="line"></div></div>
+    <div class="step"><div class="stamp">3</div>Difficulty<div class="line"></div></div>
+    <div class="step"><div class="stamp">4</div>Questions<div class="line"></div></div>
+    <div class="step" style="flex:0"><div class="stamp">5</div>Review</div>
+  </div>
+  <main>
+    <h1>Which SLOs should this test cover?</h1>
+    <p class="sub">Chapter 1 · Plant System — every SLO you tick gets at least one question.</p>
+    <div class="sheet">
+      <div class="sheet-head"><span><b>3</b> of 8 selected</span><span style="text-decoration:underline">Select all</span></div>
+      <div class="row sel"><div class="box">✓</div><span class="code">S-07-A-01</span><span>Explain the root and shoot system in plants…</span><span class="lvl">Evaluate</span><span class="count">6 questions</span></div>
+      <div class="row"><div class="box"></div><span class="code">S-07-A-02</span><span>Predict the role of xylem and phloem in transport…</span><span class="lvl">Understanding</span><span class="count">6 questions</span></div>
+      <div class="row sel"><div class="box">✓</div><span class="code">S-07-A-03</span><span>Define the process of photosynthesis and derive…</span><span class="lvl">Knowledge</span><span class="count">5 questions</span></div>
+      <div class="row"><div class="box"></div><span class="code">S-07-A-04</span><span>Know that plants require minerals to maintain…</span><span class="lvl">Knowledge</span><span class="count">3 questions</span></div>
+      <div class="row sel"><div class="box">✓</div><span class="code">S-07-A-05</span><span>Explain that the structure of leaves is adapted…</span><span class="lvl">Understanding</span><span class="count">6 questions</span></div>
+      <div class="row"><div class="box"></div><span class="code">S-07-A-06</span><span>Describe respiration · Compare photosynthesis and…</span><span class="lvl">Understanding</span><span class="count">8 questions</span></div>
+    </div>
+  </main>
+  <div class="bar"><button class="btn">Back</button><span>3 SLOs · <b>17 questions</b> available</span><button class="btn primary">Next: Difficulty</button></div>
+</div>
+</div>
+
+<div style="position:relative">
+<div class="label">Phone, Urdu (right-to-left)</div>
+<div class="frame phone" dir="rtl">
+  <div class="top">
+    <div class="brand">پیپر میکر<small>Class 7 · General Science</small></div>
+    <div class="lang"><span style="font-size:12px">English</span><span class="on ur" style="font-size:12px">اردو</span></div>
+  </div>
+  <div class="steps">
+    <div class="step done"><div class="stamp">✓</div><div class="line"></div></div>
+    <div class="step now"><div class="stamp">2</div><span class="t ur" style="font-size:12px">SLOs</span><div class="line"></div></div>
+    <div class="step"><div class="stamp">3</div><div class="line"></div></div>
+    <div class="step"><div class="stamp">4</div><div class="line"></div></div>
+    <div class="step" style="flex:0"><div class="stamp">5</div></div>
+  </div>
+  <main>
+    <h1>اس ٹیسٹ میں کون سے <bdi>SLOs</bdi> شامل ہوں؟</h1>
+    <p class="sub">باب 1 · <bdi>Plant System</bdi> — ہر منتخب <bdi>SLO</bdi> سے کم از کم ایک سوال آئے گا۔</p>
+    <div class="card sel"><div class="box">✓</div><div class="meta"><span class="code"><bdi>S-07-A-01</bdi></span><span class="lvl">Evaluate</span><span class="ur" style="font-size:11px">6 سوالات</span></div><div class="stmt">Explain the root and shoot system in plants…</div></div>
+    <div class="card"><div class="box"></div><div class="meta"><span class="code"><bdi>S-07-A-02</bdi></span><span class="lvl">Understanding</span><span class="ur" style="font-size:11px">6 سوالات</span></div><div class="stmt">Predict the role of xylem and phloem…</div></div>
+    <div class="card sel"><div class="box">✓</div><div class="meta"><span class="code"><bdi>S-07-A-03</bdi></span><span class="lvl">Knowledge</span><span class="ur" style="font-size:11px">5 سوالات</span></div><div class="stmt">Define the process of photosynthesis…</div></div>
+    <div class="card"><div class="box"></div><div class="meta"><span class="code"><bdi>S-07-A-04</bdi></span><span class="lvl">Knowledge</span><span class="ur" style="font-size:11px">3 سوالات</span></div><div class="stmt">Know that plants require minerals…</div></div>
+  </main>
+  <div class="bar"><button class="btn ur" style="font-size:13px">واپس</button><span class="ur">17 سوالات دستیاب</span><button class="btn primary ur" style="font-size:13px">آگے</button></div>
+</div>
+</div>
+</body>
+</html>

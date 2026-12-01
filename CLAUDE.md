@@ -9,9 +9,11 @@ yourself; only ask Izan for what you cannot do (e.g. checking against the real b
 Web app for government-school teachers to make print-ready papers from the
 official textbook (Class 7 General Science, AJ&K / National Curriculum 2022-23).
 Current goal: a working prototype for ONE chapter (Chapter 1) to show stakeholders.
-Other chapters are added one at a time, only after approval. Later (NOT now):
-Classes 8-9, more subjects, Urdu RTL, Term Exam mode, offline install, AI chat.
-Plan and status: docs/PLAN.md. Big decisions: docs/adr/ (latest: ADR 0004).
+Other chapters are added one at a time, only after approval. The screens work in
+English and Urdu (switch EN ⇄ اردو, Urdu right-to-left; ADR 0005); book content and
+printed papers stay English. Later (NOT now): Classes 8-9, more subjects, Urdu papers,
+Term Exam mode, offline install, AI chat.
+Plan and status: docs/PLAN.md. Big decisions: docs/adr/ (latest: ADR 0005).
 
 ## Truth rules (most important)
 1. The book is the only source. Never use outside knowledge, facts or terms.
@@ -74,6 +76,9 @@ lint, tests for validator, selection, swap and regenerate, conventional commits
 (feat:, fix:, docs:, chore:).
 
 ## UI standards
+Izan chooses the look: show design options before building screens. Every interface
+string comes from the English/Urdu message files (no hard-coded text); test each screen
+in English (LTR) and Urdu (RTL). Step-by-step wizard (ADR 0005).
 Established component library (shadcn/ui), neutral palette, one accent colour,
 real loading/empty/error states. No gradients, emoji icons, lorem ipsum or dead
 buttons. Every visible control must work; "coming soon" items are visibly disabled.

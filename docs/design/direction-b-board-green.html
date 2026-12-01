@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Direction B – Board Green</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#f3f5f4; --card:#ffffff; --ink:#14201b; --muted:#5f6b66; --line:#dfe5e2; --accent:#0b6e4f; --accent-soft:#e3f1eb; --side:#0f2a20; }
+  * { box-sizing:border-box; margin:0; }
+  body { background:#b9c4bf; font-family:"Plus Jakarta Sans",sans-serif; color:var(--ink); padding:28px; display:flex; gap:28px; align-items:flex-start; }
+  .label { position:absolute; top:-22px; left:0; font:700 12px "Plus Jakarta Sans"; color:#24312b; letter-spacing:.04em; text-transform:uppercase; }
+  .frame { position:relative; background:var(--bg); border-radius:14px; overflow:hidden; }
+  .laptop { width:980px; height:640px; display:grid; grid-template-columns:232px 1fr; }
+  .phone { width:380px; height:760px; border-radius:28px; border:8px solid #1d1d1d; }
+  aside { background:var(--side); color:#cfe0d8; padding:22px 18px; display:flex; flex-direction:column; }
+  .brand { font:800 18px "Plus Jakarta Sans"; color:#fff; }
+  .brand small { display:block; font:500 12px "Plus Jakarta Sans"; color:#8fb3a3; margin-top:2px; }
+  .chap { margin-top:18px; background:rgba(255,255,255,.07); border-radius:10px; padding:10px 12px; font-size:12px; color:#a9c7ba; }
+  .chap b { display:block; color:#fff; font-size:14px; margin-top:2px; }
+  .vsteps { margin-top:22px; display:flex; flex-direction:column; gap:4px; }
+  .vs { display:flex; gap:12px; align-items:center; padding:9px 10px; border-radius:8px; font-size:14px; }
+  .vs i { width:24px; height:24px; border-radius:7px; border:1.5px solid #4d6d60; display:grid; place-items:center; font:700 12px "Plus Jakarta Sans"; font-style:normal; }
+  .vs.done i { background:#2f8f6c; border-color:#2f8f6c; color:#fff; }
+  .vs.now { background:#fff; color:var(--ink); font-weight:700; }
+  .vs.now i { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .lang { margin-top:auto; display:flex; background:rgba(255,255,255,.08); border-radius:9px; padding:3px; font-size:13px; }
+  .lang span { flex:1; text-align:center; padding:6px; border-radius:7px; }
+  .lang .on { background:#fff; color:var(--ink); font-weight:700; }
+  .ur { font-family:"Noto Naskh Arabic",serif; }
+  section.main { padding:26px 30px 0; position:relative; }
+  .kicker { font:700 12px "Plus Jakarta Sans"; color:var(--accent); letter-spacing:.08em; text-transform:uppercase; }
+  h1 { font:800 26px "Plus Jakarta Sans"; margin-top:6px; letter-spacing:-.01em; }
+  .sub { color:var(--muted); font-size:14px; margin-top:4px; }
+  .toolbar { display:flex; justify-content:space-between; align-items:center; margin-top:18px; font-size:13px; }
+  .chip { border:1.5px solid var(--line); background:var(--card); border-radius:999px; padding:6px 12px; font-weight:600; }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:12px; }
+  .c { background:var(--card); border:1.5px solid var(--line); border-radius:12px; padding:12px 14px; display:grid; grid-template-columns:1fr auto; gap:6px; }
+  .c.sel { border-color:var(--accent); box-shadow:inset 4px 0 0 var(--accent); }
+  .c .code { font-weight:800; font-size:14px; }
+  .tick { width:22px; height:22px; border-radius:6px; border:1.5px solid #b8c4bf; display:grid; place-items:center; font-size:13px; }
+  .c.sel .tick { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .c .stmt { grid-column:1 / -1; color:var(--muted); font-size:13px; line-height:1.4; }
+  .c .meta { grid-column:1 / -1; display:flex; gap:8px; font-size:12px; }
+  .pill { background:var(--accent-soft); color:var(--accent); border-radius:6px; padding:2px 8px; font-weight:700; }
+  .pill.k { background:#eef0f7; color:#3b4a8a; } .pill.e { background:#f7efe6; color:#8a4b14; }
+  .n { color:var(--muted); }
+  .foot { position:absolute; left:30px; right:30px; bottom:18px; display:flex; justify-content:space-between; align-items:center; background:var(--card); border:1.5px solid var(--line); border-radius:12px; padding:10px 12px 10px 16px; font-size:14px; }
+  .btn { border-radius:9px; padding:10px 18px; font-weight:700; font-size:14px; border:1.5px solid var(--line); background:var(--card); }
+  .btn.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+  /* phone */
+  .ptop { background:var(--side); color:#fff; padding:14px 16px 12px; }
+  .ptop .row { display:flex; justify-content:space-between; align-items:center; }
+  .ptop .brand { font:700 18px "Noto Naskh Arabic"; }
+  .ptop .lang { margin:0; width:120px; font-size:12px; }
+  .seg { display:flex; gap:4px; margin-top:12px; }
+  .seg i { flex:1; height:5px; border-radius:3px; background:#3c5a4e; }
+  .seg i.done { background:#7cc4a6; } .seg i.now { background:#fff; }
+  .ptop .st { font-size:13px; color:#a9c7ba; margin-top:8px; }
+  .pmain { padding:14px 16px 0; }
+  .pmain h1 { font:700 20px "Noto Naskh Arabic"; line-height:1.6; margin:0; }
+  .pmain .sub { font-family:"Noto Naskh Arabic"; font-size:13px; line-height:1.7; }
+  .pmain .c { margin-top:8px; }
+  .pmain .c .stmt { direction:ltr; text-align:left; }
+  .pfoot { position:absolute; bottom:0; left:0; right:0; padding:12px 16px; background:var(--card); border-top:1.5px solid var(--line); display:flex; gap:10px; }
+  .pfoot .btn { flex:1; font-family:"Noto Naskh Arabic"; font-size:15px; }
+  .pfoot .btn.primary { flex:2; }
+  bdi { unicode-bidi:isolate; }
+</style>
+</head>
+<body>
+<div style="position:relative">
+<div class="label">Direction B · Board Green — laptop, English</div>
+<div class="frame laptop">
+  <aside>
+    <div class="brand">Paper Maker<small>Class 7 · General Science</small></div>
+    <div class="chap">Chapter<b>1 · Plant System</b></div>
+    <div class="vsteps">
+      <div class="vs done"><i>✓</i>Chapter</div>
+      <div class="vs now"><i>2</i>SLOs</div>
+      <div class="vs"><i>3</i>Difficulty</div>
+      <div class="vs"><i>4</i>Questions</div>
+      <div class="vs"><i>5</i>Review &amp; print</div>
+    </div>
+    <div class="lang"><span class="on">English</span><span class="ur">اردو</span></div>
+  </aside>
+  <section class="main">
+    <div class="kicker">Step 2 of 5</div>
+    <h1>Choose the SLOs to test</h1>
+    <p class="sub">Every SLO you choose gets at least one question.</p>
+    <div class="toolbar"><span><b>3</b> selected · <b>17</b> questions available</span><span class="chip">Select all 8</span></div>
+    <div class="grid">
+      <div class="c sel"><span class="code">S-07-A-01</span><div class="tick">✓</div><div class="stmt">Explain the root and shoot system in plants. Label different parts…</div><div class="meta"><span class="pill e">Evaluate</span><span class="n">6 questions</span></div></div>
+      <div class="c"><span class="code">S-07-A-02</span><div class="tick"></div><div class="stmt">Predict the role of xylem and phloem in transport of water and food…</div><div class="meta"><span class="pill">Understanding</span><span class="n">6 questions</span></div></div>
+      <div class="c sel"><span class="code">S-07-A-03</span><div class="tick">✓</div><div class="stmt">Define the process of photosynthesis and derive word equation for it.</div><div class="meta"><span class="pill k">Knowledge</span><span class="n">5 questions</span></div></div>
+      <div class="c"><span class="code">S-07-A-04</span><div class="tick"></div><div class="stmt">Know that plants require minerals to maintain healthy growth…</div><div class="meta"><span class="pill k">Knowledge</span><span class="n">3 questions</span></div></div>
+      <div class="c sel"><span class="code">S-07-A-05</span><div class="tick">✓</div><div class="stmt">Explain that the structure of leaves is adapted to photosynthesis.</div><div class="meta"><span class="pill">Understanding</span><span class="n">6 questions</span></div></div>
+      <div class="c"><span class="code">S-07-A-06</span><div class="tick"></div><div class="stmt">Describe the process of respiration · Compare photosynthesis and respiration.</div><div class="meta"><span class="pill">Understanding</span><span class="n">8 questions</span></div></div>
+    </div>
+    <div class="foot"><button class="btn">Back</button><button class="btn primary">Next: Difficulty →</button></div>
+  </section>
+</div>
+</div>
+
+<div style="position:relative">
+<div class="label">Phone, Urdu (right-to-left)</div>
+<div class="frame phone" dir="rtl">
+  <div class="ptop">
+    <div class="row"><span class="brand">پیپر میکر</span><div class="lang"><span>English</span><span class="on ur">اردو</span></div></div>
+    <div class="seg"><i class="done"></i><i class="now"></i><i></i><i></i><i></i></div>
+    <div class="st ur">مرحلہ 2 از 5 · باب 1 · <bdi>Plant System</bdi></div>
+  </div>
+  <div class="pmain">
+    <h1>ٹیسٹ کے لیے <bdi>SLOs</bdi> منتخب کریں</h1>
+    <p class="sub">ہر منتخب <bdi>SLO</bdi> سے کم از کم ایک سوال آئے گا۔ · 17 سوالات دستیاب</p>
+    <div class="c sel"><span class="code"><bdi>S-07-A-01</bdi></span><div class="tick">✓</div><div class="stmt">Explain the root and shoot system in plants…</div><div class="meta"><span class="pill e">Evaluate</span><span class="n ur">6 سوالات</span></div></div>
+    <div class="c"><span class="code"><bdi>S-07-A-02</bdi></span><div class="tick"></div><div class="stmt">Predict the role of xylem and phloem…</div><div class="meta"><span class="pill">Understanding</span><span class="n ur">6 سوالات</span></div></div>
+    <div class="c sel"><span class="code"><bdi>S-07-A-03</bdi></span><div class="tick">✓</div><div class="stmt">Define the process of photosynthesis…</div><div class="meta"><span class="pill k">Knowledge</span><span class="n ur">5 سوالات</span></div></div>
+    <div class="c"><span class="code"><bdi>S-07-A-04</bdi></span><div class="tick"></div><div class="stmt">Know that plants require minerals…</div><div class="meta"><span class="pill k">Knowledge</span><span class="n ur">3 سوالات</span></div></div>
+  </div>
+  <div class="pfoot"><button class="btn">واپس</button><button class="btn primary">آگے: مشکل کی سطح ←</button></div>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Direction C – Teacher's Register</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900&family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#fbf6ee; --card:#fffdf9; --ink:#2a1f17; --muted:#7a6a5c; --line:#eadfce; --accent:#b4441c; --accent-soft:#f8e4d9; }
+  * { box-sizing:border-box; margin:0; }
+  body { background:#d9cdbb; font-family:"Nunito",sans-serif; color:var(--ink); padding:28px; display:flex; gap:28px; align-items:flex-start; }
+  .label { position:absolute; top:-22px; left:0; font:800 12px "Nunito"; color:#3f3226; letter-spacing:.04em; text-transform:uppercase; }
+  .frame { position:relative; background:var(--bg); border-radius:18px; overflow:hidden; }
+  .laptop { width:980px; height:640px; }
+  .phone { width:380px; height:760px; border-radius:28px; border:8px solid #2a211a; }
+  .bar { display:flex; justify-content:space-between; align-items:center; padding:16px 30px; }
+  .brand { display:flex; align-items:center; gap:10px; font:900 19px "Nunito"; }
+  .mark { width:34px; height:34px; border-radius:10px; background:var(--accent); color:#fff; display:grid; place-items:center; font:900 16px "Nunito"; }
+  .tab { background:var(--card); border:1.5px solid var(--line); border-radius:999px; padding:6px 14px; font-weight:700; font-size:13px; color:var(--muted); }
+  .tab b { color:var(--ink); }
+  .lang { display:flex; gap:4px; background:var(--card); border:1.5px solid var(--line); border-radius:999px; padding:3px; font-weight:700; font-size:13px; }
+  .lang span { padding:5px 14px; border-radius:999px; display:flex; align-items:center; }
+  .lang .on { background:var(--ink); color:#fff; }
+  .ur { font-family:"Noto Nastaliq Urdu",serif; }
+  .lang span.ur { padding:0 14px; line-height:1.5; }
+  .wrap { max-width:700px; margin:0 auto; }
+  .prog { display:flex; align-items:center; gap:12px; font-weight:800; font-size:13px; color:var(--muted); margin-top:6px; }
+  .prog .segs { flex:1; display:flex; gap:6px; }
+  .prog i { flex:1; height:8px; border-radius:99px; background:var(--line); }
+  .prog i.done { background:var(--ink); } .prog i.now { background:var(--accent); }
+  h1 { font:900 30px "Nunito"; margin-top:16px; letter-spacing:-.01em; }
+  .sub { color:var(--muted); font-size:15px; margin-top:4px; font-weight:600; }
+  .list { margin-top:16px; display:flex; flex-direction:column; gap:10px; }
+  .t { background:var(--card); border:2px solid var(--line); border-radius:16px; padding:12px 16px; display:grid; grid-template-columns:1fr auto; align-items:center; gap:4px 16px; }
+  .t.sel { border-color:var(--accent); background:#fff8f3; }
+  .t .head { display:flex; align-items:center; gap:10px; }
+  .code { font:900 15px "Nunito"; white-space:nowrap; }
+  .q, .lv { white-space:nowrap; }
+  .phone .t .head { gap:6px; }
+  .lv { font-size:12px; font-weight:800; color:var(--accent); background:var(--accent-soft); border-radius:8px; padding:2px 9px; }
+  .q { font-size:12px; font-weight:700; color:var(--muted); }
+  .stmt { grid-column:1; color:var(--muted); font-size:13.5px; font-weight:600; }
+  .sw { grid-row:1 / span 2; grid-column:2; width:50px; height:28px; border-radius:99px; background:#e3d6c4; position:relative; }
+  .sw::after { content:""; position:absolute; top:3px; left:3px; width:22px; height:22px; border-radius:50%; background:#fff; }
+  .t.sel .sw { background:var(--accent); }
+  .t.sel .sw::after { left:25px; }
+  .sticky { position:absolute; left:0; right:0; bottom:0; background:var(--card); border-top:1.5px solid var(--line); padding:12px 30px; }
+  .sticky .wrap { display:flex; align-items:center; gap:12px; }
+  .sum { flex:1; font-weight:700; font-size:14px; color:var(--muted); }
+  .sum b { color:var(--ink); }
+  .btn { border-radius:14px; padding:12px 20px; font:800 15px "Nunito"; border:2px solid var(--line); background:var(--card); }
+  .btn.primary { background:var(--accent); border-color:var(--accent); color:#fff; padding:12px 28px; }
+  .all { font-weight:800; font-size:13px; color:var(--accent); }
+  /* phone */
+  .phone .bar { padding:14px 16px; }
+  .phone .brand { font:700 18px "Noto Nastaliq Urdu"; line-height:1.8; }
+  .phone .wrap { padding:0 16px; }
+  .phone h1 { font:700 21px "Noto Nastaliq Urdu"; line-height:2; margin-top:4px; }
+  .phone .sub { font-family:"Noto Nastaliq Urdu"; font-size:13px; line-height:2.1; font-weight:400; }
+  .phone .prog { font-family:"Noto Nastaliq Urdu"; font-weight:400; }
+  .phone .stmt { direction:ltr; text-align:left; font-size:12.5px; }
+  .phone .t { padding:10px 12px; }
+  .phone .sw { width:44px; height:26px; } .phone .sw::after { width:20px; height:20px; }
+  .phone .t.sel .sw::after { left:3px; } .phone .t .sw::after { left:21px; }
+  .phone .sticky { padding:12px 16px; }
+  .phone .btn { font-family:"Noto Nastaliq Urdu"; font-weight:600; font-size:14px; padding:6px 16px; }
+  .phone .btn.primary { flex:1; }
+  bdi { unicode-bidi:isolate; }
+</style>
+</head>
+<body>
+<div style="position:relative">
+<div class="label">Direction C · Teacher's Register — laptop, English</div>
+<div class="frame laptop">
+  <div class="bar">
+    <div class="brand"><div class="mark">P</div>Paper Maker</div>
+    <span class="tab">Class 7 · General Science · <b>Ch 1 Plant System</b></span>
+    <div class="lang"><span class="on">English</span><span class="ur">اردو</span></div>
+  </div>
+  <div class="wrap">
+    <div class="prog"><span>Step 2 of 5 · SLOs</span><div class="segs"><i class="done"></i><i class="now"></i><i></i><i></i><i></i></div></div>
+    <h1>What should the test cover?</h1>
+    <p class="sub">Turn on the SLOs you taught. Each one gets at least one question. <span class="all">Turn on all</span></p>
+    <div class="list">
+      <div class="t sel"><div class="head"><span class="code">S-07-A-01</span><span class="lv">Evaluate</span><span class="q">6 questions</span></div><div class="sw"></div><div class="stmt">Explain the root and shoot system in plants. Label different parts of leaf, stem and root.</div></div>
+      <div class="t"><div class="head"><span class="code">S-07-A-02</span><span class="lv">Understanding</span><span class="q">6 questions</span></div><div class="sw"></div><div class="stmt">Predict the role of xylem and phloem in transport of water and food in plants.</div></div>
+      <div class="t sel"><div class="head"><span class="code">S-07-A-03</span><span class="lv">Knowledge</span><span class="q">5 questions</span></div><div class="sw"></div><div class="stmt">Define the process of photosynthesis and derive word equation for it.</div></div>
+      <div class="t"><div class="head"><span class="code">S-07-A-04</span><span class="lv">Knowledge</span><span class="q">3 questions</span></div><div class="sw"></div><div class="stmt">Know that plants require minerals to maintain healthy growth and life processes.</div></div>
+    </div>
+  </div>
+  <div class="sticky"><div class="wrap"><button class="btn">Back</button><span class="sum"><b>3 SLOs</b> on · <b>17 questions</b> available</span><button class="btn primary">Next</button></div></div>
+</div>
+</div>
+
+<div style="position:relative">
+<div class="label">Phone, Urdu (right-to-left)</div>
+<div class="frame phone" dir="rtl">
+  <div class="bar">
+    <div class="brand"><div class="mark" style="font-family:Nunito">P</div>پیپر میکر</div>
+    <div class="lang"><span style="font-size:12px;padding:5px 10px">EN</span><span class="on ur" style="font-size:12px">اردو</span></div>
+  </div>
+  <div class="wrap">
+    <div class="prog"><span>مرحلہ 2 از 5</span><div class="segs"><i class="done"></i><i class="now"></i><i></i><i></i><i></i></div></div>
+    <h1>ٹیسٹ میں کیا شامل ہو؟</h1>
+    <p class="sub">جو <bdi>SLOs</bdi> آپ نے پڑھائے ہیں انہیں آن کریں۔</p>
+    <div class="list" style="margin-top:6px">
+      <div class="t sel"><div class="head"><span class="code"><bdi>S-07-A-01</bdi></span><span class="lv">Evaluate</span><span class="q ur">6 سوالات</span></div><div class="sw"></div><div class="stmt">Explain the root and shoot system in plants…</div></div>
+      <div class="t"><div class="head"><span class="code"><bdi>S-07-A-02</bdi></span><span class="lv">Understanding</span><span class="q ur">6 سوالات</span></div><div class="sw"></div><div class="stmt">Predict the role of xylem and phloem…</div></div>
+      <div class="t sel"><div class="head"><span class="code"><bdi>S-07-A-03</bdi></span><span class="lv">Knowledge</span><span class="q ur">5 سوالات</span></div><div class="sw"></div><div class="stmt">Define the process of photosynthesis…</div></div>
+    </div>
+  </div>
+  <div class="sticky"><div class="wrap" style="padding:0"><button class="btn">واپس</button><button class="btn primary">آگے ← 17 سوالات</button></div></div>
+</div>
+</div>
+</body>
+</html>
