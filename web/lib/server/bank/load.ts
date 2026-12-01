@@ -52,7 +52,7 @@ function readJson(file: string): unknown {
   }
 }
 
-function parse<T extends z.ZodType>(schema: T, file: string): z.infer<T> {
+export function parse<T extends z.ZodType>(schema: T, file: string): z.infer<T> {
   const result = schema.safeParse(readJson(file));
   if (!result.success) {
     throw new BankLoadError(

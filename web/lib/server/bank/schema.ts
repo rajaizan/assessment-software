@@ -87,6 +87,23 @@ export const levelsSchema = z.strictObject({
   }),
 });
 
+export const bookSchema = z.object({
+  id: z.string().regex(/^[a-z0-9-]+$/),
+  class: z.number().int().min(1),
+  subject: z.string().min(1),
+  book: z.string().min(1),
+  publisher: z.string(),
+  chapters: z
+    .array(
+      z.object({
+        number: z.number().int().min(1),
+        title: z.string().min(1),
+        printed_pages: z.tuple([z.number().int(), z.number().int()]),
+      }),
+    )
+    .min(1),
+});
+
 export type Question = z.infer<typeof questionSchema>;
 export type QuestionType = (typeof QUESTION_TYPES)[number];
 export type LevelGroup = (typeof LEVEL_GROUPS)[number];

@@ -41,7 +41,7 @@ Owner is Claude unless marked "Izan". Status: todo / doing / done / dropped.
 | # | Task | Done when | Pri | Status |
 |---|---|---|---|---|
 | 2.1 | Next.js skeleton in `web/`; bank loader validates `bank.json` with Zod at start | Bad bank file → clear error; lint + typecheck pass | M | done (2026-11-29: Next.js 16.4.6, `web/lib/server/bank/` Zod loader, error panel checked in the browser; 9 Vitest tests; Node 22.23.5 portable in `%LOCALAPPDATA%\Programs\nodejs`) |
-| 2.2 | `GET /api/books`, `/api/chapters` (only Ch1 active, term-exam flag), `/api/chapters/1/slos` | Vitest route tests pass | M | todo |
+| 2.2 | `GET /api/books`, `/api/books/{book}/chapters` (only Ch1 active, term-exam flag), `/api/books/{book}/chapters/1/slos` | Vitest route tests pass | M | done (2026-12-01: `web/lib/server/catalog.ts`; a chapter is active when its `bank.json` exists; only approved questions counted; 404/500 JSON errors; 21 tests; checked live) |
 | 2.3 | `POST /api/availability`: for chosen SLOs → available count per type and per type × level | Vitest: counts match bank; questions shared by two SLOs counted once | M | todo |
 | 2.4 | `POST /api/generate`: every selected SLO first, then difficulty target with nearest-level fallback + notes, random, no duplicates, seeded | Vitest: coverage, fallback, caps, no duplicates, same seed = same paper | M | todo |
 | 2.5 | `POST /api/swap` and regenerate with locked questions (stateless: browser sends the current paper and locks) | Vitest: swap keeps type + SLO + level, none left → disabled; locked stay on regenerate | M | todo |
