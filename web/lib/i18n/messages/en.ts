@@ -46,6 +46,10 @@ export const en = {
     available: "{count} questions available",
     questions: "{count} questions",
     bookSlos: "Book SLO {numbers}",
+    typeCount: "{count} {type}",
+    level: "Level",
+    loadingSlos: "Loading the SLOs…",
+    counting: "Counting questions…",
   },
   difficultyStep: {
     title: "How difficult should the paper be?",
@@ -132,6 +136,7 @@ export const en = {
     no_chapter: "Book {book} has no chapter {chapter}",
     chapter_not_available: "Chapter {chapter} is not available yet",
     bank_broken: "The question bank could not be loaded.",
+    network: "Could not reach the app. Check that it is running, then try again.",
   },
   /** Words put inside messages: {group}, {type}, {types}. */
   terms: {

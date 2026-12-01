@@ -46,6 +46,10 @@ export const ur: Messages = {
     available: "{count} سوالات دستیاب",
     questions: "{count} سوالات",
     bookSlos: "کتاب کا SLO {numbers}",
+    typeCount: "{count} {type}",
+    level: "سطح",
+    loadingSlos: "SLOs لوڈ ہو رہے ہیں…",
+    counting: "سوالات گنے جا رہے ہیں…",
   },
   difficultyStep: {
     title: "پیپر کتنا مشکل ہو؟",
@@ -131,6 +135,7 @@ export const ur: Messages = {
     no_chapter: "کتاب {book} میں باب {chapter} موجود نہیں",
     chapter_not_available: "باب {chapter} ابھی دستیاب نہیں",
     bank_broken: "سوالات کا بینک لوڈ نہیں ہو سکا۔",
+    network: "ایپ سے رابطہ نہیں ہو سکا۔ دیکھیں کہ ایپ چل رہی ہے، پھر دوبارہ کوشش کریں۔",
   },
   terms: {
     groups: { lower: "نچلی سطح", middle: "درمیانی سطح", higher: "اعلیٰ سطح" },

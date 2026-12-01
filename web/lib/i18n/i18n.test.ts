@@ -30,8 +30,9 @@ describe("message files (ADR 0005)", () => {
 
   it("really translate the interface (Urdu differs from English)", () => {
     const same = enLeaves.filter(([key, text]) => urMap.get(key) === text).map(([key]) => key);
-    // only names that stay as written: SLOs, MCQ, the {type}: prefix-free terms
-    expect(same).toEqual(["steps.slos", "terms.types.mcq"]);
+    // allowed to match: names that stay as written (SLOs, MCQ) and a pattern whose
+    // words are translated through {type} ("{count} {type}" → "3 مختصر")
+    expect(same.sort()).toEqual(["sloStep.typeCount", "steps.slos", "terms.types.mcq"]);
   });
 });
 

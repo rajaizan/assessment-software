@@ -15,10 +15,12 @@ export interface WizardState {
   step: number;
   book: string | null;
   chapters: number[];
+  /** chosen SLO codes, e.g. ["S-07-A-01"] */
+  slos: string[];
 }
 
-export const INITIAL: WizardState = { step: 0, book: null, chapters: [] };
-const KEY = "paper-maker.wizard.v1";
+export const INITIAL: WizardState = { step: 0, book: null, chapters: [], slos: [] };
+const KEY = "paper-maker.wizard.v2";
 
 /** Accept a stored value only if it has the right shape. */
 export function readStored(raw: string | null): WizardState | null {
@@ -29,15 +31,18 @@ export function readStored(raw: string | null): WizardState | null {
     if (!Number.isInteger(step) || step < 0 || step >= STEPS.length) return null;
     if (value.book !== null && typeof value.book !== "string") return null;
     if (!Array.isArray(value.chapters) || !value.chapters.every((c) => Number.isInteger(c) && c > 0)) return null;
-    return { step, book: value.book ?? null, chapters: value.chapters };
+    const slos = value.slos ?? [];
+    if (!Array.isArray(slos) || !slos.every((s) => typeof s === "string")) return null;
+    return { step, book: value.book ?? null, chapters: value.chapters, slos };
   } catch {
     return null;
   }
 }
 
-/** Can the teacher go on from this step? (step 1: at least one chapter chosen) */
+/** Can the teacher go on from this step? (step 1: a chapter; step 2: an SLO) */
 export function canLeave(step: number, state: WizardState): boolean {
   if (step === 0) return state.book !== null && state.chapters.length > 0;
+  if (step === 1) return state.slos.length > 0;
   return true;
 }
 
