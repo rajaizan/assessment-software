@@ -1,6 +1,7 @@
 "use client";
 
 import { Construction } from "lucide-react";
+import { useCallback, useState } from "react";
 
 import { useI18n } from "@/components/i18n/provider";
 import type { BookSummary, ChapterSummary } from "@/lib/server/catalog";
@@ -8,6 +9,7 @@ import { canLeave, STEPS, useWizardState } from "@/lib/wizard/state";
 
 import { WizardShell } from "./shell";
 import { StepChapter } from "./step-chapter";
+import { StepDifficulty } from "./step-difficulty";
 import { StepSlos } from "./step-slos";
 
 /** The teacher's step-by-step flow (ADR 0005). Steps 2–5 arrive in tasks 3.2–3.5. */
@@ -15,6 +17,13 @@ export function Wizard({ book, chapters }: { book: BookSummary; chapters: Chapte
   const { messages: m, t } = useI18n();
   const { state, update, restored } = useWizardState();
   const { step } = state;
+  // a step from 3 on may report that the backend found a problem; Next waits for it
+  const [blocked, setBlocked] = useState(false);
+  const onBlocked = useCallback((value: boolean) => setBlocked(value), []);
+  const goTo = (index: number) => {
+    setBlocked(false);
+    update({ step: index });
+  };
 
   const firstChapter = chapters.find((c) => c.number === state.chapters[0]);
   const chapterLabel = firstChapter ? `${firstChapter.number} · ${firstChapter.title}` : null;
@@ -41,10 +50,10 @@ export function Wizard({ book, chapters }: { book: BookSummary; chapters: Chapte
     <WizardShell
       step={step}
       reachable={(index) => index < step}
-      onStep={(index) => update({ step: index })}
-      onBack={() => update({ step: Math.max(0, step - 1) })}
-      onNext={() => update({ step: Math.min(STEPS.length - 1, step + 1) })}
-      canNext={canLeave(step, state) && step < STEPS.length - 1}
+      onStep={goTo}
+      onBack={() => goTo(Math.max(0, step - 1))}
+      onNext={() => goTo(Math.min(STEPS.length - 1, step + 1))}
+      canNext={canLeave(step, state, blocked) && step < STEPS.length - 1}
       nextHint={step === 0 ? m.wizard.chooseChapterFirst : step === 1 ? m.api.select_slo : undefined}
       title={titles.title}
       sub={titles.sub}
@@ -63,6 +72,17 @@ export function Wizard({ book, chapters }: { book: BookSummary; chapters: Chapte
       ) : step === 1 && state.book && state.chapters.length > 0 ? (
         // prototype: one active chapter; Term Exam (several chapters) comes later
         <StepSlos book={state.book} chapter={state.chapters[0]} selected={state.slos} onChange={(slos) => update({ slos })} />
+      ) : step === 2 && state.book && state.slos.length > 0 ? (
+        <StepDifficulty
+          book={state.book}
+          chapter={state.chapters[0]}
+          slos={state.slos}
+          preset={state.preset}
+          custom={state.custom}
+          onPreset={(preset) => update({ preset })}
+          onCustom={(custom) => update({ custom })}
+          onBlocked={onBlocked}
+        />
       ) : (
         <div className="flex items-center gap-3 rounded-xl border border-dashed border-border bg-card p-5 text-sm text-muted-foreground">
           <Construction className="size-5 shrink-0" aria-hidden />

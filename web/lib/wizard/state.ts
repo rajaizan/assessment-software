@@ -11,15 +11,29 @@ import { useCallback, useEffect, useState } from "react";
 export const STEPS = ["chapter", "slos", "difficulty", "questions", "review"] as const;
 export type StepKey = (typeof STEPS)[number];
 
+export const PRESET_NAMES = ["none", "easy", "balanced", "challenging", "custom"] as const;
+export type PresetChoice = (typeof PRESET_NAMES)[number];
+export type LevelPercent = { lower: number; middle: number; higher: number };
+
 export interface WizardState {
   step: number;
   book: string | null;
   chapters: number[];
   /** chosen SLO codes, e.g. ["S-07-A-01"] */
   slos: string[];
+  /** difficulty preset; `custom` keeps the teacher's own percentages even when another preset is on */
+  preset: PresetChoice;
+  custom: LevelPercent;
 }
 
-export const INITIAL: WizardState = { step: 0, book: null, chapters: [], slos: [] };
+export const INITIAL: WizardState = {
+  step: 0,
+  book: null,
+  chapters: [],
+  slos: [],
+  preset: "none",
+  custom: { lower: 40, middle: 40, higher: 20 },
+};
 const KEY = "paper-maker.wizard.v2";
 
 /** Accept a stored value only if it has the right shape. */
@@ -33,17 +47,30 @@ export function readStored(raw: string | null): WizardState | null {
     if (!Array.isArray(value.chapters) || !value.chapters.every((c) => Number.isInteger(c) && c > 0)) return null;
     const slos = value.slos ?? [];
     if (!Array.isArray(slos) || !slos.every((s) => typeof s === "string")) return null;
-    return { step, book: value.book ?? null, chapters: value.chapters, slos };
+    const preset = value.preset ?? INITIAL.preset;
+    if (!(PRESET_NAMES as readonly string[]).includes(preset)) return null;
+    const custom = value.custom ?? INITIAL.custom;
+    const percent = (n: unknown) => Number.isInteger(n) && (n as number) >= 0 && (n as number) <= 100;
+    if (!percent(custom.lower) || !percent(custom.middle) || !percent(custom.higher)) return null;
+    return { step, book: value.book ?? null, chapters: value.chapters, slos, preset, custom };
   } catch {
     return null;
   }
 }
 
-/** Can the teacher go on from this step? (step 1: a chapter; step 2: an SLO) */
-export function canLeave(step: number, state: WizardState): boolean {
+/** The difficulty the backend expects (POST /api/check, /api/generate). */
+export function difficultyOf(state: WizardState) {
+  return state.preset === "custom" ? { preset: "custom" as const, custom: state.custom } : { preset: state.preset };
+}
+
+/**
+ * Can the teacher go on from this step? Step 1: a chapter; step 2: an SLO. From step 3
+ * on, the backend decides (`blocked` = the backend reported an error for this step).
+ */
+export function canLeave(step: number, state: WizardState, blocked = false): boolean {
   if (step === 0) return state.book !== null && state.chapters.length > 0;
   if (step === 1) return state.slos.length > 0;
-  return true;
+  return !blocked;
 }
 
 export function useWizardState() {

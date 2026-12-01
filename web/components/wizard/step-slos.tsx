@@ -5,10 +5,11 @@ import { Loader2 } from "lucide-react";
 import { useI18n } from "@/components/i18n/provider";
 import { Button } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
-import type { LevelGroup, QuestionType } from "@/lib/server/bank/schema";
+import type { QuestionType } from "@/lib/server/bank/schema";
 import type { SloCodeSummary } from "@/lib/server/catalog";
 import { api, useRemote } from "@/lib/wizard/api";
 
+import { LEVEL_TAG } from "./levels";
 import { LoadError, Loading } from "./remote-states";
 
 /**
@@ -19,11 +20,6 @@ import { LoadError, Loading } from "./remote-states";
 /** listed here (not imported) so the data-checking library stays out of the browser bundle */
 const QUESTION_TYPES: QuestionType[] = ["mcq", "short", "long"];
 
-const LEVEL_STYLE: Record<LevelGroup, string> = {
-  lower: "bg-[#eef0f7] text-[#3b4a8a]",
-  middle: "bg-accent text-accent-foreground",
-  higher: "bg-[#f7efe6] text-[#8a4b14]",
-};
 
 export function StepSlos(props: { book: string; chapter: number; selected: string[]; onChange: (slos: string[]) => void }) {
   const { messages: m, t } = useI18n();
@@ -105,7 +101,7 @@ function SloCard({ code, on, onToggle }: { code: SloCodeSummary; on: boolean; on
         </span>
       ))}
       <span className="mt-auto flex flex-wrap items-center gap-x-2 gap-y-1 pt-1 text-xs">
-        <span className={`ltr rounded-md px-2 py-0.5 font-bold ${LEVEL_STYLE[code.group]}`}>{code.level}</span>
+        <span className={`ltr rounded-md px-2 py-0.5 font-bold ${LEVEL_TAG[code.group]}`}>{code.level}</span>
         <span className="text-muted-foreground">{t((x) => x.sloStep.questions, { count: code.counts.total })}</span>
         {/* each count isolated, so numbers next to English words keep their place in Urdu */}
         {QUESTION_TYPES.map((type) => (

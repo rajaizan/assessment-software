@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { canLeave, INITIAL, readStored, STEPS } from "./state";
+import { canLeave, difficultyOf, INITIAL, readStored, STEPS } from "./state";
 
 describe("wizard state (task 3.1)", () => {
   it("has the five steps of ADR 0005 in order", () => {
@@ -20,13 +20,33 @@ describe("wizard state (task 3.1)", () => {
     expect(canLeave(1, { ...chosen, slos: ["S-07-A-01"] })).toBe(true);
   });
 
+  it("from step 3 on, Next waits when the backend reports a problem", () => {
+    expect(canLeave(2, INITIAL)).toBe(true);
+    expect(canLeave(2, INITIAL, true)).toBe(false);
+  });
+
+  it("sends the difficulty the way the backend expects it", () => {
+    expect(difficultyOf({ ...INITIAL, preset: "easy" })).toEqual({ preset: "easy" });
+    expect(difficultyOf({ ...INITIAL, preset: "custom", custom: { lower: 50, middle: 40, higher: 10 } })).toEqual({
+      preset: "custom",
+      custom: { lower: 50, middle: 40, higher: 10 },
+    });
+  });
+
   it("restores saved choices only when they have the right shape", () => {
     expect(readStored('{"step":1,"book":"class7-science","chapters":[1],"slos":["S-07-A-01"]}')).toEqual({
+      ...INITIAL,
       step: 1,
       book: "class7-science",
       chapters: [1],
       slos: ["S-07-A-01"],
     });
+    expect(readStored('{"step":2,"book":null,"chapters":[],"preset":"custom","custom":{"lower":50,"middle":40,"higher":10}}')).toMatchObject({
+      preset: "custom",
+      custom: { lower: 50, middle: 40, higher: 10 },
+    });
+    expect(readStored('{"step":2,"book":null,"chapters":[],"preset":"hard"}')).toBeNull();
+    expect(readStored('{"step":2,"book":null,"chapters":[],"custom":{"lower":150,"middle":0,"higher":0}}')).toBeNull();
     // saved before SLOs existed: start with none
     expect(readStored('{"step":0,"book":null,"chapters":[]}')?.slos).toEqual([]);
     expect(readStored('{"step":1,"book":null,"chapters":[],"slos":[7]}')).toBeNull();

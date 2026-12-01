@@ -5,6 +5,8 @@ import { useCallback, useEffect, useState } from "react";
 import type { CodedMessage } from "@/components/i18n/provider";
 import type { SloList } from "@/lib/server/catalog";
 import type { Availability } from "@/lib/server/selection/availability";
+import type { CheckResult } from "@/lib/server/selection/check";
+import type { Percentages, PresetName } from "@/lib/server/selection/difficulty";
 
 /**
  * The screens ask the backend for everything (ADR 0004). These helpers call the API and
@@ -49,7 +51,17 @@ export const api = {
     callApi<SloList>(`/api/books/${encodeURIComponent(book)}/chapters/${chapter}/slos`, { signal }),
   availability: (book: string, chapter: number, slos: string[], signal?: AbortSignal) =>
     callApi<Availability>("/api/availability", post({ book, chapter, slos }, signal)),
+  presets: (signal?: AbortSignal) => callApi<{ presets: Record<PresetName, Percentages> }>("/api/difficulty", { signal }),
+  check: (body: CheckBody, signal?: AbortSignal) => callApi<CheckResult>("/api/check", post(body, signal)),
 };
+
+export interface CheckBody {
+  book: string;
+  chapter: number;
+  slos: string[];
+  counts: { mcq: number; short: number; long: number };
+  difficulty: { preset: string; custom?: Percentages };
+}
 
 export type Remote<T> =
   | { status: "loading" }
