@@ -3,8 +3,9 @@ import "server-only";
 import type { ChapterData } from "../bank/load";
 import { LEVEL_GROUPS, MARKS, QUESTION_TYPES, type LevelGroup, type Question, type QuestionType } from "../bank/schema";
 import { BadRequestError } from "../errors";
-import { availability, checkSelection, groupOf, pool } from "./availability";
-import { GROUP_LABELS, nearestGroups, percentagesFor, targetCounts, type Difficulty } from "./difficulty";
+import { checkSelection, groupOf, pool } from "./availability";
+import { assertNoErrors, checkRequest, type Counts } from "./check";
+import { GROUP_LABELS, nearestGroups, type Difficulty } from "./difficulty";
 import { newSeed, pickOne, seededRng, shuffled, type Rng } from "./rng";
 import { swapOptions } from "./swap";
 
@@ -19,7 +20,8 @@ import { swapOptions } from "./swap";
  *  5. no question twice; sections in the order MCQ, Short, Long.
  */
 
-export type Counts = Record<QuestionType, number>;
+export type { Counts };
+export { CANT_GENERATE_MORE } from "./check";
 
 export interface GenerateInput {
   slos: string[];
@@ -53,38 +55,20 @@ export interface Paper {
   swapOptions: Record<string, number>;
 }
 
-export const CANT_GENERATE_MORE = "Can't generate more questions from the selected SLOs.";
-
 const zero = (): Record<LevelGroup, number> => ({ lower: 0, middle: 0, higher: 0 });
 
-function checkCounts(counts: Counts, slos: string[], data: ChapterData): void {
-  const avail = availability(slos, data);
-  const problems: string[] = [];
-  for (const type of QUESTION_TYPES) {
-    const n = counts[type];
-    if (!Number.isInteger(n) || n < 0) problems.push(`${type}: must be a whole number, 0 or more`);
-    else if (n > avail.byType[type].total) {
-      problems.push(`${type}: asked for ${n}, the selected SLOs have ${avail.byType[type].total}`);
-    }
-  }
-  if (problems.some((p) => p.includes("asked for"))) throw new BadRequestError(CANT_GENERATE_MORE, problems);
-  if (problems.length > 0) throw new BadRequestError("Question counts must be whole numbers.", problems);
-  if (QUESTION_TYPES.every((t) => counts[t] === 0)) throw new BadRequestError("Ask for at least one question.");
-}
-
 export function generatePaper(input: GenerateInput, data: ChapterData): Paper {
+  const check = checkRequest(input, data);
+  assertNoErrors(check);
   const slos = checkSelection(input.slos, data);
-  checkCounts(input.counts, slos, data);
-  const percentages = percentagesFor(input.difficulty);
   const seed = input.seed ?? newSeed();
   const rng: Rng = seededRng(seed);
 
   const available = pool(slos, data);
   const byId = new Map(available.map((q) => [q.id, q]));
   const group = new Map(available.map((q) => [q.id, groupOf(q, data)]));
-  const total = QUESTION_TYPES.reduce((sum, t) => sum + input.counts[t], 0);
-  const target = percentages ? targetCounts(total, percentages) : null;
-  const warnings: string[] = [];
+  const { target } = check;
+  const warnings: string[] = [...check.warnings];
   const notes: string[] = [];
 
   const chosen: Question[] = [];
@@ -133,11 +117,6 @@ export function generatePaper(input: GenerateInput, data: ChapterData): Paper {
   };
 
   // 2. coverage: every selected code gets at least one question
-  if (total < slos.length) {
-    warnings.push(
-      `You asked for ${total} question(s) but selected ${slos.length} SLOs, so not every SLO can have a question.`,
-    );
-  }
   const covered = new Set(chosen.flatMap((q) => q.slo_ids));
   for (;;) {
     const open = slos.filter((code) => !covered.has(code));
@@ -147,7 +126,8 @@ export function generatePaper(input: GenerateInput, data: ChapterData): Paper {
       .filter((o) => o.candidates.length > 0)
       .sort((a, b) => a.candidates.length - b.candidates.length || a.code.localeCompare(b.code));
     if (options.length === 0) {
-      for (const code of open) {
+      // codes already reported by checkRequest (no question of the chosen types) are not repeated
+      for (const code of open.filter((c) => !check.uncoverable.includes(c))) {
         warnings.push(`${code} has no question in this paper: the question types and counts you chose leave no room for it.`);
       }
       break;

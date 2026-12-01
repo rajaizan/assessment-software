@@ -30,6 +30,9 @@ export const generateRequestSchema = z.strictObject({
 
 export type GenerateRequest = z.infer<typeof generateRequestSchema>;
 
+/** The form as the teacher fills it, checked live before Generate. */
+export const checkRequestSchema = generateRequestSchema.omit({ seed: true, locked: true });
+
 export const swapRequestSchema = z.strictObject({
   book: z.string().min(1),
   chapter: z.number().int().min(1),
