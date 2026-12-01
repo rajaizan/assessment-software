@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Direction B – Board Green</title>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
   :root { --bg:#f3f5f4; --card:#ffffff; --ink:#14201b; --muted:#5f6b66; --line:#dfe5e2; --accent:#0b6e4f; --accent-soft:#e3f1eb; --side:#0f2a20; }
   * { box-sizing:border-box; margin:0; }
@@ -26,7 +26,7 @@
   .lang { margin-top:auto; display:flex; background:rgba(255,255,255,.08); border-radius:9px; padding:3px; font-size:13px; }
   .lang span { flex:1; text-align:center; padding:6px; border-radius:7px; }
   .lang .on { background:#fff; color:var(--ink); font-weight:700; }
-  .ur { font-family:"Noto Naskh Arabic",serif; }
+  .ur { font-family:"Noto Nastaliq Urdu",serif; }
   section.main { padding:26px 30px 0; position:relative; }
   .kicker { font:700 12px "Plus Jakarta Sans"; color:var(--accent); letter-spacing:.08em; text-transform:uppercase; }
   h1 { font:800 26px "Plus Jakarta Sans"; margin-top:6px; letter-spacing:-.01em; }
@@ -50,19 +50,22 @@
   /* phone */
   .ptop { background:var(--side); color:#fff; padding:14px 16px 12px; }
   .ptop .row { display:flex; justify-content:space-between; align-items:center; }
-  .ptop .brand { font:700 18px "Noto Naskh Arabic"; }
+  .ptop .brand { font:600 18px "Noto Nastaliq Urdu"; line-height:2; }
   .ptop .lang { margin:0; width:120px; font-size:12px; }
   .seg { display:flex; gap:4px; margin-top:12px; }
   .seg i { flex:1; height:5px; border-radius:3px; background:#3c5a4e; }
   .seg i.done { background:#7cc4a6; } .seg i.now { background:#fff; }
   .ptop .st { font-size:13px; color:#a9c7ba; margin-top:8px; }
   .pmain { padding:14px 16px 0; }
-  .pmain h1 { font:700 20px "Noto Naskh Arabic"; line-height:1.6; margin:0; }
-  .pmain .sub { font-family:"Noto Naskh Arabic"; font-size:13px; line-height:1.7; }
+  .pmain h1 { font:600 20px "Noto Nastaliq Urdu"; line-height:2.1; margin:0; }
+  .pmain .sub { font-family:"Noto Nastaliq Urdu"; font-size:13px; line-height:2.2; }
+  .ptop .st { line-height:2.1; }
+  .lang .ur { line-height:1.6; padding:2px 6px; }
+  .n.ur { line-height:1.8; }
   .pmain .c { margin-top:8px; }
   .pmain .c .stmt { direction:ltr; text-align:left; }
   .pfoot { position:absolute; bottom:0; left:0; right:0; padding:12px 16px; background:var(--card); border-top:1.5px solid var(--line); display:flex; gap:10px; }
-  .pfoot .btn { flex:1; font-family:"Noto Naskh Arabic"; font-size:15px; }
+  .pfoot .btn { flex:1; font-family:"Noto Nastaliq Urdu"; font-size:16px; font-weight:600; line-height:1.6; padding:6px 18px; }
   .pfoot .btn.primary { flex:2; }
   bdi { unicode-bidi:isolate; }
 </style>
@@ -117,7 +120,7 @@
     <div class="c sel"><span class="code"><bdi>S-07-A-03</bdi></span><div class="tick">✓</div><div class="stmt">Define the process of photosynthesis…</div><div class="meta"><span class="pill k">Knowledge</span><span class="n ur">5 سوالات</span></div></div>
     <div class="c"><span class="code"><bdi>S-07-A-04</bdi></span><div class="tick"></div><div class="stmt">Know that plants require minerals…</div><div class="meta"><span class="pill k">Knowledge</span><span class="n ur">3 سوالات</span></div></div>
   </div>
-  <div class="pfoot"><button class="btn">واپس</button><button class="btn primary">آگے: مشکل کی سطح ←</button></div>
+  <div class="pfoot"><button class="btn">واپس</button><button class="btn primary">آگے</button></div>
 </div>
 </div>
 </body>

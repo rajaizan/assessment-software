@@ -51,7 +51,7 @@ Owner is Claude unless marked "Izan". Status: todo / doing / done / dropped.
 ## Phase 3 – UI (shadcn/ui), wired to the backend
 | # | Task | Done when | Pri | Status |
 |---|---|---|---|---|
-| 3.0a | 3 design directions as pictures (laptop EN + phone Urdu RTL); Izan picks or mixes one | Izan approves a direction | M | doing |
+| 3.0a | 3 design directions as pictures (laptop EN + phone Urdu RTL); Izan picks or mixes one | Izan approves a direction | M | done (2026-12-01: **Direction B "Board Green"** (`docs/design/direction-b-board-green.*`): dark green side panel with steps (laptop), segmented progress (phone), SLO cards; Plus Jakarta Sans for English, **Noto Nastaliq Urdu** for Urdu; Urdu Next button shows only "آگے") |
 | 3.0b | Language setup: EN/UR message files, switch, RTL layout, Urdu font; backend messages get a `code` | Switch flips every string and the direction; Izan checks the Urdu | M | todo |
 | 3.1 | Wizard shell (progress, Next/Back) + step 1: book → chapter(s); only Ch1 active; selecting all chapters of a term shows "Term Exam – coming soon" (disabled) | Clicks work; disabled items explain why | M | todo |
 | 3.2 | SLO list (8 codes) with Select all, code and cognitive-level tag | Works on phone and laptop | M | todo |
