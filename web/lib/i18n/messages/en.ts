@@ -32,6 +32,7 @@ export const en = {
     chapter: "Chapter {number}",
     pages: "Pages {from}–{to}",
     notAvailable: "Not available yet",
+    onlyFirst: "Only Chapter 1 is ready in this prototype. More chapters come after approval.",
     termExam: "Term Exam",
     termExamNote: "Choose all chapters of a term to make a term exam.",
     comingSoon: "Coming soon",
@@ -89,6 +90,12 @@ export const en = {
     time: "Time allowed",
     printPaper: "Print paper",
     printKey: "Print answer key",
+  },
+  wizard: {
+    progress: "Progress",
+    goBackTo: "Go back to {step}",
+    chooseChapterFirst: "Choose a chapter to continue.",
+    notReady: "This step comes in the next update of the prototype.",
   },
   states: {
     loading: "Loading…",

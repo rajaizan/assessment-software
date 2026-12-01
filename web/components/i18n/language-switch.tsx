@@ -17,7 +17,7 @@ export function pathFor(pathname: string, locale: Locale): string {
 export function LanguageSwitch({ tone = "dark" }: { tone?: "dark" | "light" }) {
   const { locale, t } = useI18n();
   const pathname = usePathname();
-  const frame = tone === "dark" ? "bg-white/10" : "bg-line";
+  const frame = tone === "dark" ? "bg-white/10" : "bg-muted";
   return (
     <nav aria-label={t((m) => m.app.language)} className={`flex rounded-lg p-0.5 text-sm ${frame}`}>
       {LOCALES.map((option) => {
@@ -31,7 +31,7 @@ export function LanguageSwitch({ tone = "dark" }: { tone?: "dark" | "light" }) {
             lang={option}
             aria-current={active ? "true" : undefined}
             className={`flex-1 rounded-md px-3 py-1 text-center ${
-              active ? "bg-white font-bold text-foreground" : tone === "dark" ? "text-white/80 hover:text-white" : "text-muted"
+              active ? "bg-white font-bold text-foreground" : tone === "dark" ? "text-white/80 hover:text-white" : "text-muted-foreground"
             }`}
           >
             {name}

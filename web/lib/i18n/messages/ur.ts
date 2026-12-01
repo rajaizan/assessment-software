@@ -32,6 +32,7 @@ export const ur: Messages = {
     chapter: "باب {number}",
     pages: "صفحات {from}–{to}",
     notAvailable: "ابھی دستیاب نہیں",
+    onlyFirst: "اس نمونے میں صرف باب 1 تیار ہے۔ منظوری کے بعد مزید باب شامل ہوں گے۔",
     termExam: "ٹرم امتحان",
     termExamNote: "ٹرم امتحان بنانے کے لیے ٹرم کے تمام باب منتخب کریں۔",
     comingSoon: "جلد آ رہا ہے",
@@ -89,6 +90,12 @@ export const ur: Messages = {
     time: "وقت",
     printPaper: "پیپر پرنٹ کریں",
     printKey: "جوابی کلید پرنٹ کریں",
+  },
+  wizard: {
+    progress: "پیش رفت",
+    goBackTo: "{step} پر واپس جائیں",
+    chooseChapterFirst: "آگے بڑھنے کے لیے باب منتخب کریں۔",
+    notReady: "یہ مرحلہ نمونے کی اگلی اپ ڈیٹ میں آئے گا۔",
   },
   states: {
     loading: "لوڈ ہو رہا ہے…",
