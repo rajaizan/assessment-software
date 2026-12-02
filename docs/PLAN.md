@@ -63,8 +63,14 @@ Owner is Claude unless marked "Izan". Status: todo / doing / done / dropped.
 ## Phase 4 – Demo polish and QA
 | # | Task | Done when | Pri | Status |
 |---|---|---|---|---|
+| 4.0 | Merge the work into `main` (only when Izan says so). Each feature branch was started from the previous one, so the newest branch (`docs/open-items`, 2026-12-03) contains all work; merging it is one step | `main` has all work; tests pass on `main` | M | todo (waiting for Izan) |
 | 4.1 | QA check list over the whole flow, on laptop and phone | All items pass | M | todo |
 | 4.2 | Demo script + two rehearsals | Two clean runs | M | todo |
+| 4.3 | Print polish: page numbers ("Page 1 of 2") on paper and answer key; print a full 36-question paper and check spacing, breaks and centring on A4 | Chrome print of the longest paper looks clean | S | todo (postponed by Izan, 2026-12-03) |
+| 4.4 | Option: locked questions keep their exact number after Regenerate (now they stay in the paper but may move within their section) | Izan decides; if yes, locked positions kept | C | todo (Izan to decide) |
+
+Also open: Izan's check of the Urdu wording in `docs/urdu-review.md` (task 3.0b), and the
+app's real name ("Paper Maker" / "پیپر میکر" is a placeholder, `app.name` in the message files).
 
 ## Phase 5 – After stakeholder approval
 Add chapters one at a time: Izan types SLOs (with codes and levels) → transcribe →
