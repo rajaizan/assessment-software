@@ -46,6 +46,7 @@ export const en = {
     available: "{count} questions available",
     questions: "{count} questions",
     bookSlos: "Book SLO {numbers}",
+    none: "This chapter has no SLOs yet.",
     typeCount: "{count} {type}",
     level: "Level",
     loadingSlos: "Loading the SLOs…",
@@ -107,6 +108,10 @@ export const en = {
     figure: "Picture for this question",
     lockedHint: "Locked questions stay when you regenerate.",
     generatedNote: "Written for this app, not from the book's exercise",
+    printTitle: "Print",
+    printHint: "Each opens in a new tab. Choose a printer or “Save as PDF”. The paper is in English, like the book.",
+    schoolExample: "e.g. Govt. Boys High School Mirpur",
+    timeExample: "e.g. 1 hour",
   },
   wizard: {
     progress: "Progress",

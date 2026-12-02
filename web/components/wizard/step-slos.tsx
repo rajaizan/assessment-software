@@ -34,6 +34,9 @@ export function StepSlos(props: { book: string; chapter: number; selected: strin
   if (list.status === "error") return <LoadError error={list.error} retry={list.retry} />;
 
   const codes = list.data.codes;
+  if (codes.length === 0) {
+    return <p className="rounded-xl border border-dashed border-border bg-card p-5 text-sm text-muted-foreground">{m.sloStep.none}</p>;
+  }
   const allOn = codes.length > 0 && codes.every((c) => selected.includes(c.code));
   const toggle = (code: string) =>
     props.onChange(selected.includes(code) ? selected.filter((c) => c !== code) : codes.map((c) => c.code).filter((c) => c === code || selected.includes(c)));

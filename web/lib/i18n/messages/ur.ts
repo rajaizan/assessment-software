@@ -46,6 +46,7 @@ export const ur: Messages = {
     available: "{count} سوالات دستیاب",
     questions: "{count} سوالات",
     bookSlos: "کتاب کا SLO {numbers}",
+    none: "اس باب کے SLOs ابھی موجود نہیں۔",
     typeCount: "{count} {type}",
     level: "سطح",
     loadingSlos: "SLOs لوڈ ہو رہے ہیں…",
@@ -107,6 +108,10 @@ export const ur: Messages = {
     figure: "اس سوال کی تصویر",
     lockedHint: "دوبارہ بنانے پر لاک شدہ سوالات وہی رہیں گے۔",
     generatedNote: "یہ سوال ایپ کے لیے لکھا گیا ہے، کتاب کی مشق سے نہیں",
+    printTitle: "پرنٹ",
+    printHint: "ہر ایک نئے ٹیب میں کھلے گا۔ پرنٹر یا “Save as PDF” منتخب کریں۔ پیپر کتاب کی طرح انگریزی میں ہے۔",
+    schoolExample: "مثلاً Govt. Boys High School Mirpur",
+    timeExample: "مثلاً 1 گھنٹہ",
   },
   wizard: {
     progress: "پیش رفت",

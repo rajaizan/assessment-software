@@ -11,6 +11,7 @@ import { api, ApiFailure, type CheckBody } from "@/lib/wizard/api";
 
 import { LEVEL_TAG } from "./levels";
 import { Message } from "./message";
+import { PrintPanel } from "./print-panel";
 import { LoadError, Loading } from "./remote-states";
 
 /**
@@ -132,6 +133,8 @@ export function StepReview(props: {
           </ol>
         </section>
       ))}
+
+      <PrintPanel book={request.book} chapter={request.chapter} ids={ids} />
     </div>
   );
 }
