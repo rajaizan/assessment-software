@@ -64,7 +64,8 @@ export interface CheckBody {
 }
 
 export type Remote<T> =
-  | { status: "loading" }
+  /** `data` = the previous answer, still shown while a new one loads */
+  | { status: "loading"; data?: T }
   | { status: "error"; error: CodedMessage; retry: () => void }
   | { status: "ready"; data: T };
 
@@ -81,9 +82,9 @@ export function useRemote<T>(key: string, load: (signal: AbortSignal) => Promise
     const controller = new AbortController();
     const pending = load(controller.signal);
     if (!pending) return () => controller.abort();
-    // a new request starts: show loading until it answers
+    // a new request starts: loading, but keep the previous answer on screen meanwhile
     // eslint-disable-next-line react-hooks/set-state-in-effect
-    setState({ status: "loading" });
+    setState((prev) => ({ status: "loading", data: prev.status === "error" ? undefined : prev.data }));
     pending.then(
       (data) => setState({ status: "ready", data }),
       (error: unknown) => {

@@ -1,7 +1,7 @@
 import "server-only";
 
 import type { ChapterData } from "../bank/load";
-import { LEVEL_GROUPS, QUESTION_TYPES, type LevelGroup, type QuestionType } from "../bank/schema";
+import { LEVEL_GROUPS, MARKS, QUESTION_TYPES, type LevelGroup, type QuestionType } from "../bank/schema";
 import { BadRequestError } from "../errors";
 import { notice, type Notice } from "../notice";
 import { availability, checkSelection, pool, type Availability } from "./availability";
@@ -44,10 +44,25 @@ export interface CheckResult {
   notes: Notice[];
   /** selected SLO codes that cannot get any question with the chosen types */
   uncoverable: string[];
+  /** marks per question of each type, and the paper's total for the asked counts */
+  marks: Record<QuestionType, number>;
+  totalQuestions: number;
+  totalMarks: number;
 }
 
 export function checkRequest(input: CheckInput, data: ChapterData): CheckResult {
-  const result: CheckResult = { availability: null, target: null, errors: [], warnings: [], notes: [], uncoverable: [] };
+  const totalQuestions = QUESTION_TYPES.reduce((sum, t) => sum + input.counts[t], 0);
+  const result: CheckResult = {
+    availability: null,
+    target: null,
+    errors: [],
+    warnings: [],
+    notes: [],
+    uncoverable: [],
+    marks: { ...MARKS },
+    totalQuestions,
+    totalMarks: QUESTION_TYPES.reduce((sum, t) => sum + input.counts[t] * MARKS[t], 0),
+  };
   if (input.slos.length === 0) {
     result.errors.push({ field: "slos", ...notice("select_slo") });
     return result;

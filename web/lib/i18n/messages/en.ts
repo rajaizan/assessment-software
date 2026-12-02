@@ -74,6 +74,7 @@ export const en = {
   },
   countsStep: {
     title: "How many questions of each type?",
+    sub: "Every chosen SLO gets at least one question. You cannot ask for more than the chosen SLOs have.",
     mcq: "MCQs",
     short: "Short questions",
     long: "Long questions",

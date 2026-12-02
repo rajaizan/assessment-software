@@ -9,6 +9,7 @@ import { canLeave, STEPS, useWizardState } from "@/lib/wizard/state";
 
 import { WizardShell } from "./shell";
 import { StepChapter } from "./step-chapter";
+import { StepCounts } from "./step-counts";
 import { StepDifficulty } from "./step-difficulty";
 import { StepSlos } from "./step-slos";
 
@@ -32,7 +33,7 @@ export function Wizard({ book, chapters }: { book: BookSummary; chapters: Chapte
     { title: m.chapterStep.title, sub: m.chapterStep.sub },
     { title: m.sloStep.title, sub: m.sloStep.sub },
     { title: m.difficultyStep.title, sub: m.difficultyStep.sub },
-    { title: m.countsStep.title, sub: "" },
+    { title: m.countsStep.title, sub: m.countsStep.sub },
     { title: m.reviewStep.title, sub: m.reviewStep.sub },
   ][step];
 
@@ -81,6 +82,17 @@ export function Wizard({ book, chapters }: { book: BookSummary; chapters: Chapte
           custom={state.custom}
           onPreset={(preset) => update({ preset })}
           onCustom={(custom) => update({ custom })}
+          onBlocked={onBlocked}
+        />
+      ) : step === 3 && state.book && state.slos.length > 0 ? (
+        <StepCounts
+          book={state.book}
+          chapter={state.chapters[0]}
+          slos={state.slos}
+          preset={state.preset}
+          custom={state.custom}
+          counts={state.counts}
+          onCounts={(counts) => update({ counts })}
           onBlocked={onBlocked}
         />
       ) : (

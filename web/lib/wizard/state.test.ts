@@ -46,6 +46,10 @@ describe("wizard state (task 3.1)", () => {
       custom: { lower: 50, middle: 40, higher: 10 },
     });
     expect(readStored('{"step":2,"book":null,"chapters":[],"preset":"hard"}')).toBeNull();
+    expect(readStored('{"step":3,"book":null,"chapters":[],"counts":{"mcq":10,"short":4,"long":1}}')?.counts).toEqual({ mcq: 10, short: 4, long: 1 });
+    expect(readStored('{"step":3,"book":null,"chapters":[],"counts":{"mcq":-1,"short":0,"long":0}}')).toBeNull();
+    // saved before counts existed: start at zero
+    expect(readStored('{"step":0,"book":null,"chapters":[]}')?.counts).toEqual({ mcq: 0, short: 0, long: 0 });
     expect(readStored('{"step":2,"book":null,"chapters":[],"custom":{"lower":150,"middle":0,"higher":0}}')).toBeNull();
     // saved before SLOs existed: start with none
     expect(readStored('{"step":0,"book":null,"chapters":[]}')?.slos).toEqual([]);

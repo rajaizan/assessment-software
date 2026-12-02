@@ -34,8 +34,10 @@ export interface ShellProps {
 export function WizardShell(props: ShellProps) {
   const { messages: m, t } = useI18n();
   const { step } = props;
+  // the step before Review builds the paper: its Next says "Generate paper"
+  const generates = step === STEPS.length - 2;
   const last = step === STEPS.length - 1;
-  const nextLabel = last ? m.nav.generate : t((x) => x.nav.nextTo, { step: stepLabel(m, STEPS[step + 1]) });
+  const nextLabel = generates || last ? m.nav.generate : t((x) => x.nav.nextTo, { step: stepLabel(m, STEPS[step + 1]) });
 
   return (
     <div className="flex min-h-screen flex-col md:flex-row">

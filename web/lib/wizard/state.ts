@@ -14,6 +14,7 @@ export type StepKey = (typeof STEPS)[number];
 export const PRESET_NAMES = ["none", "easy", "balanced", "challenging", "custom"] as const;
 export type PresetChoice = (typeof PRESET_NAMES)[number];
 export type LevelPercent = { lower: number; middle: number; higher: number };
+export type Counts = { mcq: number; short: number; long: number };
 
 export interface WizardState {
   step: number;
@@ -24,6 +25,8 @@ export interface WizardState {
   /** difficulty preset; `custom` keeps the teacher's own percentages even when another preset is on */
   preset: PresetChoice;
   custom: LevelPercent;
+  /** how many questions of each type */
+  counts: Counts;
 }
 
 export const INITIAL: WizardState = {
@@ -33,6 +36,7 @@ export const INITIAL: WizardState = {
   slos: [],
   preset: "none",
   custom: { lower: 40, middle: 40, higher: 20 },
+  counts: { mcq: 0, short: 0, long: 0 },
 };
 const KEY = "paper-maker.wizard.v2";
 
@@ -52,7 +56,9 @@ export function readStored(raw: string | null): WizardState | null {
     const custom = value.custom ?? INITIAL.custom;
     const percent = (n: unknown) => Number.isInteger(n) && (n as number) >= 0 && (n as number) <= 100;
     if (!percent(custom.lower) || !percent(custom.middle) || !percent(custom.higher)) return null;
-    return { step, book: value.book ?? null, chapters: value.chapters, slos, preset, custom };
+    const counts = value.counts ?? INITIAL.counts;
+    if (!percent(counts.mcq) || !percent(counts.short) || !percent(counts.long)) return null;
+    return { step, book: value.book ?? null, chapters: value.chapters, slos, preset, custom, counts };
   } catch {
     return null;
   }

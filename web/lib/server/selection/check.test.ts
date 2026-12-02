@@ -15,9 +15,11 @@ const input = (over: Partial<CheckInput> = {}): CheckInput => ({
 });
 
 describe("checkRequest (task 2.6): every message, with its code", () => {
-  it("passes a good request with no errors", () => {
+  it("passes a good request with no errors, and totals the marks", () => {
     const result = checkRequest(input(), data);
     expect(result.errors).toEqual([]);
+    expect(result.marks).toEqual({ mcq: 1, short: 2, long: 5 });
+    expect([result.totalQuestions, result.totalMarks]).toEqual([15, 10 * 1 + 4 * 2 + 1 * 5]);
     expect(result.availability?.total).toBe(36);
     expect(result.target).toEqual({ lower: 6, middle: 6, higher: 3 });
   });
