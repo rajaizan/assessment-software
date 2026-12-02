@@ -65,7 +65,7 @@ Owner is Claude unless marked "Izan". Status: todo / doing / done / dropped.
 |---|---|---|---|---|
 | 4.0 | Merge the work into `main` (only when Izan says so). GitHub's default branch is `main` (now at 0afdab9, task 10a); `claude-rules` is an old branch from task 1, not the target. Each feature branch was started from the previous one, so the newest branch (`docs/open-items`, 2026-12-03) contains all work; merging it is one step | `main` has all work; tests pass on `main` | M | todo (waiting for Izan) |
 | 4.1 | QA check list over the whole flow, on laptop and phone | All items pass | M | done (2026-12-02: `docs/qa/full-flow-checklist.md`; laptop EN + phone UR/EN end to end, A4 PDFs of paper and key, generator spread over 200 seeds per case; one fix: Urdu count-error detail now right-to-left; 104 + 84 tests, lint, typecheck, build pass) |
-| 4.2 | Demo script + two rehearsals | Two clean runs | M | todo |
+| 4.2 | Demo script + two rehearsals | Two clean runs | M | done (2026-12-02: `docs/demo-script.md` – setup, 13 steps in ~8 min, recovery, likely questions; two clean runs on the production build plus a server-stopped recovery run) |
 | 4.3 | Print polish: page numbers ("Page 1 of 2") on paper and answer key; print a full 36-question paper and check spacing, breaks and centring on A4 | Chrome print of the longest paper looks clean | S | todo (postponed by Izan, 2026-12-03) |
 | 4.4 | Option: locked questions keep their exact number after Regenerate (now they stay in the paper but may move within their section) | Izan decides; if yes, locked positions kept | C | todo (Izan to decide) |
 
