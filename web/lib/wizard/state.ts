@@ -2,6 +2,8 @@
 
 import { useCallback, useEffect, useState } from "react";
 
+import type { Paper } from "@/lib/server/selection/generate";
+
 /**
  * The teacher's choices in the wizard (ADR 0005: step-by-step). Kept in sessionStorage
  * for this browser tab, so switching EN ⇄ اردو (a page load) does not lose them.
@@ -27,6 +29,11 @@ export interface WizardState {
   custom: LevelPercent;
   /** how many questions of each type */
   counts: Counts;
+  /** the generated paper (step 5), and the choices it was built from */
+  paper: Paper | null;
+  paperFor: string | null;
+  /** ids of questions the teacher locked (kept on Regenerate) */
+  locked: string[];
 }
 
 export const INITIAL: WizardState = {
@@ -37,6 +44,9 @@ export const INITIAL: WizardState = {
   preset: "none",
   custom: { lower: 40, middle: 40, higher: 20 },
   counts: { mcq: 0, short: 0, long: 0 },
+  paper: null,
+  paperFor: null,
+  locked: [],
 };
 const KEY = "paper-maker.wizard.v2";
 
@@ -58,10 +68,20 @@ export function readStored(raw: string | null): WizardState | null {
     if (!percent(custom.lower) || !percent(custom.middle) || !percent(custom.higher)) return null;
     const counts = value.counts ?? INITIAL.counts;
     if (!percent(counts.mcq) || !percent(counts.short) || !percent(counts.long)) return null;
-    return { step, book: value.book ?? null, chapters: value.chapters, slos, preset, custom, counts };
+    // a saved paper is only a convenience: drop it (not the other choices) if it looks wrong
+    const paper = value.paper && Array.isArray(value.paper.sections) && typeof value.paper.seed === "number" ? value.paper : null;
+    const locked = paper && Array.isArray(value.locked) && value.locked.every((s) => typeof s === "string") ? value.locked : [];
+    const paperFor = paper && typeof value.paperFor === "string" ? value.paperFor : null;
+    return { step, book: value.book ?? null, chapters: value.chapters, slos, preset, custom, counts, paper, paperFor, locked };
   } catch {
     return null;
   }
+}
+
+/** The choices a paper is built from; when they change, the paper is built again. */
+export function paperInputs(state: WizardState): string {
+  const { book, chapters, slos, counts } = state;
+  return JSON.stringify({ book, chapters, slos, counts, difficulty: difficultyOf(state) });
 }
 
 /** The difficulty the backend expects (POST /api/check, /api/generate). */

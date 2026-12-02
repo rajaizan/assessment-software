@@ -37,7 +37,7 @@ export function WizardShell(props: ShellProps) {
   // the step before Review builds the paper: its Next says "Generate paper"
   const generates = step === STEPS.length - 2;
   const last = step === STEPS.length - 1;
-  const nextLabel = generates || last ? m.nav.generate : t((x) => x.nav.nextTo, { step: stepLabel(m, STEPS[step + 1]) });
+  const nextLabel = generates ? m.nav.generate : last ? "" : t((x) => x.nav.nextTo, { step: stepLabel(m, STEPS[step + 1]) });
 
   return (
     <div className="flex min-h-screen flex-col md:flex-row">
@@ -96,10 +96,13 @@ export function WizardShell(props: ShellProps) {
             <p className="flex-1 text-center text-xs text-muted-foreground" aria-live="polite">
               {!props.canNext && props.nextHint}
             </p>
-            <Button size="lg" onClick={props.onNext} disabled={!props.canNext}>
-              {nextLabel}
-              <ArrowRight className="rtl:rotate-180" aria-hidden />
-            </Button>
+            {/* the last step has its own buttons (Regenerate, Print), so no Next there */}
+            {!last && (
+              <Button size="lg" onClick={props.onNext} disabled={!props.canNext}>
+                {nextLabel}
+                <ArrowRight className="rtl:rotate-180" aria-hidden />
+              </Button>
+            )}
           </div>
         </div>
       </main>

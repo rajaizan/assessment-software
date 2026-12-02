@@ -5,12 +5,13 @@ import { useCallback, useState } from "react";
 
 import { useI18n } from "@/components/i18n/provider";
 import type { BookSummary, ChapterSummary } from "@/lib/server/catalog";
-import { canLeave, STEPS, useWizardState } from "@/lib/wizard/state";
+import { canLeave, difficultyOf, paperInputs, STEPS, useWizardState } from "@/lib/wizard/state";
 
 import { WizardShell } from "./shell";
 import { StepChapter } from "./step-chapter";
 import { StepCounts } from "./step-counts";
 import { StepDifficulty } from "./step-difficulty";
+import { StepReview } from "./step-review";
 import { StepSlos } from "./step-slos";
 
 /** The teacher's step-by-step flow (ADR 0005). Steps 2–5 arrive in tasks 3.2–3.5. */
@@ -94,6 +95,16 @@ export function Wizard({ book, chapters }: { book: BookSummary; chapters: Chapte
           counts={state.counts}
           onCounts={(counts) => update({ counts })}
           onBlocked={onBlocked}
+        />
+      ) : step === 4 && state.book && state.slos.length > 0 ? (
+        <StepReview
+          request={{ book: state.book, chapter: state.chapters[0], slos: state.slos, counts: state.counts, difficulty: difficultyOf(state) }}
+          inputs={paperInputs(state)}
+          paper={state.paper}
+          paperFor={state.paperFor}
+          locked={state.locked}
+          onPaper={(paper, paperFor, locked) => update({ paper, paperFor, locked })}
+          onLocked={(locked) => update({ locked })}
         />
       ) : (
         <div className="flex items-center gap-3 rounded-xl border border-dashed border-border bg-card p-5 text-sm text-muted-foreground">

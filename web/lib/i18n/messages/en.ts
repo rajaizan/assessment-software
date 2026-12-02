@@ -100,6 +100,13 @@ export const en = {
     time: "Time allowed",
     printPaper: "Print paper",
     printKey: "Print answer key",
+    building: "Building the paper…",
+    summary: "{count} questions · {marks} marks",
+    swapping: "Swapping…",
+    slos: "SLO {codes}",
+    figure: "Picture for this question",
+    lockedHint: "Locked questions stay when you regenerate.",
+    generatedNote: "Written for this app, not from the book's exercise",
   },
   wizard: {
     progress: "Progress",

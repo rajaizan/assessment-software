@@ -1,15 +1,16 @@
 "use client";
 
-import { AlertTriangle, Info, Loader2, Minus, Plus } from "lucide-react";
+import { Loader2, Minus, Plus } from "lucide-react";
 import { useEffect } from "react";
 
-import { useI18n, type CodedMessage } from "@/components/i18n/provider";
+import { useI18n } from "@/components/i18n/provider";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import type { QuestionType } from "@/lib/server/bank/schema";
 import { api, useRemote } from "@/lib/wizard/api";
 import type { Counts, LevelPercent, PresetChoice } from "@/lib/wizard/state";
 
+import { Message } from "./message";
 import { LoadError, Loading } from "./remote-states";
 
 /**
@@ -122,22 +123,5 @@ function CountInput(props: { label: string; value: number; max: number; invalid:
         <Plus aria-hidden />
       </Button>
     </span>
-  );
-}
-
-const TONES = {
-  error: { box: "border-destructive/40 bg-destructive/5 text-destructive", Icon: AlertTriangle, role: "alert" },
-  warning: { box: "border-[#e8c88f] bg-[#fdf6e9] text-[#7a4a0b]", Icon: AlertTriangle, role: "status" },
-  note: { box: "border-border bg-card text-muted-foreground", Icon: Info, role: "status" },
-} as const;
-
-function Message({ tone, message }: { tone: keyof typeof TONES; message: CodedMessage }) {
-  const { api: say } = useI18n();
-  const { box, Icon, role } = TONES[tone];
-  return (
-    <p role={role} className={`flex items-start gap-2.5 rounded-xl border px-4 py-3 text-sm ${box}`}>
-      <Icon className="mt-0.5 size-4 shrink-0" aria-hidden />
-      {say(message)}
-    </p>
   );
 }

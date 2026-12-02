@@ -100,6 +100,13 @@ export const ur: Messages = {
     time: "وقت",
     printPaper: "پیپر پرنٹ کریں",
     printKey: "جوابی کلید پرنٹ کریں",
+    building: "پیپر بن رہا ہے…",
+    summary: "{count} سوالات · {marks} نمبر",
+    swapping: "تبدیل ہو رہا ہے…",
+    slos: "SLO {codes}",
+    figure: "اس سوال کی تصویر",
+    lockedHint: "دوبارہ بنانے پر لاک شدہ سوالات وہی رہیں گے۔",
+    generatedNote: "یہ سوال ایپ کے لیے لکھا گیا ہے، کتاب کی مشق سے نہیں",
   },
   wizard: {
     progress: "پیش رفت",

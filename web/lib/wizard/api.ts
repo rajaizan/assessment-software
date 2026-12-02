@@ -7,6 +7,8 @@ import type { SloList } from "@/lib/server/catalog";
 import type { Availability } from "@/lib/server/selection/availability";
 import type { CheckResult } from "@/lib/server/selection/check";
 import type { Percentages, PresetName } from "@/lib/server/selection/difficulty";
+import type { Paper } from "@/lib/server/selection/generate";
+import type { SwapResult } from "@/lib/server/selection/swap";
 
 /**
  * The screens ask the backend for everything (ADR 0004). These helpers call the API and
@@ -53,6 +55,10 @@ export const api = {
     callApi<Availability>("/api/availability", post({ book, chapter, slos }, signal)),
   presets: (signal?: AbortSignal) => callApi<{ presets: Record<PresetName, Percentages> }>("/api/difficulty", { signal }),
   check: (body: CheckBody, signal?: AbortSignal) => callApi<CheckResult>("/api/check", post(body, signal)),
+  generate: (body: CheckBody & { seed?: number; locked?: string[] }, signal?: AbortSignal) =>
+    callApi<Paper>("/api/generate", post(body, signal)),
+  swap: (body: { book: string; chapter: number; slos: string[]; paper: string[]; swap: string }, signal?: AbortSignal) =>
+    callApi<SwapResult>("/api/swap", post(body, signal)),
 };
 
 export interface CheckBody {
