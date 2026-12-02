@@ -32,7 +32,7 @@ export function StepCounts(props: {
   onCounts: (counts: Counts) => void;
   onBlocked: (blocked: boolean) => void;
 }) {
-  const { messages: m, t, api: say } = useI18n();
+  const { messages: m, t, api: say, locale } = useI18n();
   const { book, chapter, slos, preset, custom, counts, onBlocked } = props;
 
   const difficulty = preset === "custom" ? { preset, custom } : { preset };
@@ -75,8 +75,14 @@ export function StepCounts(props: {
               {error && (
                 <p role="alert" className="mt-2 text-sm text-destructive">
                   {say(error)}{" "}
-                  {/* isolated, so the brackets around an English word keep their places in Urdu */}
-                  {error.detail && <bdi className="text-destructive/80">({say(error.detail)})</bdi>}
+                  {/* isolated, so the brackets keep their places in Urdu; the direction is set
+                      because the detail starts with an English word ("MCQ: …") and <bdi> alone
+                      would then lay the Urdu sentence out left to right (task 4.1) */}
+                  {error.detail && (
+                    <bdi dir={locale === "ur" ? "rtl" : "ltr"} className="text-destructive/80">
+                      ({say(error.detail)})
+                    </bdi>
+                  )}
                 </p>
               )}
             </li>
