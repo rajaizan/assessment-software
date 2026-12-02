@@ -109,7 +109,7 @@ export const en = {
     lockedHint: "Locked questions stay when you regenerate.",
     generatedNote: "Written for this app, not from the book's exercise",
     printTitle: "Print",
-    printHint: "Each opens in a new tab. Choose a printer or “Save as PDF”. The paper is in English, like the book.",
+    printHint: "Opens the print page. Choose a printer or “Save as PDF” there. The paper is in English, like the book.",
     schoolExample: "e.g. Govt. Boys High School Mirpur",
     timeExample: "e.g. 1 hour",
   },
@@ -118,6 +118,14 @@ export const en = {
     goBackTo: "Go back to {step}",
     chooseChapterFirst: "Choose a chapter to continue.",
     notReady: "This step comes in the next update of the prototype.",
+  },
+  print: {
+    back: "Back to the paper",
+    toKey: "Open the answer key",
+    toPaper: "Open the question paper",
+    paperHint: "Check the paper, then print it or choose “Save as PDF”.",
+    keyHint: "For the teacher only. Do not give it to students.",
+    showCodes: "Show SLO numbers",
   },
   states: {
     loading: "Loading…",

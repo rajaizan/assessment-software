@@ -109,7 +109,7 @@ export const ur: Messages = {
     lockedHint: "دوبارہ بنانے پر لاک شدہ سوالات وہی رہیں گے۔",
     generatedNote: "یہ سوال ایپ کے لیے لکھا گیا ہے، کتاب کی مشق سے نہیں",
     printTitle: "پرنٹ",
-    printHint: "ہر ایک نئے ٹیب میں کھلے گا۔ پرنٹر یا “Save as PDF” منتخب کریں۔ پیپر کتاب کی طرح انگریزی میں ہے۔",
+    printHint: "پرنٹ کا صفحہ کھلے گا۔ وہاں پرنٹر یا “Save as PDF” منتخب کریں۔ پیپر کتاب کی طرح انگریزی میں ہے۔",
     schoolExample: "مثلاً Govt. Boys High School Mirpur",
     timeExample: "مثلاً 1 گھنٹہ",
   },
@@ -118,6 +118,14 @@ export const ur: Messages = {
     goBackTo: "{step} پر واپس جائیں",
     chooseChapterFirst: "آگے بڑھنے کے لیے باب منتخب کریں۔",
     notReady: "یہ مرحلہ نمونے کی اگلی اپ ڈیٹ میں آئے گا۔",
+  },
+  print: {
+    back: "پیپر پر واپس",
+    toKey: "جوابی کلید کھولیں",
+    toPaper: "سوالیہ پرچہ کھولیں",
+    paperHint: "پیپر دیکھ لیں، پھر پرنٹ کریں یا “Save as PDF” منتخب کریں۔",
+    keyHint: "صرف استاد کے لیے۔ طلبہ کو نہ دیں۔",
+    showCodes: "SLO نمبر دکھائیں",
   },
   states: {
     loading: "لوڈ ہو رہا ہے…",

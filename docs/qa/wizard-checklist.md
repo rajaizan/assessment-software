@@ -22,8 +22,10 @@ Tick = checked in the running app (`npm run dev`). "Step n" = the wizard step.
 | C10 | Step 5: Lock / Unlock | EN, UR | Locked card marked; its Swap disabled; locks kept across language switch |
 | C11 | Step 5: Regenerate | EN | Locked questions kept, the others picked again |
 | C12 | Step 5: school / date / time fields | EN | Date filled with today; school remembered on the device |
-| C13 | Step 5: Print paper / Print answer key | EN | Open `/print/...` with the shown questions in the shown order and the header fields (the browser pane blocks new tabs; a normal browser opens them) |
+| C13 | Step 5: Print paper / Print answer key | EN, UR | Open `/print/...` in the same tab with the shown questions in the shown order and the header fields |
 | C14 | Print pages: Print button, "Show SLO numbers" | EN (task 2.7) | Print dialog opens; switch adds SLO codes to the key |
+| C15 | Print pages: "Back to the paper" | EN, UR (2026-12-03, Izan's report) | Returns to the review step with the same paper and locks |
+| C16 | Print pages: "Open the answer key" / "Open the question paper" | EN, UR | Switches printout with the same questions and header; toolbar in the teacher's language, printout English |
 
 ## Loading states
 

@@ -66,6 +66,9 @@ describe("print data (task 2.7)", () => {
     expect(read.request).toEqual({ book: "class7-science", chapter: 1, ids: ["ch01-q005", "ch01-q102"] });
     expect(read.header).toEqual({ school: "GHS Mirpur", date: "", time: "" });
     expect(read.showCodes).toBe(true);
+    expect(read.lang).toBe("en"); // no lang given → English toolbar
+    expect(readPrintQuery({ book: "class7-science", chapter: "1", lang: "ur" }).lang).toBe("ur");
+    expect(readPrintQuery({ book: "class7-science", chapter: "1", lang: "fr" }).lang).toBe("en");
     expect(() => readPrintQuery({ q: "ch01-q005" })).toThrow(/missing the book or chapter/);
   });
 });

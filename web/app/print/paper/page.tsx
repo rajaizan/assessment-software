@@ -1,7 +1,7 @@
 import { Suspense } from "react";
 
-import { PrintButton } from "@/components/print/print-button";
 import { PrintError, PrintLoading, PrintSheet, printErrorMessage } from "@/components/print/print-states";
+import { PrintToolbar, queryOf } from "@/components/print/print-toolbar";
 import { buildStudentPaper, readPrintQuery, type PaperHeader, type Section, type StudentQuestion } from "@/lib/server/print";
 
 /** The student question paper (A4). No answers, SLO codes, levels or notes. */
@@ -14,22 +14,21 @@ export default function PaperPage(props: PageProps<"/print/paper">) {
 }
 
 async function Paper({ searchParams }: Pick<PageProps<"/print/paper">, "searchParams">) {
+  const params = await searchParams;
+  const query = queryOf(params);
   let built;
   try {
-    const { request, header } = readPrintQuery(await searchParams);
-    built = { header, ...buildStudentPaper(request) };
+    const { request, header, lang } = readPrintQuery(params);
+    built = { header, lang, ...buildStudentPaper(request) };
   } catch (error) {
-    return <PrintError message={printErrorMessage(error)} />;
+    return <PrintError message={printErrorMessage(error)} query={query} />;
   }
-  const { header, info, sections } = built;
+  const { header, lang, info, sections } = built;
 
   return (
     <PrintSheet>
       <div className="mx-auto max-w-[210mm] px-4 py-6 print:max-w-none print:p-0">
-        <div className="mb-6 flex items-center justify-between gap-4 print:hidden">
-          <p className="text-sm text-neutral-600">Check the paper, then print it or choose “Save as PDF”.</p>
-          <PrintButton label="Print paper" />
-        </div>
+        <PrintToolbar lang={lang} kind="paper" query={query} />
 
         <Header header={header} info={info} />
 

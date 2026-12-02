@@ -10,15 +10,20 @@ import { buttonVariants } from "@/components/ui/button";
 
 /**
  * Print the paper and the answer key (task 3.6). Both open the print pages from task 2.7
- * in a new tab with the exact questions shown (after swaps), in order. The school name is
- * remembered on this device (docs/PLAN.md, paper layout).
+ * in this tab with the exact questions shown (after swaps), in order; their "Back to the
+ * paper" returns here with the paper kept (the wizard saves it for the tab). The school
+ * name is remembered on this device (docs/PLAN.md, paper layout).
  */
 
 const SCHOOL_KEY = "paper-maker.school";
 
 /** Build a print link: the server rebuilds the page from these ids and header fields. */
-export function printLink(kind: "paper" | "answer-key", p: { book: string; chapter: number; ids: string[]; school: string; date: string; time: string }) {
-  const query = new URLSearchParams({ book: p.book, chapter: String(p.chapter), q: p.ids.join(",") });
+export function printLink(
+  kind: "paper" | "answer-key",
+  p: { book: string; chapter: number; ids: string[]; school: string; date: string; time: string; lang: string },
+) {
+  // lang: the language of the print page's toolbar and its Back link (the paper stays English)
+  const query = new URLSearchParams({ book: p.book, chapter: String(p.chapter), q: p.ids.join(","), lang: p.lang });
   if (p.school.trim()) query.set("school", p.school.trim());
   if (p.date.trim()) query.set("date", p.date.trim());
   if (p.time.trim()) query.set("time", p.time.trim());
@@ -30,7 +35,7 @@ function today(): string {
 }
 
 export function PrintPanel({ book, chapter, ids }: { book: string; chapter: number; ids: string[] }) {
-  const { messages: m } = useI18n();
+  const { messages: m, locale } = useI18n();
   const [school, setSchool] = useState("");
   const [date, setDate] = useState("");
   const [time, setTime] = useState("");
@@ -57,7 +62,7 @@ export function PrintPanel({ book, chapter, ids }: { book: string; chapter: numb
     }
   };
 
-  const fields = { book, chapter, ids, school, date, time };
+  const fields = { book, chapter, ids, school, date, time, lang: locale };
   const link = "flex-1 sm:flex-none";
 
   return (
@@ -69,11 +74,11 @@ export function PrintPanel({ book, chapter, ids }: { book: string; chapter: numb
         <Field label={m.reviewStep.time} value={time} onChange={setTime} placeholder={m.reviewStep.timeExample} />
       </div>
       <div className="mt-4 flex flex-wrap gap-2">
-        <a href={printLink("paper", fields)} target="_blank" rel="noopener" className={cn(buttonVariants({ size: "lg" }), link)}>
+        <a href={printLink("paper", fields)} className={cn(buttonVariants({ size: "lg" }), link)}>
           <Printer aria-hidden />
           {m.reviewStep.printPaper}
         </a>
-        <a href={printLink("answer-key", fields)} target="_blank" rel="noopener" className={cn(buttonVariants({ size: "lg", variant: "outline" }), link)}>
+        <a href={printLink("answer-key", fields)} className={cn(buttonVariants({ size: "lg", variant: "outline" }), link)}>
           <FileCheck2 aria-hidden />
           {m.reviewStep.printKey}
         </a>

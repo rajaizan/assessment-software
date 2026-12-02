@@ -4,6 +4,7 @@ import { defaultDataDir } from "./bank/load";
 import { QUESTION_TYPES, type Question, type QuestionType } from "./bank/schema";
 import { listChapters, openChapter, usableQuestions } from "./catalog";
 import { BadRequestError } from "./errors";
+import { DEFAULT_LOCALE, hasLocale, type Locale } from "../i18n";
 
 /**
  * Data for the print pages (task 2.7). The browser sends the question ids in the order
@@ -166,5 +167,7 @@ export function readPrintQuery(query: Record<string, string | string[] | undefin
     request: { book: one("book"), chapter, ids: one("q").split(",").map((s) => s.trim()).filter(Boolean) },
     header: { school: one("school").slice(0, 120), date: one("date").slice(0, 40), time: one("time").slice(0, 40) },
     showCodes: one("codes") === "1",
+    /** language of the toolbar and the Back link (the paper itself is always English) */
+    lang: (hasLocale(one("lang")) ? one("lang") : DEFAULT_LOCALE) as Locale,
   };
 }
