@@ -5,35 +5,59 @@
 <title>Background options</title>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-  :root { --bg:#f3f5f4; --fg:#14201b; --primary:#0b6e4f; --side:#0f2a20; --border:#dfe5e2; --muted:#5b6b64; }
   * { box-sizing: border-box; }
-  body { margin:0; padding:28px; background:#e9ecea; font-family:"Plus Jakarta Sans",sans-serif; color:var(--fg); }
+  body { margin:0; padding:28px; background:#eceef1; font-family:"Plus Jakarta Sans",sans-serif; color:#1a1f2b; }
   h1 { margin:0 0 4px; font-size:22px; }
-  .intro { margin:0 0 22px; color:var(--muted); font-size:14px; }
-  .grid { display:grid; grid-template-columns:1fr 1fr; gap:26px; }
-  .opt h2 { margin:0 0 2px; font-size:16px; }
-  .opt p { margin:0 0 10px; font-size:13px; color:var(--muted); }
-  .mock { display:flex; height:400px; border-radius:14px; overflow:hidden; border:1px solid var(--border); box-shadow:0 2px 10px rgba(0,0,0,.06); }
-  .side { width:170px; background:var(--side); color:#fff; padding:16px 12px; font-size:12px; flex:none; }
+  .intro { margin:0 0 22px; color:#5d6473; font-size:14px; }
+  .opt { margin-bottom:34px; }
+  .opt h2 { margin:0 0 2px; font-size:17px; display:flex; align-items:center; gap:10px; }
+  .opt p { margin:0 0 10px; font-size:13px; color:#5d6473; }
+  .swatches { display:inline-flex; gap:4px; }
+  .swatches i { width:16px; height:16px; border-radius:4px; border:1px solid rgba(0,0,0,.12); }
+  .row { display:flex; gap:26px; align-items:flex-start; }
+
+  /* shared pieces, coloured by each option's variables */
+  .mock { --r:14px; border-radius:var(--r); overflow:hidden; border:1px solid var(--border); box-shadow:0 2px 10px rgba(0,0,0,.07); background:var(--bg); }
+  .card { background:#fff; border:1px solid var(--border); border-radius:12px; padding:10px 14px; margin-bottom:8px; font-size:12px; color:#1a1f2b; }
+  .card .code { font-weight:800; }
+  .chip { display:inline-block; margin-top:4px; padding:1px 7px; border-radius:6px; font-size:10px; font-weight:700; }
+  .chip.k { background:var(--k-bg); color:var(--k-fg); }
+  .chip.u { background:var(--u-bg); color:var(--u-fg); }
+  .chip.e { background:var(--e-bg); color:var(--e-fg); }
+  .eyebrow { font-size:10px; font-weight:800; color:var(--eyebrow); letter-spacing:.06em; }
+  .title { font-size:20px; font-weight:800; margin:2px 0 12px; color:var(--title); }
+  .bar { display:flex; justify-content:space-between; align-items:center; background:#fff; border:1px solid var(--border); border-radius:12px; padding:8px 10px; }
+  .btn { font-size:12px; padding:6px 12px; border-radius:8px; border:1px solid var(--border); background:#fff; color:#1a1f2b; }
+  .btn.next { background:var(--primary); color:var(--on-primary); border:0; font-weight:700; }
+
+  /* laptop */
+  .laptop { display:flex; width:920px; height:400px; flex:none; }
+  .side { width:170px; background-color:var(--side); color:#fff; padding:16px 12px; font-size:12px; flex:none; }
   .side b { display:block; font-size:15px; }
   .side small { opacity:.7; }
-  .step { margin-top:9px; padding:7px 9px; border-radius:8px; opacity:.8; }
-  .step.on { background:#fff; color:var(--side); opacity:1; font-weight:700; }
-  .main { flex:1; padding:22px 24px; background:var(--bg); position:relative; }
-  .eyebrow { font-size:10px; font-weight:800; color:var(--primary); letter-spacing:.06em; }
-  .title { font-size:20px; font-weight:800; margin:2px 0 12px; }
-  .card { background:#fff; border:1px solid var(--border); border-radius:12px; padding:10px 14px; margin-bottom:8px; font-size:12px; }
-  .card .code { font-weight:800; }
-  .chip { display:inline-block; margin-top:4px; padding:1px 7px; border-radius:6px; background:#e3f1eb; color:var(--primary); font-size:10px; font-weight:700; }
-  .bar { position:absolute; left:24px; right:24px; bottom:16px; display:flex; justify-content:space-between; background:#fff; border:1px solid var(--border); border-radius:12px; padding:8px 10px; }
-  .btn { font-size:12px; padding:6px 12px; border-radius:8px; border:1px solid var(--border); background:#fff; }
-  .btn.next { background:var(--primary); color:#fff; border:0; font-weight:700; }
+  .step { margin-top:9px; padding:7px 9px; border-radius:8px; opacity:.85; }
+  .step.on { background:var(--step-on); color:var(--step-on-fg); opacity:1; font-weight:700; }
+  .main { flex:1; padding:22px 24px; position:relative; }
+  .laptop .bar { position:absolute; left:24px; right:24px; bottom:16px; }
+
+  /* phone */
+  .phone { width:230px; height:470px; flex:none; display:flex; flex-direction:column; --r:26px; border:6px solid #1c1f26; }
+  .top { background-color:var(--side); color:#fff; padding:10px 12px 9px; font-size:10px; }
+  .top b { font-size:13px; display:block; }
+  .dots { display:flex; gap:3px; margin-top:7px; }
+  .dots i { flex:1; height:3px; border-radius:2px; background:rgba(255,255,255,.3); }
+  .dots i.on { background:var(--step-on); }
+  .pmain { flex:1; padding:14px 12px 0; overflow:hidden; }
+  .pmain .title { font-size:16px; }
+  .pmain .card { padding:8px 10px; font-size:10.5px; }
+  .pbar { padding:8px 10px; background:#fff; border-top:1px solid var(--border); display:flex; justify-content:space-between; }
+  .pbar .btn { font-size:10.5px; padding:5px 10px; }
 </style>
 </head>
 <body>
-<h1>Background options for Paper Maker</h1>
-<p class="intro">Pick one (A, B, C or D). Cards stay white so questions stay easy to read. The printed paper and answer key keep a plain white page.</p>
-<div class="grid" id="grid"></div>
+<h1>Background and colour options for Paper Maker</h1>
+<p class="intro">Each option shows the laptop and the phone screen. Pick one (A, B, C or D) – or mix, e.g. “B background with C colours”. Question cards stay white so they are easy to read; the printed paper stays plain white.</p>
+<div id="list"></div>
 
 <script>
 // simple line icons (24×24), drawn for this page: book, pencil, flask, atom, set square, leaf,
@@ -55,7 +79,6 @@ const ICONS = [
   '<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.6M12 17h.01"/>',
 ];
 
-// place icons on a tile: [icon, x, y, rotate, scale]
 function tile(size, count, seed) {
   let s = seed >>> 0; // mulberry32
   const rnd = () => { s = (s + 0x6d2b79f5) >>> 0; let t = s; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
@@ -73,38 +96,72 @@ function pattern({ size = 360, count = 36, seed = 7, colors, width = 1.6, opacit
   return `url('data:image/svg+xml,${encodeURIComponent(svg).replace(/'/g, '%27')}')`;
 }
 
+const ruled = (size) => Array.from({ length: size / 24 }, (_, i) => `<line x1="0" x2="${size}" y1="${i * 24 + 23.5}" y2="${i * 24 + 23.5}" stroke="#cbdcec" stroke-width="1"/>`).join('');
+
 const OPTIONS = [
-  { key: 'A', name: 'Chalkboard', note: 'Faint white school icons only in the dark green side panel, like chalk on a board. Main area stays calm. Most subtle.',
-    side: pattern({ colors: ['#ffffff'], opacity: 0.11, seed: 3 }), main: null },
-  { key: 'B', name: 'Doodle notebook', note: 'Light mint page with soft coloured doodles (green, amber, teal, coral), like your second picture. Friendly, “school” feel.',
-    side: null, main: pattern({ bg: '#e6f2ec', colors: ['#0b6e4f', '#d39b2a', '#2a8c9c', '#d46a5a'], opacity: 0.32, seed: 11 }) },
-  { key: 'C', name: 'Green board', note: 'Whole background in Board Green with white icons, like your first picture but in the app’s green. Bold; white cards stand out.',
-    side: null, main: pattern({ bg: '#155a42', colors: ['#ffffff'], opacity: 0.16, seed: 5 }), dark: true },
-  { key: 'D', name: 'Exam paper', note: 'Ruled notebook lines with a red margin and a few grey science icons. Feels like a real test sheet.',
-    side: null, main: pattern({ size: 360, count: 9, seed: 21, colors: ['#9aa8a1'], opacity: 0.45, bg: '#fbfcf8',
-      extra: Array.from({ length: 15 }, (_, i) => `<line x1="0" x2="360" y1="${i * 24 + 23.5}" y2="${i * 24 + 23.5}" stroke="#cfe0ea" stroke-width="1"/>`).join('') }),
-    margin: true },
+  {
+    key: 'A', name: 'Classroom Blue', note: 'Like your first picture: blue background with white school icons, navy panel, yellow Next button.',
+    vars: { side: '#14284b', bg: '#2457a4', primary: '#f5b82e', 'on-primary': '#1a1f2b', 'step-on': '#f5b82e', 'step-on-fg': '#14284b', eyebrow: '#ffd76e', title: '#ffffff', border: '#d9e1ee',
+      'k-bg': '#e4ecfb', 'k-fg': '#2457a4', 'u-bg': '#fff2d1', 'u-fg': '#8a5a00', 'e-bg': '#fde3e0', 'e-fg': '#b23b2e' },
+    main: pattern({ bg: '#2457a4', colors: ['#ffffff'], opacity: 0.2, seed: 5 }), side: null,
+  },
+  {
+    key: 'B', name: 'Sky Doodles', note: 'Like your second picture: light sky-blue page with colourful doodles, deep teal panel, teal Next button.',
+    vars: { side: '#0e4a5a', bg: '#dff1f8', primary: '#11809a', 'on-primary': '#ffffff', 'step-on': '#ffffff', 'step-on-fg': '#0e4a5a', eyebrow: '#11809a', title: '#10313b', border: '#cfe3ea',
+      'k-bg': '#e0f2f6', 'k-fg': '#0e6b80', 'u-bg': '#fff1cc', 'u-fg': '#8a5d00', 'e-bg': '#fde4ea', 'e-fg': '#b3365a' },
+    main: pattern({ bg: '#dff1f8', colors: ['#11809a', '#e0a526', '#e2667e', '#2f4f9e'], opacity: 0.4, seed: 11 }), side: null,
+  },
+  {
+    key: 'C', name: 'Chalkboard Slate', note: 'Dark slate panel with chalk icons, warm cream page, orange Next button. Calm and grown-up.',
+    vars: { side: '#2b3440', bg: '#f7f3ec', primary: '#e0682a', 'on-primary': '#ffffff', 'step-on': '#ffffff', 'step-on-fg': '#2b3440', eyebrow: '#d45d20', title: '#22262d', border: '#e7e0d4',
+      'k-bg': '#e9eef5', 'k-fg': '#3c5a80', 'u-bg': '#fdebd9', 'u-fg': '#9a4a12', 'e-bg': '#efe5f6', 'e-fg': '#6b3fa0' },
+    main: null, side: pattern({ colors: ['#ffffff'], opacity: 0.14, seed: 3 }),
+  },
+  {
+    key: 'D', name: 'Exam Paper Ink', note: 'Ruled notebook page with a red margin and pencil icons, ink-blue panel, purple Next button. Feels like a real test sheet.',
+    vars: { side: '#1f2557', bg: '#fbfbf6', primary: '#5a3fc0', 'on-primary': '#ffffff', 'step-on': '#ffffff', 'step-on-fg': '#1f2557', eyebrow: '#5a3fc0', title: '#1a1f2b', border: '#e2e4ea',
+      'k-bg': '#e6eafb', 'k-fg': '#2d3f9e', 'u-bg': '#efe9fd', 'u-fg': '#5a3fc0', 'e-bg': '#fde6e3', 'e-fg': '#b23b2e' },
+    main: pattern({ count: 9, seed: 21, colors: ['#8e94a8'], opacity: 0.45, bg: '#fbfbf6', extra: ruled(360) }), side: null, margin: true,
+  },
 ];
 
-const grid = document.getElementById('grid');
+const cards = `
+  <div class="card"><span class="code">S-07-A-01</span> · Explain the root and shoot system in plants.<br><span class="chip e">Evaluate</span></div>
+  <div class="card"><span class="code">S-07-A-02</span> · Predict the role of xylem and phloem in transport…<br><span class="chip u">Understanding</span></div>
+  <div class="card"><span class="code">S-07-A-03</span> · Define the process of photosynthesis…<br><span class="chip k">Knowledge</span></div>`;
+
+const list = document.getElementById('list');
 for (const o of OPTIONS) {
-  const main = o.main ? `background-image:${o.main};` : '';
-  const margin = o.margin ? 'box-shadow: inset 46px 0 0 -44px #e4877b;' : '';
-  grid.insertAdjacentHTML('beforeend', `
-    <section class="opt">
-      <h2>${o.key} · ${o.name}</h2><p>${o.note}</p>
-      <div class="mock">
-        <div class="side" style="${o.side ? `background-image:${o.side};` : ''}">
-          <b>Paper Maker</b><small>Class 7 · General Science</small>
-          <div class="step">✓ Chapter</div><div class="step on">2 SLOs</div><div class="step">3 Difficulty</div><div class="step">4 Questions</div><div class="step">5 Review &amp; print</div>
+  const vars = Object.entries(o.vars).map(([k, v]) => `--${k}:${v}`).join(';');
+  const mainBg = o.main ? `background-image:${o.main};` : '';
+  const margin = o.margin ? 'box-shadow: inset 40px 0 0 -38px #e4877b;' : '';
+  const sideBg = o.side ? `background-image:${o.side};` : '';
+  const sw = ['side', 'bg', 'primary'].map((k) => `<i style="background:${o.vars[k]}"></i>`).join('');
+  list.insertAdjacentHTML('beforeend', `
+    <section class="opt" style="${vars}">
+      <h2>${o.key} · ${o.name} <span class="swatches">${sw}</span></h2><p>${o.note}</p>
+      <div class="row">
+        <div class="mock laptop">
+          <div class="side" style="${sideBg}">
+            <b>Paper Maker</b><small>Class 7 · General Science</small>
+            <div class="step">✓ Chapter</div><div class="step on">2 SLOs</div><div class="step">3 Difficulty</div><div class="step">4 Questions</div><div class="step">5 Review &amp; print</div>
+          </div>
+          <div class="main" style="${mainBg}${margin}">
+            <div class="eyebrow">STEP 2 OF 5</div>
+            <div class="title">Choose the SLOs to test</div>
+            ${cards}
+            <div class="bar"><span class="btn">Back</span><span class="btn next">Next: Difficulty →</span></div>
+          </div>
         </div>
-        <div class="main" style="${main}${margin}">
-          <div class="eyebrow" style="${o.dark ? 'color:#bfe6d4' : ''}">STEP 2 OF 5</div>
-          <div class="title" style="${o.dark ? 'color:#fff' : ''}">Choose the SLOs to test</div>
-          <div class="card"><span class="code">S-07-A-01</span> · Explain the root and shoot system in plants.<br><span class="chip">Evaluate</span></div>
-          <div class="card"><span class="code">S-07-A-02</span> · Predict the role of xylem and phloem in transport…<br><span class="chip">Understanding</span></div>
-          <div class="card"><span class="code">S-07-A-03</span> · Define the process of photosynthesis…<br><span class="chip">Knowledge</span></div>
-          <div class="bar"><span class="btn">Back</span><span class="btn next">Next: Difficulty →</span></div>
+        <div class="mock phone">
+          <div class="top" style="${sideBg}"><b>Paper Maker</b>Class 7 · General Science
+            <div class="dots"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div></div>
+          <div class="pmain" style="${mainBg}${margin}">
+            <div class="eyebrow">STEP 2 OF 5</div>
+            <div class="title">Choose the SLOs to test</div>
+            ${cards}
+          </div>
+          <div class="pbar"><span class="btn">Back</span><span class="btn next">Next →</span></div>
         </div>
       </div>
     </section>`);
