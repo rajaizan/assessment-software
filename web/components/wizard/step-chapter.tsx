@@ -98,7 +98,7 @@ function ActiveChapter({ chapter, on, onToggle }: { chapter: ChapterSummary; on:
 function LockedChapter({ chapter }: { chapter: ChapterSummary }) {
   const { messages: m, t } = useI18n();
   return (
-    <div aria-disabled="true" title={m.chapterStep.onlyFirst} className="flex items-start gap-3 rounded-xl border border-border bg-muted/60 p-3.5 text-muted-foreground">
+    <div aria-disabled="true" title={m.chapterStep.onlyFirst} className="flex items-start gap-3 rounded-xl border border-border bg-muted p-3.5 text-muted-foreground">
       <span className="flex-1">
         <span className="block text-xs font-bold">{t((x) => x.chapterStep.chapter, { number: chapter.number })}</span>
         <span className="ltr block font-semibold">{chapter.title}</span>

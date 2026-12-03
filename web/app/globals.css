@@ -2,31 +2,39 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 
-/* Direction B "Board Green" (docs/design/direction-b-board-green.html), chosen by Izan,
-   mapped onto shadcn/ui's colour names. Light only. One accent colour: green. */
+/* The app is light only: shadcn's `dark:` styles apply only under a `.dark` class (never set),
+   not when the computer is in dark mode (they made buttons see-through on the blue board). */
+@custom-variant dark (&:is(.dark *));
+
+/* "Classroom Blue" (docs/design/backgrounds.html, option A), chosen by Izan 2026-12-03:
+   navy panel, blue board with white school icons behind the wizard, yellow for the main
+   action (Next / Generate) and the current step. Mapped onto shadcn/ui's colour names. */
 :root {
-  --background: #f3f5f4;
-  --foreground: #14201b;
+  --background: #f2f5fa;
+  --foreground: #172033;
   --card: #ffffff;
-  --card-foreground: #14201b;
+  --card-foreground: #172033;
   --popover: #ffffff;
-  --popover-foreground: #14201b;
-  --primary: #0b6e4f; /* the accent green: Next, selected items */
+  --popover-foreground: #172033;
+  --primary: #1f56b0; /* blue: selected items, checkboxes, other buttons */
   --primary-foreground: #ffffff;
-  --secondary: #eef1f0;
-  --secondary-foreground: #14201b;
-  --muted: #eef1f0;
-  --muted-foreground: #5f6b66;
-  --accent: #e3f1eb; /* light green: hover, selected backgrounds */
-  --accent-foreground: #0b6e4f;
+  --secondary: #eef2f8;
+  --secondary-foreground: #172033;
+  --muted: #eef2f8;
+  --muted-foreground: #5b6577;
+  --accent: #e4ecfb; /* light blue: hover, selected backgrounds */
+  --accent-foreground: #1f56b0;
   --destructive: #b42318;
-  --border: #dfe5e2;
-  --input: #cfd8d4;
-  --ring: #0b6e4f;
+  --border: #d9e1ee;
+  --input: #c6d2e4;
+  --ring: #1f56b0;
   --radius: 0.75rem;
-  --side: #0f2a20; /* dark green side panel */
+  --side: #14284b; /* navy side panel / top bar */
   --side-foreground: #ffffff;
-  --side-muted: #a9c7ba;
+  --side-muted: #a9bcdc;
+  --highlight: #f5b82e; /* yellow: Next / Generate, current step */
+  --highlight-foreground: #1a1f2b;
+  --board: #2457a4; /* blue background behind the wizard */
 }
 
 @theme inline {
@@ -51,6 +59,9 @@
   --color-side: var(--side);
   --color-side-foreground: var(--side-foreground);
   --color-side-muted: var(--side-muted);
+  --color-highlight: var(--highlight);
+  --color-highlight-foreground: var(--highlight-foreground);
+  --color-board: var(--board);
   --radius-sm: calc(var(--radius) * 0.6);
   --radius-md: calc(var(--radius) * 0.8);
   --radius-lg: var(--radius);
@@ -86,6 +97,23 @@ html[lang="ur"] {
 .ltr {
   direction: ltr;
   unicode-bidi: isolate;
+}
+
+/* The blue board behind the wizard (Classroom Blue): white school icons on blue. Text that
+   sits straight on the board turns white; anything with its own surface (cards, inputs,
+   buttons, messages) keeps the normal dark-on-white colours. */
+.board {
+  background-color: var(--board);
+  background-image: url("/patterns/classroom.svg");
+  background-size: 360px 360px;
+  color: #fff;
+  --foreground: #ffffff;
+  --muted-foreground: #d5e1f6;
+}
+.board :is(.bg-card, .bg-background, .bg-muted, .bg-accent, .bg-secondary, .bg-white, input, [data-slot="button"], [role="alert"], [role="status"]) {
+  color: var(--card-foreground);
+  --foreground: #172033;
+  --muted-foreground: #5b6577;
 }
 
 /* Print pages (task 2.7): A4, black on white, questions never split across pages. */

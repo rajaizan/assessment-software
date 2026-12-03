@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/button";
 import type { Messages } from "@/lib/i18n";
 import { STEPS, type StepKey } from "@/lib/wizard/state";
 
-/** Board Green wizard frame (docs/design/direction-b): steps in a dark side panel on
+/** Classroom Blue wizard frame (docs/design/backgrounds.html, A): steps in a navy side panel on
  *  laptops, a top bar with a segmented progress bar on phones, Back / Next at the bottom. */
 
 const stepLabel = (m: Messages, key: StepKey) => m.steps[key];
@@ -70,7 +70,7 @@ export function WizardShell(props: ShellProps) {
         </div>
         <div className="mt-3 flex gap-1" aria-hidden>
           {STEPS.map((key, index) => (
-            <span key={key} className={`h-1.5 flex-1 rounded-full ${index < step ? "bg-[#7cc4a6]" : index === step ? "bg-white" : "bg-white/20"}`} />
+            <span key={key} className={`h-1.5 flex-1 rounded-full ${index < step ? "bg-[#8fb3ee]" : index === step ? "bg-highlight" : "bg-white/20"}`} />
           ))}
         </div>
         <p className="mt-1.5 text-xs text-side-muted">
@@ -78,9 +78,9 @@ export function WizardShell(props: ShellProps) {
         </p>
       </header>
 
-      <main className="flex min-w-0 flex-1 flex-col">
+      <main className="board flex min-w-0 flex-1 flex-col">
         <div className="mx-auto w-full max-w-4xl flex-1 px-4 pt-6 pb-28 md:px-8 md:pt-8">
-          <p className="hidden text-xs font-bold tracking-wider text-primary uppercase md:block">
+          <p className="hidden text-xs font-bold tracking-wider text-highlight uppercase md:block">
             {t((x) => x.steps.stepOf, { n: step + 1, total: STEPS.length })}
           </p>
           <h1 className="mt-1 text-2xl font-extrabold tracking-tight">{props.title}</h1>
@@ -98,7 +98,12 @@ export function WizardShell(props: ShellProps) {
             </p>
             {/* the last step has its own buttons (Regenerate, Print), so no Next there */}
             {!last && (
-              <Button size="lg" onClick={props.onNext} disabled={!props.canNext}>
+              <Button
+                size="lg"
+                onClick={props.onNext}
+                disabled={!props.canNext}
+                className="bg-highlight font-bold text-highlight-foreground hover:bg-highlight/85"
+              >
                 {nextLabel}
                 <ArrowRight className="rtl:rotate-180" aria-hidden />
               </Button>
@@ -126,9 +131,9 @@ function StepButton(props: { index: number; current: number; reachable: boolean;
   const done = index < current;
   const now = index === current;
   const box = now
-    ? "border-primary bg-primary text-white"
+    ? "border-side bg-side text-white"
     : done
-      ? "border-[#2f8f6c] bg-[#2f8f6c] text-white"
+      ? "border-[#4f7fd0] bg-[#4f7fd0] text-white"
       : "border-white/30 text-white/70";
   const inner = (
     <>
@@ -141,7 +146,7 @@ function StepButton(props: { index: number; current: number; reachable: boolean;
   const base = "flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-start text-sm";
   if (now) {
     return (
-      <span aria-current="step" className={`${base} bg-white font-bold text-foreground`}>
+      <span aria-current="step" className={`${base} bg-highlight font-bold text-highlight-foreground`}>
         {inner}
       </span>
     );

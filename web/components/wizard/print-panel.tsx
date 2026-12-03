@@ -92,7 +92,10 @@ function Field(props: { label: string; value: string; onChange: (v: string) => v
   return (
     <label className="flex flex-col gap-1 text-sm">
       <span className="font-semibold">{props.label}</span>
-      <Input value={props.value} placeholder={props.placeholder} maxLength={120} onChange={(e) => props.onChange(e.target.value)} />
+      {/* dir="auto" once filled: English text such as "3 December 2026" stays left to right on
+          Urdu pages, a school name typed in Urdu goes right to left; empty boxes keep the page's
+          direction so the hint text sits on the reading side */}
+      <Input dir={props.value ? "auto" : undefined} value={props.value} placeholder={props.placeholder} maxLength={120} onChange={(e) => props.onChange(e.target.value)} />
     </label>
   );
 }

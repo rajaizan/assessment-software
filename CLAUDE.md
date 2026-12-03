@@ -13,7 +13,7 @@ Other chapters are added one at a time, only after approval. The screens work in
 English and Urdu (switch EN ⇄ اردو, Urdu right-to-left; ADR 0005); book content and
 printed papers stay English. Later (NOT now): Classes 8-9, more subjects, Urdu papers,
 Term Exam mode, offline install, AI chat.
-Plan and status: docs/PLAN.md. Big decisions: docs/adr/ (latest: ADR 0005).
+Plan and status: docs/PLAN.md. Big decisions: docs/adr/ (latest: ADR 0006).
 
 ## Truth rules (most important)
 1. The book is the only source. Never use outside knowledge, facts or terms.
@@ -76,12 +76,15 @@ lint, tests for validator, selection, swap and regenerate, conventional commits
 (feat:, fix:, docs:, chore:).
 
 ## UI standards
-Izan chooses the look: show design options before building screens. Chosen: Direction B
-"Board Green" (docs/design/), Noto Nastaliq Urdu for Urdu. Every interface string comes
+Izan chooses the look: show design options before building screens. Chosen: wizard layout
+of Direction B (docs/design/), colours "Classroom Blue" (docs/design/backgrounds.html, A,
+2026-12-03: navy panel, blue board with white school icons, yellow Next / current step;
+ADR 0006), Noto Nastaliq Urdu for Urdu. Every interface string comes
 from web/lib/i18n/messages/{en,ur}.ts (no hard-coded text); backend messages carry a
 `code`; after changing texts run `npm run i18n:review` (updates docs/urdu-review.md).
 Test each screen in English (LTR) and Urdu (RTL). Step-by-step wizard (ADR 0005).
-Established component library (shadcn/ui), neutral palette, one accent colour,
+Established component library (shadcn/ui), light only, colours from the tokens in
+web/app/globals.css (blue primary, yellow highlight only for the main action),
 real loading/empty/error states. No gradients, emoji icons, lorem ipsum or dead
 buttons. Every visible control must work; "coming soon" items are visibly disabled.
 

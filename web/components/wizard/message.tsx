@@ -6,7 +6,7 @@ import { useI18n, type CodedMessage } from "@/components/i18n/provider";
 
 /** A backend message (error, warning or note), shown in the teacher's language. */
 const TONES = {
-  error: { box: "border-destructive/40 bg-destructive/5 text-destructive", Icon: AlertTriangle, role: "alert" },
+  error: { box: "border-destructive/40 bg-[#fdf1f0] text-destructive", Icon: AlertTriangle, role: "alert" },
   warning: { box: "border-[#e8c88f] bg-[#fdf6e9] text-[#7a4a0b]", Icon: AlertTriangle, role: "status" },
   note: { box: "border-border bg-card text-muted-foreground", Icon: Info, role: "status" },
 } as const;
