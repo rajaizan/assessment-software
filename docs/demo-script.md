@@ -16,7 +16,9 @@ words; the **bold** parts are what to click.
 3. Chrome zoom 100 %, window full screen (F11), close other tabs and notifications.
 4. **Backup:** make one paper and use Chrome's Print → "Save as PDF" for the paper and the
    answer key. Keep both PDFs on the desktop in case anything fails during the demo.
-5. Wi-Fi is not needed: the app runs on this laptop only.
+5. Wi-Fi is not needed: the app runs on this laptop only, fonts included. To be safe, try it
+   once at home with Wi-Fi off: `npm run build`, then `npm start`, open
+   `http://localhost:3000/en`.
 
 ## The demo
 

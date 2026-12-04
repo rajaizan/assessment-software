@@ -47,13 +47,18 @@ The Python pipeline uses `../.venv` (Python 3.12).
 - A route file may only export handlers (schemas live in `lib/server/selection/requests.ts`).
 
 **Dev server.** Turbopack sometimes keeps serving old server code after an edit: stop and
-start `npm run dev`. After changing fonts (`lib/fonts.ts`) also delete `.next/`.
+start `npm run dev`. After changing fonts or `globals.css` also delete `.next/`.
 The Vitest cache lives outside the project for the same reason (`vitest.config.mts`).
 The dev badge is off (`next.config.ts`) because it covered Back / Next on phones.
 
-**Urdu font.** Urdu letters must reach Noto Nastaliq Urdu *before* next/font's Arial-based
-"Fallback" font (Arial has Arabic letters). So `--font-sans` in `app/globals.css` lists the
-families by name: Plus Jakarta Sans, Noto Nastaliq Urdu, then the fallbacks. Urdu pages get
+**Works offline.** The app needs no internet, also in `npm run dev`: the two fonts are files
+in `public/fonts/` (SIL Open Font License, from Google Fonts), loaded by `@font-face` in
+`app/globals.css`. Do not go back to `next/font/google`: it downloads the fonts when the
+server starts, and with Wi-Fi off the app would not start (Izan, 2026-12-04).
+
+**Urdu font.** Urdu letters must reach Noto Nastaliq Urdu *before* system fonts such as
+Arial (Arial has Arabic letters). So `--font-sans` in `app/globals.css` lists the
+families by name: Plus Jakarta Sans, Noto Nastaliq Urdu, then system fonts. Urdu pages get
 looser line heights there; English book text inside Urdu pages uses `leading-normal` and
 `dir="ltr"`, codes and mixed text use `<bdi>` / `.ltr`.
 

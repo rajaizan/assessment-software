@@ -6,6 +6,24 @@
    not when the computer is in dark mode (they made buttons see-through on the blue board). */
 @custom-variant dark (&:is(.dark *));
 
+/* Fonts ship with the app (public/fonts, SIL Open Font License), so it starts and looks right
+   with no internet – also `npm run dev` (Google Fonts download failed offline, 2026-12-04). */
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/fonts/plus-jakarta-sans-latin.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Nastaliq Urdu";
+  src: url("/fonts/noto-nastaliq-urdu-arabic.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE70-FEFC;
+}
+
 /* "Classroom Blue" (docs/design/backgrounds.html, option A), chosen by Izan 2026-12-03:
    navy panel, blue board with white school icons behind the wizard, yellow for the main
    action (Next / Generate) and the current step. Mapped onto shadcn/ui's colour names. */
@@ -68,16 +86,14 @@
   --radius-xl: calc(var(--radius) * 1.4);
   --radius-2xl: calc(var(--radius) * 1.8);
   /* Order matters (ADR 0005, Izan: Nastaliq for Urdu). Latin letters match Plus Jakarta Sans
-     first; Urdu letters are not in it, so they go to Noto Nastaliq Urdu BEFORE the Arial-based
-     "Fallback" fonts that next/font adds (Arial has Arabic letters and would win otherwise).
-     The names are the @font-face families that lib/fonts.ts loads. */
-  --font-sans: "Plus Jakarta Sans", "Noto Nastaliq Urdu", "Plus Jakarta Sans Fallback", "Noto Nastaliq Urdu Fallback",
-    system-ui, sans-serif;
+     first; Urdu letters are not in it, so they go to Noto Nastaliq Urdu BEFORE system fonts
+     (Arial has Arabic letters and would win otherwise). Families: @font-face below. */
+  --font-sans: "Plus Jakarta Sans", "Noto Nastaliq Urdu", system-ui, sans-serif;
   --font-heading: var(--font-sans);
 }
 
 /* Urdu pages (ADR 0005): Latin letters use Plus Jakarta Sans, Urdu letters fall through to
-   Noto Nastaliq Urdu (see lib/fonts.ts). Nastaliq is tall: give it more line height. */
+   Noto Nastaliq Urdu (@font-face above). Nastaliq is tall: give it more line height. */
 html[lang="ur"] body {
   line-height: 2;
 }
