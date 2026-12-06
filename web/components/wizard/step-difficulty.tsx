@@ -35,7 +35,7 @@ export function StepDifficulty(props: {
   const available = useRemote(`available:${book}:${chapter}:${slos.join(",")}`, (signal) => api.availability(book, chapter, slos, signal));
   const slosList = useRemote(`slos:${book}:${chapter}`, (signal) => api.slos(book, chapter, signal));
   // the backend checks the custom percentages; counts are chosen in the next step
-  const checkKey = preset === "custom" ? `${custom.lower}-${custom.middle}-${custom.higher}` : "none";
+  const checkKey = preset === "custom" ? LEVEL_GROUPS.map((g) => custom[g]).join("-") : "none";
   const check = useRemote(`check:${slos.join(",")}:${checkKey}`, (signal) =>
     preset === "custom"
       ? api.check({ book, chapter, slos, counts: { mcq: 0, short: 0, long: 0 }, difficulty: { preset: "custom", custom } }, signal)
@@ -56,9 +56,9 @@ export function StepDifficulty(props: {
   const percentFor = (choice: PresetChoice): LevelPercent | null =>
     choice === "custom" ? custom : choice === "none" ? null : presets.data.presets[choice];
   const shown = percentFor(preset);
-  // level names in each group, from this chapter's SLO codes (e.g. higher: Evaluate)
+  // level names in each group, from this chapter's SLO codes (e.g. practical: P-M Set)
   const namesOf = (group: LevelGroup) => [...new Set(slosList.data.codes.filter((c) => c.group === group).map((c) => c.level))];
-  const total = custom.lower + custom.middle + custom.higher;
+  const total = LEVEL_GROUPS.reduce((sum, g) => sum + custom[g], 0);
 
   return (
     <div className="flex flex-col gap-6">
@@ -138,9 +138,9 @@ function MixBar({ mix }: { mix: LevelPercent }) {
           <span key={g} className={LEVEL_BAR[g]} style={{ width: `${mix[g]}%` }} />
         ))}
       </span>
-      {/* follows the page direction, like the bar: lower level first (left in English, right in Urdu) */}
+      {/* follows the page direction, like the bar: Knowledge first (left in English, right in Urdu) */}
       <span className="text-xs text-muted-foreground">
-        {mix.lower} · {mix.middle} · {mix.higher}
+        {LEVEL_GROUPS.map((g) => mix[g]).join(" · ")}
       </span>
     </span>
   );

@@ -28,7 +28,7 @@ words; the **bold** parts are what to click.
 | 2 | 0:30 | **Science Grade 7**, **Chapter 1 Plant System**, **Next** | "Chapter 1 is ready in this prototype; the other chapters are added one by one after your approval." |
 | 3 | 1:00 | Point at one SLO card | "These are the chapter's 8 SLOs with your codes and cognitive levels. Each shows how many questions the bank has for it." |
 | 4 | 1:30 | **Select all 8** → "36 questions available", **Next** | "The bank is the book's own exercise – all 12 MCQs, 12 short and 4 long questions – plus one extra MCQ per SLO. Every answer comes from the chapter, with its page number." |
-| 5 | 2:15 | **Balanced**, point at the level panel, **Next** | "The teacher picks the difficulty: 40 % lower, 40 % middle, 20 % higher level. The app says honestly when the book doesn't have enough questions at a level." |
+| 5 | 2:15 | **Balanced**, point at the level panel, **Next** | "The teacher picks the difficulty: 40 % Knowledge, 40 % Understanding, 10 % Application, 10 % Practical. The app says honestly when the book doesn't have enough questions at a level." |
 | 6 | 3:00 | Type **10** MCQs, **5** short, **2** long → "17 questions · 30 marks". Then type **25** MCQs to show the red message, then back to **10** | "Marks are 1, 2 and 5. It never lets you ask for more than the book has." |
 | 7 | 3:45 | **Generate paper** | "Every chosen SLO gets at least one question, picked at random, never twice." |
 | 8 | 4:15 | Point at the level badges; **Swap** one MCQ (pick one whose Swap is not greyed out – some say "No other question to swap") | "The teacher sees each question's level here, but levels never print on the student's paper. Swap gives another question of the same type and level." |

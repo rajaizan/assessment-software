@@ -20,7 +20,7 @@ describe("POST /api/swap", () => {
     const body = await res.json();
     expect(body.replaced).toBe("ch01-q005");
     expect(body.question.id).toBe("ch01-q902");
-    expect(body.question.group).toBe("middle");
+    expect(body.question.group).toBe("understanding");
     expect(body.swapOptions).toEqual({ "ch01-q902": 1 });
   });
 

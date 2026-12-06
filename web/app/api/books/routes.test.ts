@@ -6,6 +6,7 @@ import { afterEach, describe, expect, it } from "vitest";
 import { GET as getBooks } from "./route";
 import { GET as getChapters } from "./[bookId]/chapters/route";
 import { GET as getSlos } from "./[bookId]/chapters/[chapter]/slos/route";
+import { chapter1OnlyData } from "@/lib/server/chapter1-only.testutil";
 
 const REAL_DATA = path.resolve(import.meta.dirname, "../../../../data");
 const request = new Request("http://localhost/api");
@@ -38,9 +39,16 @@ describe("API routes (task 2.2)", () => {
     const ok = await getSlos(request, ctx({ bookId: "class7-science", chapter: "1" }));
     expect(ok.status).toBe(200);
     expect((await ok.json()).codes).toHaveLength(8);
-    for (const chapter of ["abc", "0", "2", "13"]) {
+    for (const chapter of ["abc", "0", "13"]) {
       const res = await getSlos(request, ctx({ bookId: "class7-science", chapter }));
       expect(res.status, chapter).toBe(404);
+    }
+    const dir = chapter1OnlyData(); // chapter 2 without a bank
+    try {
+      process.env.BANK_DATA_DIR = dir;
+      expect((await getSlos(request, ctx({ bookId: "class7-science", chapter: "2" }))).status).toBe(404);
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
     }
   });
 

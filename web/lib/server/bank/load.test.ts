@@ -57,9 +57,9 @@ describe("loadChapter with the real Chapter 1 data", () => {
 
   it("puts each code's level into its group", () => {
     const group = Object.fromEntries(data.codes.map((c) => [c.code, c.group]));
-    expect(group["S-07-A-03"]).toBe("lower"); // Knowledge
-    expect(group["S-07-A-02"]).toBe("middle"); // Understanding
-    expect(group["S-07-A-01"]).toBe("higher"); // Evaluate
+    expect(group["S-07-A-03"]).toBe("knowledge"); // Knowledge
+    expect(group["S-07-A-02"]).toBe("understanding"); // Understanding
+    expect(group["S-07-A-01"]).toBe("application"); // Evaluate
   });
 });
 

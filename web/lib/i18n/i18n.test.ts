@@ -43,10 +43,10 @@ describe("format", () => {
   });
 
   it("translates level groups, types and type lists", () => {
-    expect(format(en.api.level_filled, { wanted: 9, group: "lower", got: 7, missing: 2 })).toBe(
-      "Wanted 9 lower-level question(s); the selected SLOs gave only 7, so 2 came from the nearest level.",
+    expect(format(en.api.level_filled, { wanted: 9, group: "knowledge", got: 7, missing: 2 })).toBe(
+      "Wanted 9 Knowledge-level question(s); the selected SLOs gave only 7, so 2 came from the nearest level.",
     );
-    expect(format(ur.api.level_filled, { wanted: 9, group: "lower", got: 7, missing: 2 }, ur)).toContain("نچلی سطح");
+    expect(format(ur.api.level_filled, { wanted: 9, group: "knowledge", got: 7, missing: 2 }, ur)).toContain("علم کی سطح");
     expect(format(en.api.slo_uncoverable, { code: "S-07-A-03", types: ["short", "long"] })).toBe(
       "S-07-A-03 has no Short or Long question, so it cannot get a question in this paper.",
     );

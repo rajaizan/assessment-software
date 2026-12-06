@@ -1,8 +1,14 @@
 {
-  "source": "Client's cognitive levels and grouping, approved 2026-11-26",
+  "source": "Client's cognitive levels and grouping: approved 2026-11-26, changed to four groups 2026-12-06 (ADR 0007)",
   "groups": {
-    "lower": ["Knowledge"],
-    "middle": ["Understanding"],
-    "higher": ["Application", "Analysis", "Evaluate"]
+    "knowledge": ["Knowledge"],
+    "understanding": ["Understanding"],
+    "application": ["Application"],
+    "practical": ["P-M Set", "P-M Mechanism", "P-M Guided Response", "Create", "Affective (Organizing)"]
+  },
+  "display": {
+    "Evaluate": "Application",
+    "Analysis": "Application",
+    "Analyze": "Application"
   }
 }

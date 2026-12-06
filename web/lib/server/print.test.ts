@@ -1,6 +1,8 @@
+import { rmSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 
+import { chapter1OnlyData } from "./chapter1-only.testutil";
 import { buildAnswerKey, buildStudentPaper, readPrintQuery, splitParts } from "./print";
 
 const DATA = path.resolve(import.meta.dirname, "../../../data");
@@ -58,7 +60,12 @@ describe("print data (task 2.7)", () => {
     expect(() => buildStudentPaper(request(["ch01-q999"]), DATA)).toThrow(/not in the approved bank: ch01-q999/);
     expect(() => buildStudentPaper(request(["ch01-q005", "ch01-q005"]), DATA)).toThrow(/twice/);
     expect(() => buildStudentPaper(request([]), DATA)).toThrow(/no questions/);
-    expect(() => buildStudentPaper({ book: "class7-science", chapter: 2, ids: ["ch01-q005"] }, DATA)).toThrow(/not available yet/);
+    const only1 = chapter1OnlyData();
+    try {
+      expect(() => buildStudentPaper({ book: "class7-science", chapter: 2, ids: ["ch01-q005"] }, only1)).toThrow(/not available yet/);
+    } finally {
+      rmSync(only1, { recursive: true, force: true });
+    }
   });
 
   it("reads the print link", () => {

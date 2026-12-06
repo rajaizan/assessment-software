@@ -17,10 +17,10 @@ ROOT = Path(__file__).resolve().parent.parent
 
 # (script, files it needs inside data/chXX/, who makes them)
 STEPS: list[tuple[str, list[str], str]] = [
-    ("slos_to_json.py", ["slos.txt", "slo_pages.json"], "Izan types slos.txt (codes + levels); Claude proposes slo_pages.json"),
+    ("slos_to_json.py", ["slos.txt", "slo_pages.json"], "Claude types slos.txt (book SLOs + client codes/levels) and slo_pages.json"),
     ("build_text.py", ["pages"], "Claude transcribes every page into pages/bNNN.txt"),
     ("extract_exercise.py", ["text.json"], "made by build_text.py"),
-    ("coverage_report.py", ["exercise.json", "mapping.json", "slos.json"], "Claude maps the exercise; Izan approves mapping.json"),
+    ("coverage_report.py", ["exercise.json", "mapping.json", "slos.json"], "Claude maps the exercise and checks mapping.json"),
     ("build_bank.py", ["exercise.json", "mapping.json", "answers.json", "slos.json"], "Claude writes answers.json (and generated.json if needed)"),
 ]
 
@@ -29,9 +29,9 @@ def missing_inputs(folder: Path, needs: list[str]) -> list[str]:
     return [name for name in needs if not (folder / name).exists()]
 
 
-def main() -> int:
+def main(data_dir: Path | None = None) -> int:
     chapter = int(sys.argv[1])
-    folder = ROOT / "data" / f"ch{chapter:02d}"
+    folder = (data_dir or ROOT / "data") / f"ch{chapter:02d}"
     for script, needs, maker in STEPS:
         missing = missing_inputs(folder, needs)
         if missing:

@@ -13,15 +13,17 @@ Other chapters are added one at a time, only after approval. The screens work in
 English and Urdu (switch EN ⇄ اردو, Urdu right-to-left; ADR 0005); book content and
 printed papers stay English. Later (NOT now): Classes 8-9, more subjects, Urdu papers,
 Term Exam mode, offline install, AI chat.
-Plan and status: docs/PLAN.md. Big decisions: docs/adr/ (latest: ADR 0006).
+Plan and status: docs/PLAN.md. Big decisions: docs/adr/ (latest: ADR 0007).
 
 ## Truth rules (most important)
 1. The book is the only source. Never use outside knowledge, facts or terms.
 2. Never invent SLOs, SLO codes, cognitive levels, terms, page numbers or quotes.
-3. SLOs come ONLY from data/chXX/slos.json, typed by Izan: statements from the book's
-   SLO list; codes and cognitive levels from the client's coded SLO list (the book prints
-   none). One code can cover several book SLOs (Ch1: S-07-A-06 = book SLOs 6 + 7).
-   Level groups for difficulty: data/levels.json.
+3. SLOs come ONLY from data/chXX/slos.json: statements from the book's SLO list (chapter's
+   first page); codes and cognitive levels from the client's coded SLO list
+   (docs/client-slo-list.md, DCRD Term-Wise Syllabus; the book prints none). Claude types
+   slos.txt from these two. One code can cover several book SLOs (Ch1: S-07-A-06 = book
+   SLOs 6 + 7). Level groups for difficulty: data/levels.json (ADR 0007: Knowledge,
+   Understanding, Application, Practical; Evaluate/Analysis/Analyze are shown as Application).
 4. If text is cut off, blurry or unclear, write UNREADABLE. Never guess. Before asking
    Izan about a [?...] word, read the page image (data/pages/pNNN.png) yourself.
 5. Page numbers = printed book page numbers; also store the PDF page index.

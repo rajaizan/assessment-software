@@ -18,7 +18,7 @@ def levels() -> LevelGroups:
 
 def slo(number: int, code: str, level: str) -> dict:
     return {"id": f"ch01-slo{number:02d}", "number": number, "text": "A statement from the book.",
-            "code": code, "level": level, "pages": [2]}
+            "code": code, "level": level, "client_level": level, "pages": [2]}
 
 
 def chapter(*slos: dict) -> dict:
@@ -38,16 +38,42 @@ def test_parse_line_without_code_and_level_stops():
 
 def test_level_groups_match_the_client():
     groups = levels()
-    assert groups.group_of("Knowledge") == "lower"
-    assert groups.group_of("Understanding") == "middle"
-    for name in ("Application", "Analysis", "Evaluate"):
-        assert groups.group_of(name) == "higher"
+    assert groups.group_of("Knowledge") == "knowledge"
+    assert groups.group_of("Understanding") == "understanding"
+    assert groups.group_of("Application") == "application"
+    for name in ("P-M Set", "P-M Mechanism", "P-M Guided Response", "Create", "Affective (Organizing)"):
+        assert groups.group_of(name) == "practical"
     assert groups.group_of("Remember") is None
+
+
+def test_evaluate_and_analysis_are_shown_as_application():
+    groups = levels()
+    for word in ("Evaluate", "Analysis", "Analyze"):
+        assert groups.shown_as(word) == "Application"
+    assert groups.shown_as("Knowledge") == "Knowledge"
+
+
+def four(**changes: list[str]) -> dict:
+    groups = {"knowledge": ["Knowledge"], "understanding": ["Understanding"], "application": ["Application"],
+              "practical": ["Create"]}
+    return {**groups, **changes}
 
 
 def test_level_in_two_groups_is_rejected():
     with pytest.raises(ValidationError):
-        LevelGroups(source="t", groups={"lower": ["Knowledge"], "middle": ["Knowledge"], "higher": ["Evaluate"]})
+        LevelGroups(source="t", groups=four(understanding=["Knowledge"]))
+
+
+def test_three_groups_are_rejected():
+    groups = four()
+    del groups["practical"]
+    with pytest.raises(ValidationError):
+        LevelGroups(source="t", groups=groups)
+
+
+def test_display_alias_must_point_to_a_level():
+    with pytest.raises(ValidationError):
+        LevelGroups(source="t", groups=four(), display={"Evaluate": "Applicaton"})
 
 
 def test_bad_code_is_rejected():

@@ -56,7 +56,7 @@ export interface Paper {
   swapOptions: Record<string, number>;
 }
 
-const zero = (): Record<LevelGroup, number> => ({ lower: 0, middle: 0, higher: 0 });
+const zero = (): Record<LevelGroup, number> => ({ knowledge: 0, understanding: 0, application: 0, practical: 0 });
 
 export function generatePaper(input: GenerateInput, data: ChapterData): Paper {
   const check = checkRequest(input, data);

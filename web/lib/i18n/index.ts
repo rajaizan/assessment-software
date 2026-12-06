@@ -18,7 +18,7 @@ export type Params = Record<string, string | number | readonly string[]>;
 
 /**
  * Fill {name} in a template. Some values are words to translate too:
- * {group} lower/middle/higher, {type} mcq/short/long, {types} a list of types.
+ * {group} knowledge/understanding/application/practical, {type} mcq/short/long, {types} a list of types.
  * Other lists are joined with ", ".
  */
 export function format(template: string, params: Params = {}, messages: Messages = en): string {

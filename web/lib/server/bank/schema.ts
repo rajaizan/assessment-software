@@ -7,7 +7,8 @@ import { z } from "zod";
 
 export const QUESTION_TYPES = ["mcq", "short", "long"] as const;
 export const MARKS: Record<(typeof QUESTION_TYPES)[number], number> = { mcq: 1, short: 2, long: 5 };
-export const LEVEL_GROUPS = ["lower", "middle", "higher"] as const;
+/** Level groups, easiest first (client, 2026-12-06, ADR 0007). Order = "nearest level" order. */
+export const LEVEL_GROUPS = ["knowledge", "understanding", "application", "practical"] as const;
 
 const SLO_CODE = /^S-\d{2}-[A-Z]-\d{2}$/;
 
@@ -72,6 +73,7 @@ export const chapterSlosSchema = z.strictObject({
         text: z.string().min(1),
         code: z.string().regex(SLO_CODE),
         level: z.string().min(1),
+        client_level: z.string().min(1).optional(),
         pages: z.array(z.number().int().min(1)).min(1),
       }),
     )
@@ -81,10 +83,13 @@ export const chapterSlosSchema = z.strictObject({
 export const levelsSchema = z.strictObject({
   source: z.string(),
   groups: z.strictObject({
-    lower: z.array(z.string().min(1)),
-    middle: z.array(z.string().min(1)),
-    higher: z.array(z.string().min(1)),
+    knowledge: z.array(z.string().min(1)),
+    understanding: z.array(z.string().min(1)),
+    application: z.array(z.string().min(1)),
+    practical: z.array(z.string().min(1)),
   }),
+  /** the client's word -> the name the app shows (Evaluate -> Application); used by the pipeline */
+  display: z.record(z.string(), z.string()).optional(),
 });
 
 export const bookSchema = z.object({

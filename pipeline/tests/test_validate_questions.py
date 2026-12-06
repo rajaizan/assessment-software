@@ -109,7 +109,7 @@ def test_rejects_outside_word_in_any_answer(ctx):
 def test_exercise_answer_may_repeat_its_question_words(ctx):
     q = changed(EX_SHORT, text="How will the following conditions affect the rate of transpiration? a. Rainy season "
                                "b. A hot afternoon c. Cold winds", question_page=19,
-                slo_ids=["S-07-A-07"], cognitive_level="Evaluate",
+                slo_ids=["S-07-A-07"], cognitive_level="Application",
                 answer="Rainy season: the rate of transpiration decreases.",
                 answer_sources=[{"page": 11, "excerpt": "Rate of transpiration decreases with increase of humidity in the air."}])
     assert check_question(q, ctx) == []
@@ -177,7 +177,7 @@ def test_rejects_badly_written_code(ctx):
 
 
 def test_level_must_be_the_first_codes_level(ctx):
-    problems = check_question(changed(EX_SHORT, cognitive_level="Evaluate"), ctx)
+    problems = check_question(changed(EX_SHORT, cognitive_level="Application"), ctx)
     assert any("S-07-A-04 is Knowledge" in p for p in problems)
 
 

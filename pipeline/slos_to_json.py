@@ -34,12 +34,18 @@ def parse_line(line: str) -> tuple[int, str, str, str]:
     return int(number), re.sub(r"\s+", " ", text).strip(), code, level
 
 
+SOURCE_DEFAULT = ("Statements from the book's SLO list (chapter's first page); codes and levels from the "
+                  "client's coded SLO list, docs/client-slo-list.md")
+SOURCE = {1: "Statements typed by Izan from the physical book; codes and levels from the client's coded SLO list"}
+
+
 def convert(chapter: int) -> ChapterSlos:
     folder = ROOT / "data" / f"ch{chapter:02d}"
     info = read_json(ROOT / "data" / "book.json")["chapters"][chapter - 1]
     page_map = read_json(folder / "slo_pages.json")
     first, last = info["printed_pages"]
 
+    levels = LevelGroups(**read_json(ROOT / "data" / "levels.json"))
     slos = []
     for raw in (folder / "slos.txt").read_text(encoding="utf-8-sig").splitlines():
         line = raw.strip()
@@ -54,7 +60,8 @@ def convert(chapter: int) -> ChapterSlos:
         if outside:
             raise SystemExit(f"{slo_id}: pages {outside} are outside the chapter ({first}-{last})")
         slos.append({"id": slo_id, "number": number, "text": text,
-                     "code": code, "level": level, "pages": pages})
+                     "code": code, "level": levels.shown_as(level), "client_level": level,
+                     "pages": pages})
 
     extra = set(page_map["pages"]) - {s["id"] for s in slos}
     if extra:
@@ -64,11 +71,11 @@ def convert(chapter: int) -> ChapterSlos:
         chapter=chapter,
         title=info["title"],
         printed_page=first,
-        source="Statements typed by Izan from the physical book; codes and levels from the client's coded SLO list",
+        source=SOURCE.get(chapter, SOURCE_DEFAULT),
         pages_status=page_map["status"],
         slos=slos,
     )
-    unknown = result.unknown_levels(LevelGroups(**read_json(ROOT / "data" / "levels.json")))
+    unknown = result.unknown_levels(levels)
     if unknown:
         raise SystemExit(f"Levels not in data/levels.json: {unknown}")
     out = folder / "slos.json"

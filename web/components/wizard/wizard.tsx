@@ -38,10 +38,11 @@ export function Wizard({ book, chapters }: { book: BookSummary; chapters: Chapte
     { title: m.reviewStep.title, sub: m.reviewStep.sub },
   ][step];
 
-  const toggleChapter = (number: number) => {
-    const on = state.chapters.includes(number);
-    // SLOs belong to a chapter: a new chapter choice starts the SLO choice again
-    update({ chapters: on ? state.chapters.filter((c) => c !== number) : [...state.chapters, number].sort((a, b) => a - b), slos: [] });
+  const chooseChapter = (number: number) => {
+    // one chapter at a time (Term Exam over several chapters comes later). SLOs belong to a
+    // chapter: a new chapter starts the SLO choice again.
+    if (state.chapters.length === 1 && state.chapters[0] === number) return;
+    update({ chapters: [number], slos: [] });
   };
 
   // until the saved choices are read (a few milliseconds), show nothing rather than a
@@ -69,7 +70,7 @@ export function Wizard({ book, chapters }: { book: BookSummary; chapters: Chapte
           selectedBook={state.book}
           selected={state.chapters}
           onBook={(id) => update({ book: id })}
-          onToggle={toggleChapter}
+          onChoose={chooseChapter}
         />
       ) : step === 1 && state.book && state.chapters.length > 0 ? (
         // prototype: one active chapter; Term Exam (several chapters) comes later

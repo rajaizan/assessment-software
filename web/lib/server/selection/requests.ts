@@ -9,7 +9,7 @@ export const difficultySchema = z.discriminatedUnion("preset", [
   z.strictObject({ preset: z.enum(["none", "easy", "balanced", "challenging"]) }),
   z.strictObject({
     preset: z.literal("custom"),
-    custom: z.strictObject({ lower: percent, middle: percent, higher: percent }),
+    custom: z.strictObject({ knowledge: percent, understanding: percent, application: percent, practical: percent }),
   }),
 ]);
 

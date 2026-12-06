@@ -1,7 +1,9 @@
+import { rmSync } from "node:fs";
 import path from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 
 import { POST } from "./route";
+import { chapter1OnlyData } from "@/lib/server/chapter1-only.testutil";
 
 const post = (body: unknown) =>
   POST(
@@ -48,7 +50,13 @@ describe("POST /api/availability", () => {
   });
 
   it("answers 404 for a chapter that is not available", async () => {
-    const res = await post({ book: "class7-science", chapter: 2, slos: ["S-07-A-01"] });
-    expect(res.status).toBe(404);
+    const dir = chapter1OnlyData();
+    try {
+      process.env.BANK_DATA_DIR = dir;
+      const res = await post({ book: "class7-science", chapter: 2, slos: ["S-07-A-01"] });
+      expect(res.status).toBe(404);
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
   });
 });

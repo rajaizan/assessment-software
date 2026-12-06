@@ -74,15 +74,15 @@ describe("generatePaper (task 2.4)", () => {
 
   it("aims at the difficulty target", () => {
     // Balanced 40/40/20 of 17 → 7/7/3
-    expect(targetCounts(17, { lower: 40, middle: 40, higher: 20 })).toEqual({ lower: 7, middle: 7, higher: 3 });
+    expect(targetCounts(17, { knowledge: 40, understanding: 40, application: 20, practical: 0 })).toEqual({ knowledge: 7, understanding: 7, application: 3, practical: 0 });
     const slos = ["S-07-A-03", "S-07-A-05", "S-07-A-06"];
-    const lowerMcqs = availability(slos, data).byType.mcq.byGroup.lower; // fewer than the 4 wanted
+    const lowerMcqs = availability(slos, data).byType.mcq.byGroup.knowledge; // fewer than the 4 wanted
     expect(lowerMcqs).toBeLessThan(4);
     for (const seed of SEEDS) {
       const paper = generatePaper(input({ seed, slos, counts: { mcq: 10, short: 0, long: 0 } }), data);
-      expect(paper.target).toEqual({ lower: 4, middle: 4, higher: 2 });
-      expect(paper.actual.lower).toBe(lowerMcqs); // every lower-level MCQ is used
-      expect(paper.notes.some((n) => n.code === "level_filled" && n.text.startsWith("Wanted 4 lower-level"))).toBe(true);
+      expect(paper.target).toEqual({ knowledge: 4, understanding: 4, application: 1, practical: 1 });
+      expect(paper.actual.knowledge).toBe(lowerMcqs); // every Knowledge-level MCQ is used
+      expect(paper.notes.some((n) => n.code === "level_filled" && n.text.startsWith("Wanted 4 Knowledge-level"))).toBe(true);
     }
   });
 
@@ -95,19 +95,19 @@ describe("generatePaper (task 2.4)", () => {
       );
       expect(ids(paper)).toEqual(["ch01-q109"]);
       expect(paper.notes.map((n) => n.text)).toEqual([
-        "Wanted 1 lower-level question(s); the selected SLOs gave only 0, so 1 came from the nearest level.",
+        "Wanted 1 Knowledge-level question(s); the selected SLOs gave only 0, so 1 came from the nearest level.",
       ]);
     }
   });
 
-  it("uses every lower-level question before falling back, without losing coverage", () => {
-    // Easy for 15 questions wants 9 lower-level; the whole chapter has only 4 lower MCQs + 3 lower Shorts.
+  it("uses every Knowledge-level question before falling back, without losing coverage", () => {
+    // Easy for 15 questions wants 9 Knowledge-level; the whole chapter has only 4 lower MCQs + 3 lower Shorts.
     for (const seed of SEEDS) {
       const paper = generatePaper(
         input({ seed, counts: { mcq: 10, short: 4, long: 1 }, difficulty: { preset: "easy" } }),
         data,
       );
-      expect(paper.actual.lower, `seed ${seed}`).toBe(7);
+      expect(paper.actual.knowledge, `seed ${seed}`).toBe(7);
       const covered = new Set(questions(paper).flatMap((q) => q.slo_ids));
       expect(ALL.every((code) => covered.has(code)), `seed ${seed}`).toBe(true);
     }
@@ -133,7 +133,7 @@ describe("generatePaper (task 2.4)", () => {
   it("refuses an empty paper and custom percentages that do not add up to 100", () => {
     expect(() => generatePaper(input({ counts: { mcq: 0, short: 0, long: 0 } }), data)).toThrow("Ask for at least one question.");
     expect(() =>
-      generatePaper(input({ difficulty: { preset: "custom", custom: { lower: 50, middle: 30, higher: 10 } } }), data),
+      generatePaper(input({ difficulty: { preset: "custom", custom: { knowledge: 50, understanding: 30, application: 10, practical: 0 } } }), data),
     ).toThrow("Custom percentages must add up to 100% (now 90%).");
   });
 

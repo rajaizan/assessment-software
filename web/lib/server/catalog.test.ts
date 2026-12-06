@@ -59,14 +59,14 @@ describe("listSloCodes", () => {
     const slos = listSloCodes(BOOK, 1, REAL_DATA);
     expect(slos.title).toBe("Plant System");
     expect(slos.codes.map((c) => [c.code, c.level, c.counts.total])).toEqual([
-      ["S-07-A-01", "Evaluate", 6],
+      ["S-07-A-01", "Application", 6],
       ["S-07-A-02", "Understanding", 6],
       ["S-07-A-03", "Knowledge", 5],
       ["S-07-A-04", "Knowledge", 3],
       ["S-07-A-05", "Understanding", 6],
       ["S-07-A-06", "Understanding", 8],
-      ["S-07-A-07", "Evaluate", 4],
-      ["S-07-A-08", "Evaluate", 2],
+      ["S-07-A-07", "Application", 4],
+      ["S-07-A-08", "Application", 2],
     ]);
     const six = slos.codes[5];
     expect(six.bookSlos).toEqual([6, 7]);
@@ -74,7 +74,7 @@ describe("listSloCodes", () => {
   });
 
   it("refuses a chapter that is not available yet", () => {
-    expect(() => listSloCodes(BOOK, 2, REAL_DATA)).toThrow("Chapter 2 is not available yet");
+    expect(() => listSloCodes(BOOK, 2, copyData())).toThrow("Chapter 2 is not available yet");
   });
 
   it("counts only approved questions", () => {

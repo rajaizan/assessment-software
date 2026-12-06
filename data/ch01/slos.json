@@ -10,7 +10,8 @@
       "number": 1,
       "text": "Explain the root and shoot system in plants. Label different parts of leaf, stem and root (external and internal structure).",
       "code": "S-07-A-01",
-      "level": "Evaluate",
+      "level": "Application",
+      "client_level": "Evaluate",
       "pages": [
         2,
         3,
@@ -28,6 +29,7 @@
       "text": "Predict the role of xylem and phloem in transport of water and food in plants by observing the cross section of the stem.",
       "code": "S-07-A-02",
       "level": "Understanding",
+      "client_level": "Understanding",
       "pages": [
         3,
         4,
@@ -44,6 +46,7 @@
       "text": "Define the process of photosynthesis and derive word equation for it.",
       "code": "S-07-A-03",
       "level": "Knowledge",
+      "client_level": "Knowledge",
       "pages": [
         13,
         17
@@ -55,6 +58,7 @@
       "text": "Know that plants require minerals to maintain healthy growth and life processes (limited to magnesium to make chlorophyll and nitrates to make protein).",
       "code": "S-07-A-04",
       "level": "Knowledge",
+      "client_level": "Knowledge",
       "pages": [
         16,
         17
@@ -66,6 +70,7 @@
       "text": "Explain that the structure of leaves is adapted to the process of photosynthesis.",
       "code": "S-07-A-05",
       "level": "Understanding",
+      "client_level": "Understanding",
       "pages": [
         7,
         8,
@@ -79,6 +84,7 @@
       "text": "Describe the process of respiration and write word equation for it.",
       "code": "S-07-A-06",
       "level": "Understanding",
+      "client_level": "Understanding",
       "pages": [
         14,
         15,
@@ -91,6 +97,7 @@
       "text": "Compare and contrast the process of photosynthesis and respiration.",
       "code": "S-07-A-06",
       "level": "Understanding",
+      "client_level": "Understanding",
       "pages": [
         15,
         16
@@ -101,7 +108,8 @@
       "number": 8,
       "text": "Investigate the phenomenon of transpiration and its importance in plants (wind, temperature, light, humidity affecting rate of transpiration in plants).",
       "code": "S-07-A-07",
-      "level": "Evaluate",
+      "level": "Application",
+      "client_level": "Evaluate",
       "pages": [
         9,
         10,
@@ -115,7 +123,8 @@
       "number": 9,
       "text": "Explore and apply natural raise of water based on the principle of transpiration.",
       "code": "S-07-A-08",
-      "level": "Evaluate",
+      "level": "Application",
+      "client_level": "Evaluate",
       "pages": [
         10,
         11

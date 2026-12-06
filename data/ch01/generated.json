@@ -18,7 +18,7 @@
       "slo_ids": [
         "S-07-A-01"
       ],
-      "cognitive_level": "Evaluate",
+      "cognitive_level": "Application",
       "source": "generated",
       "generated_note": "(Newly generated - SLO S-07-A-01, extra MCQ)",
       "question_page": 8,
@@ -196,7 +196,7 @@
       "slo_ids": [
         "S-07-A-07"
       ],
-      "cognitive_level": "Evaluate",
+      "cognitive_level": "Application",
       "source": "generated",
       "generated_note": "(Newly generated - SLO S-07-A-07, extra MCQ)",
       "question_page": 11,
@@ -225,7 +225,7 @@
       "slo_ids": [
         "S-07-A-08"
       ],
-      "cognitive_level": "Evaluate",
+      "cognitive_level": "Application",
       "source": "generated",
       "generated_note": "(Newly generated - SLO S-07-A-08, extra MCQ)",
       "question_page": 11,

@@ -21,7 +21,9 @@ TextPart = Literal["content", "slo_list", "key_points", "exercise"]
 QUOTABLE_PARTS: frozenset[str] = frozenset({"content", "key_points"})
 
 
-LevelGroup = Literal["lower", "middle", "higher"]
+# Four groups (client, 2026-12-06, ADR 0007), in order from easiest to most practical.
+LevelGroup = Literal["knowledge", "understanding", "application", "practical"]
+LEVEL_GROUP_ORDER: tuple[str, ...] = ("knowledge", "understanding", "application", "practical")
 SLO_CODE_PATTERN = r"^S-\d{2}-[A-Z]-\d{2}$"  # client's code, e.g. S-07-A-06
 
 
@@ -32,15 +34,26 @@ class LevelGroups(BaseModel):
 
     source: str
     groups: dict[LevelGroup, list[str]]
+    # The client's word -> the name the app shows (Evaluate, Analysis, Analyze -> Application).
+    display: dict[str, str] = {}
 
     @model_validator(mode="after")
     def every_group_once(self) -> "LevelGroups":
-        if set(self.groups) != {"lower", "middle", "higher"}:
-            raise ValueError("levels.json needs exactly the groups lower, middle, higher")
+        if set(self.groups) != set(LEVEL_GROUP_ORDER):
+            raise ValueError(f"levels.json needs exactly the groups {', '.join(LEVEL_GROUP_ORDER)}")
         names = [name for names in self.groups.values() for name in names]
         if not all(names) or len(names) != len(set(names)):
             raise ValueError("each level name must be non-empty and in exactly one group")
+        for word, shown in self.display.items():
+            if word in names:
+                raise ValueError(f"{word} is both a level and a display alias")
+            if shown not in names:
+                raise ValueError(f"display alias {word} -> {shown}: {shown} is not in a group")
         return self
+
+    def shown_as(self, level: str) -> str:
+        """The level name the app uses for the client's word (Evaluate -> Application)."""
+        return self.display.get(level, level)
 
     def group_of(self, level: str) -> LevelGroup | None:
         for group, names in self.groups.items():
@@ -56,7 +69,8 @@ class Slo(BaseModel):
     number: int = Field(ge=1)
     text: str = Field(min_length=10)
     code: str = Field(pattern=SLO_CODE_PATTERN)  # from the client's coded SLO list
-    level: str = Field(min_length=1)  # cognitive level from the client's list
+    level: str = Field(min_length=1)  # cognitive level as the app shows it (ADR 0007)
+    client_level: str = Field(min_length=1)  # the client's own word, e.g. Evaluate
     pages: list[int] = Field(min_length=1)  # printed pages that teach this SLO
 
     @field_validator("text")

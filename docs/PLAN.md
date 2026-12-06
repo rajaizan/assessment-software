@@ -73,13 +73,32 @@ Owner is Claude unless marked "Izan". Status: todo / doing / done / dropped.
 Also open:
 - Izan's check of the Urdu wording in `docs/urdu-review.md` (task 3.0b).
 - The app's real name ("Paper Maker" / "پیپر میکر" is a placeholder, `app.name` in the message files).
-- Term Exam (later): which chapters make up each term? Asked 2026-12-01, not answered yet;
-  until then Term Exam is shown disabled "Coming soon" (`listChapters().termExam`).
+- Term Exam (later): the client's list gives the terms – Term-I = Ch 1, 2, 4, 5, 9, 11;
+  Term-II = Ch 3, 6, 7, 8, 10, 12. Term Exam stays disabled "Coming soon" until built.
 
 Developer notes (Node, Next 16 quirks, fonts, print check, test tricks): `web/README.md`.
 
-## Phase 5 – After stakeholder approval
-Add chapters one at a time: Izan types SLOs (with codes and levels) → transcribe →
+## Phase 5 – All chapters (Izan, 2026-12-06)
+Codes and levels for every chapter: `docs/client-slo-list.md` (client's DCRD list). Per chapter:
+coverage check → bank → tests → push → next. Claude types `slos.txt` and approves its own
+mapping and answers after checking the page images; Izan is asked only for real decisions.
+
+| # | Task | Done when | Pri | Status |
+|---|---|---|---|---|
+| 5.0 | Four level groups, Evaluate/Analysis shown as Application, one chapter at a time in step 1 (ADR 0007) | Tests pass; Ch1 shows Application; 4 groups on the difficulty step EN + UR | M | done (2026-12-06: presets 60/30/5/5, 40/40/10/10, 20/40/20/20; 87 pytest + 107 Vitest; checked in the browser EN + UR) |
+| 5.2 | Chapter 2 bank | `run_chapter.py 2` passes; app shows Ch2 | M | todo |
+| 5.3 | Chapter 3 bank | same | M | todo |
+| 5.4 | Chapter 4 bank | same | M | todo |
+| 5.5 | Chapter 5 bank | same | M | todo |
+| 5.6 | Chapter 6 bank | same | M | todo |
+| 5.7 | Chapter 7 bank | same | M | todo |
+| 5.8 | Chapter 8 bank | same | M | todo |
+| 5.9 | Chapter 9 bank | same | M | todo |
+| 5.10 | Chapter 10 bank | same | M | todo |
+| 5.11 | Chapter 11 bank | same | M | todo |
+| 5.12 | Chapter 12 bank | same | M | todo |
+
+Before ADR 0007 the plan was: Izan types SLOs (with codes and levels) → transcribe →
 exercise → mapping → answers → extras → bank (`pipeline/run_chapter.py N`), using the
 Phase 1 pipeline unchanged. Claude verifies answers itself (page images, web check);
 Izan is asked only for real confusion or decisions (Izan, 2026-11-29). Later still: Classes
@@ -107,7 +126,7 @@ Schema: `pipeline/schemas.py` (`Question`); checks: `pipeline/validate_questions
    question of a requested type. If total count < number of SLOs → warning.
    Coverage prefers the question type with the most free slots, so scarce slots stay free.
 3. Fill the rest of each type's count at random, aiming at the difficulty target.
-   If a level runs short, take from the nearest level (lower ↔ middle ↔ higher) and add a note.
+   If a level runs short, take from the nearest level (Knowledge ↔ Understanding ↔ Application ↔ Practical) and add a note.
    A rebalance pass then swaps same-type questions toward the target without losing coverage.
    Papers are seeded: the same request and seed give the same paper.
 4. No duplicate questions. Locked questions are kept on regenerate.
@@ -116,15 +135,16 @@ Schema: `pipeline/schemas.py` (`Question`); checks: `pipeline/validate_questions
    The server keeps no paper: the browser sends the ids it shows.
 
 ### Difficulty presets (approved, % of questions per level group)
-| Preset | Lower | Middle | Higher |
-|---|---|---|---|
-| Easy | 60 | 30 | 10 |
-| Balanced | 40 | 40 | 20 |
-| Challenging | 20 | 40 | 40 |
+| Preset | Knowledge | Understanding | Application | Practical |
+|---|---|---|---|---|
+| Easy | 60 | 30 | 5 | 5 |
+| Balanced | 40 | 40 | 10 | 10 |
+| Challenging | 20 | 40 | 20 | 20 |
 
-Level groups (client-approved): **Lower** = Knowledge; **Middle** = Understanding;
-**Higher** = Application, Analysis, Evaluate (anything above Understanding).
-Stored in `data/levels.json`.
+Level groups (client, 2026-12-06, ADR 0007): **Knowledge**; **Understanding**;
+**Application** = Application, Analysis/Analyze, Evaluate (all shown as "Application");
+**Practical** = P-M Set, P-M Mechanism, P-M Guided Response, Create, Affective (Organizing).
+Stored in `data/levels.json`. (Until 2026-12-06: lower / middle / higher, 60-30-10 etc.)
 
 ### Paper layout (A4) – kept from the old plan
 Header (school, class, subject, chapter, date, total marks, time, Name / Roll No);
@@ -138,7 +158,7 @@ generated-question notes, and (checkbox) SLO codes.
    client's coded list. Codes: S-07-A-01…05 = book SLOs 1…5, **S-07-A-06 = book SLOs 6 + 7**,
    S-07-A-07 = book SLO 8, S-07-A-08 = book SLO 9 (order approved by the client).
 2. Level groups: Lower = Knowledge, Middle = Understanding, Higher = Application,
-   Analysis, Evaluate.
+   Analysis, Evaluate. (Replaced 2026-12-06 by four groups, ADR 0007.)
 3. Extra MCQs: 1 per SLO code (8).
 4. Generated-question notes: answer key only.
 5. Cognitive levels: shown on the review (swap/lock) screen and in the answer key,
@@ -170,6 +190,6 @@ pipeline/        Python: render pages, schemas, build text, validator, build_ban
 data/pages/      page images (git-ignored)
 data/book.json   chapters + page ranges
 data/chXX/       slos.txt/json, slo_pages.json, pages/, text.json, figures.json, exercise.json, bank.json, coverage.md
-data/levels.json cognitive levels → lower / middle / higher
+data/levels.json cognitive levels → knowledge / understanding / application / practical
 web/             Next.js app: UI + backend route handlers (web/lib/server/ holds all selection logic)
 ```

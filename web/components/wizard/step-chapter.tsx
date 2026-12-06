@@ -4,17 +4,16 @@ import { BookOpen, Lock } from "lucide-react";
 
 import { useI18n } from "@/components/i18n/provider";
 import { Badge } from "@/components/ui/badge";
-import { Checkbox } from "@/components/ui/checkbox";
 import type { BookSummary, ChapterSummary } from "@/lib/server/catalog";
 
-/** Step 1: book → chapter(s). Only chapters with a question bank are active (task 3.1). */
+/** Step 1: book → one chapter. Only chapters with a question bank are active (task 3.1). */
 export function StepChapter(props: {
   book: BookSummary;
   chapters: ChapterSummary[];
   selectedBook: string | null;
   selected: number[];
   onBook: (id: string) => void;
-  onToggle: (chapter: number) => void;
+  onChoose: (chapter: number) => void;
 }) {
   const { messages: m, t } = useI18n();
   const { book } = props;
@@ -47,14 +46,14 @@ export function StepChapter(props: {
         </button>
       </section>
 
-      <div role="group" aria-disabled={!bookOn} className={bookOn ? "" : "pointer-events-none opacity-50"}>
-        <h2 className="text-sm font-bold text-muted-foreground">{m.steps.chapter}</h2>
-        <p className="mt-1 text-xs text-muted-foreground">{m.chapterStep.onlyFirst}</p>
-        <ul className="mt-3 grid gap-2.5 sm:grid-cols-2">
+      <div aria-disabled={!bookOn} className={bookOn ? "" : "pointer-events-none opacity-50"}>
+        <h2 id="chapter-heading" className="text-sm font-bold text-muted-foreground">{m.steps.chapter}</h2>
+        <p className="mt-1 text-xs text-muted-foreground">{m.chapterStep.oneChapter}</p>
+        <ul role="radiogroup" aria-labelledby="chapter-heading" className="mt-3 grid gap-2.5 sm:grid-cols-2">
           {props.chapters.map((chapter) => (
             <li key={chapter.number}>
               {chapter.active ? (
-                <ActiveChapter chapter={chapter} on={props.selected.includes(chapter.number)} onToggle={props.onToggle} />
+                <ActiveChapter chapter={chapter} on={props.selected.includes(chapter.number)} onChoose={props.onChoose} />
               ) : (
                 <LockedChapter chapter={chapter} />
               )}
@@ -71,17 +70,21 @@ export function StepChapter(props: {
           </span>
           <span className="mt-1 block text-sm text-muted-foreground">{m.chapterStep.termExamNote}</span>
         </span>
-        <Checkbox disabled aria-label={m.chapterStep.termExam} className="mt-1" />
+        <span aria-hidden className="mt-1 size-5 rounded-full border-2 border-input bg-muted" />
       </div>
     </div>
   );
 }
 
-function ActiveChapter({ chapter, on, onToggle }: { chapter: ChapterSummary; on: boolean; onToggle: (n: number) => void }) {
+function ActiveChapter({ chapter, on, onChoose }: { chapter: ChapterSummary; on: boolean; onChoose: (n: number) => void }) {
   const { t } = useI18n();
   return (
-    <label
-      className={`flex cursor-pointer items-start gap-3 rounded-xl border-2 bg-card p-3.5 transition-colors ${
+    <button
+      type="button"
+      role="radio"
+      aria-checked={on}
+      onClick={() => onChoose(chapter.number)}
+      className={`flex w-full items-start gap-3 rounded-xl border-2 bg-card p-3.5 text-start transition-colors ${
         on ? "border-primary shadow-[inset_4px_0_0_var(--primary)] rtl:shadow-[inset_-4px_0_0_var(--primary)]" : "border-border hover:border-input"
       }`}
     >
@@ -90,15 +93,17 @@ function ActiveChapter({ chapter, on, onToggle }: { chapter: ChapterSummary; on:
         <span className="ltr block font-bold">{chapter.title}</span>
         <span className="block text-xs text-muted-foreground">{t((x) => x.chapterStep.pages, { from: chapter.pages[0], to: chapter.pages[1] })}</span>
       </span>
-      <Checkbox checked={on} onCheckedChange={() => onToggle(chapter.number)} className="mt-1 size-5" />
-    </label>
+      <span className={`mt-1 grid size-5 shrink-0 place-items-center rounded-full border-2 ${on ? "border-primary" : "border-input"}`} aria-hidden>
+        {on && <span className="size-2.5 rounded-full bg-primary" />}
+      </span>
+    </button>
   );
 }
 
 function LockedChapter({ chapter }: { chapter: ChapterSummary }) {
   const { messages: m, t } = useI18n();
   return (
-    <div aria-disabled="true" title={m.chapterStep.onlyFirst} className="flex items-start gap-3 rounded-xl border border-border bg-muted p-3.5 text-muted-foreground">
+    <div aria-disabled="true" title={m.chapterStep.notReady} className="flex items-start gap-3 rounded-xl border border-border bg-muted p-3.5 text-muted-foreground">
       <span className="flex-1">
         <span className="block text-xs font-bold">{t((x) => x.chapterStep.chapter, { number: chapter.number })}</span>
         <span className="ltr block font-semibold">{chapter.title}</span>

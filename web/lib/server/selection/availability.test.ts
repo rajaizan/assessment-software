@@ -12,7 +12,7 @@ describe("availability (task 2.3)", () => {
     const a = availability(ALL, data);
     expect(a.total).toBe(36);
     expect([a.byType.mcq.total, a.byType.short.total, a.byType.long.total]).toEqual([20, 12, 4]);
-    const groups = a.byGroup.lower + a.byGroup.middle + a.byGroup.higher;
+    const groups = a.byGroup.knowledge + a.byGroup.understanding + a.byGroup.application;
     expect(groups).toBe(36);
   });
 
@@ -26,10 +26,10 @@ describe("availability (task 2.3)", () => {
   });
 
   it("uses the first code's level group", () => {
-    // B9 is [S-07-A-05 Understanding, S-07-A-07 Evaluate] → middle; the rest are Evaluate → higher
+    // B9 is [S-07-A-05 Understanding, S-07-A-07 Application] → understanding; the rest are Application
     const a = availability(["S-07-A-07", "S-07-A-08"], data);
-    expect(a.byGroup).toEqual({ lower: 0, middle: 1, higher: 4 });
-    expect(a.byType.short.byGroup).toEqual({ lower: 0, middle: 1, higher: 2 });
+    expect(a.byGroup).toEqual({ knowledge: 0, understanding: 1, application: 4, practical: 0 });
+    expect(a.byType.short.byGroup).toEqual({ knowledge: 0, understanding: 1, application: 2, practical: 0 });
   });
 
   it("counts one Knowledge SLO", () => {
@@ -37,7 +37,7 @@ describe("availability (task 2.3)", () => {
     expect(a.total).toBe(3);
     expect(a.byType.mcq.total).toBe(2);
     expect(a.byType.short.total).toBe(1);
-    expect(a.byGroup).toEqual({ lower: 3, middle: 0, higher: 0 });
+    expect(a.byGroup).toEqual({ knowledge: 3, understanding: 0, application: 0, practical: 0 });
   });
 
   it("leaves out questions that are not approved", () => {

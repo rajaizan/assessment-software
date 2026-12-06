@@ -15,7 +15,7 @@ export type StepKey = (typeof STEPS)[number];
 
 export const PRESET_NAMES = ["none", "easy", "balanced", "challenging", "custom"] as const;
 export type PresetChoice = (typeof PRESET_NAMES)[number];
-export type LevelPercent = { lower: number; middle: number; higher: number };
+export type LevelPercent = { knowledge: number; understanding: number; application: number; practical: number };
 export type Counts = { mcq: number; short: number; long: number };
 
 export interface WizardState {
@@ -42,13 +42,13 @@ export const INITIAL: WizardState = {
   chapters: [],
   slos: [],
   preset: "none",
-  custom: { lower: 40, middle: 40, higher: 20 },
+  custom: { knowledge: 40, understanding: 40, application: 10, practical: 10 },
   counts: { mcq: 0, short: 0, long: 0 },
   paper: null,
   paperFor: null,
   locked: [],
 };
-const KEY = "paper-maker.wizard.v2";
+const KEY = "paper-maker.wizard.v3"; // v3: four level groups (ADR 0007)
 
 /** Accept a stored value only if it has the right shape. */
 export function readStored(raw: string | null): WizardState | null {
@@ -65,7 +65,7 @@ export function readStored(raw: string | null): WizardState | null {
     if (!(PRESET_NAMES as readonly string[]).includes(preset)) return null;
     const custom = value.custom ?? INITIAL.custom;
     const percent = (n: unknown) => Number.isInteger(n) && (n as number) >= 0 && (n as number) <= 100;
-    if (!percent(custom.lower) || !percent(custom.middle) || !percent(custom.higher)) return null;
+    if (![custom.knowledge, custom.understanding, custom.application, custom.practical].every(percent)) return null;
     const counts = value.counts ?? INITIAL.counts;
     if (!percent(counts.mcq) || !percent(counts.short) || !percent(counts.long)) return null;
     // a saved paper is only a convenience: drop it (not the other choices) if it looks wrong

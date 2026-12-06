@@ -27,9 +27,9 @@ describe("wizard state (task 3.1)", () => {
 
   it("sends the difficulty the way the backend expects it", () => {
     expect(difficultyOf({ ...INITIAL, preset: "easy" })).toEqual({ preset: "easy" });
-    expect(difficultyOf({ ...INITIAL, preset: "custom", custom: { lower: 50, middle: 40, higher: 10 } })).toEqual({
+    expect(difficultyOf({ ...INITIAL, preset: "custom", custom: { knowledge: 50, understanding: 40, application: 10, practical: 0 } })).toEqual({
       preset: "custom",
-      custom: { lower: 50, middle: 40, higher: 10 },
+      custom: { knowledge: 50, understanding: 40, application: 10, practical: 0 },
     });
   });
 
@@ -41,16 +41,16 @@ describe("wizard state (task 3.1)", () => {
       chapters: [1],
       slos: ["S-07-A-01"],
     });
-    expect(readStored('{"step":2,"book":null,"chapters":[],"preset":"custom","custom":{"lower":50,"middle":40,"higher":10}}')).toMatchObject({
+    expect(readStored('{"step":2,"book":null,"chapters":[],"preset":"custom","custom":{"knowledge":50,"understanding":40,"application":10,"practical":0}}')).toMatchObject({
       preset: "custom",
-      custom: { lower: 50, middle: 40, higher: 10 },
+      custom: { knowledge: 50, understanding: 40, application: 10, practical: 0 },
     });
     expect(readStored('{"step":2,"book":null,"chapters":[],"preset":"hard"}')).toBeNull();
     expect(readStored('{"step":3,"book":null,"chapters":[],"counts":{"mcq":10,"short":4,"long":1}}')?.counts).toEqual({ mcq: 10, short: 4, long: 1 });
     expect(readStored('{"step":3,"book":null,"chapters":[],"counts":{"mcq":-1,"short":0,"long":0}}')).toBeNull();
     // saved before counts existed: start at zero
     expect(readStored('{"step":0,"book":null,"chapters":[]}')?.counts).toEqual({ mcq: 0, short: 0, long: 0 });
-    expect(readStored('{"step":2,"book":null,"chapters":[],"custom":{"lower":150,"middle":0,"higher":0}}')).toBeNull();
+    expect(readStored('{"step":2,"book":null,"chapters":[],"custom":{"knowledge":150,"understanding":0,"application":0,"practical":0}}')).toBeNull();
     // saved before SLOs existed: start with none
     expect(readStored('{"step":0,"book":null,"chapters":[]}')?.slos).toEqual([]);
     expect(readStored('{"step":1,"book":null,"chapters":[],"slos":[7]}')).toBeNull();

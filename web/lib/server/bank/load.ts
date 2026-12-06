@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import type { z } from "zod";
 
-import { bankSchema, chapterSlosSchema, levelsSchema, type LevelGroup, type Question } from "./schema";
+import { bankSchema, chapterSlosSchema, LEVEL_GROUPS, levelsSchema, type LevelGroup, type Question } from "./schema";
 
 /** One client SLO code, which may cover several book SLOs (Ch1: S-07-A-06 = book SLOs 6 + 7). */
 export interface SloCode {
@@ -72,7 +72,7 @@ export function loadChapter(chapter: number, dataDir: string = defaultDataDir())
   const levels = parse(levelsSchema, path.join(dataDir, "levels.json"));
 
   const groupOf = new Map<string, LevelGroup>();
-  for (const group of ["lower", "middle", "higher"] as const) {
+  for (const group of LEVEL_GROUPS) {
     for (const name of levels.groups[group]) groupOf.set(name, group);
   }
 

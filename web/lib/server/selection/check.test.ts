@@ -21,7 +21,7 @@ describe("checkRequest (task 2.6): every message, with its code", () => {
     expect(result.marks).toEqual({ mcq: 1, short: 2, long: 5 });
     expect([result.totalQuestions, result.totalMarks]).toEqual([15, 10 * 1 + 4 * 2 + 1 * 5]);
     expect(result.availability?.total).toBe(36);
-    expect(result.target).toEqual({ lower: 6, middle: 6, higher: 3 });
+    expect(result.target).toEqual({ knowledge: 6, understanding: 6, application: 2, practical: 1 });
   });
 
   it("no SLO selected", () => {
@@ -55,7 +55,7 @@ describe("checkRequest (task 2.6): every message, with its code", () => {
   });
 
   it("custom percentages that do not add up to 100", () => {
-    const result = checkRequest(input({ difficulty: { preset: "custom", custom: { lower: 50, middle: 30, higher: 10 } } }), data);
+    const result = checkRequest(input({ difficulty: { preset: "custom", custom: { knowledge: 50, understanding: 30, application: 10, practical: 0 } } }), data);
     expect(result.errors).toEqual([
       {
         field: "difficulty.custom",
@@ -68,7 +68,7 @@ describe("checkRequest (task 2.6): every message, with its code", () => {
 
   it("lists several errors at once", () => {
     const result = checkRequest(
-      input({ counts: { mcq: 99, short: 0, long: 0 }, difficulty: { preset: "custom", custom: { lower: 100, middle: 10, higher: 0 } } }),
+      input({ counts: { mcq: 99, short: 0, long: 0 }, difficulty: { preset: "custom", custom: { knowledge: 100, understanding: 10, application: 0, practical: 0 } } }),
       data,
     );
     expect(result.errors.map((e) => e.field)).toEqual(["counts.mcq", "difficulty.custom"]);
@@ -98,8 +98,14 @@ describe("checkRequest (task 2.6): every message, with its code", () => {
     expect(result.notes).toEqual([
       {
         code: "preset_cannot_meet",
-        text: "The preset wants 9 lower-level question(s); at most 7 are possible, so the rest will come from the nearest level.",
-        params: { wanted: 9, group: "lower", possible: 7 },
+        text: "The preset wants 9 Knowledge-level question(s); at most 7 are possible, so the rest will come from the nearest level.",
+        params: { wanted: 9, group: "knowledge", possible: 7 },
+      },
+      {
+        // Chapter 1 has no Practical SLO: the 5% Practical share comes from the nearest level
+        code: "preset_cannot_meet",
+        text: "The preset wants 1 Practical-level question(s); at most 0 are possible, so the rest will come from the nearest level.",
+        params: { wanted: 1, group: "practical", possible: 0 },
       },
     ]);
   });

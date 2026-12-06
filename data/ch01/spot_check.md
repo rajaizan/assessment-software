@@ -4,7 +4,7 @@
 
 ## 1. Extra MCQs written by Claude (8)
 
-### Extra 1 · MCQ · S-07-A-01 (Evaluate) · `ch01-q901`
+### Extra 1 · MCQ · S-07-A-01 (Application) · `ch01-q901`
 
 - **Question:** What are the two major organ systems of a plant?
 - **Options:** Dermal system and ground system / Root system and shoot system / Xylem system and phloem system / Leaf system and flower system
@@ -59,7 +59,7 @@
 - **Why check:** (Newly generated - SLO S-07-A-06, extra MCQ) — written by Claude, not from the exercise.
 - **Your verdict:** OK / Not OK (write why)
 
-### Extra 7 · MCQ · S-07-A-07 (Evaluate) · `ch01-q907`
+### Extra 7 · MCQ · S-07-A-07 (Application) · `ch01-q907`
 
 - **Question:** Which process lowers the temperature around the plants and causes cooling?
 - **Options:** Respiration / Photosynthesis / Transpiration / Glycolysis
@@ -68,7 +68,7 @@
 - **Why check:** (Newly generated - SLO S-07-A-07, extra MCQ) — written by Claude, not from the exercise.
 - **Your verdict:** OK / Not OK (write why)
 
-### Extra 8 · MCQ · S-07-A-08 (Evaluate) · `ch01-q908`
+### Extra 8 · MCQ · S-07-A-08 (Application) · `ch01-q908`
 
 - **Question:** For water to flow upward, the pressure in leaves must be:
 - **Options:** Lower than that of roots / More than that of roots / The same as that of roots / Lower than that of soil
@@ -110,7 +110,7 @@
 - **Why check:** Respiration uses oxygen (page 15 table), so 'it provides oxygen' and 'all of the above' are wrong.
 - **Your verdict:** OK / Not OK (write why)
 
-### Exercise B2 · Short · S-07-A-07 (Evaluate) · `ch01-q102`
+### Exercise B2 · Short · S-07-A-07 (Application) · `ch01-q102`
 
 - **Question:** How will the following conditions affect the rate of transpiration? a. Rainy season b. A hot afternoon c. Cold winds
 - **Answer:** a. Rainy season: there is more water vapour in the air, so humidity is high. The rate of transpiration decreases. b. A hot afternoon: increase in temperature decreases the humidity and opens the stomata. Light also opens the stomata. The rate of transpiration increases. c. Cold winds: with wind, the saturated air around the leaves is removed, so the rate increases. But the low temperature lowers the rate.
@@ -121,7 +121,7 @@
 - **Why check:** Part c is worked out from two book facts (wind raises the rate; higher temperature raises it). The book does not talk about cold winds directly.
 - **Your verdict:** OK / Not OK (write why)
 
-### Exercise B5 · Short · S-07-A-01 (Evaluate) · `ch01-q105`
+### Exercise B5 · Short · S-07-A-01 (Application) · `ch01-q105`
 
 - **Question:** a. Highlight the dermal tissues in the given picture of the plant structure. b. Mention their functions. c. How will it affect the plants' functions if the dermal tissues be removed from the leaf cells?
 - **Answer:** a. The upper and lower epidermis of the leaf are dermal tissues. Their cells are epidermal cells, stomata and trichomes. b. Dermal tissues form the protective covering of the plant organs. In leaves, they control gaseous exchange through stomata. c. Without dermal tissues the leaf would have no protective covering and no waxy cuticle. It could not control gaseous exchange.
@@ -171,7 +171,7 @@
 - **Book page 13:** "It takes place in leaves mainly, where chloroplast is present."
 - **Your verdict:** OK / Not OK (write why)
 
-### Exercise B4 · Short · S-07-A-08, S-07-A-07 (Evaluate) · `ch01-q104`
+### Exercise B4 · Short · S-07-A-08, S-07-A-07 (Application) · `ch01-q104`
 
 - **Question:** a. Name the factors that help in the movement of water in long xylem tubes. b. Define transpiration.
 - **Answer:** a. Cohesion: water molecules join together and drag themselves up in the xylem. Adhesion: the force of attraction between xylem walls and water causes capillary action. These two factors along with suction pressure (due to transpiration) develop a continuous column of water in the xylem vessel. b. Transpiration is the loss of water from the aerial parts of the plants, such as leaves and stems.

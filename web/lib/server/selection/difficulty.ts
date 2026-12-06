@@ -2,14 +2,14 @@ import { LEVEL_GROUPS, type LevelGroup } from "../bank/schema";
 import { BadRequestError } from "../errors";
 
 /**
- * Difficulty presets (approved by Izan and the client, 2026-11-26): the share of the
+ * Difficulty presets (approved by Izan and the client, 2026-11-26; four groups 2026-12-06, ADR 0007): the share of the
  * paper wanted from each level group. A preset is a target, not a hard rule.
  */
 
 export const PRESETS = {
-  easy: { lower: 60, middle: 30, higher: 10 },
-  balanced: { lower: 40, middle: 40, higher: 20 },
-  challenging: { lower: 20, middle: 40, higher: 40 },
+  easy: { knowledge: 60, understanding: 30, application: 5, practical: 5 },
+  balanced: { knowledge: 40, understanding: 40, application: 10, practical: 10 },
+  challenging: { knowledge: 20, understanding: 40, application: 20, practical: 20 },
 } as const satisfies Record<string, Record<LevelGroup, number>>;
 
 export type PresetName = keyof typeof PRESETS;
