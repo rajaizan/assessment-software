@@ -1,0 +1,14 @@
+[BOX How to read periodic table?] Atomic number → 6; Element symbol → C; Element name → Carbon; Atomic mass → 12.011
+[BOX Independent Activity # 4] Make chronological [timeline?] showing the history of [periodic?] table. Prepare a chart and display [in?] the class.
+## Key Points
+- A subatomic particle with a negative charge is called electron.
+- A subatomic particle with a positive charge is called proton.
+- A subatomic particle of about the same mass that of a proton but no electric charge is called neutron.
+- The number of protons present in an atom is termed as its atomic number.
+- Mass number of an atom is total number of protons and neutrons present in an atom.
+- The arrangement of electrons in different shells is known as electronic configuration.
+- The systematic arrangement of elements into groups and periods is called periodic table.
+- Horizontal rows in the periodic table are called periods and vertical columns are called groups.
+## Exercise
+## A Choose the correct option against each statement.
+- 1. The building block of matter is atom. The reason for this concept was that atom is considered as: a. the smallest particle b. divisible particle c. un-divisible particle d. only available particle

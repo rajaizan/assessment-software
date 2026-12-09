@@ -1,0 +1,18 @@
+# Chapter 4 – Structure of an Atom – SLOs (book page 64)
+# Typed by Claude from the book page image (data/pages/p067.png), exactly as printed, one per line,
+# and from the client's coded SLO list (docs/client-slo-list.md) for the code and level.
+# Each line: number and a full stop, then the statement, then | client code | cognitive level.
+# Codes and levels come from the client's coded SLO list (the book prints none).
+# Here each book SLO has its own code (S-07-B-01 ... S-07-B-08), in the same order; matched by meaning.
+# Book SLO 1 says "in terms of atom and molecules"; the client's S-07-B-01 says "in terms of electrons,
+# protons, and neutrons" - same SLO (structure of an atom), the book's wording is kept.
+# Lines starting with # are ignored.
+
+1. Describe the structure of atom in terms of atom and molecules. | S-07-B-01 | Knowledge
+2. Describe an atom as an electrically neutral entity. | S-07-B-02 | Knowledge
+3. Differentiate between atomic number and mass number. | S-07-B-03 | Analyze
+4. Determine the atomic number and mass number of elements on the basis of the number of protons, electrons and neutrons. | S-07-B-04 | Understanding
+5. Show the arrangement of electrons in K, L and M shells of elements. | S-07-B-05 | Application
+6. Draw the atomic structure of the first eighteen elements of the periodic table. | S-07-B-06 | Application
+7. Explain that periodic table is a way to organize elements in a systematic order. | S-07-B-07 | Understanding
+8. Recognise periods and groups in the Periodic Table. | S-07-B-08 | Knowledge

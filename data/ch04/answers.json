@@ -1,0 +1,462 @@
+{
+  "chapter": 4,
+  "note": "Answers to the exercise, written by Claude only from the chapter text and checked by Claude against the page images, 2026-12-08. Each source = printed page + exact words. not_in_book = the chapter never states the answer; checked online (ADR 0008). needs_izan = the scan or the book does not settle it; Izan decides.",
+  "answers": {
+    "ch04-ex-a01": {
+      "answer": "un-divisible particle",
+      "not_in_book": {
+        "note": "The chapter does not say why the atom was taken as the building block; page 65 only says the discovery of the electron showed the atom is divisible. Dalton's atomic theory took the atom as the smallest particle that cannot be divided.",
+        "sources": [
+          {
+            "title": "LibreTexts: Indivisible - The Atomic Theory",
+            "url": "https://chem.libretexts.org/Courses/Victor_Valley_College/VVC_Chemistry_100/04%3A_Atoms_and_Elements/4.02%3A_Indivisible_-_The_Atomic_Theory"
+          },
+          {
+            "title": "Britannica: Dalton's atomic theory",
+            "url": "https://www.britannica.com/science/atom/Daltons-atomic-theory"
+          }
+        ]
+      },
+      "check_note": "One letter at the right edge of the scan is cut off; the word is completed from the rest of the line ('ato' + cut letter, followed by 'is considered as' = atom). Checked by Claude against the page image, 2026-12-08. Answer not stated in the chapter; checked online (ADR 0008)."
+    },
+    "ch04-ex-a02": {
+      "answer": "no charge",
+      "answer_sources": [
+        {
+          "page": 74,
+          "excerpt": "A subatomic particle of about the same mass that of a proton but no electric charge is called neutron."
+        },
+        {
+          "page": 66,
+          "excerpt": "So, it is electrically neutral."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch04-ex-a03": {
+      "answer": "197",
+      "answer_sources": [
+        {
+          "page": 67,
+          "excerpt": "So, mass number is calculated by adding the number of protons and neutrons."
+        },
+        {
+          "page": 68,
+          "excerpt": "Mass number = number of protons + number of neutron"
+        }
+      ],
+      "check_note": "Book method: 79 protons + 118 neutrons = 197. Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch04-ex-a04": {
+      "answer": "7",
+      "answer_sources": [
+        {
+          "page": 68,
+          "excerpt": "Mass number = number of protons + number of neutron"
+        },
+        {
+          "page": 67,
+          "excerpt": "So, mass number is calculated by adding the number of protons and neutrons."
+        }
+      ],
+      "check_note": "Book formula: 15 = 8 + neutrons, so neutrons = 15 - 8 = 7. Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch04-ex-a05": {
+      "answer": "proton, neutron",
+      "answer_sources": [
+        {
+          "page": 67,
+          "excerpt": "All the mass of an atom of an element resides in its nucleus and nucleus contains protons and neutrons."
+        },
+        {
+          "page": 65,
+          "excerpt": "Proton is found in the nucleus of the atom."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch04-ex-a06": {
+      "answer": "K",
+      "answer_sources": [
+        {
+          "page": 70,
+          "excerpt": "‘K’ shell can accommodate 2 electrons"
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch04-ex-a07": {
+      "answer": "atomic number",
+      "answer_sources": [
+        {
+          "page": 74,
+          "excerpt": "The number of protons present in an atom is termed as its atomic number."
+        },
+        {
+          "page": 67,
+          "excerpt": "It is represented by ‘Z’."
+        }
+      ],
+      "check_note": "Page 67: under the heading Atomic Number, 'It is represented by Z' follows the definition (whose word 'atomic' is cut at the right edge); mass number is 'A'. Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch04-ex-a08": {
+      "answer": "shells",
+      "answer_sources": [
+        {
+          "page": 65,
+          "excerpt": "Electrons revolve around nucleus in specific paths (shells)."
+        },
+        {
+          "page": 70,
+          "excerpt": "These orbits or pathways are called shells or energy levels."
+        }
+      ],
+      "check_note": "The question repeats page 65 almost word for word, where the paths are called shells. The book also uses 'orbits' (page 70, Fig. 4.1 'Electron orbits (shells)') but says the orbits are called shells. Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch04-ex-a09": {
+      "answer": "2,8,8,1",
+      "answer_sources": [
+        {
+          "page": 70,
+          "excerpt": "After filling ‘M’ shell for first 18 electrons"
+        },
+        {
+          "page": 70,
+          "excerpt": "new electron will move towards ‘N’ shell."
+        },
+        {
+          "page": 71,
+          "excerpt": "Argon | ₁₈Ar | K=2 L=8 M=8"
+        }
+      ],
+      "check_note": "Book method: the first 18 electrons fill K, L and M as in Argon (2, 8, 8); the 19th moves to N, so 2,8,8,1. Fig. 4.4 labels M as 18 electrons, which could tempt 2,8,9. Also confirmed online (potassium, 19 electrons, is 2,8,8,1: https://webelements.com/potassium/atoms.html). Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch04-ex-a10": {
+      "answer": "same number of shells",
+      "answer_sources": [
+        {
+          "page": 72,
+          "excerpt": "The second and third periods have eight elements in each period."
+        },
+        {
+          "page": 71,
+          "excerpt": "Lithium | ₃Li | K=2 L=1"
+        },
+        {
+          "page": 71,
+          "excerpt": "Neon | ₁₀Ne | K=2 L=8"
+        }
+      ],
+      "not_in_book": {
+        "note": "The chapter never says in words that elements of one period have the same number of shells. Table 4.2 (page 71) only shows it: the second-period elements Lithium to Neon all have K and L shells, the third-period elements Sodium to Argon all have K, L and M. Protons, neutrons and electrons all change along a period, so only 'same number of shells' fits.",
+        "sources": [
+          {
+            "title": "Wikipedia: Period (periodic table) - all elements in a row have the same number of electron shells",
+            "url": "https://en.wikipedia.org/wiki/Period_(periodic_table)"
+          },
+          {
+            "title": "Alloprof: Periods in the Periodic Table - the number of electron shells corresponds to the period number",
+            "url": "https://www.alloprof.qc.ca/en/students/vl/sciences/periods-in-the-periodic-table-s1127"
+          }
+        ]
+      },
+      "check_note": "Answer not stated in the chapter; kept and checked online by Claude (ADR 0008, 2026-12-08)."
+    },
+    "ch04-ex-b01": {
+      "answer": "Electrons move in circular orbits around the nucleus. These orbits or pathways are called shells or energy levels. They are at specific distances from the nucleus and are named K, L, M, N, O, P and Q. The shell closest to the nucleus (K) has the lowest energy; the energy increases as the number of shell increases.",
+      "answer_sources": [
+        {
+          "page": 70,
+          "excerpt": "These orbits or pathways are called shells or energy levels."
+        },
+        {
+          "page": 70,
+          "excerpt": "These shells are at specific distances from the nucleus."
+        },
+        {
+          "page": 70,
+          "excerpt": "These shells are given names as K, L, M, N, O, P and Q."
+        },
+        {
+          "page": 70,
+          "excerpt": "The shell closest to the nucleus has the lowest energy."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch04-ex-b02": {
+      "answer": "Number of protons = number of electrons = 17, so the atomic number is 17. Mass number = number of protons + number of neutrons = 17 + 18 = 35. (This is Chlorine, Cl.)",
+      "answer_sources": [
+        {
+          "page": 66,
+          "excerpt": "of electrons are equal to number of protons."
+        },
+        {
+          "page": 68,
+          "excerpt": "Mass number = number of protons + number of neutron"
+        },
+        {
+          "page": 69,
+          "excerpt": "| Chlorine (Cl) | 17 | 17 | 18 | 17 | 35 |"
+        }
+      ],
+      "check_note": "Book method and table (page 69, Chlorine row: 17, 17, 18, 17, 35). Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch04-ex-b03": {
+      "answer": "Atomic number is the total number of protons present in the nucleus of an atom; it is represented by Z. Mass number is the total number of protons and neutrons present in the nucleus of an atom; it is represented by A. For example, Carbon has six protons and 6 neutrons: its atomic number is 6 and its mass number is 12.",
+      "answer_sources": [
+        {
+          "page": 74,
+          "excerpt": "The number of protons present in an atom is termed as its atomic number."
+        },
+        {
+          "page": 74,
+          "excerpt": "Mass number of an atom is total number of protons and neutrons present in an atom."
+        },
+        {
+          "page": 67,
+          "excerpt": "It is represented by ‘A’."
+        },
+        {
+          "page": 67,
+          "excerpt": "Carbon has six protons and 6 neutrons, so its mass number is 12."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch04-ex-b04": {
+      "answer": "Draw a nucleus with protons and neutrons in it, and electrons that revolve around the nucleus in shells (electron orbits). Labels: Nucleus, Proton, Neutron, Electron, Electron orbits (shells) - as in Fig. 4.1.",
+      "answer_sources": [
+        {
+          "page": 65,
+          "excerpt": "Fig. 4.1 Structure of an atom. Labels: Electron orbits (shells); Electron; Neutron; Proton; Nucleus"
+        },
+        {
+          "page": 65,
+          "excerpt": "Electrons revolve around nucleus in specific paths (shells)."
+        },
+        {
+          "page": 67,
+          "excerpt": "nucleus contains protons and neutrons"
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch04-ex-b05": {
+      "answer": "The arrangement of electrons in different shells is known as electronic configuration.",
+      "answer_sources": [
+        {
+          "page": 74,
+          "excerpt": "The arrangement of electrons in different shells is known as electronic configuration."
+        },
+        {
+          "page": 70,
+          "excerpt": "The arrangement of electrons in different shells and sub-shells is known as electronic configuration."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch04-ex-b06": {
+      "answer": "The atomic number is the number of protons, so the atom has 14 protons. The number of electrons is equal to the number of protons, so it has 14 electrons (silicon).",
+      "answer_sources": [
+        {
+          "page": 74,
+          "excerpt": "The number of protons present in an atom is termed as its atomic number."
+        },
+        {
+          "page": 66,
+          "excerpt": "of electrons are equal to number of protons."
+        },
+        {
+          "page": 69,
+          "excerpt": "| Silicon (Si) | 14 | 14 | 14 | 14 | 28 |"
+        }
+      ],
+      "check_note": "Question line typed by Izan from the physical book (2026-12-08; cut off at the top of the scan)."
+    },
+    "ch04-ex-b07": {
+      "answer": "The systematic arrangement of elements into groups and periods is called periodic table. In it, elements are organized in increasing order of atomic number.",
+      "answer_sources": [
+        {
+          "page": 74,
+          "excerpt": "The systematic arrangement of elements into groups and periods is called periodic table."
+        },
+        {
+          "page": 72,
+          "excerpt": "These elements are organized in increasing order of atomic number."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch04-ex-b08": {
+      "answer": "Periods are the horizontal rows of the periodic table. There are seven periods; they run from left to right, and the atomic number increases from left to right. Groups are the vertical columns. There are eighteen groups; they run from top to bottom. Each group has its unique properties.",
+      "answer_sources": [
+        {
+          "page": 74,
+          "excerpt": "Horizontal rows in the periodic table are called periods and vertical columns are called groups."
+        },
+        {
+          "page": 72,
+          "excerpt": "There are seven periods. They run from left to right."
+        },
+        {
+          "page": 73,
+          "excerpt": "there are eighteen vertical columns of elements"
+        },
+        {
+          "page": 73,
+          "excerpt": "Groups run from top to bottom."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch04-ex-b09": {
+      "answer": "The element with atomic number 6 is carbon. It is in the 2nd period and group 14 of the periodic table.",
+      "answer_sources": [
+        {
+          "page": 74,
+          "excerpt": "Atomic number → 6; Element symbol → C; Element name → Carbon"
+        },
+        {
+          "page": 73,
+          "excerpt": "6 C (group 14); 7 N (group 15)"
+        }
+      ],
+      "check_note": "One letter at the right edge of the scan is cut off; the word is completed from the rest of the line ('periodi' + cut letter, followed by 'table' = periodic). Checked by Claude against the page image, 2026-12-08. Page 73 Fig. 4.6 lists 6 C (group 14) in the 2nd Period row."
+    },
+    "ch04-ex-b10": {
+      "answer": "Kr: protons = 36, electrons = 36, neutrons = 84 - 36 = 48. Rb: protons = 37, electrons = 37, neutrons = 85 - 37 = 48. (Number of protons = atomic number = number of electrons; number of neutrons = mass number - number of protons.)",
+      "answer_sources": [
+        {
+          "page": 68,
+          "excerpt": "Mass number = number of protons + number of neutron"
+        },
+        {
+          "page": 66,
+          "excerpt": "of electrons are equal to number of protons."
+        },
+        {
+          "page": 67,
+          "excerpt": "So, mass number is calculated by adding the number of protons and neutrons."
+        }
+      ],
+      "check_note": "The book prints 36 and 37 as superscripts and 84 and 85 as subscripts (the reverse of its own Table 4.2 style). Taken as atomic number 36/37 and mass number 84/85: a mass number cannot be smaller than the number of protons, and Fig. 4.6 (page 73) shows 36 Kr and 37 Rb. Confirmed online: Kr-84 has 36 protons and 48 neutrons; Rb-85 has 37 protons and 48 neutrons (https://www-phynu.cea.fr/science_en_ligne/carte_potentiels_microscopiques/noyaux/zz36/zz36nn48all_eng.html). Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch04-ex-c01": {
+      "answer": "Electron: the smallest and the first discovered sub-atomic particle (J.J. Thomson, 1897); it revolves around the nucleus in shells; it carries negative charge; mass 9.11 x 10⁻³¹ kg. Proton: found in the nucleus; discovered by Rutherford in 1920; carries positive charge; mass 1.67 x 10⁻²⁷ kg, 1837 times heavier than an electron and larger in size. Neutron: also found in the nucleus; discovered in 1932; has no charge (electrically neutral); almost the same mass and size as a proton, 1.67 x 10⁻²⁷ kg.",
+      "answer_sources": [
+        {
+          "page": 65,
+          "excerpt": "Electron is the smallest and the first ever discovered sub atomic particle."
+        },
+        {
+          "page": 65,
+          "excerpt": "It was discovered by J.J. Thomson in 1897."
+        },
+        {
+          "page": 65,
+          "excerpt": "Electron carry negative (-) charge."
+        },
+        {
+          "page": 65,
+          "excerpt": "Proton was discovered by Rutherford in 1920."
+        },
+        {
+          "page": 66,
+          "excerpt": "Mass of proton is 1837 times heavier than that of an electron."
+        },
+        {
+          "page": 74,
+          "excerpt": "A subatomic particle with a positive charge is called proton."
+        },
+        {
+          "page": 74,
+          "excerpt": "A subatomic particle of about the same mass that of a proton but no electric charge is called neutron."
+        },
+        {
+          "page": 65,
+          "excerpt": "| Electron | 9.11 x 10⁻³¹ |"
+        },
+        {
+          "page": 65,
+          "excerpt": "| Proton | 1.67 x 10⁻²⁷ |"
+        }
+      ],
+      "check_note": "Neutron's discoverer (page 66) is cut at the left edge ('James [?hadwick]'), so the answer gives only the year 1932. Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch04-ex-c02": {
+      "answer": "Elements have been classified in a table known as periodic table. They are organized in increasing order of atomic number and are written by using their symbols. The periodic table tells us about atomic number, mass number, nature of the element, some of the physical properties and even the possible uses of elements. Elements are arranged in rows and columns. The horizontal rows are called periods: there are seven periods and they run from left to right. The first period is the shortest and has only two elements, hydrogen and helium; the second and third periods have eight elements each; the fourth and fifth have 18 each; the sixth and seventh have 32 each and are the longest. The eighteen vertical columns are called groups; they run from top to bottom and each group has its unique properties.",
+      "answer_sources": [
+        {
+          "page": 72,
+          "excerpt": "Elements have been classified in a table known as periodic table."
+        },
+        {
+          "page": 72,
+          "excerpt": "These elements are organized in increasing order of atomic number."
+        },
+        {
+          "page": 72,
+          "excerpt": "The study of periodic table tells us about atomic number, mass number, nature of the element, some of the physical properties and even the possible uses of elements."
+        },
+        {
+          "page": 72,
+          "excerpt": "There are seven periods. They run from left to right."
+        },
+        {
+          "page": 72,
+          "excerpt": "The second and third periods have eight elements in each period."
+        },
+        {
+          "page": 72,
+          "excerpt": "have 32 elements each. These are the longest periods in the periodic table."
+        },
+        {
+          "page": 73,
+          "excerpt": "Groups run from top to bottom."
+        },
+        {
+          "page": 74,
+          "excerpt": "Horizontal rows in the periodic table are called periods and vertical columns are called groups."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch04-ex-c03": {
+      "answer": "P₁₅ (Phosphorus): K=2, L=8, M=5. Cl₁₇ (Chlorine): K=2, L=8, M=7. Ar₁₈ (Argon): K=2, L=8, M=8.",
+      "answer_sources": [
+        {
+          "page": 71,
+          "excerpt": "Phosphorus | ₁₅P | K=2 L=8 M=5"
+        },
+        {
+          "page": 71,
+          "excerpt": "Chlorine | ₁₇Cl | K=2 L=8 M=7"
+        },
+        {
+          "page": 71,
+          "excerpt": "Argon | ₁₈Ar | K=2 L=8 M=8"
+        }
+      ],
+      "check_note": "From Table 4.2 (page 71). Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch04-ex-c04": {
+      "answer": "Draw each atom with its nucleus and three shells. Phosphorus (₁₅P): K=2, L=8, M=5. Chlorine (₁₇Cl): K=2, L=8, M=7. Argon (₁₈Ar): K=2, L=8, M=8.",
+      "answer_sources": [
+        {
+          "page": 71,
+          "excerpt": "| Phosphorus | ₁₅P | K=2 L=8 M=5 |"
+        },
+        {
+          "page": 71,
+          "excerpt": "| Chlorine | ₁₇Cl | K=2 L=8 M=7 |"
+        },
+        {
+          "page": 71,
+          "excerpt": "| Argon | ₁₈Ar | K=2 L=8 M=8 |"
+        }
+      ],
+      "check_note": "One letter at the right edge of the scan is cut off; the word is completed from the rest of the line ('electroni' + cut letter, followed by 'configuration' = electronic). Checked by Claude against the page image, 2026-12-08."
+    }
+  }
+}

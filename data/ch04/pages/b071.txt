@@ -1,0 +1,24 @@
+[?] electrons will then occupy ‘L’ shell and remaining 1 electron will reside [i?] [?M’] shell. The number and arrangement of electrons in an atom is [importan?] [?ecause] it controls the chemical properties of the atom. Distribution of [these?] [?lectrons] can be described by drawing their atomic structures. The [atomi?] [?tructures] for first 18 elements are as follows:
+[TABLE] [?able] 4.2: Electronic distribution and structure of first eighteen elements
+[FIG] Key: Atomic number; Element symbol; Electronic shell; nucleus (shown for Helium ₂He). Rows: First shell (K); Second shell (L); Third shell (M). Each element is drawn as a nucleus with its electrons on the shells.
+| Element | Symbol | Electrons in shells |
+| Hydrogen | ₁H | (first shell, one electron drawn) |
+| Helium | ₂He | (first shell, two electrons drawn) |
+| Lithium | ₃Li | K=2 L=1 |
+| Beryllium | ₄Be | K=2 L=2 |
+| Boron | ₅B | K=2 L=3 |
+| Carbon | ₆C | K=2 L=4 |
+| Nitrogen | ₇N | K=2 L=5 |
+| Oxygen | ₈O | K=2 L=6 |
+| Fluorine | ₉F | K=2 L=7 |
+| Neon | ₁₀Ne | K=2 L=8 |
+| Sodium | ₁₁Na | K=2 L=8 M=1 |
+| Magnesium | ₁₂Mg | K=2 L=8 M=2 |
+| Aluminum | ₁₃Al | K=2 L=8 M=3 |
+| Silicon | ₁₄Si | K=2 L=8 M=4 |
+| Phosphorus | ₁₅P | K=2 L=8 M=5 |
+| Sulfur | ₁₆S | K=2 L=8 M=6 |
+| Chlorine | ₁₇Cl | K=2 L=8 M=7 |
+| Argon | ₁₈Ar | K=2 L=8 M=8 |
+[BOX Project - 2] Make a 3D atomic structural model of any five elements of your choice using commonly used items. You can seek help from the following link: https://jeaninallhonesty.blogspot.com/2009/12/how-lizzy-made-atom-model.html
+[BOX Supervised Activity 2] Make worksheets showing the atomic number of a specific element and a structure of atom without particles. Ask students first deduce the number of electrons using the

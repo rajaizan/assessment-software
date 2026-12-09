@@ -1,0 +1,296 @@
+{
+  "chapter": 4,
+  "source": "Copied from the chapter exercise in text.json",
+  "items": [
+    {
+      "id": "ch04-ex-a01",
+      "section": "A",
+      "number": 1,
+      "type": "mcq",
+      "text": "The building block of matter is atom. The reason for this concept was that atom is considered as:",
+      "options": [
+        "the smallest particle",
+        "divisible particle",
+        "un-divisible particle",
+        "only available particle"
+      ],
+      "question_page": 74,
+      "figure": null
+    },
+    {
+      "id": "ch04-ex-a02",
+      "section": "A",
+      "number": 2,
+      "type": "mcq",
+      "text": "The charge on a neutron is:",
+      "options": [
+        "positive",
+        "negative",
+        "partial positive",
+        "no charge"
+      ],
+      "question_page": 75,
+      "figure": null
+    },
+    {
+      "id": "ch04-ex-a03",
+      "section": "A",
+      "number": 3,
+      "type": "mcq",
+      "text": "An element has 79 protons, 79 electrons and 118 neutrons. Its mass number is:",
+      "options": [
+        "158",
+        "197",
+        "355",
+        "39"
+      ],
+      "question_page": 75,
+      "figure": null
+    },
+    {
+      "id": "ch04-ex-a04",
+      "section": "A",
+      "number": 4,
+      "type": "mcq",
+      "text": "Suppose an atom has a mass number 15. The atom contains 8 protons. How many neutrons does it have?",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "15"
+      ],
+      "question_page": 75,
+      "figure": null
+    },
+    {
+      "id": "ch04-ex-a05",
+      "section": "A",
+      "number": 5,
+      "type": "mcq",
+      "text": "The sub-atomic particles found in the nucleus are:",
+      "options": [
+        "electron, proton",
+        "electron, neutron",
+        "proton, neutron",
+        "only protons"
+      ],
+      "question_page": 75,
+      "figure": null
+    },
+    {
+      "id": "ch04-ex-a06",
+      "section": "A",
+      "number": 6,
+      "type": "mcq",
+      "text": "The shell that can accommodate only 2 electrons is:",
+      "options": [
+        "K",
+        "L",
+        "M",
+        "N"
+      ],
+      "question_page": 75,
+      "figure": null
+    },
+    {
+      "id": "ch04-ex-a07",
+      "section": "A",
+      "number": 7,
+      "type": "mcq",
+      "text": "The letter “Z” in chemistry represents:",
+      "options": [
+        "atomic number",
+        "mass number",
+        "valency",
+        "valence electronic shell"
+      ],
+      "question_page": 75,
+      "figure": null
+    },
+    {
+      "id": "ch04-ex-a08",
+      "section": "A",
+      "number": 8,
+      "type": "mcq",
+      "text": "Electrons revolve around nucleus in fixed paths. These paths are called:",
+      "options": [
+        "tracks",
+        "shells",
+        "route",
+        "orbits"
+      ],
+      "question_page": 75,
+      "figure": null
+    },
+    {
+      "id": "ch04-ex-a09",
+      "section": "A",
+      "number": 9,
+      "type": "mcq",
+      "text": "An element has 19 electrons. Arrange these electrons in K,L,M and N shells:",
+      "options": [
+        "2,8,9",
+        "2,8,8,1",
+        "9,8,1",
+        "2,8,4,4"
+      ],
+      "question_page": 75,
+      "figure": null
+    },
+    {
+      "id": "ch04-ex-a10",
+      "section": "A",
+      "number": 10,
+      "type": "mcq",
+      "text": "Elements in the same period may have:",
+      "options": [
+        "same protons",
+        "same netrons",
+        "same number of shells",
+        "same number of electrons"
+      ],
+      "question_page": 75,
+      "figure": null
+    },
+    {
+      "id": "ch04-ex-b01",
+      "section": "B",
+      "number": 1,
+      "type": "short",
+      "text": "What are energy levels?",
+      "options": [],
+      "question_page": 75,
+      "figure": null
+    },
+    {
+      "id": "ch04-ex-b02",
+      "section": "B",
+      "number": 2,
+      "type": "short",
+      "text": "An element has 17 electrons and 18 neutrons. Calculate its atomic number and mass number.",
+      "options": [],
+      "question_page": 75,
+      "figure": null
+    },
+    {
+      "id": "ch04-ex-b03",
+      "section": "B",
+      "number": 3,
+      "type": "short",
+      "text": "Differentiate between atomic number and mass number.",
+      "options": [],
+      "question_page": 75,
+      "figure": null
+    },
+    {
+      "id": "ch04-ex-b04",
+      "section": "B",
+      "number": 4,
+      "type": "short",
+      "text": "Draw and label the structure of an atom.",
+      "options": [],
+      "question_page": 75,
+      "figure": null
+    },
+    {
+      "id": "ch04-ex-b05",
+      "section": "B",
+      "number": 5,
+      "type": "short",
+      "text": "Define the electronic configuration.",
+      "options": [],
+      "question_page": 75,
+      "figure": null
+    },
+    {
+      "id": "ch04-ex-b06",
+      "section": "B",
+      "number": 6,
+      "type": "short",
+      "text": "What is the number of electrons in an atom whose atomic number is 14?",
+      "options": [],
+      "question_page": 76,
+      "figure": null
+    },
+    {
+      "id": "ch04-ex-b07",
+      "section": "B",
+      "number": 7,
+      "type": "short",
+      "text": "Define periodic table.",
+      "options": [],
+      "question_page": 76,
+      "figure": null
+    },
+    {
+      "id": "ch04-ex-b08",
+      "section": "B",
+      "number": 8,
+      "type": "short",
+      "text": "Differentiate between periods and groups.",
+      "options": [],
+      "question_page": 76,
+      "figure": null
+    },
+    {
+      "id": "ch04-ex-b09",
+      "section": "B",
+      "number": 9,
+      "type": "short",
+      "text": "An element has atomic number 6. What will be its period and group in periodic table?",
+      "options": [],
+      "question_page": 76,
+      "figure": null
+    },
+    {
+      "id": "ch04-ex-b10",
+      "section": "B",
+      "number": 10,
+      "type": "short",
+      "text": "Calculate the number of protons, neutrons and electrons from the following: ³⁶₈₄Kr, ³⁷₈₅Rb",
+      "options": [],
+      "question_page": 76,
+      "figure": null
+    },
+    {
+      "id": "ch04-ex-c01",
+      "section": "C",
+      "number": 1,
+      "type": "long",
+      "text": "Compare all the three sub-atomic particles.",
+      "options": [],
+      "question_page": 76,
+      "figure": null
+    },
+    {
+      "id": "ch04-ex-c02",
+      "section": "C",
+      "number": 2,
+      "type": "long",
+      "text": "Write a brief note on periodic table.",
+      "options": [],
+      "question_page": 76,
+      "figure": null
+    },
+    {
+      "id": "ch04-ex-c03",
+      "section": "C",
+      "number": 3,
+      "type": "long",
+      "text": "Write the distribution of electrons in P₁₅, Cl₁₇ and Ar₁₈.",
+      "options": [],
+      "question_page": 76,
+      "figure": null
+    },
+    {
+      "id": "ch04-ex-c04",
+      "section": "C",
+      "number": 4,
+      "type": "long",
+      "text": "Draw the atomic structures of P₁₅, Cl₁₇ and Ar₁₈ elements showing their electronic configuration.",
+      "options": [],
+      "question_page": 76,
+      "figure": null
+    }
+  ]
+}

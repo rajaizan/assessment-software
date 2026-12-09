@@ -1,0 +1,16 @@
+[?odium] has eleven protons and twelve neutrons. So, its mass number is 23 [?e] can calculate the number of neutrons from atomic mass as well. [Its?] [?ormula] is :
+Mass number = number of protons + number of neutron
+[FIG] Fig. 4.3 Mass number of an atom. Labels: Number of Neutrons (9) + Number of Protons (9) = Mass Number (18)
+[BOX Supervised Activity 1] Draw the atomic structure of your own choice of any one atom by dragging the number of protons, neutrons and electrons. You keep on dragging the protons and neutrons into the nucleus and it automatically gives you the mass number and atomic number of a atom.
+[TABLE] [?able] 4.1 First eighteen elements of periodic table
+| Element | No. of Protons | No. of Electrons | No. of Neutrons | Atomic Number | Mass Number |
+| Hydrogen (H) | 1 | 1 | 0 | 1 | 1 |
+| Helium (He) | 2 | 2 | 2 | 2 | 4 |
+| Lithium (Li) | 3 | 3 | 4 | 3 | 7 |
+| Beryllium (Be) | 4 | 4 | 5 | 4 | 9 |
+| Boron (B) | 5 | 5 | 6 | 5 | 11 |
+| Carbon (C) | 6 | 6 | 6 | 6 | 12 |
+| Nitrogen (N) | 7 | 7 | 7 | 7 | 14 |
+| Oxygen (O) | 8 | 8 | 8 | 8 | 16 |
+| Fluorine (F) | 9 | 9 | 10 | 9 | 19 |
+| Neon (Ne) | 10 | 10 | 10 | 10 | 20 |

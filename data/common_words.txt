@@ -319,3 +319,8 @@ slowly
 easily
 called
 named
+
+# numbers a calculation answer needs when the question prints them as sub/superscripts (Ch4 B10: 84Kr, 85Rb, 48 neutrons)
+48
+84
+85

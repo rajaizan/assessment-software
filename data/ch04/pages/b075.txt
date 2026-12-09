@@ -1,0 +1,15 @@
+- [?2.] The charge on a neutron is: a. positive b. negative c. partial positive d. no charge
+- [?3.] An element has 79 protons, 79 electrons and 118 neutrons. Its mass number is: a. 158 b. 197 c. 355 d. 39
+- [?4.] Suppose an atom has a mass number 15. The atom contains 8 protons. How many neutrons does it have? a. 7 b. 8 c. 9 d. 15
+- [?5.] The sub-atomic particles found in the nucleus are: a. electron, proton b. electron, neutron c. proton, neutron d. only protons
+- [?6.] The shell that can accommodate only 2 electrons is: a. K b. L c. M d. N
+- [?7.] The letter “Z” in chemistry represents: a. atomic number b. mass number c. valency d. valence electronic shell
+- [?8.] Electrons revolve around nucleus in fixed paths. These paths are called: a. tracks b. shells c. route d. orbits
+- [?9.] An element has 19 electrons. Arrange these electrons in K,L,M and N shells: a. 2,8,9 b. 2,8,8,1 c. 9,8,1 d. 2,8,4,4
+- [?0.] Elements in the same period may have: a. same protons b. same netrons c. same number of shells d. same number of electrons
+## B Answer the following questions briefly.
+- 1. What are energy levels?
+- 2. An element has 17 electrons and 18 neutrons. Calculate its atomic number and mass number.
+- 3. Differentiate between atomic number and mass number.
+- [?4.] Draw and label the structure of an atom.
+- 5. Define the electronic configuration.

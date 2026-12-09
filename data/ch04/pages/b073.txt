@@ -1,0 +1,8 @@
+On the other hand, there are eighteen vertical columns of elements [?ach] column is called a ‘group’. Groups run from top to bottom. Number [o?] [?hell] increases by one in each next element in a group. Each group has [its?] [?nique] properties. Some of the groups have their names that represent [thei?] [?ajor] features.
+[FIG] Fig. 4.6 Groups in Periodic table. Labels: group numbers over the columns (1, 2, then 2, 4, 5, 6, 7, 8, 9, 10, 11, 12 as printed, then 13, 14, 15, 16, 17, 18); 1st Period to 7th Period; element symbols with atomic numbers.
+[FIG] 1st Period: 1 H (group 1); 2 He (group 18)
+[FIG] 2nd Period: 3 Li (group 1); 4 Be (group 2); 5 B (group 13); 6 C (group 14); 7 N (group 15); 8 O (group 16); 9 F (group 17); 10 Ne (group 18)
+[FIG] 3th Period: 11 Na (group 1); 12 Mg (group 2); 13 Al (group 13); 14 Si (group 14); 15 P (group 15); 16 S (group 16); 17 Cl (group 17); 18 Ar (group 18)
+[FIG] 4th Period: 19 K (group 1) ... 36 Kr (group 18); 5th Period: 37 Rb (group 1) ... 54 Xe (group 18)
+[BOX Supervised Activity 3] Reproduce the given periodic table on a chart paper. Write the elements along with their atomic numbers. Draw structures (showing the protons, neutrons and distribution of electrons in respective shell) of first eighteen elements in the respective box. Demonstrate your work in the next class. Save your chart paper to learn the concepts in next chapter.
+[FIG] Blank outline of the periodic table for the activity

@@ -1,0 +1,118 @@
+{
+  "chapter": 4,
+  "title": "Structure of an Atom",
+  "printed_page": 64,
+  "source": "Statements from the book's SLO list (chapter's first page); codes and levels from the client's coded SLO list, docs/client-slo-list.md",
+  "pages_status": "confirmed",
+  "slos": [
+    {
+      "id": "ch04-slo01",
+      "number": 1,
+      "text": "Describe the structure of atom in terms of atom and molecules.",
+      "code": "S-07-B-01",
+      "level": "Knowledge",
+      "client_level": "Knowledge",
+      "pages": [
+        65,
+        66,
+        67,
+        70,
+        74
+      ]
+    },
+    {
+      "id": "ch04-slo02",
+      "number": 2,
+      "text": "Describe an atom as an electrically neutral entity.",
+      "code": "S-07-B-02",
+      "level": "Knowledge",
+      "client_level": "Knowledge",
+      "pages": [
+        65,
+        66,
+        74
+      ]
+    },
+    {
+      "id": "ch04-slo03",
+      "number": 3,
+      "text": "Differentiate between atomic number and mass number.",
+      "code": "S-07-B-03",
+      "level": "Application",
+      "client_level": "Analyze",
+      "pages": [
+        67,
+        68,
+        69,
+        74
+      ]
+    },
+    {
+      "id": "ch04-slo04",
+      "number": 4,
+      "text": "Determine the atomic number and mass number of elements on the basis of the number of protons, electrons and neutrons.",
+      "code": "S-07-B-04",
+      "level": "Understanding",
+      "client_level": "Understanding",
+      "pages": [
+        66,
+        67,
+        68,
+        69
+      ]
+    },
+    {
+      "id": "ch04-slo05",
+      "number": 5,
+      "text": "Show the arrangement of electrons in K, L and M shells of elements.",
+      "code": "S-07-B-05",
+      "level": "Application",
+      "client_level": "Application",
+      "pages": [
+        70,
+        71,
+        74
+      ]
+    },
+    {
+      "id": "ch04-slo06",
+      "number": 6,
+      "text": "Draw the atomic structure of the first eighteen elements of the periodic table.",
+      "code": "S-07-B-06",
+      "level": "Application",
+      "client_level": "Application",
+      "pages": [
+        69,
+        71,
+        73
+      ]
+    },
+    {
+      "id": "ch04-slo07",
+      "number": 7,
+      "text": "Explain that periodic table is a way to organize elements in a systematic order.",
+      "code": "S-07-B-07",
+      "level": "Understanding",
+      "client_level": "Understanding",
+      "pages": [
+        67,
+        72,
+        74
+      ]
+    },
+    {
+      "id": "ch04-slo08",
+      "number": 8,
+      "text": "Recognise periods and groups in the Periodic Table.",
+      "code": "S-07-B-08",
+      "level": "Knowledge",
+      "client_level": "Knowledge",
+      "pages": [
+        71,
+        72,
+        73,
+        74
+      ]
+    }
+  ]
+}

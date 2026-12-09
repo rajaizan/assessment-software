@@ -1,0 +1,14 @@
+| Sodium (Na) | 11 | 11 | 12 | 11 | 23 |
+| Magnesium (Mg) | 12 | 12 | 12 | 12 | 24 |
+| Aluminum (Al) | 13 | 13 | 14 | 13 | 27 |
+| Silicon (Si) | 14 | 14 | 14 | 14 | 28 |
+| Phosphorus (P) | 15 | 15 | 16 | 15 | 31 |
+| Sulphur (S) | 16 | 16 | 16 | 16 | 32 |
+| Chlorine (Cl) | 17 | 17 | 18 | 17 | 35 |
+| Argon (Ar) | 18 | 18 | 22 | 18 | 40 |
+[BOX Independent Activity # 3] Draw the atomic structures of first 10 elements using their atomic number only.
+After knowing the structure and model of an atom, the question [aris?] how these electrons arrange themselves in many shells around the [nucle?] Let us explore the world of electronic distribution.
+[BOX Do you know?] Henry Moseley developed the concept of atomic numbers experimentally in 1913. Atomic number is also known as proton number.
+[BOX Brain Storming] a. The element Zinc (Zn) has atomic number of 30. How many protons does it has? b. What will be the number of protons in an element X that has 30 neutrons and [its?] mass number is 55? c. Find out the number of electrons in element X having mass number 40 and [22?] neutrons.
+## 4.3 Electronic Configuration
+The atomic model describes that atom has a central nucleus [containin?]

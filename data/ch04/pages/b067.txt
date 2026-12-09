@@ -1,0 +1,9 @@
+## 4.2 Atomic Number and Mass Number
+There are 118 elements discovered so far. Each element is different from the others. This difference is due to the difference in the number of protons in their atom. These sub-atomic particles make element unique, in terms of atomic number and mass numbers.
+## Atomic Number
+Each element has specific number of protons. So, the total number [?] protons present in nucleus of an atom of any element is termed as its [ator?] number. It is represented by ‘Z’. Hydrogen is the smallest element as it [h?] only one proton. So, the atomic number of hydrogen is 1. Carbon has [?] protons, hence, its atomic number is 6. Sodium has eleven protons, [havi?] atomic number 11. The elements in periodic table are arranged according [?] increasing order of atomic numbers.
+## Mass Number
+All the mass of an atom of an element resides in its nucleus and nucleus contains protons and neutrons. So, “mass number of an atom is total number of protons and neutrons present in nucleus of an atom. It is represented by ‘A’.
+Electrons do not usually weigh much. So, mass number is calculated by adding the number of protons and neutrons. For example: Hydrogen has only one proton and no neutron. So, the mass number of hydrogen is 1. Carbon has six protons and 6 neutrons, so its mass number is 12.
+[FIG] Fig. 4.2 Atomic number. Labels: Number of Protons (9) = [Atomic numbe?] (9)
+[BOX Do you know?] Sub-atomic particles are not [t?] ultimate particles of matter. [The?] are even smaller particles [insi?] protons and neutrons. QUARKS [a?] the particles that make up [t?] neutrons.

@@ -1,0 +1,19 @@
+{
+  "chapter": 4,
+  "status": "confirmed",
+  "notes": [
+    "Printed book pages that teach each SLO. Made by Claude from the transcripts and checked against the page images (2026-12-08).",
+    "A question's source page must be in its SLO's list. Pages may appear under more than one SLO.",
+    "Page 74 holds the Key Points; exercise pages 74-76 are never a question source."
+  ],
+  "pages": {
+    "ch04-slo01": {"pages": [65, 66, 67, 70, 74], "why": "4.1 structure of an atom: electron, proton, neutron, nucleus, shells; Fig. 4.1; Table 4.1 sub-atomic particles; nucleus contains protons and neutrons; key points"},
+    "ch04-slo02": {"pages": [65, 66, 74], "why": "electron negative charge; proton positive charge; neutron no charge; 4.1.1 atom as a neutral particle; key points"},
+    "ch04-slo03": {"pages": [67, 68, 69, 74], "why": "4.2 atomic number (Z) and mass number (A); formula; Table of first eighteen elements; Moseley box; key points"},
+    "ch04-slo04": {"pages": [66, 67, 68, 69], "why": "number of electrons equal to number of protons; atomic number = number of protons; mass number = protons + neutrons with examples (H, C, Na); formula; table with protons, electrons, neutrons, atomic and mass numbers"},
+    "ch04-slo05": {"pages": [70, 71, 74], "why": "4.3 electronic configuration: shells K, L, M; Fig. 4.4; pattern of filling of electrons; Table 4.2 electronic distribution; key point"},
+    "ch04-slo06": {"pages": [69, 71, 73], "why": "Independent Activity 3 (draw first 10 elements); Table 4.2 structures of first eighteen elements; Supervised Activity 3 (draw structures of first eighteen elements)"},
+    "ch04-slo07": {"pages": [67, 72, 74], "why": "elements arranged in increasing order of atomic numbers; 4.4 periodic table organized in increasing order of atomic number; key point on systematic arrangement"},
+    "ch04-slo08": {"pages": [71, 72, 73, 74], "why": "Table 4.2 rows: elements of one row (period) fill the same shells; periods (horizontal rows, seven periods, Fig. 4.5); groups (vertical columns, Fig. 4.6); key point"}
+  }
+}

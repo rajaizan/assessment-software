@@ -1,0 +1,238 @@
+{
+  "chapter": 4,
+  "note": "The exercise covers every SLO code (S-07-B-01 ... S-07-B-08), so 1 extra MCQ per code, written by Claude only from the chapter text and checked against the page images, 2026-12-08.",
+  "questions": [
+    {
+      "id": "ch04-q901",
+      "chapter": 4,
+      "type": "mcq",
+      "text": "Who discovered the electron?",
+      "options": [
+        "Rutherford",
+        "Henry Moseley",
+        "J.J. Thomson",
+        "John Dalton"
+      ],
+      "answer": "J.J. Thomson",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-01"
+      ],
+      "cognitive_level": "Knowledge",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-01, extra MCQ)",
+      "question_page": 65,
+      "answer_sources": [
+        {
+          "page": 65,
+          "excerpt": "It was discovered by J.J. Thomson in 1897."
+        }
+      ]
+    },
+    {
+      "id": "ch04-q902",
+      "chapter": 4,
+      "type": "mcq",
+      "text": "Why is an atom a neutral particle?",
+      "options": [
+        "It has equal numbers of electrons and protons.",
+        "It has no electrons.",
+        "It has more protons than electrons.",
+        "It has no protons."
+      ],
+      "answer": "It has equal numbers of electrons and protons.",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-02"
+      ],
+      "cognitive_level": "Knowledge",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-02, extra MCQ)",
+      "question_page": 66,
+      "answer_sources": [
+        {
+          "page": 66,
+          "excerpt": "particles (electrons and protons) are equal in number."
+        },
+        {
+          "page": 66,
+          "excerpt": "Therefore, an atom has no charge."
+        }
+      ]
+    },
+    {
+      "id": "ch04-q903",
+      "chapter": 4,
+      "type": "mcq",
+      "text": "Atomic number is the number of protons. Mass number is the number of protons and:",
+      "options": [
+        "electrons",
+        "shells",
+        "periods",
+        "neutrons"
+      ],
+      "answer": "neutrons",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-03"
+      ],
+      "cognitive_level": "Application",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-03, extra MCQ)",
+      "question_page": 74,
+      "answer_sources": [
+        {
+          "page": 74,
+          "excerpt": "Mass number of an atom is total number of protons and neutrons present in an atom."
+        },
+        {
+          "page": 74,
+          "excerpt": "The number of protons present in an atom is termed as its atomic number."
+        }
+      ]
+    },
+    {
+      "id": "ch04-q904",
+      "chapter": 4,
+      "type": "mcq",
+      "text": "An atom has 12 protons, 12 electrons and 12 neutrons. What is its atomic number?",
+      "options": [
+        "12",
+        "24",
+        "36",
+        "0"
+      ],
+      "answer": "12",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-04"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-04, extra MCQ)",
+      "question_page": 69,
+      "answer_sources": [
+        {
+          "page": 69,
+          "excerpt": "| Magnesium (Mg) | 12 | 12 | 12 | 12 | 24 |"
+        },
+        {
+          "page": 67,
+          "excerpt": "Each element has specific number of protons."
+        }
+      ]
+    },
+    {
+      "id": "ch04-q905",
+      "chapter": 4,
+      "type": "mcq",
+      "text": "Sodium has 11 electrons. How many electrons are in its M shell?",
+      "options": [
+        "8",
+        "2",
+        "1",
+        "3"
+      ],
+      "answer": "1",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-05"
+      ],
+      "cognitive_level": "Application",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-05, extra MCQ)",
+      "question_page": 71,
+      "answer_sources": [
+        {
+          "page": 71,
+          "excerpt": "Sodium | ₁₁Na | K=2 L=8 M=1"
+        },
+        {
+          "page": 71,
+          "excerpt": "remaining 1 electron will reside"
+        }
+      ]
+    },
+    {
+      "id": "ch04-q906",
+      "chapter": 4,
+      "type": "mcq",
+      "text": "An atom is drawn with 2 electrons in the K shell and 4 electrons in the L shell. Which element is it?",
+      "options": [
+        "Oxygen",
+        "Boron",
+        "Neon",
+        "Carbon"
+      ],
+      "answer": "Carbon",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-06"
+      ],
+      "cognitive_level": "Application",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-06, extra MCQ)",
+      "question_page": 71,
+      "answer_sources": [
+        {
+          "page": 71,
+          "excerpt": "Carbon | ₆C | K=2 L=4"
+        }
+      ]
+    },
+    {
+      "id": "ch04-q907",
+      "chapter": 4,
+      "type": "mcq",
+      "text": "In the periodic table, elements are organized in increasing order of:",
+      "options": [
+        "mass number",
+        "atomic number",
+        "number of neutrons",
+        "number of shells"
+      ],
+      "answer": "atomic number",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-07"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-07, extra MCQ)",
+      "question_page": 72,
+      "answer_sources": [
+        {
+          "page": 72,
+          "excerpt": "These elements are organized in increasing order of atomic number."
+        }
+      ]
+    },
+    {
+      "id": "ch04-q908",
+      "chapter": 4,
+      "type": "mcq",
+      "text": "Vertical columns in the periodic table are called:",
+      "options": [
+        "periods",
+        "groups",
+        "shells",
+        "rows"
+      ],
+      "answer": "groups",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-08"
+      ],
+      "cognitive_level": "Knowledge",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-08, extra MCQ)",
+      "question_page": 74,
+      "answer_sources": [
+        {
+          "page": 74,
+          "excerpt": "Horizontal rows in the periodic table are called periods and vertical columns are called groups."
+        }
+      ]
+    }
+  ]
+}

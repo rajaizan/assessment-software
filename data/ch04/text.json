@@ -1,0 +1,1393 @@
+{
+  "chapter": 4,
+  "title": "Structure of an Atom",
+  "source": "Transcribed by Claude from page images; spot-checked by Izan",
+  "blocks": [
+    {
+      "id": "ch04-p064-b01",
+      "printed_page": 64,
+      "pdf_page": 67,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "Chapter 4",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p064-b02",
+      "printed_page": 64,
+      "pdf_page": 67,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "Structure of an Atom",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p064-b03",
+      "printed_page": 64,
+      "pdf_page": 67,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "After studying this chapter, students will be able to:",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p064-b04",
+      "printed_page": 64,
+      "pdf_page": 67,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Describe the structure of atom in terms of atom and molecules.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p064-b05",
+      "printed_page": 64,
+      "pdf_page": 67,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Describe an atom as an electrically neutral entity.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p064-b06",
+      "printed_page": 64,
+      "pdf_page": 67,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Differentiate between atomic number and mass number.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p064-b07",
+      "printed_page": 64,
+      "pdf_page": 67,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Determine the atomic number and mass number of elements on the basis of the number of protons, electrons and neutrons.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p064-b08",
+      "printed_page": 64,
+      "pdf_page": 67,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Show the arrangement of electrons in K, L and M shells of elements.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p064-b09",
+      "printed_page": 64,
+      "pdf_page": 67,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Draw the atomic structure of the first eighteen elements of the periodic table.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p064-b10",
+      "printed_page": 64,
+      "pdf_page": 67,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Explain that periodic table is a way to organize elements in a systematic order.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p064-b11",
+      "printed_page": 64,
+      "pdf_page": 67,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Recognise periods and groups in the Periodic Table.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p064-b12",
+      "printed_page": 64,
+      "pdf_page": 67,
+      "part": "slo_list",
+      "kind": "figure",
+      "text": "nucleus; proton; neutron",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p065-b01",
+      "printed_page": 65,
+      "pdf_page": 68,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "In the previous grades, we have learnt that atoms are structural [ar?] functional unit of matter. Can an atom be divided further? What is an [ato?] made up of? How atoms or elements are arranged? All these questions [ha?] answers in this chapter.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p065-b02",
+      "printed_page": 65,
+      "pdf_page": 68,
+      "part": "content",
+      "kind": "heading",
+      "text": "4.1 Structure of an Atom",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p065-b03",
+      "printed_page": 65,
+      "pdf_page": 68,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The structure of an atom is the best explained by explaining two aspects i.e. (A) sub-atomic particles (B) arrangements of these particles in an atom. In this chapter, we will study three sub-atomic particles i.e., electrons, protons and neutrons.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p065-b04",
+      "printed_page": 65,
+      "pdf_page": 68,
+      "part": "content",
+      "kind": "heading",
+      "text": "Electron",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p065-b05",
+      "printed_page": 65,
+      "pdf_page": 68,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Electron is the smallest and the first ever discovered sub atomic particle. The discovery of electron made the atom divisible. It was discovered by J.J. Thomson in 1897. Electrons revolve around nucleus in specific paths (shells). Mass and size of an electron are extremely small. Electrons of an atom take part in a chemical reaction. Electron carry negative (-) charge.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p065-b06",
+      "printed_page": 65,
+      "pdf_page": 68,
+      "part": "content",
+      "kind": "heading",
+      "text": "Proton",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p065-b07",
+      "printed_page": 65,
+      "pdf_page": 68,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Proton is found in the nucleus of the atom. Proton was discovered by Rutherford in 1920. It carries",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p065-b08",
+      "printed_page": 65,
+      "pdf_page": 68,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 4.1 Structure of an atom. Labels: Electron orbits (shells); Electron; Neutron; Proton; Nucleus",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p065-b09",
+      "printed_page": 65,
+      "pdf_page": 68,
+      "part": "content",
+      "kind": "table",
+      "text": "Table 4.1 The Sub-atomic Particles",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p065-b10",
+      "printed_page": 65,
+      "pdf_page": 68,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Relative size | Name | Mass (Kg) |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p065-b11",
+      "printed_page": 65,
+      "pdf_page": 68,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| [red ball] | Proton | 1.67 x 10⁻²⁷ |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p065-b12",
+      "printed_page": 65,
+      "pdf_page": 68,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| [dark ball] | Neutron | 1.67 x 10⁻²⁷ |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p065-b13",
+      "printed_page": 65,
+      "pdf_page": 68,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| [small ball] | Electron | 9.11 x 10⁻³¹ |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p066-b01",
+      "printed_page": 66,
+      "pdf_page": 69,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?ositive] charge. Mass of proton is 1837 times heavier than that of an electron. [?] is larger in size than electron. Number of protons are fixed for an atom. [?umber] of electrons are equal to number of protons.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p066-b02",
+      "printed_page": 66,
+      "pdf_page": 69,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?eutron]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p066-b03",
+      "printed_page": 66,
+      "pdf_page": 69,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Neutron also resides in the nucleus of [?n] atom. It was discovered by James [?hadwick] in 1932. It possesses no [?harge]. So, it is electrically neutral. A [?eutron] is almost same in mass and size [?] that of a proton.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p066-b04",
+      "printed_page": 66,
+      "pdf_page": 69,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Do you know?] Rutherford (discoverer of proton) also discovered the nucleus of an atom.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p066-b05",
+      "printed_page": 66,
+      "pdf_page": 69,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Independent Activity # 1] What is the size of an atom? Search on internet. Compare it with sizes of everyday objects. Make a chart of your findings. Present it in the class.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p066-b06",
+      "printed_page": 66,
+      "pdf_page": 69,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?4].1.1 Atom as a Neutral Particle",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p066-b07",
+      "printed_page": 66,
+      "pdf_page": 69,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Although an atom carries negatively [?s] well as positively charged particles i.e. [?lectrons] and protons, yet it is a neutral [?article]. The reason is, oppositely [?harged] particles (electrons and protons) are equal in number. So, they [?ancel] out each other's effect. Therefore, an atom has no charge. i.e. it is [?eutral].",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p066-b08",
+      "printed_page": 66,
+      "pdf_page": 69,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Project - 1] Make a 3D model of the structure of an atom using play dough.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p066-b09",
+      "printed_page": 66,
+      "pdf_page": 69,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Independent Activity # 2] Search on the internet about atomic structures proposed by: i. John Dalton ii. J.J. Thomson iii. Ernest Rutherford vi. Niels Bohor v. Erwin Schrodinger Make a chronological time line for all these structures.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p067-b01",
+      "printed_page": 67,
+      "pdf_page": 70,
+      "part": "content",
+      "kind": "heading",
+      "text": "4.2 Atomic Number and Mass Number",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p067-b02",
+      "printed_page": 67,
+      "pdf_page": 70,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "There are 118 elements discovered so far. Each element is different from the others. This difference is due to the difference in the number of protons in their atom. These sub-atomic particles make element unique, in terms of atomic number and mass numbers.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p067-b03",
+      "printed_page": 67,
+      "pdf_page": 70,
+      "part": "content",
+      "kind": "heading",
+      "text": "Atomic Number",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p067-b04",
+      "printed_page": 67,
+      "pdf_page": 70,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Each element has specific number of protons. So, the total number [?] protons present in nucleus of an atom of any element is termed as its [ator?] number. It is represented by ‘Z’. Hydrogen is the smallest element as it [h?] only one proton. So, the atomic number of hydrogen is 1. Carbon has [?] protons, hence, its atomic number is 6. Sodium has eleven protons, [havi?] atomic number 11. The elements in periodic table are arranged according [?] increasing order of atomic numbers.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p067-b05",
+      "printed_page": 67,
+      "pdf_page": 70,
+      "part": "content",
+      "kind": "heading",
+      "text": "Mass Number",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p067-b06",
+      "printed_page": 67,
+      "pdf_page": 70,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "All the mass of an atom of an element resides in its nucleus and nucleus contains protons and neutrons. So, “mass number of an atom is total number of protons and neutrons present in nucleus of an atom. It is represented by ‘A’.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p067-b07",
+      "printed_page": 67,
+      "pdf_page": 70,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Electrons do not usually weigh much. So, mass number is calculated by adding the number of protons and neutrons. For example: Hydrogen has only one proton and no neutron. So, the mass number of hydrogen is 1. Carbon has six protons and 6 neutrons, so its mass number is 12.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p067-b08",
+      "printed_page": 67,
+      "pdf_page": 70,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 4.2 Atomic number. Labels: Number of Protons (9) = [Atomic numbe?] (9)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p067-b09",
+      "printed_page": 67,
+      "pdf_page": 70,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Do you know?] Sub-atomic particles are not [t?] ultimate particles of matter. [The?] are even smaller particles [insi?] protons and neutrons. QUARKS [a?] the particles that make up [t?] neutrons.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p068-b01",
+      "printed_page": 68,
+      "pdf_page": 71,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?odium] has eleven protons and twelve neutrons. So, its mass number is 23 [?e] can calculate the number of neutrons from atomic mass as well. [Its?] [?ormula] is :",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p068-b02",
+      "printed_page": 68,
+      "pdf_page": 71,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Mass number = number of protons + number of neutron",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p068-b03",
+      "printed_page": 68,
+      "pdf_page": 71,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 4.3 Mass number of an atom. Labels: Number of Neutrons (9) + Number of Protons (9) = Mass Number (18)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p068-b04",
+      "printed_page": 68,
+      "pdf_page": 71,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Supervised Activity 1] Draw the atomic structure of your own choice of any one atom by dragging the number of protons, neutrons and electrons. You keep on dragging the protons and neutrons into the nucleus and it automatically gives you the mass number and atomic number of a atom.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p068-b05",
+      "printed_page": 68,
+      "pdf_page": 71,
+      "part": "content",
+      "kind": "table",
+      "text": "[?able] 4.1 First eighteen elements of periodic table",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p068-b06",
+      "printed_page": 68,
+      "pdf_page": 71,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Element | No. of Protons | No. of Electrons | No. of Neutrons | Atomic Number | Mass Number |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p068-b07",
+      "printed_page": 68,
+      "pdf_page": 71,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Hydrogen (H) | 1 | 1 | 0 | 1 | 1 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p068-b08",
+      "printed_page": 68,
+      "pdf_page": 71,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Helium (He) | 2 | 2 | 2 | 2 | 4 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p068-b09",
+      "printed_page": 68,
+      "pdf_page": 71,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Lithium (Li) | 3 | 3 | 4 | 3 | 7 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p068-b10",
+      "printed_page": 68,
+      "pdf_page": 71,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Beryllium (Be) | 4 | 4 | 5 | 4 | 9 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p068-b11",
+      "printed_page": 68,
+      "pdf_page": 71,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Boron (B) | 5 | 5 | 6 | 5 | 11 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p068-b12",
+      "printed_page": 68,
+      "pdf_page": 71,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Carbon (C) | 6 | 6 | 6 | 6 | 12 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p068-b13",
+      "printed_page": 68,
+      "pdf_page": 71,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Nitrogen (N) | 7 | 7 | 7 | 7 | 14 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p068-b14",
+      "printed_page": 68,
+      "pdf_page": 71,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Oxygen (O) | 8 | 8 | 8 | 8 | 16 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p068-b15",
+      "printed_page": 68,
+      "pdf_page": 71,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Fluorine (F) | 9 | 9 | 10 | 9 | 19 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p068-b16",
+      "printed_page": 68,
+      "pdf_page": 71,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Neon (Ne) | 10 | 10 | 10 | 10 | 20 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p069-b01",
+      "printed_page": 69,
+      "pdf_page": 72,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Sodium (Na) | 11 | 11 | 12 | 11 | 23 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p069-b02",
+      "printed_page": 69,
+      "pdf_page": 72,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Magnesium (Mg) | 12 | 12 | 12 | 12 | 24 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p069-b03",
+      "printed_page": 69,
+      "pdf_page": 72,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Aluminum (Al) | 13 | 13 | 14 | 13 | 27 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p069-b04",
+      "printed_page": 69,
+      "pdf_page": 72,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Silicon (Si) | 14 | 14 | 14 | 14 | 28 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p069-b05",
+      "printed_page": 69,
+      "pdf_page": 72,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Phosphorus (P) | 15 | 15 | 16 | 15 | 31 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p069-b06",
+      "printed_page": 69,
+      "pdf_page": 72,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Sulphur (S) | 16 | 16 | 16 | 16 | 32 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p069-b07",
+      "printed_page": 69,
+      "pdf_page": 72,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Chlorine (Cl) | 17 | 17 | 18 | 17 | 35 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p069-b08",
+      "printed_page": 69,
+      "pdf_page": 72,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Argon (Ar) | 18 | 18 | 22 | 18 | 40 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p069-b09",
+      "printed_page": 69,
+      "pdf_page": 72,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Independent Activity # 3] Draw the atomic structures of first 10 elements using their atomic number only.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p069-b10",
+      "printed_page": 69,
+      "pdf_page": 72,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "After knowing the structure and model of an atom, the question [aris?] how these electrons arrange themselves in many shells around the [nucle?] Let us explore the world of electronic distribution.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p069-b11",
+      "printed_page": 69,
+      "pdf_page": 72,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Do you know?] Henry Moseley developed the concept of atomic numbers experimentally in 1913. Atomic number is also known as proton number.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p069-b12",
+      "printed_page": 69,
+      "pdf_page": 72,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Brain Storming] a. The element Zinc (Zn) has atomic number of 30. How many protons does it has? b. What will be the number of protons in an element X that has 30 neutrons and [its?] mass number is 55? c. Find out the number of electrons in element X having mass number 40 and [22?] neutrons.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p069-b13",
+      "printed_page": 69,
+      "pdf_page": 72,
+      "part": "content",
+      "kind": "heading",
+      "text": "4.3 Electronic Configuration",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p069-b14",
+      "printed_page": 69,
+      "pdf_page": 72,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The atomic model describes that atom has a central nucleus [containin?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p070-b01",
+      "printed_page": 70,
+      "pdf_page": 73,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "protons and neutrons, while electrons move in circular orbits around the nucleus. These orbits or pathways are called shells or energy levels. These shells are at specific distances from the nucleus. You can resemble this arrangement to planets orbiting around the Sun. These shells are given names as K, L, M, N, O, P and Q. The shell closest to the nucleus is K. The shell next to K is labeled as L and so on. The arrangement of electrons in different shells and sub-shells is known as electronic configuration. The following diagram makes the concept clear:",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p070-b02",
+      "printed_page": 70,
+      "pdf_page": 73,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Interesting information] Elements tend to fill their [valenc?] shell. When the shell is [filled?] element is stable. if the [valenc?] shell is filled with 2-electrons, [i?] becomes stable under duplet [rule?] When it becomes happy [(stable?] with 8-electrons, it happens [unde?] octet rule.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p070-b03",
+      "printed_page": 70,
+      "pdf_page": 73,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 4.4 Electronic distribution in an atom. Labels: 1st shell =K= 2 electrons; 2nd shell=L = 8 electrons; 3rd shell=M = 18 electrons; Electrons; Nucleus",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p070-b04",
+      "printed_page": 70,
+      "pdf_page": 73,
+      "part": "content",
+      "kind": "heading",
+      "text": "Pattern of filling of electrons",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p070-b05",
+      "printed_page": 70,
+      "pdf_page": 73,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The shell closest to the nucleus has the lowest energy. This [energ?] increases as the number of shell increases. Electrons tend to fill the [lowe?] energy shell first and then the next one. But each shell can [accommodat?] only specific number of electrons. ‘K’ shell can accommodate 2 electrons [an?] ‘L’ shell can hold 8 electrons. After filling ‘M’ shell for first 18 electrons, [th?] new electron will move towards ‘N’ shell. For example, atomic number [?] sodium element is 11. It has 11 electrons. 2 electrons will fill ‘K’ [shel?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p071-b01",
+      "printed_page": 71,
+      "pdf_page": 74,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?] electrons will then occupy ‘L’ shell and remaining 1 electron will reside [i?] [?M’] shell. The number and arrangement of electrons in an atom is [importan?] [?ecause] it controls the chemical properties of the atom. Distribution of [these?] [?lectrons] can be described by drawing their atomic structures. The [atomi?] [?tructures] for first 18 elements are as follows:",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p071-b02",
+      "printed_page": 71,
+      "pdf_page": 74,
+      "part": "content",
+      "kind": "table",
+      "text": "[?able] 4.2: Electronic distribution and structure of first eighteen elements",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p071-b03",
+      "printed_page": 71,
+      "pdf_page": 74,
+      "part": "content",
+      "kind": "figure",
+      "text": "Key: Atomic number; Element symbol; Electronic shell; nucleus (shown for Helium ₂He). Rows: First shell (K); Second shell (L); Third shell (M). Each element is drawn as a nucleus with its electrons on the shells.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p071-b04",
+      "printed_page": 71,
+      "pdf_page": 74,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Element | Symbol | Electrons in shells |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p071-b05",
+      "printed_page": 71,
+      "pdf_page": 74,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Hydrogen | ₁H | (first shell, one electron drawn) |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p071-b06",
+      "printed_page": 71,
+      "pdf_page": 74,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Helium | ₂He | (first shell, two electrons drawn) |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p071-b07",
+      "printed_page": 71,
+      "pdf_page": 74,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Lithium | ₃Li | K=2 L=1 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p071-b08",
+      "printed_page": 71,
+      "pdf_page": 74,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Beryllium | ₄Be | K=2 L=2 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p071-b09",
+      "printed_page": 71,
+      "pdf_page": 74,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Boron | ₅B | K=2 L=3 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p071-b10",
+      "printed_page": 71,
+      "pdf_page": 74,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Carbon | ₆C | K=2 L=4 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p071-b11",
+      "printed_page": 71,
+      "pdf_page": 74,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Nitrogen | ₇N | K=2 L=5 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p071-b12",
+      "printed_page": 71,
+      "pdf_page": 74,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Oxygen | ₈O | K=2 L=6 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p071-b13",
+      "printed_page": 71,
+      "pdf_page": 74,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Fluorine | ₉F | K=2 L=7 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p071-b14",
+      "printed_page": 71,
+      "pdf_page": 74,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Neon | ₁₀Ne | K=2 L=8 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p071-b15",
+      "printed_page": 71,
+      "pdf_page": 74,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Sodium | ₁₁Na | K=2 L=8 M=1 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p071-b16",
+      "printed_page": 71,
+      "pdf_page": 74,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Magnesium | ₁₂Mg | K=2 L=8 M=2 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p071-b17",
+      "printed_page": 71,
+      "pdf_page": 74,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Aluminum | ₁₃Al | K=2 L=8 M=3 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p071-b18",
+      "printed_page": 71,
+      "pdf_page": 74,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Silicon | ₁₄Si | K=2 L=8 M=4 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p071-b19",
+      "printed_page": 71,
+      "pdf_page": 74,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Phosphorus | ₁₅P | K=2 L=8 M=5 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p071-b20",
+      "printed_page": 71,
+      "pdf_page": 74,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Sulfur | ₁₆S | K=2 L=8 M=6 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p071-b21",
+      "printed_page": 71,
+      "pdf_page": 74,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Chlorine | ₁₇Cl | K=2 L=8 M=7 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p071-b22",
+      "printed_page": 71,
+      "pdf_page": 74,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Argon | ₁₈Ar | K=2 L=8 M=8 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p071-b23",
+      "printed_page": 71,
+      "pdf_page": 74,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Project - 2] Make a 3D atomic structural model of any five elements of your choice using commonly used items. You can seek help from the following link: https://jeaninallhonesty.blogspot.com/2009/12/how-lizzy-made-atom-model.html",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p071-b24",
+      "printed_page": 71,
+      "pdf_page": 74,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Supervised Activity 2] Make worksheets showing the atomic number of a specific element and a structure of atom without particles. Ask students first deduce the number of electrons using the",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p072-b01",
+      "printed_page": 72,
+      "pdf_page": 75,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "atomic number, guess the element if possible and then distribute the electrons in [the?] respective shells to make a stable, neutral atom. Atomic number for each [student?] should be different.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p072-b02",
+      "printed_page": 72,
+      "pdf_page": 75,
+      "part": "content",
+      "kind": "heading",
+      "text": "4.4 Periodic Table",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p072-b03",
+      "printed_page": 72,
+      "pdf_page": 75,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Elements have been classified in a table known as periodic table. These elements are organized in increasing order of atomic number. The study of periodic table tells us about atomic number, mass number, nature of the element, some of the physical properties and even the possible uses of elements.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p072-b04",
+      "printed_page": 72,
+      "pdf_page": 75,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "In a periodic table, elements are written by using their symbols. [Elemen?] are arranged in rows and columns. The horizontal rows of periodic table [a?] called ‘periods’. There are seven periods. They run from left to right. [Atom?] number of elements increases while going from left to right (H to He). [Th?] first period is the shortest and has only two elements, hydrogen and [heliun?] The second and third periods have eight elements in each period. Fourth [an?] fifth period have 18 elements in each period. The sixth and seventh [perioc?] have 32 elements each. These are the longest periods in the periodic table.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p072-b05",
+      "printed_page": 72,
+      "pdf_page": 75,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 4.5 Periodic table (Periods: Horizontal rows). Labels: 1st Period to 7th Period (arrows to the rows); group numbers 1 to 18 over the columns; element symbols with atomic numbers (right edge of the table cut off in the scan)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p073-b01",
+      "printed_page": 73,
+      "pdf_page": 76,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "On the other hand, there are eighteen vertical columns of elements [?ach] column is called a ‘group’. Groups run from top to bottom. Number [o?] [?hell] increases by one in each next element in a group. Each group has [its?] [?nique] properties. Some of the groups have their names that represent [thei?] [?ajor] features.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p073-b02",
+      "printed_page": 73,
+      "pdf_page": 76,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 4.6 Groups in Periodic table. Labels: group numbers over the columns (1, 2, then 2, 4, 5, 6, 7, 8, 9, 10, 11, 12 as printed, then 13, 14, 15, 16, 17, 18); 1st Period to 7th Period; element symbols with atomic numbers.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p073-b03",
+      "printed_page": 73,
+      "pdf_page": 76,
+      "part": "content",
+      "kind": "figure",
+      "text": "1st Period: 1 H (group 1); 2 He (group 18)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p073-b04",
+      "printed_page": 73,
+      "pdf_page": 76,
+      "part": "content",
+      "kind": "figure",
+      "text": "2nd Period: 3 Li (group 1); 4 Be (group 2); 5 B (group 13); 6 C (group 14); 7 N (group 15); 8 O (group 16); 9 F (group 17); 10 Ne (group 18)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p073-b05",
+      "printed_page": 73,
+      "pdf_page": 76,
+      "part": "content",
+      "kind": "figure",
+      "text": "3th Period: 11 Na (group 1); 12 Mg (group 2); 13 Al (group 13); 14 Si (group 14); 15 P (group 15); 16 S (group 16); 17 Cl (group 17); 18 Ar (group 18)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p073-b06",
+      "printed_page": 73,
+      "pdf_page": 76,
+      "part": "content",
+      "kind": "figure",
+      "text": "4th Period: 19 K (group 1) ... 36 Kr (group 18); 5th Period: 37 Rb (group 1) ... 54 Xe (group 18)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p073-b07",
+      "printed_page": 73,
+      "pdf_page": 76,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Supervised Activity 3] Reproduce the given periodic table on a chart paper. Write the elements along with their atomic numbers. Draw structures (showing the protons, neutrons and distribution of electrons in respective shell) of first eighteen elements in the respective box. Demonstrate your work in the next class. Save your chart paper to learn the concepts in next chapter.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p073-b08",
+      "printed_page": 73,
+      "pdf_page": 76,
+      "part": "content",
+      "kind": "figure",
+      "text": "Blank outline of the periodic table for the activity",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p074-b01",
+      "printed_page": 74,
+      "pdf_page": 77,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX How to read periodic table?] Atomic number → 6; Element symbol → C; Element name → Carbon; Atomic mass → 12.011",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p074-b02",
+      "printed_page": 74,
+      "pdf_page": 77,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Independent Activity # 4] Make chronological [timeline?] showing the history of [periodic?] table. Prepare a chart and display [in?] the class.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p074-b03",
+      "printed_page": 74,
+      "pdf_page": 77,
+      "part": "key_points",
+      "kind": "heading",
+      "text": "Key Points",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p074-b04",
+      "printed_page": 74,
+      "pdf_page": 77,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "A subatomic particle with a negative charge is called electron.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p074-b05",
+      "printed_page": 74,
+      "pdf_page": 77,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "A subatomic particle with a positive charge is called proton.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p074-b06",
+      "printed_page": 74,
+      "pdf_page": 77,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "A subatomic particle of about the same mass that of a proton but no electric charge is called neutron.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p074-b07",
+      "printed_page": 74,
+      "pdf_page": 77,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "The number of protons present in an atom is termed as its atomic number.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p074-b08",
+      "printed_page": 74,
+      "pdf_page": 77,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Mass number of an atom is total number of protons and neutrons present in an atom.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p074-b09",
+      "printed_page": 74,
+      "pdf_page": 77,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "The arrangement of electrons in different shells is known as electronic configuration.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p074-b10",
+      "printed_page": 74,
+      "pdf_page": 77,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "The systematic arrangement of elements into groups and periods is called periodic table.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p074-b11",
+      "printed_page": 74,
+      "pdf_page": 77,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Horizontal rows in the periodic table are called periods and vertical columns are called groups.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p074-b12",
+      "printed_page": 74,
+      "pdf_page": 77,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "Exercise",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p074-b13",
+      "printed_page": 74,
+      "pdf_page": 77,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "A Choose the correct option against each statement.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p074-b14",
+      "printed_page": 74,
+      "pdf_page": 77,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "1. The building block of matter is atom. The reason for this concept was that atom is considered as: a. the smallest particle b. divisible particle c. un-divisible particle d. only available particle",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p075-b01",
+      "printed_page": 75,
+      "pdf_page": 78,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?2.] The charge on a neutron is: a. positive b. negative c. partial positive d. no charge",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p075-b02",
+      "printed_page": 75,
+      "pdf_page": 78,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?3.] An element has 79 protons, 79 electrons and 118 neutrons. Its mass number is: a. 158 b. 197 c. 355 d. 39",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p075-b03",
+      "printed_page": 75,
+      "pdf_page": 78,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?4.] Suppose an atom has a mass number 15. The atom contains 8 protons. How many neutrons does it have? a. 7 b. 8 c. 9 d. 15",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p075-b04",
+      "printed_page": 75,
+      "pdf_page": 78,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?5.] The sub-atomic particles found in the nucleus are: a. electron, proton b. electron, neutron c. proton, neutron d. only protons",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p075-b05",
+      "printed_page": 75,
+      "pdf_page": 78,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?6.] The shell that can accommodate only 2 electrons is: a. K b. L c. M d. N",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p075-b06",
+      "printed_page": 75,
+      "pdf_page": 78,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?7.] The letter “Z” in chemistry represents: a. atomic number b. mass number c. valency d. valence electronic shell",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p075-b07",
+      "printed_page": 75,
+      "pdf_page": 78,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?8.] Electrons revolve around nucleus in fixed paths. These paths are called: a. tracks b. shells c. route d. orbits",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p075-b08",
+      "printed_page": 75,
+      "pdf_page": 78,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?9.] An element has 19 electrons. Arrange these electrons in K,L,M and N shells: a. 2,8,9 b. 2,8,8,1 c. 9,8,1 d. 2,8,4,4",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p075-b09",
+      "printed_page": 75,
+      "pdf_page": 78,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?0.] Elements in the same period may have: a. same protons b. same netrons c. same number of shells d. same number of electrons",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p075-b10",
+      "printed_page": 75,
+      "pdf_page": 78,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "B Answer the following questions briefly.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p075-b11",
+      "printed_page": 75,
+      "pdf_page": 78,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "1. What are energy levels?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p075-b12",
+      "printed_page": 75,
+      "pdf_page": 78,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "2. An element has 17 electrons and 18 neutrons. Calculate its atomic number and mass number.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p075-b13",
+      "printed_page": 75,
+      "pdf_page": 78,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "3. Differentiate between atomic number and mass number.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p075-b14",
+      "printed_page": 75,
+      "pdf_page": 78,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?4.] Draw and label the structure of an atom.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p075-b15",
+      "printed_page": 75,
+      "pdf_page": 78,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "5. Define the electronic configuration.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p076-b01",
+      "printed_page": 76,
+      "pdf_page": 79,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?6.] What is the number of electrons in an atom whose atomic number is 14?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch04-p076-b02",
+      "printed_page": 76,
+      "pdf_page": 79,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "7. Define periodic table.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p076-b03",
+      "printed_page": 76,
+      "pdf_page": 79,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "8. Differentiate between periods and groups.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p076-b04",
+      "printed_page": 76,
+      "pdf_page": 79,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "9. An element has atomic number 6. What will be its period and group in periodic table?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p076-b05",
+      "printed_page": 76,
+      "pdf_page": 79,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "10. Calculate the number of protons, neutrons and electrons from the following: ³⁶₈₄Kr, ³⁷₈₅Rb",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p076-b06",
+      "printed_page": 76,
+      "pdf_page": 79,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "C Answer the following questions in detail.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p076-b07",
+      "printed_page": 76,
+      "pdf_page": 79,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "1. Compare all the three sub-atomic particles.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p076-b08",
+      "printed_page": 76,
+      "pdf_page": 79,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "2. Write a brief note on periodic table.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p076-b09",
+      "printed_page": 76,
+      "pdf_page": 79,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "3. Write the distribution of electrons in P₁₅, Cl₁₇ and Ar₁₈.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch04-p076-b10",
+      "printed_page": 76,
+      "pdf_page": 79,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "4. Draw the atomic structures of P₁₅, Cl₁₇ and Ar₁₈ elements showing their electronic configuration.",
+      "has_gaps": false
+    }
+  ]
+}

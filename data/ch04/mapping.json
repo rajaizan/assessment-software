@@ -1,0 +1,268 @@
+{
+  "chapter": 4,
+  "status": "approved",
+  "note": "Made by Claude from the chapter text; checked by Claude against the page images, 2026-12-08. First code = main code (sets the level). pages = book pages that teach it. B6 (cut off at the top of page 76) is mapped tentatively from the visible end of its line.",
+  "items": {
+    "ch04-ex-a01": {
+      "slo_ids": [
+        "S-07-B-01"
+      ],
+      "pages": [
+        65
+      ],
+      "reason": "Atoms are the unit of matter; the discovery of electron made the atom divisible: structure of an atom.",
+      "answer_risk": "The question line is cut at the right edge of the scan (one word, 'ato' + cut letter). The chapter never says the atom was thought un-divisible; only that the electron made it divisible."
+    },
+    "ch04-ex-a02": {
+      "slo_ids": [
+        "S-07-B-02",
+        "S-07-B-01"
+      ],
+      "pages": [
+        66,
+        74
+      ],
+      "reason": "Neutron possesses no charge, it is electrically neutral; key point: no electric charge.",
+      "answer_risk": "The page 66 sentence is cut at the left edge ('no [?harge]'); the key point on page 74 is whole."
+    },
+    "ch04-ex-a03": {
+      "slo_ids": [
+        "S-07-B-04"
+      ],
+      "pages": [
+        67,
+        68
+      ],
+      "reason": "Mass number is calculated by adding the number of protons and neutrons (79 + 118)."
+    },
+    "ch04-ex-a04": {
+      "slo_ids": [
+        "S-07-B-04"
+      ],
+      "pages": [
+        67,
+        68
+      ],
+      "reason": "Mass number = number of protons + number of neutron, so neutrons = 15 - 8."
+    },
+    "ch04-ex-a05": {
+      "slo_ids": [
+        "S-07-B-01"
+      ],
+      "pages": [
+        65,
+        66,
+        67
+      ],
+      "reason": "Nucleus contains protons and neutrons: structure of an atom."
+    },
+    "ch04-ex-a06": {
+      "slo_ids": [
+        "S-07-B-05"
+      ],
+      "pages": [
+        70
+      ],
+      "reason": "'K' shell can accommodate 2 electrons: arrangement of electrons in shells."
+    },
+    "ch04-ex-a07": {
+      "slo_ids": [
+        "S-07-B-03"
+      ],
+      "pages": [
+        67,
+        74
+      ],
+      "reason": "Atomic number is represented by 'Z' (mass number by 'A'): atomic number and mass number.",
+      "answer_risk": "The sentence before 'It is represented by Z' is cut at the right edge ('its [ator?] number'); the key point gives the definition whole."
+    },
+    "ch04-ex-a08": {
+      "slo_ids": [
+        "S-07-B-01",
+        "S-07-B-05"
+      ],
+      "pages": [
+        65,
+        70
+      ],
+      "reason": "Electrons revolve around nucleus in specific paths (shells); orbits or pathways are called shells.",
+      "answer_risk": "The book also uses the word 'orbits' (page 70, Fig. 4.1 'Electron orbits (shells)'), but names the paths shells."
+    },
+    "ch04-ex-a09": {
+      "slo_ids": [
+        "S-07-B-05"
+      ],
+      "pages": [
+        70,
+        71
+      ],
+      "reason": "Pattern of filling of electrons: after the first 18 electrons fill K, L and M, the next electron moves to N; Table 4.2.",
+      "answer_risk": "Fig. 4.4 labels the M shell '18 electrons', which could suggest 2,8,9; the text and Table 4.2 (Argon 2,8,8) give 2,8,8,1. Potassium itself is not in the chapter's text."
+    },
+    "ch04-ex-a10": {
+      "slo_ids": [
+        "S-07-B-08"
+      ],
+      "pages": [
+        71,
+        72
+      ],
+      "reason": "Periods in the periodic table; Table 4.2 shows elements of one period with the same shells.",
+      "answer_risk": "The chapter never says in words that elements of a period have the same number of shells."
+    },
+    "ch04-ex-b01": {
+      "slo_ids": [
+        "S-07-B-05",
+        "S-07-B-01"
+      ],
+      "pages": [
+        70
+      ],
+      "reason": "Orbits or pathways are called shells or energy levels; their energy and names K, L, M ..."
+    },
+    "ch04-ex-b02": {
+      "slo_ids": [
+        "S-07-B-04"
+      ],
+      "pages": [
+        66,
+        67,
+        68,
+        69
+      ],
+      "reason": "Number of electrons equal number of protons; mass number = protons + neutrons; Chlorine row of the table."
+    },
+    "ch04-ex-b03": {
+      "slo_ids": [
+        "S-07-B-03"
+      ],
+      "pages": [
+        67,
+        74
+      ],
+      "reason": "Atomic number (Z) and mass number (A) and their definitions."
+    },
+    "ch04-ex-b04": {
+      "slo_ids": [
+        "S-07-B-01"
+      ],
+      "pages": [
+        65,
+        66,
+        67
+      ],
+      "reason": "Structure of an atom: nucleus with protons and neutrons, electrons in shells; Fig. 4.1."
+    },
+    "ch04-ex-b05": {
+      "slo_ids": [
+        "S-07-B-05"
+      ],
+      "pages": [
+        70,
+        74
+      ],
+      "reason": "Definition of electronic configuration."
+    },
+    "ch04-ex-b06": {
+      "slo_ids": [
+        "S-07-B-04",
+        "S-07-B-02"
+      ],
+      "pages": [
+        66,
+        69,
+        74
+      ],
+      "reason": "Finding the number of electrons from the atomic number: atomic number = number of protons, and in a neutral atom electrons equal protons."
+    },
+    "ch04-ex-b07": {
+      "slo_ids": [
+        "S-07-B-07"
+      ],
+      "pages": [
+        72,
+        74
+      ],
+      "reason": "Periodic table: systematic arrangement of elements in increasing order of atomic number."
+    },
+    "ch04-ex-b08": {
+      "slo_ids": [
+        "S-07-B-08"
+      ],
+      "pages": [
+        72,
+        73,
+        74
+      ],
+      "reason": "Periods are horizontal rows; groups are vertical columns."
+    },
+    "ch04-ex-b09": {
+      "slo_ids": [
+        "S-07-B-08",
+        "S-07-B-07"
+      ],
+      "pages": [
+        67,
+        73
+      ],
+      "reason": "Carbon has atomic number 6; Fig. 4.6 shows C in the 2nd period, group 14.",
+      "answer_risk": "The last word of the line is cut at the right edge ('periodi' + cut letter). Period and group of carbon are shown only in Fig. 4.6, not in words."
+    },
+    "ch04-ex-b10": {
+      "slo_ids": [
+        "S-07-B-04"
+      ],
+      "pages": [
+        66,
+        67,
+        68
+      ],
+      "reason": "Protons = atomic number = electrons; neutrons = mass number - protons.",
+      "answer_risk": "The book prints 36 and 37 as superscripts and 84 and 85 as subscripts (the reverse of its own Table 4.2 style, where the atomic number is the subscript)."
+    },
+    "ch04-ex-c01": {
+      "slo_ids": [
+        "S-07-B-01",
+        "S-07-B-02"
+      ],
+      "pages": [
+        65,
+        66,
+        74
+      ],
+      "reason": "Electron, proton and neutron: place, charge, mass, discovery (Table 4.1)."
+    },
+    "ch04-ex-c02": {
+      "slo_ids": [
+        "S-07-B-07",
+        "S-07-B-08"
+      ],
+      "pages": [
+        72,
+        73,
+        74
+      ],
+      "reason": "4.4 Periodic table: arrangement by atomic number, periods and groups."
+    },
+    "ch04-ex-c03": {
+      "slo_ids": [
+        "S-07-B-05"
+      ],
+      "pages": [
+        71
+      ],
+      "reason": "Table 4.2: K, L and M of Phosphorus, Chlorine and Argon."
+    },
+    "ch04-ex-c04": {
+      "slo_ids": [
+        "S-07-B-06",
+        "S-07-B-05"
+      ],
+      "pages": [
+        71
+      ],
+      "reason": "Table 4.2 structures of Phosphorus, Chlorine and Argon.",
+      "answer_risk": "The last word of the line is cut at the right edge ('electroni' + cut letter)."
+    }
+  }
+}

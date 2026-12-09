@@ -1,0 +1,13 @@
+In the previous grades, we have learnt that atoms are structural [ar?] functional unit of matter. Can an atom be divided further? What is an [ato?] made up of? How atoms or elements are arranged? All these questions [ha?] answers in this chapter.
+## 4.1 Structure of an Atom
+The structure of an atom is the best explained by explaining two aspects i.e. (A) sub-atomic particles (B) arrangements of these particles in an atom. In this chapter, we will study three sub-atomic particles i.e., electrons, protons and neutrons.
+## Electron
+Electron is the smallest and the first ever discovered sub atomic particle. The discovery of electron made the atom divisible. It was discovered by J.J. Thomson in 1897. Electrons revolve around nucleus in specific paths (shells). Mass and size of an electron are extremely small. Electrons of an atom take part in a chemical reaction. Electron carry negative (-) charge.
+## Proton
+Proton is found in the nucleus of the atom. Proton was discovered by Rutherford in 1920. It carries
+[FIG] Fig. 4.1 Structure of an atom. Labels: Electron orbits (shells); Electron; Neutron; Proton; Nucleus
+[TABLE] Table 4.1 The Sub-atomic Particles
+| Relative size | Name | Mass (Kg) |
+| [red ball] | Proton | 1.67 x 10⁻²⁷ |
+| [dark ball] | Neutron | 1.67 x 10⁻²⁷ |
+| [small ball] | Electron | 9.11 x 10⁻³¹ |
