@@ -1,0 +1,134 @@
+{
+  "chapter": 2,
+  "note": "Review status per question. build_bank.py copies it into bank.json. A4, A5 and A9 (q004, q005, q009) wait for Izan (needs_izan in answers.json) and are not listed.",
+  "questions": {
+    "ch02-q001": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-06"
+    },
+    "ch02-q002": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-06"
+    },
+    "ch02-q003": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-06"
+    },
+    "ch02-q004": {
+      "status": "approved",
+      "note": "Answer not stated in the chapter; checked online by Claude, kept on Izan's rule (2026-12-08)"
+    },
+    "ch02-q005": {
+      "status": "approved",
+      "note": "Question line typed by Izan from the physical book (2026-12-08); answer checked by Claude against page 25"
+    },
+    "ch02-q006": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-06"
+    },
+    "ch02-q007": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-06"
+    },
+    "ch02-q008": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-06"
+    },
+    "ch02-q009": {
+      "status": "approved",
+      "note": "Answer not stated in the chapter; checked online by Claude, kept on Izan's rule (2026-12-08)"
+    },
+    "ch02-q010": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-06"
+    },
+    "ch02-q011": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-06"
+    },
+    "ch02-q012": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-06"
+    },
+    "ch02-q101": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-06"
+    },
+    "ch02-q102": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-06"
+    },
+    "ch02-q103": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-06"
+    },
+    "ch02-q104": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-06"
+    },
+    "ch02-q106": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-06"
+    },
+    "ch02-q107": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-06"
+    },
+    "ch02-q108": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-06"
+    },
+    "ch02-q109": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-06"
+    },
+    "ch02-q110": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-06"
+    },
+    "ch02-q111": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-06"
+    },
+    "ch02-q112": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-06"
+    },
+    "ch02-q201": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-06"
+    },
+    "ch02-q202": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-06"
+    },
+    "ch02-q203": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-06"
+    },
+    "ch02-q204": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-06"
+    },
+    "ch02-q205": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-06"
+    },
+    "ch02-q901": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-06"
+    },
+    "ch02-q902": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-06"
+    },
+    "ch02-q903": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-06"
+    },
+    "ch02-q904": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-06"
+    }
+  }
+}

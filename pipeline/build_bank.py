@@ -65,6 +65,8 @@ def exercise_questions(chapter: int, exercise: ChapterExercise, mapping: Chapter
             "question_page": item.question_page,
             "answer_sources": [s.model_dump() for s in answer.answer_sources],
         }
+        if answer.not_in_book:
+            question["not_in_book"] = answer.not_in_book.model_dump()
         if item.figure:
             question["figure"] = item.figure
         questions.append(question)

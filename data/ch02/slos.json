@@ -1,0 +1,166 @@
+{
+  "chapter": 2,
+  "title": "Human Respiratory and Circulatory Systems",
+  "printed_page": 20,
+  "source": "Statements from the book's SLO list (chapter's first page); codes and levels from the client's coded SLO list, docs/client-slo-list.md",
+  "pages_status": "confirmed",
+  "slos": [
+    {
+      "id": "ch02-slo01",
+      "number": 1,
+      "text": "Differentiate between the processes of respiration and breathing.",
+      "code": "S-07-A-09",
+      "level": "Application",
+      "client_level": "Analyze",
+      "pages": [
+        21,
+        25,
+        26,
+        27,
+        39
+      ]
+    },
+    {
+      "id": "ch02-slo02",
+      "number": 2,
+      "text": "Differentiate between aerobic and anaerobic respiration.",
+      "code": "S-07-A-10",
+      "level": "Application",
+      "client_level": "Analyze",
+      "pages": [
+        25,
+        26,
+        39
+      ]
+    },
+    {
+      "id": "ch02-slo03",
+      "number": 3,
+      "text": "Trace the path of air in and out of the body and how the oxygen it contains is used during the process of respiration.",
+      "code": "S-07-A-11",
+      "level": "Application",
+      "client_level": "Application",
+      "pages": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        39
+      ]
+    },
+    {
+      "id": "ch02-slo04",
+      "number": 4,
+      "text": "Sketch and label the human circulatory system.",
+      "code": "S-07-A-12",
+      "level": "Knowledge",
+      "client_level": "Knowledge",
+      "pages": [
+        31,
+        32,
+        35,
+        36
+      ]
+    },
+    {
+      "id": "ch02-slo05",
+      "number": 5,
+      "text": "Hypothesize how exercises of varying intensity (from rest to high-intensity interval training) would impact their pulse rate, test their hypothesis, calculate their pulse rate and record their findings.",
+      "code": "S-07-A-13",
+      "level": "Affective (Organizing)",
+      "client_level": "Affective (Organizing)",
+      "pages": [
+        36
+      ]
+    },
+    {
+      "id": "ch02-slo06",
+      "number": 6,
+      "text": "Describe the role and functions of major organs in the human respiratory system including trachea, lungs and alveoli (air sacs).",
+      "code": "S-07-A-14",
+      "level": "Knowledge",
+      "client_level": "Knowledge",
+      "pages": [
+        21,
+        22,
+        23,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "id": "ch02-slo07",
+      "number": 7,
+      "text": "Explain that living organisms have a complex transport system for transfer of various solids, liquids, and gases across the body.",
+      "code": "S-07-A-15",
+      "level": "Understanding",
+      "client_level": "Understanding",
+      "pages": [
+        21,
+        30,
+        31,
+        37,
+        39
+      ]
+    },
+    {
+      "id": "ch02-slo08",
+      "number": 8,
+      "text": "Describe the structure and function of the human heart.",
+      "code": "S-07-A-16",
+      "level": "Knowledge",
+      "client_level": "Knowledge",
+      "pages": [
+        31,
+        32,
+        33,
+        36
+      ]
+    },
+    {
+      "id": "ch02-slo09",
+      "number": 9,
+      "text": "Explain how blood circulates in the human body through a network of vessels (arteries, veins and capillaries), and transports gases, nutrients, wastes and heat.",
+      "code": "S-07-A-17",
+      "level": "Understanding",
+      "client_level": "Understanding",
+      "pages": [
+        33,
+        34,
+        35,
+        36,
+        39
+      ]
+    },
+    {
+      "id": "ch02-slo10",
+      "number": 10,
+      "text": "Compare and contrast arteries, veins and capillaries.",
+      "code": "S-07-A-18",
+      "level": "Understanding",
+      "client_level": "Understanding",
+      "pages": [
+        33,
+        34,
+        39
+      ]
+    },
+    {
+      "id": "ch02-slo11",
+      "number": 11,
+      "text": "Describe the composition of blood and the functions of red blood cells, white blood cells, platelets and plasma.",
+      "code": "S-07-A-19",
+      "level": "Knowledge",
+      "client_level": "Knowledge",
+      "pages": [
+        37,
+        38,
+        39
+      ]
+    }
+  ]
+}

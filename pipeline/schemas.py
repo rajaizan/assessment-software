@@ -209,13 +209,30 @@ class ChapterMapping(BaseModel):
     items: dict[str, MappingEntry]
 
 
+class OnlineSource(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    title: str = Field(min_length=3)
+    url: str = Field(pattern=r"^https://")
+
+
+class NotInBook(BaseModel):
+    """An exercise answer the chapter never states, kept after checking it online (Izan, 2026-12-08)."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    note: str = Field(min_length=10)  # why the book does not settle it
+    sources: list[OnlineSource] = Field(min_length=1)
+
+
 class AnswerEntry(BaseModel):
     """data/chXX/answers.json: the answer to one exercise item, or why Izan must decide."""
 
     model_config = ConfigDict(extra="forbid")
 
     answer: str = ""
-    answer_sources: list[AnswerSource] = Field(default_factory=list)
+    answer_sources: list[AnswerSource] = Field(default_factory=list)  # related book quotes
+    not_in_book: NotInBook | None = None  # answer not stated in the chapter; checked online
     check_note: str = ""  # a judgment call Izan should look at in the spot-check
     needs_izan: str = ""  # cannot be answered from the scan; question for Izan
 
@@ -223,8 +240,8 @@ class AnswerEntry(BaseModel):
     def answered_or_open(self) -> "AnswerEntry":
         if self.needs_izan and (self.answer or self.answer_sources):
             raise ValueError("an entry is either answered or needs_izan, not both")
-        if not self.needs_izan and (not self.answer or not self.answer_sources):
-            raise ValueError("an answered entry needs answer and answer_sources")
+        if not self.needs_izan and (not self.answer or not (self.answer_sources or self.not_in_book)):
+            raise ValueError("an answered entry needs answer and answer_sources (or not_in_book)")
         return self
 
 
@@ -277,7 +294,8 @@ class Question(BaseModel):
     source: QuestionSource
     generated_note: str = ""  # empty for exercise questions
     question_page: int = Field(ge=1)  # exercise: page it is printed on; generated: page it is based on
-    answer_sources: list[AnswerSource] = Field(min_length=1)
+    answer_sources: list[AnswerSource] = Field(default_factory=list)  # needed unless not_in_book
+    not_in_book: NotInBook | None = None  # exercise only: answer checked online, not in the chapter
     figure: str | None = Field(default=None, pattern=FIGURE_PATTERN)
     review_status: Literal["pending", "approved", "rejected"] = "pending"
     review_note: str = ""
@@ -309,6 +327,10 @@ class Question(BaseModel):
             raise ValueError("an exercise question must not have a generated_note")
         if self.source == "generated" and not self.generated_note:
             raise ValueError("a generated question needs its generated_note")
+        if not self.answer_sources and not self.not_in_book:
+            raise ValueError("answer_sources needs at least one book quote")
+        if self.not_in_book and self.source != "exercise":
+            raise ValueError("only exercise questions may have an answer that is not in the book")
         return self
 
 

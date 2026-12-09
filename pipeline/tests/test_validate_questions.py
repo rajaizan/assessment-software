@@ -326,3 +326,34 @@ def test_rejects_two_generated_questions_of_one_type_on_one_fact(ctx):
     padded = changed(first, id="ch01-q005", text="Name the tissues that conduct food throughout the plant.")
     report = check_bank([EX_SHORT, first, padded], ctx)
     assert any("already uses this book fact" in p for p in report["ch01-q005"])
+
+
+# --- answers not stated in the chapter (Izan, 2026-12-08) --------------------
+
+ONLINE = {"note": "The chapter never names the answer; checked online.",
+          "sources": [{"title": "A reference", "url": "https://example.org/ref"}]}
+
+
+def test_exercise_answer_checked_online_may_have_no_book_quote(ctx):
+    q = changed(EX_SHORT, answer_sources=[], not_in_book=ONLINE)
+    assert check_question(q, ctx) == []
+
+
+def test_without_book_quote_the_online_check_is_required(ctx):
+    problems = check_question(changed(EX_SHORT, answer_sources=[]), ctx)
+    assert any("book quote" in p for p in problems)
+
+
+def test_answer_checked_online_may_use_a_word_the_chapter_lacks(ctx):
+    q = changed(EX_SHORT, answer="Anemia.", not_in_book=ONLINE)
+    assert check_question(q, ctx) == []
+
+
+def test_generated_question_may_not_be_answered_from_outside_the_book(ctx):
+    problems = check_question(changed(GEN_MCQ, not_in_book=ONLINE), ctx)
+    assert any("only exercise questions" in p for p in problems)
+
+
+def test_online_source_needs_a_web_address(ctx):
+    bad = {**ONLINE, "sources": [{"title": "A reference", "url": "example.org"}]}
+    assert check_question(changed(EX_SHORT, not_in_book=bad), ctx) != []

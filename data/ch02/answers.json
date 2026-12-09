@@ -1,0 +1,585 @@
+{
+  "chapter": 2,
+  "note": "Answers to the exercise, written by Claude only from the chapter text and checked by Claude against the page images, 2026-12-06. Each source = printed page + exact words. needs_izan = the scan or the book does not settle it; Izan decides.",
+  "answers": {
+    "ch02-ex-a01": {
+      "answer": "alveoli",
+      "answer_sources": [
+        {
+          "page": 22,
+          "excerpt": "Lungs contain tiny air sacs called alveoli."
+        },
+        {
+          "page": 22,
+          "excerpt": "called the unit of respiration."
+        },
+        {
+          "page": 23,
+          "excerpt": "gaseous exchange in the alveoli"
+        }
+      ],
+      "check_note": "The book also says lungs carry out the exchange of gases (page 21), so 'lungs' is not fully wrong. Alveoli was chosen as the more exact option (Fig. 2.1 (d): gaseous exchange in the alveoli)."
+    },
+    "ch02-ex-a02": {
+      "answer": "shortness of breath",
+      "answer_sources": [
+        {
+          "page": 28,
+          "excerpt": "asthma are coughing, shortness of breath, wheezing and chest tightness."
+        },
+        {
+          "page": 28,
+          "excerpt": "Thus, the air ways become narrow and restrict the smooth"
+        }
+      ]
+    },
+    "ch02-ex-a03": {
+      "answer": "diffusion",
+      "answer_sources": [
+        {
+          "page": 22,
+          "excerpt": "air into close contact (diffusing) with oxygen-poor blood"
+        },
+        {
+          "page": 25,
+          "excerpt": "diffuses into blood."
+        }
+      ],
+      "check_note": "Page 21 also says 'Breathing is exchange of gasses in humans', so a reader of the book could pick 'breathing'. Diffusion was chosen because the book says the gases pass between air and blood by diffusing (pages 22, 25); breathing only moves air in and out."
+    },
+    "ch02-ex-a04": {
+      "answer": "septum",
+      "answer_sources": [
+        {
+          "page": 33,
+          "excerpt": "It keeps both of them separate in order to avoid contamination in the pure blood."
+        }
+      ],
+      "not_in_book": {
+        "note": "The chapter never names the septum; page 33 only says the heart keeps the two kinds of blood separate, and valves (pp. 32, 34, 36) only prevent backward flow. Septum is the wall between the left and right sides of the heart.",
+        "sources": [
+          {
+            "title": "BYJU'S: the septum prevents the mixing of oxygenated and deoxygenated blood",
+            "url": "https://byjus.com/question-answer/the-prevent-s-the-mixing-of-oxygenated-and-deoxygenated-blood-in-the-heart-ventriclesaortaatriaseptum"
+          },
+          {
+            "title": "Vedantu: What is the role of septum in heart?",
+            "url": "https://www.vedantu.com/question-answer/what-is-the-role-of-septum-in-heart-class-11-biology-cbse-5f5d703f8f2fe249184645ed"
+          }
+        ]
+      },
+      "check_note": "Answer not stated in the chapter; kept and checked online (Izan, 2026-12-08)."
+    },
+    "ch02-ex-a05": {
+      "answer": "Diaphragm relaxes, chest cavity reduces",
+      "answer_sources": [
+        {
+          "page": 25,
+          "excerpt": "When we exhale, the inter-costal muscles and diaphragm relax"
+        }
+      ],
+      "check_note": "Question line typed by Izan from the physical book (2026-12-08; cut off in the scan). Page 25: on exhaling the diaphragm relaxes and the chest cavity reduces in size."
+    },
+    "ch02-ex-a06": {
+      "answer": "coughing",
+      "answer_sources": [
+        {
+          "page": 28,
+          "excerpt": "Environmentally, asthma is caused by inhaling"
+        },
+        {
+          "page": 28,
+          "excerpt": "fumes, gases or dust near constructional sites, mining areas, chemical"
+        },
+        {
+          "page": 28,
+          "excerpt": "asthma are coughing, shortness of breath, wheezing and chest tightness."
+        }
+      ],
+      "check_note": "Worked out from two book facts: inhaling dust causes asthma, and coughing is a symptom of asthma (page 28). The book has no sentence that dust itself causes coughing. The other options are not linked to dust in the book."
+    },
+    "ch02-ex-a07": {
+      "answer": "right atrium → right ventricle → pulmonary artery",
+      "answer_sources": [
+        {
+          "page": 32,
+          "excerpt": "receives blood from upper parts of body and drains into right atrium."
+        },
+        {
+          "page": 36,
+          "excerpt": "The atrium walls contract, squeezing blood into the two lower chambers (ventricles)."
+        },
+        {
+          "page": 36,
+          "excerpt": "The ventricle will contract, pumping blood out of the heart to the arteries."
+        },
+        {
+          "page": 36,
+          "excerpt": "blood to the lungs through pulmonary arteries"
+        }
+      ],
+      "check_note": "The book gives the order atrium -> ventricle -> arteries (page 36) and says blood goes to the lungs through pulmonary arteries; it has no single sentence naming the right ventricle. Options b, c and d go the wrong way between chambers or vessels."
+    },
+    "ch02-ex-a08": {
+      "answer": "they fight pathogens and destroy.",
+      "answer_sources": [
+        {
+          "page": 37,
+          "excerpt": "consists of defense force"
+        },
+        {
+          "page": 37,
+          "excerpt": "Neutrophils engulf pathogens and save body from infections."
+        },
+        {
+          "page": 38,
+          "excerpt": "Macrophages are a type of monocytes and destroy the dead remains of pathogens."
+        }
+      ]
+    },
+    "ch02-ex-a09": {
+      "answer": "anemia",
+      "answer_sources": [
+        {
+          "page": 37,
+          "excerpt": "The red part of the blood are red blood cells"
+        }
+      ],
+      "not_in_book": {
+        "note": "The chapter never names anemia (or the other options); page 37 only describes red blood cells. Anemia is a condition with fewer red blood cells than normal.",
+        "sources": [
+          {
+            "title": "NIDDK dictionary: anemia",
+            "url": "https://www.niddk.nih.gov/Dictionary/A/anemia"
+          },
+          {
+            "title": "Harvard Health: Anemia overview",
+            "url": "https://www.health.harvard.edu/a_to_z/anemia-overview-a-to-z"
+          }
+        ]
+      },
+      "check_note": "Answer not stated in the chapter; kept and checked online (Izan, 2026-12-08)."
+    },
+    "ch02-ex-a10": {
+      "answer": "Carry oxygen and carbon dioxide",
+      "answer_sources": [
+        {
+          "page": 37,
+          "excerpt": "They carry and transport"
+        },
+        {
+          "page": 37,
+          "excerpt": "These RBCs contain a protein called a hemoglobin."
+        }
+      ],
+      "check_note": "On page 37 the word after 'transport' is cut off by the scan ('[ox?] and carbon dioxide'); the visible 'ox' and 'and carbon dioxide' match option b. Option a is the white blood cells (defense force) and c is the platelets (blood clotting)."
+    },
+    "ch02-ex-a11": {
+      "answer": "Plasma",
+      "answer_sources": [
+        {
+          "page": 37,
+          "excerpt": "It consists of salts, nutrients, water and"
+        },
+        {
+          "page": 37,
+          "excerpt": "blood plasma has several proteins such as serum"
+        }
+      ],
+      "check_note": "The book says plasma has salts (minerals) and several proteins; it does not use the word 'minerals'."
+    },
+    "ch02-ex-a12": {
+      "answer": "It receives oxygen from the lungs.",
+      "answer_sources": [
+        {
+          "page": 35,
+          "excerpt": "oxygen from lungs."
+        },
+        {
+          "page": 35,
+          "excerpt": "blood comes to the left"
+        },
+        {
+          "page": 35,
+          "excerpt": "of heart through pulmonary vein."
+        }
+      ]
+    },
+    "ch02-ex-b01": {
+      "answer": "i. Asthma. ii. In part B the airway is narrow: its wall is inflamed and thickened and the smooth muscles are tightened, so air is trapped in the alveoli. Part A is a normal airway. iii. Coughing and shortness of breath (also wheezing and chest tightness).",
+      "answer_sources": [
+        {
+          "page": 27,
+          "excerpt": "Asthma is a chronic lung disease that inflames and narrows the airways"
+        },
+        {
+          "page": 28,
+          "excerpt": "Thus, the air ways become narrow and restrict the smooth"
+        },
+        {
+          "page": 28,
+          "excerpt": "Wall inflamed and thickened"
+        },
+        {
+          "page": 28,
+          "excerpt": "Tightened smooth muscles"
+        },
+        {
+          "page": 28,
+          "excerpt": "asthma are coughing, shortness of breath, wheezing and chest tightness."
+        }
+      ],
+      "check_note": "The exercise picture is the same kind of drawing as Fig. 2.3 (page 28): part A = normal airway, part B = asthmatic airway."
+    },
+    "ch02-ex-b02": {
+      "answer": "Yes. Blood transports nutrients and oxygen throughout the body and collects waste products from the body parts. The circulatory system is the carrier for these materials.",
+      "answer_sources": [
+        {
+          "page": 37,
+          "excerpt": "The major functions of the blood are to transport nutrients and oxygen throughout the body, collects waste products from the body parts"
+        },
+        {
+          "page": 21,
+          "excerpt": "vehicle or carrier for these materials."
+        }
+      ]
+    },
+    "ch02-ex-b03": {
+      "answer": "The heart chambers are interconnected through special openings known as valves. The valves prevent the backward flow of blood, so blood moves from the atria to the ventricles and out to the arteries.",
+      "answer_sources": [
+        {
+          "page": 32,
+          "excerpt": "The heart chambers are interconnected through special openings known as valves. They prevent the backward flow of blood."
+        }
+      ],
+      "check_note": "The book says what valves do but not how they work; the answer stays with the book's words. 'Atria to ventricles to arteries' is from the stages of heartbeat on page 36."
+    },
+    "ch02-ex-b04": {
+      "answer": "Arteries carry blood from the heart. The blood coming from the heart is at high pressure, so arteries possess thick walls to resist it. Blood pressure is high when blood moves away from the heart.",
+      "answer_sources": [
+        {
+          "page": 33,
+          "excerpt": "They possess thick walls to resist the high pressure of blood coming from heart."
+        },
+        {
+          "page": 34,
+          "excerpt": "Carry blood from heart"
+        },
+        {
+          "page": 36,
+          "excerpt": "high when it moves away from heart; it is usually low when blood"
+        }
+      ]
+    },
+    "ch02-ex-b06": {
+      "answer": "The respiratory system takes in oxygen and expels carbon dioxide; the lungs oxygenate the blood. The circulatory system is the carrier: the blood transports the oxygen to each cell of the body, and carbon dioxide is released into the blood and taken back to the lungs.",
+      "answer_sources": [
+        {
+          "page": 21,
+          "excerpt": "provide the raw materials to transport whereas, circulatory system"
+        },
+        {
+          "page": 21,
+          "excerpt": "in oxygen and expels out carbon dioxide."
+        },
+        {
+          "page": 22,
+          "excerpt": "sacs that oxygenate the blood."
+        },
+        {
+          "page": 25,
+          "excerpt": "The blood transports the nutrients and oxygen to"
+        }
+      ],
+      "check_note": "Printed as B6 in the book (the book skips number 5 in section B). The book has no single paragraph on how the two systems work together; the answer joins pages 21, 22 and 25."
+    },
+    "ch02-ex-b07": {
+      "answer": "Pulmonary circulation only transfers blood to the lungs.",
+      "answer_sources": [
+        {
+          "page": 35,
+          "excerpt": "Pulmonary circulation only transfers blood to the lungs."
+        }
+      ],
+      "check_note": "Printed as B7 in the book. The book's only definition is in the 'Do you know?' box on page 35."
+    },
+    "ch02-ex-b08": {
+      "answer": "a. Platelets are small, colourless, disc shaped cells of the blood. b. They help in blood clotting and stop bleeding to heal wound.",
+      "answer_sources": [
+        {
+          "page": 38,
+          "excerpt": "Platelets are small, colourless, disc shaped cells. They help in blood clotting and stop bleeding to heal wound"
+        }
+      ],
+      "check_note": "Printed as B8 in the book."
+    },
+    "ch02-ex-b09": {
+      "answer": "Diaphragm is a dome-shaped muscle at the bottom of the lungs. It controls the process of breathing and separates the chest from the cavity below it.",
+      "answer_sources": [
+        {
+          "page": 22,
+          "excerpt": "is a dome-shaped muscle at the bottom of"
+        },
+        {
+          "page": 22,
+          "excerpt": "It controls the process of breathing and separates the chest"
+        }
+      ],
+      "check_note": "Printed as B9 in the book."
+    },
+    "ch02-ex-b10": {
+      "answer": "Breathing is inhaling oxygen and exhaling carbon dioxide; it takes place in the lungs (with nose, mouth and pharynx); it is a voluntary as well as involuntary physical process; no energy is produced; it is extracellular. Respiration is breaking down of glucose to produce energy; it takes place in the cells; it is an involuntary chemical process; energy is produced in the form of ATP; it is intracellular.",
+      "answer_sources": [
+        {
+          "page": 27,
+          "excerpt": "Breathing involves the process of inhaling oxygen and exhaling carbon dioxide."
+        },
+        {
+          "page": 27,
+          "excerpt": "Respiration takes place in the cells."
+        },
+        {
+          "page": 27,
+          "excerpt": "There is no production of energy in this process."
+        },
+        {
+          "page": 27,
+          "excerpt": "Energy is produced in the form of ATP."
+        },
+        {
+          "page": 27,
+          "excerpt": "As it occurs outside cells, it is called the extracellular process."
+        }
+      ],
+      "check_note": "Printed as B10 in the book. Table 2.2, page 27."
+    },
+    "ch02-ex-b11": {
+      "answer": "Inhalation (breathing in): the intercostal muscles and diaphragm contract, the diaphragm moves downwards and the rib cage moves upward and outward; the chest cavity expands, the air pressure inside becomes less and air rushes into the lungs. Exhalation (breathing out): the muscles and diaphragm relax, the diaphragm moves upward and the rib cage moves downward and inward; the chest cavity reduces and air rushes out of the lungs.",
+      "answer_sources": [
+        {
+          "page": 24,
+          "excerpt": "When we inhale, the intercostal muscles and diaphragm"
+        },
+        {
+          "page": 24,
+          "excerpt": "and the rib cage moves upward and outward."
+        },
+        {
+          "page": 24,
+          "excerpt": "the internal air pressure. So, the air from the outside rushes"
+        },
+        {
+          "page": 25,
+          "excerpt": "When we exhale, the inter-costal muscles and diaphragm relax"
+        },
+        {
+          "page": 25,
+          "excerpt": "and inward. This reduction in"
+        },
+        {
+          "page": 25,
+          "excerpt": "thus, air from the inside of lungs"
+        }
+      ],
+      "check_note": "Printed as B11 in the book. Some words at the left edge of pages 24-25 are cut off in the scan (contract, decreases, moves, downward); they are clear from the figure labels on page 24 (Diaphragm contracts (inhalation), Diaphragm relaxes (exhalation))."
+    },
+    "ch02-ex-b12": {
+      "answer": "The system that moves materials inside the body of an organism is called transport system. In humans it is known as circulatory system or cardiovascular system. It consists of heart and blood vessels to transport materials.",
+      "answer_sources": [
+        {
+          "page": 30,
+          "excerpt": "The system fascilitating the movement of materials inside body of an organism is called transport system."
+        },
+        {
+          "page": 31,
+          "excerpt": "Transport system in human is known as circulatory system or the cardiovascular system."
+        },
+        {
+          "page": 39,
+          "excerpt": "Human circulatory system consists of heart and blood vessels to transport materials."
+        }
+      ],
+      "check_note": "Printed as B12 in the book. The book spells it 'fascilitating' (page 30)."
+    },
+    "ch02-ex-c01": {
+      "answer": "The respiratory system has two steps: breathing and cellular respiration. Breathing: when we inhale, the intercostal muscles and diaphragm contract, the chest cavity expands and air rushes into the lungs; when we exhale, they relax, the chest cavity reduces and air rushes out. Cellular respiration: blood carries nutrients and oxygen to each cell. In the cytoplasm glucose breaks down into pyruvic acid (Glucose → 2 pyruvic acid + 2 ATP). If sufficient oxygen is available, pyruvic acid enters mitochondria, reacts with oxygen and gives carbon dioxide, water and energy (aerobic respiration: glucose + oxygen → carbon dioxide + water + energy; 38 ATP). If oxygen is absent, as in vigorous exercise, pyruvic acid gives lactic acid and 2 molecules of energy (anaerobic respiration: glucose → lactic acid + energy).",
+      "answer_sources": [
+        {
+          "page": 21,
+          "excerpt": "The respiratory system mainly has two steps:"
+        },
+        {
+          "page": 24,
+          "excerpt": "When we inhale, the intercostal muscles and diaphragm"
+        },
+        {
+          "page": 25,
+          "excerpt": "When we exhale, the inter-costal muscles and diaphragm relax"
+        },
+        {
+          "page": 25,
+          "excerpt": "In the cytoplasm, glucose, with the help of enzymes, breaks down into"
+        },
+        {
+          "page": 25,
+          "excerpt": "If sufficient oxygen is available,"
+        },
+        {
+          "page": 26,
+          "excerpt": "Glucose + oxygen → carbon dioxide + water + energy"
+        },
+        {
+          "page": 26,
+          "excerpt": "If oxygen is deficient or absent, as in the case of vigorous exercise,"
+        },
+        {
+          "page": 26,
+          "excerpt": "Glucose → lactic acid + energy"
+        }
+      ],
+      "check_note": "'Mechanism of respiration' can mean breathing or cellular respiration; the book says the respiratory system has both steps (page 21), so the answer covers both."
+    },
+    "ch02-ex-c02": {
+      "answer": "The system that moves materials inside the body is the transport system; in humans it is the circulatory (cardiovascular) system. It consists of blood, blood vessels, heart and lungs. It provides food, prevents diseases and regulates temperature and pH of the body. Blood takes oxygen from the lungs and comes to the left atrium through the pulmonary vein, goes to the left ventricle and is pumped to the aorta. The aorta gives it to the whole body through a network of arteries and capillaries; food and oxygen go to the cells and carbon dioxide and nitrogenous wastes come into the blood. Deoxygenated blood comes back through veins to the right side of the heart and goes to the lungs through pulmonary arteries, where carbon dioxide is removed.",
+      "answer_sources": [
+        {
+          "page": 30,
+          "excerpt": "The system fascilitating the movement of materials inside body of an organism is called transport system."
+        },
+        {
+          "page": 31,
+          "excerpt": "The transport system provides food, prevents diseases and regulates temperature and pH of the body."
+        },
+        {
+          "page": 35,
+          "excerpt": "of heart through pulmonary vein."
+        },
+        {
+          "page": 35,
+          "excerpt": "valve of heart sends this"
+        },
+        {
+          "page": 35,
+          "excerpt": "to the whole body through"
+        },
+        {
+          "page": 35,
+          "excerpt": "dioxide and nitrogenous"
+        },
+        {
+          "page": 36,
+          "excerpt": "blood to the lungs through pulmonary arteries"
+        }
+      ],
+      "check_note": "Several words at the left edge of page 35 are cut off in the scan (oxygenation, contraction, network, carbon); the answer uses only what can be read with the sentences around them."
+    },
+    "ch02-ex-c03": {
+      "answer": "Heart: a strong muscular organ on the left side of the chest above the diaphragm, the size of a fist, made of cardiac muscles, enclosed by the pericardium. It has four chambers: two auricles (right and left atrium), which receive blood from veins, and two ventricles, stronger pumping chambers that send blood out to the arteries. Valves between the chambers prevent the backward flow of blood. The heart pumps oxygenated blood throughout the body and receives deoxygenated blood, keeping both separate. Blood vessels: arteries carry blood from the heart at high pressure and have thick walls (the biggest is the aorta); veins carry blood to the heart at low pressure and have valves; capillaries are microscopic, thin-walled vessels that connect arteries to veins and exchange materials with tissues.",
+      "answer_sources": [
+        {
+          "page": 31,
+          "excerpt": "The heart is a strong muscular organ present inside the left side"
+        },
+        {
+          "page": 31,
+          "excerpt": "Heart is divided into four chambers: two auricles (the right atrium and left atrium) and two ventricles (right ventricle and left ventricle)."
+        },
+        {
+          "page": 32,
+          "excerpt": "stronger pumping chambers."
+        },
+        {
+          "page": 32,
+          "excerpt": "They prevent the backward flow of blood."
+        },
+        {
+          "page": 33,
+          "excerpt": "Heart pumps the oxygenated blood throughout the body and receives deoxygenated blood from the body."
+        },
+        {
+          "page": 33,
+          "excerpt": "They possess thick walls to resist the high pressure of blood coming from heart."
+        },
+        {
+          "page": 34,
+          "excerpt": "the veins contain valves."
+        },
+        {
+          "page": 34,
+          "excerpt": "Capillaries are microscopic, thin-walled vessels that connect arteries"
+        }
+      ]
+    },
+    "ch02-ex-c04": {
+      "answer": "The respiratory system takes in oxygen and expels carbon dioxide; its main organs are the lungs. Nose: entry point of air; the mucous membrane makes air warm and hair trap dust. Pharynx: a long cavity connecting nose, throat and larynx; it directs air to the larynx. Larynx: has vocal cords and helps to produce sound. Trachea: a long tube that connects larynx to the lungs through its left and right bronchi; it transports air between lungs and larynx, and the cilia on its internal surface protect the lungs. Lungs: a pair of muscular sacs in the chest cavity that oxygenate the blood, covered by pleura. Alveoli: tiny air sacs, the unit of respiration, surrounded by blood capillaries, for gaseous exchange. Diaphragm: a dome-shaped muscle that controls breathing.",
+      "answer_sources": [
+        {
+          "page": 21,
+          "excerpt": "in oxygen and expels out carbon dioxide."
+        },
+        {
+          "page": 21,
+          "excerpt": "It is the entry point of air where the mucous membrane in nose"
+        },
+        {
+          "page": 21,
+          "excerpt": "Pharynx is a long cavity that connects nose, throat and larynx."
+        },
+        {
+          "page": 22,
+          "excerpt": "and helps to produce sound."
+        },
+        {
+          "page": 22,
+          "excerpt": "It is a long tube that connects larynx"
+        },
+        {
+          "page": 22,
+          "excerpt": "with cilia traps harmful"
+        },
+        {
+          "page": 22,
+          "excerpt": "A pair of lungs lies right and left in the chest cavity."
+        },
+        {
+          "page": 22,
+          "excerpt": "Lungs contain tiny air sacs called alveoli."
+        },
+        {
+          "page": 22,
+          "excerpt": "is a dome-shaped muscle at the bottom of"
+        }
+      ],
+      "check_note": "The larynx sentence on page 22 starts in a line cut off by the scan; 'vocal cords' and 'helps to produce sound' are readable."
+    },
+    "ch02-ex-c05": {
+      "answer": "Blood is a fluid of connective tissues made of plasma, red blood cells, white blood cells and platelets. Plasma: the liquid state of blood; it has salts, nutrients, water, enzymes and proteins. Red blood cells (erythrocytes): contain hemoglobin, are produced in bone marrow and carry oxygen and carbon dioxide. White blood cells (leukocytes): the defense force of the body; neutrophils engulf pathogens, basophils release histamine, lymphocytes keep the memory of pathogens, macrophages destroy dead pathogens. Platelets: small, colourless, disc shaped cells that help in blood clotting. Functions of blood: transport nutrients and oxygen, collect waste products, defend the body against pathogens and maintain body temperature.",
+      "answer_sources": [
+        {
+          "page": 39,
+          "excerpt": "Blood is a fluid of connective tissues that consists of plasma, red blood cells, white blood cells and platelets."
+        },
+        {
+          "page": 37,
+          "excerpt": "The liquid state of blood is called plasma."
+        },
+        {
+          "page": 37,
+          "excerpt": "These RBCs contain a protein called a hemoglobin."
+        },
+        {
+          "page": 37,
+          "excerpt": "Neutrophils engulf pathogens and save body from infections."
+        },
+        {
+          "page": 38,
+          "excerpt": "Platelets are small, colourless, disc shaped cells."
+        },
+        {
+          "page": 37,
+          "excerpt": "defends the body against pathogens, maintain body temperature, etc."
+        }
+      ]
+    }
+  }
+}

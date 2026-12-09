@@ -10,7 +10,9 @@ Inputs (all data, no chapter-specific code):
 
 Section headings decide the type: "Choose the correct option" → mcq,
 "... briefly" → short, "... in detail" → long. An unknown heading stops the script.
-Numbers come from the order inside each section; a readable printed number must match.
+Numbers come from the order inside each section; a readable printed number must match,
+except that the book may skip a number (Ch2 section B goes 4, 6): then the printed number
+is used from there on, so ids follow the book.
 """
 
 from __future__ import annotations
@@ -41,20 +43,30 @@ def section_type(heading: str) -> str:
     raise SystemExit(f"Unknown exercise section heading: {heading!r} (add it to SECTION_TYPES)")
 
 
-def parse_item(text: str, kind: str, expected_number: int) -> tuple[str, list[str]]:
-    """'5. Question? a. w b. x c. y d. z' -> ('Question?', ['w', 'x', 'y', 'z'])."""
+def parse_item(text: str, kind: str, expected_number: int) -> tuple[int, str, list[str]]:
+    """'5. Question? a. w b. x c. y d. z' -> (5, 'Question?', ['w', 'x', 'y', 'z']).
+
+    A printed number above the expected one means the book skipped a number; it is kept
+    (and reported). A lower or repeated number is an error in the transcript.
+    """
     match = NUMBER.match(text)
     if not match:
         raise SystemExit(f"Exercise item does not start with a number: {text!r}")
-    if match.group(1) and int(match.group(1)) != expected_number:
-        raise SystemExit(f"Printed number {match.group(1)} but expected {expected_number}: {text!r}")
+    number = expected_number
+    if match.group(1):
+        printed = int(match.group(1))
+        if printed < expected_number:
+            raise SystemExit(f"Printed number {printed} but expected {expected_number}: {text!r}")
+        if printed > expected_number:
+            print(f"Note: the book skips number(s) {expected_number}-{printed - 1} before {printed!r}")
+        number = printed
     rest = text[match.end():].strip()
     if kind != "mcq":
-        return rest, []
+        return number, rest, []
     mcq = MCQ.match(rest)
     if not mcq:
         raise SystemExit(f"MCQ does not have options a. b. c. d.: {text!r}")
-    return mcq.group(1).strip(), [o.strip() for o in mcq.groups()[1:]]
+    return number, mcq.group(1).strip(), [o.strip() for o in mcq.groups()[1:]]
 
 
 def extract(chapter: int, blocks: list[dict]) -> ChapterExercise:
@@ -71,8 +83,7 @@ def extract(chapter: int, blocks: list[dict]) -> ChapterExercise:
             continue
         if section is None:
             raise SystemExit(f"Exercise text before any section heading: {block['text']!r}")
-        count += 1
-        text, options = parse_item(block["text"], kind, count)
+        count, text, options = parse_item(block["text"], kind, count + 1)
         items.append({
             "id": f"ch{chapter:02d}-ex-{section.lower()}{count:02d}",
             "section": section,

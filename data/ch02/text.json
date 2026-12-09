@@ -1,0 +1,1951 @@
+{
+  "chapter": 2,
+  "title": "Human Respiratory and Circulatory Systems",
+  "source": "Transcribed by Claude from page images; spot-checked by Izan",
+  "blocks": [
+    {
+      "id": "ch02-p020-b01",
+      "printed_page": 20,
+      "pdf_page": 23,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "Chapter 2",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p020-b02",
+      "printed_page": 20,
+      "pdf_page": 23,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "Human Respiratory and Circulatory Systems",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p020-b03",
+      "printed_page": 20,
+      "pdf_page": 23,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "After studying this chapter, students will be able to:",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p020-b04",
+      "printed_page": 20,
+      "pdf_page": 23,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Differentiate between the processes of respiration and breathing.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p020-b05",
+      "printed_page": 20,
+      "pdf_page": 23,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Differentiate between aerobic and anaerobic respiration.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p020-b06",
+      "printed_page": 20,
+      "pdf_page": 23,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Trace the path of air in and out of the body and how the oxygen it contains is used during the process of respiration.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p020-b07",
+      "printed_page": 20,
+      "pdf_page": 23,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Sketch and label the human circulatory system.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p020-b08",
+      "printed_page": 20,
+      "pdf_page": 23,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Hypothesize how exercises of varying intensity (from rest to high-intensity interval training) would impact their pulse rate, test their hypothesis, calculate their pulse rate and record their findings.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p020-b09",
+      "printed_page": 20,
+      "pdf_page": 23,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Describe the role and functions of major organs in the human respiratory system including trachea, lungs and alveoli (air sacs).",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p020-b10",
+      "printed_page": 20,
+      "pdf_page": 23,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Explain that living organisms have a complex transport system for transfer of various solids, liquids, and gases across the body.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p020-b11",
+      "printed_page": 20,
+      "pdf_page": 23,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Describe the structure and function of the human heart.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p020-b12",
+      "printed_page": 20,
+      "pdf_page": 23,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Explain how blood circulates in the human body through a network of vessels (arteries, veins and capillaries), and transports gases, nutrients, wastes and heat.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p020-b13",
+      "printed_page": 20,
+      "pdf_page": 23,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Compare and contrast arteries, veins and capillaries.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p020-b14",
+      "printed_page": 20,
+      "pdf_page": 23,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Describe the composition of blood and the functions of red blood cells, white blood cells, platelets and plasma.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p021-b01",
+      "printed_page": 21,
+      "pdf_page": 24,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?iving] organisms have complex transport system to transport various solids [?iquids] and gases across the body. The digestive system and the [respirator?] [?ystem] provide the raw materials to transport whereas, circulatory system [i?] [?he] vehicle or carrier for these materials. We have learnt about [digestiv?] [?ystem] and its components in the previous grades. Now, we are going [t?] [?earn] about respiratory and circulatory systems.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p021-b02",
+      "printed_page": 21,
+      "pdf_page": 24,
+      "part": "content",
+      "kind": "heading",
+      "text": "A. Respiratory System",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p021-b03",
+      "printed_page": 21,
+      "pdf_page": 24,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The human respiratory system is a special arrangement of organs [tha?] [?akes] in oxygen and expels out carbon dioxide. The main organs of [th?] [?espiratory] system are lungs. Lungs carry out the exchange of these gases [a?] [?e] breathe in air. The respiratory system mainly has two steps: [breathin?] [?nd] cellular respiration.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p021-b04",
+      "printed_page": 21,
+      "pdf_page": 24,
+      "part": "content",
+      "kind": "heading",
+      "text": "2.1 Breathing",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p021-b05",
+      "printed_page": 21,
+      "pdf_page": 24,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Breathing is exchange of gasses in humans. The parts of body [involve?] [?n] breathing are discussed below:",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p021-b06",
+      "printed_page": 21,
+      "pdf_page": 24,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?ose]: It is the entry point of air where the mucous membrane in nose [mak?] [?t] warm according to the body temperature and hair trap the dust particals.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p021-b07",
+      "printed_page": 21,
+      "pdf_page": 24,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?harynx]: Pharynx is a long cavity that connects nose, throat and larynx. [?s] it is a common path for food and air, it directs the air to larynx with [th?] [?elp] of customized movement of epiglottis.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p021-b08",
+      "printed_page": 21,
+      "pdf_page": 24,
+      "part": "content",
+      "kind": "figure",
+      "text": "Pharynx / Nasopharynx / Oropharynx / Hypopharynx / Nasal Cavity / Oral Cavity / Hyoid bone / Larynx / Esophagus / Trachea — Fig. 2.1 (a) Structure of nose and pharynx",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p022-b01",
+      "printed_page": 22,
+      "pdf_page": 25,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?] pharynx and trachea. It has vocal cords [?voice] box) and helps to produce sound.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p022-b02",
+      "printed_page": 22,
+      "pdf_page": 25,
+      "part": "content",
+      "kind": "figure",
+      "text": "Epiglottis / Supraglottis / Glottis (vocal cords) / Subglottis / Larynx / Trachea / Esophagus — Fig. 2.1 (b) Larynx",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p022-b03",
+      "printed_page": 22,
+      "pdf_page": 25,
+      "part": "content",
+      "kind": "figure",
+      "text": "Larynx / Trachea / Tertiary bronchi / Primary Bronchi — Fig. 2.1 (c) Structure of trachea",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p022-b04",
+      "printed_page": 22,
+      "pdf_page": 25,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Trachea: It is also known as wind [pip?] It is a long tube that connects larynx [t?] lungs through its left and right [branche?] known as bronchi (sing. [Bronchus?] Trachea transports air between [lung?] and larynx. The internal surface [line?] with cilia traps harmful [microorganism?] before they enter into the lungs.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p022-b05",
+      "printed_page": 22,
+      "pdf_page": 25,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Lungs: A pair of lungs lies right and left in the chest cavity. These [ar?] [?uscular] sacs that oxygenate the blood. They achieve this by [bringin?] [?nhaled] air into close contact (diffusing) with oxygen-poor blood in [th?] [?ulmonary] capillaries. They are covered by a thin membrane called pleura.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p022-b06",
+      "printed_page": 22,
+      "pdf_page": 25,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Alveoli (Sing. Alveolus): Lungs contain tiny air sacs called alveoli. [The?] [?re] called the unit of respiration. Their smaller size increases the surface [are?] [?or] efficient gaseous exchange. These are surrounded by blood [capillarie?] [?known] as pulmonary blood vessels.).",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p022-b07",
+      "printed_page": 22,
+      "pdf_page": 25,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Diaphragm: [?iaphragm] is a dome-shaped muscle at the bottom of [th?] [?ungs]. It controls the process of breathing and separates the chest [fro?] [?bdominal] cavity.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p023-b01",
+      "printed_page": 23,
+      "pdf_page": 26,
+      "part": "content",
+      "kind": "figure",
+      "text": "[?mary] [?nchus] / [?ondary] [?nchus] / [?tiary] [?nchus] / [?nchiole] / [?minal] [?nchiole] / Nasal cavity / Pharynx / Larynx / Trachea / Diaphragm / [?lmonary] [?in] / Pulmonary artery / Alveolar duct / Alveolus / Capillary / O2 / CO2 / [?veolar] sac — Fig. 2.1 (d) Structure of lungs (i) alveoli (ii) gaseous exchange in the alveoli",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p023-b02",
+      "printed_page": 23,
+      "pdf_page": 26,
+      "part": "content",
+      "kind": "figure",
+      "text": "Nostrils / Nasal cavity / Pharynx / Larynx / Trachea / Bronchus / Bronchioles / Alveoli / Blood — Fig. 2.1 (e) Flow sheet showing the path of air and in out of the human body",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p023-b03",
+      "printed_page": 23,
+      "pdf_page": 26,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Independent Activity # 1 Model of Lungs] [?reate] a model of lungs using a plastic bottle, two balloons, [?cissors], and tape. [?] Measure an inch or two from the bottom of the plastic bottle and cut the bottom off carefully. [?] Take one balloon and put it inside the bottle. Stretch the open end of the balloon around the neck of the bottle so the balloon hangs from the top. [?] Wrap the tape around the top that tighten the balloon in place. [?] Tie a knot at the end of the remaining balloon and cut the large part of the balloon in half horizontally.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p024-b01",
+      "printed_page": 24,
+      "pdf_page": 27,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Independent Activity # 1 continued] [?] [?] secure if necessary. 6. Gently pull down the balloon from the knot. This should cause air to flow into the balloons within the lung model. 7. Release the balloon with the knot and watch as the air is expelled from the lung model. You may follow the given link as well: https://ctsciencecenter.org/blog/science-at-play-make-your-own-lung-model/",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p024-b02",
+      "printed_page": 24,
+      "pdf_page": 27,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?echanism] of Breathing in Humans",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p024-b03",
+      "printed_page": 24,
+      "pdf_page": 27,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The mechanism of breathing is subdivided into two steps: [?nhalation] (breathing in) and exhalation (breathing out).",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p024-b04",
+      "printed_page": 24,
+      "pdf_page": 27,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?nhalation]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p024-b05",
+      "printed_page": 24,
+      "pdf_page": 27,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "When we inhale, the intercostal muscles and diaphragm [?ontract]. The diaphragm move downwards to expand the thoracic [(chest?] [?avity] and the rib cage moves upward and outward. This increase in [siz?] [?ecreases] the internal air pressure. So, the air from the outside rushes [fro?] [?he] nose and mouth into the lungs to maintain the balance in air pressure.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p024-b06",
+      "printed_page": 24,
+      "pdf_page": 27,
+      "part": "content",
+      "kind": "figure",
+      "text": "[?oracic] cavity expands / [?ternal] intercostal muscles [?ntract] / Diaphragm / Air goes into the body / Diaphragm contracts (inhalation) / Thoracic cavity reduces / External intercostal muscles relax / Air moves upward to [exha?] out / Diaphragm relaxes (exhalation) — Fig. 2.2 Mechanism of breathing",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p025-b01",
+      "printed_page": 25,
+      "pdf_page": 28,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?xhalation]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p025-b02",
+      "printed_page": 25,
+      "pdf_page": 28,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "When we exhale, the inter-costal muscles and diaphragm relax to [?esume] the original shape of the thoracic (chest) cavity. The diaphragm [?oves] upward and the rib cage moves [?ownward] and inward. This reduction in [?ze] increases the external air pressure [?nd] thus, air from the inside of lungs [?ushes] outwards to maintain the balance [?] air pressure.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p025-b03",
+      "printed_page": 25,
+      "pdf_page": 28,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Interesting information] The rate of breathing is different in different age groups e.g. a newborn breathes about 40 times in a minute. An adult breathes 12 to 16 times in a minute at rest.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p025-b04",
+      "printed_page": 25,
+      "pdf_page": 28,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?2] Cellular Respiration in Human",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p025-b05",
+      "printed_page": 25,
+      "pdf_page": 28,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Cellular respiration is the production of energy from the [?utrients] obtained in digestion. In humans, the digested food [?olecules] (proteins, carbohydrates, and fats) mix with the [?lood] stream. As a result of breathing, oxygen from the lungs [?lso] diffuses into blood. The blood transports the nutrients and oxygen to [?ach] cell of body. Here, the process of respiration begins:",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p025-b06",
+      "printed_page": 25,
+      "pdf_page": 28,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "In the cytoplasm, glucose, with the help of enzymes, breaks down into [?yruvic] acid.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p025-b07",
+      "printed_page": 25,
+      "pdf_page": 28,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Glucose → 2Pyruvic acid + 2ATP",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p025-b08",
+      "printed_page": 25,
+      "pdf_page": 28,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?] If sufficient oxygen is available, [?yruvic] acid enters into mitochondria, [?here] it undergoes a series of reactions [?uch] as Krebs cycle and electron [?ansport] chain. During these reactions, [?yruvic] acid reacts with oxygen and [?ields] carbon dioxide, water and 34 [?olecules] of energy (ATP). The process is",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p025-b09",
+      "printed_page": 25,
+      "pdf_page": 28,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Brain Storming] Aerobic respiration produces 38 molecules of ATP, but anaerobic respiration produces only two molecules of ATP. In comparison to aerobic respiration, what percentage of ATP is produced by anaerobic respiration?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p026-b01",
+      "printed_page": 26,
+      "pdf_page": 29,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "UNREADABLE (top line cut off by the scan)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p026-b02",
+      "printed_page": 26,
+      "pdf_page": 29,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Glucose + oxygen → carbon dioxide + water + energy",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p026-b03",
+      "printed_page": 26,
+      "pdf_page": 29,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "b. If oxygen is deficient or absent, as in the case of vigorous exercise, [th?] pyruvic acid breaks down with help of enzymes and produces lactic acid [an?] 2 molecules of energy. It is called anaerobic respiration. It can [b?] summarized as:",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p026-b04",
+      "printed_page": 26,
+      "pdf_page": 29,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Glucose → lactic acid + energy",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p026-b05",
+      "printed_page": 26,
+      "pdf_page": 29,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The lactic acid deposits in muscles and oxidises into carbon dioxide and water in the presence of surplus oxygen.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p026-b06",
+      "printed_page": 26,
+      "pdf_page": 29,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Interesting information] Formation of lactic acid in muscles causes cramps.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p026-b07",
+      "printed_page": 26,
+      "pdf_page": 29,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Lactic acid + oxygen → carbon dioxide + water",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p026-b08",
+      "printed_page": 26,
+      "pdf_page": 29,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "It is the reason, we keep on breathing deeply for few minutes after [w?] have finished exercising.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p026-b09",
+      "printed_page": 26,
+      "pdf_page": 29,
+      "part": "content",
+      "kind": "table",
+      "text": "[?able] 2.1: Difference between aerobic and anaerobic respiration",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p026-b10",
+      "printed_page": 26,
+      "pdf_page": 29,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Feature | Aerobic respiration | Anaerobic respiration |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p026-b11",
+      "printed_page": 26,
+      "pdf_page": 29,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Oxygen | Required | Not-required |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p026-b12",
+      "printed_page": 26,
+      "pdf_page": 29,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Occurrence | In mitochondria | In cytoplasm |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p026-b13",
+      "printed_page": 26,
+      "pdf_page": 29,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Products | Carbon dioxide, water and energy | Lactic acid and energy |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p026-b14",
+      "printed_page": 26,
+      "pdf_page": 29,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Removal of byproducts | Carbon dioxide exhales out | Lactic acid oxidizes into carbon dioxide and water. Carbon dioxide exhales out |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p026-b15",
+      "printed_page": 26,
+      "pdf_page": 29,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Amount of energy produce | 38-moleaules of ATP from 1 molecule of glucose | 2 molecule of ATP from 1 molecules of glucose. |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p026-b16",
+      "printed_page": 26,
+      "pdf_page": 29,
+      "part": "content",
+      "kind": "heading",
+      "text": "2.3 Differences Between the Processes of Breathing and Respiration",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p026-b17",
+      "printed_page": 26,
+      "pdf_page": 29,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?reathing] and respiration are two separate processes. Here is",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p027-b01",
+      "printed_page": 27,
+      "pdf_page": 30,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The difference between the both processes.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p027-b02",
+      "printed_page": 27,
+      "pdf_page": 30,
+      "part": "content",
+      "kind": "table",
+      "text": "Table 2.2: Difference between breathing and respiration",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p027-b03",
+      "printed_page": 27,
+      "pdf_page": 30,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Breathing | Respiration |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p027-b04",
+      "printed_page": 27,
+      "pdf_page": 30,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Breathing involves the process of inhaling oxygen and exhaling carbon dioxide. | Cellular respiration is the process [o?] breaking down of glucose to [produc?] energy, which is then used by cells [t?] carry out the cellular function. |",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p027-b05",
+      "printed_page": 27,
+      "pdf_page": 30,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Breathing takes place in the lungs. Also involves the nose, mouth and pharynx. | Respiration takes place in the cells. |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p027-b06",
+      "printed_page": 27,
+      "pdf_page": 30,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Breathing is voluntary as well as an involuntary physical process. (For example, breathing during sleep is involuntary. Voluntary breathing is observed when we sing, speak, swim or perform relaxation techniques). | Respiration is an involuntary [chemic?] process. |",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p027-b07",
+      "printed_page": 27,
+      "pdf_page": 30,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| There is no production of energy in this process. | Energy is produced in the form of ATP. |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p027-b08",
+      "printed_page": 27,
+      "pdf_page": 30,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| As it occurs outside cells, it is called the extracellular process. (Occurs between the organism and the external environment.) | As it occurs inside cells, it is called [th?] intracellular process. |",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p027-b09",
+      "printed_page": 27,
+      "pdf_page": 30,
+      "part": "content",
+      "kind": "heading",
+      "text": "2.4 Diseases of Respiratory System",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p027-b10",
+      "printed_page": 27,
+      "pdf_page": 30,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The common diseases of respiratory system, their causes and preventive measures are as follows:",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p027-b11",
+      "printed_page": 27,
+      "pdf_page": 30,
+      "part": "content",
+      "kind": "heading",
+      "text": "1. Asthma",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p027-b12",
+      "printed_page": 27,
+      "pdf_page": 30,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "\"Asthma is a chronic lung disease that inflames and narrows the airways\". These airways are called bronchial tubes. Their task",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p028-b01",
+      "printed_page": 28,
+      "pdf_page": 31,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "UNREADABLE (top line cut off by the scan)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p028-b02",
+      "printed_page": 28,
+      "pdf_page": 31,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "are inflamed. Thus, the air ways become narrow and restrict the smooth [?] flow resulting into shortness of breath. In severe cases, bronchial [tu?] become more swollen and the muscles become tighten. The symptoms [?] asthma are coughing, shortness of breath, wheezing and chest tightness.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p028-b03",
+      "printed_page": 28,
+      "pdf_page": 31,
+      "part": "content",
+      "kind": "figure",
+      "text": "Relaxed smooth muscles / Air trapped in alveoli / Tightened smooth muscles / Wall inflamed and thickened / (a) Normal airway / (b) Asthmatic airway / (c) Asthmatic airway during attack — Fig.2.3 Comparison between healthy and asthmatic airways",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p028-b04",
+      "printed_page": 28,
+      "pdf_page": 31,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Causes: The causes of asthma are both genetic and [environment?] Genetically, people having allergies or asthma in their family history are [m?] likely to develop asthma. Environmentally, asthma is caused by inhaling [t?] fumes, gases or dust near constructional sites, mining areas, chemical [indus?] etc.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p028-b05",
+      "printed_page": 28,
+      "pdf_page": 31,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Preventive measures: Unfortunately there is no cure for asthma. Inhaler is a good option for the patients. To avoid asthma, one should use mask properly.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p028-b06",
+      "printed_page": 28,
+      "pdf_page": 31,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Do you know?] The majority of children [devel?] childhood asthma before the age [?] five.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p028-b07",
+      "printed_page": 28,
+      "pdf_page": 31,
+      "part": "content",
+      "kind": "heading",
+      "text": "2. Pneumonia",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p028-b08",
+      "printed_page": 28,
+      "pdf_page": 31,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Pneumonia is an inflammatory infection of lungs that affects [t?] bronchioles and alveoli. The symptoms include dry cough, chest pain, [fe?] and trouble in breathing. In severe cases, blood also comes out [dur?] coughing. Double pneumonia is the term used when both of the lungs [?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p029-b01",
+      "printed_page": 29,
+      "pdf_page": 32,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?ffected] with the disease.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p029-b02",
+      "printed_page": 29,
+      "pdf_page": 32,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 2.4 (a) Normal Alveoli / Fig.2.4 (b) Alveoli affected by pneumonia",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p029-b03",
+      "printed_page": 29,
+      "pdf_page": 32,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?auses]: It may caus by: bacteria: Streptococcus pneumoniae, viruses [suc?] [?s] influenza and corona virus and by some medications.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p029-b04",
+      "printed_page": 29,
+      "pdf_page": 32,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?reventive] measures: Antibiotics and vaccines are used to [preven?] [?neumonia].",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p029-b05",
+      "printed_page": 29,
+      "pdf_page": 32,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?] Emphysema",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p029-b06",
+      "printed_page": 29,
+      "pdf_page": 32,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Emphysema is a lung condition in which the air sacs [?alveoli]) in the lungs are damaged. Over time, the inner walls [?f] the air sacs weaken and rupture thus creating larger air spaces instead [o?] [?any] small ones. The main symptom of emphysema is shortness of [breath?] [?hich] usually begins gradually. It is a permanent disease.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p029-b07",
+      "printed_page": 29,
+      "pdf_page": 32,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?auses]: Emphysema is strongly linked to smoking, air pollutants, [chemica?] [?umes] and dust.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p029-b08",
+      "printed_page": 29,
+      "pdf_page": 32,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?reventive] measures: To prevent emphysema, don't smoke and [avoi?] [?reathing] second hand smoke. Wear a mask to protect your lungs if [yo?] [?ork] with chemical fumes or dust.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p029-b09",
+      "printed_page": 29,
+      "pdf_page": 32,
+      "part": "content",
+      "kind": "figure",
+      "text": "Lungs / (a) Healthy alveoli / (b) Alveoli affected by emphysema / Alveoli (air sacs) / Bronchial tube — Fig. 2.5 Healthy and diseased alveoli",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p030-b01",
+      "printed_page": 30,
+      "pdf_page": 33,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?] Health of Respiratory System",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p030-b02",
+      "printed_page": 30,
+      "pdf_page": 33,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Our respiratory system is crucial to keep us alive. Our body although natural defense system, however, there are some important things you adopt to reduce the risk of respiratory tract infections such as:",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p030-b03",
+      "printed_page": 30,
+      "pdf_page": 33,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Avoid cigarette smoke: Smoke of cigarette causes inflammation and destroys delicate lung tissues causing sever disorders such as bronchitis, emphysema, lung cancer, etc. Do not smoke and do use mask in smoking area.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p030-b04",
+      "printed_page": 30,
+      "pdf_page": 33,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Cover your mouth with mask in dusty areas and during flu.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p030-b05",
+      "printed_page": 30,
+      "pdf_page": 33,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Avoid crowds during cold and flu season.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p030-b06",
+      "printed_page": 30,
+      "pdf_page": 33,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Ensure oral hygiene i.e. brush twice a day, wash your hands with soap before eating, etc.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p030-b07",
+      "printed_page": 30,
+      "pdf_page": 33,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Practice breathing exercises. It allows fresh, oxygen-rich air enter into the lungs.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p030-b08",
+      "printed_page": 30,
+      "pdf_page": 33,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Learn more] For breathing exercises, click the following link: https://bit.ly/3xyoKpH",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p030-b09",
+      "printed_page": 30,
+      "pdf_page": 33,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Supervised Activity 1] [?vide] students in groups and ask each group to create two stories each: one that [?monstrates] the negative effects on lungs (through smoking, pollution etc.) and [?ers] that demonstrates the positive effects on lungs (through exercising, swimming, [?king] precautionary measures such as masks etc.).",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p030-b10",
+      "printed_page": 30,
+      "pdf_page": 33,
+      "part": "content",
+      "kind": "heading",
+      "text": "B.Circulatory System",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p030-b11",
+      "printed_page": 30,
+      "pdf_page": 33,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The system fascilitating the movement of materials inside body of an organism is called transport system. Transport [?em] circulates the blood, gases (oxygen, carbon dioxide), [?ients] and waste products. It consists of blood (RBCs,",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p031-b01",
+      "printed_page": 31,
+      "pdf_page": 34,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "WBCs and platelets), Blood vessels, heart and lungs. Lungs purify the blood. The transport system provides food, prevents diseases and regulates temperature and pH of the body. Transport system in human is known as circulatory system or the cardiovascular system.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p031-b02",
+      "printed_page": 31,
+      "pdf_page": 34,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 2.6 Circulatory system",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p031-b03",
+      "printed_page": 31,
+      "pdf_page": 34,
+      "part": "content",
+      "kind": "heading",
+      "text": "2.6 Components of Circulatory System and their Functions",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p031-b04",
+      "printed_page": 31,
+      "pdf_page": 34,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The structure and functions of the components of circulatory system are as follow:",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p031-b05",
+      "printed_page": 31,
+      "pdf_page": 34,
+      "part": "content",
+      "kind": "heading",
+      "text": "2.6.1 Structure of Heart",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p031-b06",
+      "printed_page": 31,
+      "pdf_page": 34,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The heart is a strong muscular organ present inside the left side [o?] chest above the diaphragm. It is just the size of a clenched human fist. [?] is made of cardiac muscles. It is placed within a fluid-filled cavity [calle?] pericardial cavity and is enclosed by pericardium. It is a hard, [dou?] protective membrane around the heart. This layer mainly lubricates [?] heart and holds it in accurate position.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p031-b07",
+      "printed_page": 31,
+      "pdf_page": 34,
+      "part": "content",
+      "kind": "heading",
+      "text": "Internal structure",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p031-b08",
+      "printed_page": 31,
+      "pdf_page": 34,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Heart is divided into four chambers: two auricles (the right atrium and left atrium) and two ventricles (right ventricle and left ventricle). The atria are the receiving chambers for the blood. They are linked to the veins for carrying blood to the heart.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p031-b09",
+      "printed_page": 31,
+      "pdf_page": 34,
+      "part": "content",
+      "kind": "figure",
+      "text": "[Perica?] fluid / Pericardium — Fig. 2.7 External view of [hea?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p031-b10",
+      "printed_page": 31,
+      "pdf_page": 34,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The auricles are smaller in size than",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p032-b01",
+      "printed_page": 32,
+      "pdf_page": 35,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "UNREADABLE (top line cut off by the scan)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p032-b02",
+      "printed_page": 32,
+      "pdf_page": 35,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "stronger pumping chambers. Their task is to send the blood out of the [hear?] The ventricles are connected to the arteries that carry blood away from [th?] heart.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p032-b03",
+      "printed_page": 32,
+      "pdf_page": 35,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The heart chambers are interconnected through special openings known as valves. They prevent the backward flow of blood. Superior vena cava (a large vein) receives blood from upper parts of body and drains into right atrium. The inferior vena cava (the largest vein) receives blood from the lower trunk and drain into right atrium of the heart.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p032-b04",
+      "printed_page": 32,
+      "pdf_page": 35,
+      "part": "content",
+      "kind": "figure",
+      "text": "Aorta / Superior venacava / Right atrium / Left atrium / Left [ventric?] / Right ventricle / Inferior venacava — Fig. 2.8 Internal structure of heart",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p032-b05",
+      "printed_page": 32,
+      "pdf_page": 35,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Independent Activity # 2 Working model of Heart] Materials required: two bottle caps, four juice-box, straws, three plastic bottles and water mixed with red food colouring. What to do 1. Make two straw-sized holes in one bottle cap, whereas in the second bottle cap, one hole should be straw-sized and one hole should be smaller. 2. Take two straws, stretch, and bend them to create a 90-degree angle. Slide one straw into the other straw, then tape up to join. 3. Repeat with the second set of straws. 4. Place the three bottles on the table. Fill in the first two with red-coloured water to about 80% full. Leave the third one empty. On the",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p033-b01",
+      "printed_page": 33,
+      "pdf_page": 36,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Independent Activity # 2 continued] first bottle, place the cap with one straw hole and one small hole. On the middle bottle place the cap with two straw holes. Leave the third bottle without a cap. 5. Place the straws in the bottles so that the middle bottle is connected with the other two bottles with the straws. 6. Squeeze the middle bottle to see how \"blood\" moves from one part of the body into the other. You may follow the given link as well: https://www.steampoweredfamily.com/heart-model-heart-stem/",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p033-b02",
+      "printed_page": 33,
+      "pdf_page": 36,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?unctions] of Heart",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p033-b03",
+      "printed_page": 33,
+      "pdf_page": 36,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The heart performs the following functions:",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p033-b04",
+      "printed_page": 33,
+      "pdf_page": 36,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Heart pumps the oxygenated blood throughout the body and receives deoxygenated blood from the body.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p033-b05",
+      "printed_page": 33,
+      "pdf_page": 36,
+      "part": "content",
+      "kind": "list_item",
+      "text": "The heart contains both the oxygenated and deoxygenated blood. It keeps both of them separate in order to avoid contamination in the pure blood.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p033-b06",
+      "printed_page": 33,
+      "pdf_page": 36,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?.6.2] Structure of Blood Vessels",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p033-b07",
+      "printed_page": 33,
+      "pdf_page": 36,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Three types of blood vessels arise from the heart. They [?rry] blood to and from all parts of the body. These vessels [?e] arteries, veins and capillaries.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p033-b08",
+      "printed_page": 33,
+      "pdf_page": 36,
+      "part": "content",
+      "kind": "list_item",
+      "text": "[?] Arteries receive oxygenated blood from the heart, nutrients from the villi and transport them throughout the body. They possess thick walls to resist the high pressure of blood coming from heart. The biggest artery in human body is the aorta, which divides into smaller arteries.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p033-b09",
+      "printed_page": 33,
+      "pdf_page": 36,
+      "part": "content",
+      "kind": "figure",
+      "text": "Capillaries / Arteries / Veins — Fig. 2.9 Blood vessels",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p033-b10",
+      "printed_page": 33,
+      "pdf_page": 36,
+      "part": "content",
+      "kind": "list_item",
+      "text": "[?] Veins provide deoxygenated blood back to the heart",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p034-b01",
+      "printed_page": 34,
+      "pdf_page": 37,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "UNREADABLE (top line cut off by the scan)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p034-b02",
+      "printed_page": 34,
+      "pdf_page": 37,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "because the blood flows in them at a much lower pressure. To prevent [th?] backward flow of this lower pressure of the blood, the veins contain valves.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p034-b03",
+      "printed_page": 34,
+      "pdf_page": 37,
+      "part": "content",
+      "kind": "list_item",
+      "text": "c. Capillaries are microscopic, thin-walled vessels that connect arteries [t?] veins exchanging their blood.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p034-b04",
+      "printed_page": 34,
+      "pdf_page": 37,
+      "part": "content",
+      "kind": "table",
+      "text": "Table 2.3: Comparison of arteries, veins and capillaries",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p034-b05",
+      "printed_page": 34,
+      "pdf_page": 37,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Features | Arteries | Veins | Capillaries |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p034-b06",
+      "printed_page": 34,
+      "pdf_page": 37,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Function | Carry blood from heart | Carry blood to heart | Material exchange with tissues |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p034-b07",
+      "printed_page": 34,
+      "pdf_page": 37,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Pressure | High | Low | Low |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p034-b08",
+      "printed_page": 34,
+      "pdf_page": 37,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Wall thickness | Narrow | Wide | Extremely narrow |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p034-b09",
+      "printed_page": 34,
+      "pdf_page": 37,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Wall layers | Three | Three | One |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p034-b10",
+      "printed_page": 34,
+      "pdf_page": 37,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Muscle and elastic fibers | Large amount | Small amount | None |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p034-b11",
+      "printed_page": 34,
+      "pdf_page": 37,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Valves | Absent | Present | Absent |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p034-b12",
+      "printed_page": 34,
+      "pdf_page": 37,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Interesting information] Blood vessels (arteries, veins, capillaries), when collectively lay out end-to-end, stretches about 1 lac kilometers outside human body. The system is too long even in comparison to Earth's circumference (40,000 km). This shows that our circulatory system can even wrap the planet 2.5 times.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p034-b13",
+      "printed_page": 34,
+      "pdf_page": 37,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Supervised Activity 2 Capillaries, Veins and Arteries] 1. Make a yarn model to understand the size and roles of capillaries, veins, and arteries. 2. Take thick yarn in blue and red colours to represent veins and arteries respectively. 3. Thinner white coloured yarn can be used to represent the capillaries.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p035-b01",
+      "printed_page": 35,
+      "pdf_page": 38,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?.7] Blood Circulation in the Body",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p035-b02",
+      "printed_page": 35,
+      "pdf_page": 38,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "In humans, oxygenated blood (present in left atrium and [?entricle]) appears reddish in colour whereas, deoxygenated [?lood] (present in right atrium and ventricle) appears bluish in [?olour].",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p035-b03",
+      "printed_page": 35,
+      "pdf_page": 38,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The blood (carrying digested food) [?bsorbs] oxygen from lungs. After [?xygenation], blood comes to the left [?trium] of heart through pulmonary vein. [?icuspid] valve of heart sends this [?xygenated] blood to left ventricle. On [?ontraction], the heart pumps this blood [?orcefully] to the aorta. Aorta provides [?t] to the whole body through [?etwork] of arteries and capillaries. [?he] food and oxygen present in [?his] blood are also transported to [?ells] and tissues. At the same time, [?arbon] dioxide and nitrogenous [?astes] are released into the blood [?rom] the cells.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p035-b04",
+      "printed_page": 35,
+      "pdf_page": 38,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Blood takes back this [?eoxygenated] blood (with carbon [?ioxide] and nitrogenous waste) [?hrough] veins to kidneys. Kidneys [?emove] all nitrogenous waste [?rom] the blood. Then through",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p035-b05",
+      "printed_page": 35,
+      "pdf_page": 38,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Do you know?] There are three kinds of circulations being processed in human body at same time. Systemic circulation transfers the blood throughout the body. Pulmonary circulation only transfers blood to the lungs. Coronary circulation provides supply of blood to the heart.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p035-b06",
+      "printed_page": 35,
+      "pdf_page": 38,
+      "part": "content",
+      "kind": "figure",
+      "text": "CO2 / O2 / Upper body / Jugular vein / Right lung / Pulmonary artery / Carotid artery / Left lung / Aorta / Pulmonary circulation / Liver / Kidney / Inferior vena cava / Mesenteric Artery / Renal Artery / Iliac Artery / Systemic circulation / Lower body — Fig. 2.10 Human circulatory system",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p036-b01",
+      "printed_page": 36,
+      "pdf_page": 39,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "UNREADABLE (top line cut off by the scan)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p036-b02",
+      "printed_page": 36,
+      "pdf_page": 39,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?xygenated] blood to the lungs through pulmonary arteries carbon [?ide] remove from the blood through lungs. The pulmonary artery has [?ilunar] valve that prevents the backward flow of blood. Blood pressure is [?ally] high when it moves away from heart; it is usually low when blood [?es] towards the heart.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p036-b03",
+      "printed_page": 36,
+      "pdf_page": 39,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?ges] of heartbeat",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p036-b04",
+      "printed_page": 36,
+      "pdf_page": 39,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The heart beats tirelessly-70 times in a minute and 40 [?ion] times in a year. Each heartbeat is a carefully timed [?uence] of following steps.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p036-b05",
+      "printed_page": 36,
+      "pdf_page": 39,
+      "part": "content",
+      "kind": "figure",
+      "text": "[?t] [?um] / Left atrium / Left ventricle / Right ventricle — [?] When the heart relaxes, [?ood] from the veins fills its top [?o] chambers (atria). 2. The atrium walls contract, squeezing blood into the two lower chambers (ventricles). 3. The ventricle will contract, pumping blood out of the heart to the arteries.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p036-b06",
+      "printed_page": 36,
+      "pdf_page": 39,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Supervised Activity 3 Measuring the Pulse] [?ach] students how they can measure their heart rate by placing the index and third [?gers] on their neck to the side of their windpipe. To check the pulse at the wrist, place two fingers between the bone and the tendon over the radial artery — which is located on the thumb side of the wrist. Ask students to count the heartbeats up to 15 at least. Ask students to engage in some activity, such as running around the ground, doing jumping jacks etc. and ask them to recheck their pulse. Compare the differences by calculating the pulse rate before and after exercise.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p037-b01",
+      "printed_page": 37,
+      "pdf_page": 40,
+      "part": "content",
+      "kind": "heading",
+      "text": "2.8 Composition of Blood",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p037-b02",
+      "printed_page": 37,
+      "pdf_page": 40,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Blood is a fluid of connective tissues having various components. The major functions of the blood are to transport nutrients and oxygen throughout the body, collects waste products from the body parts, defends the body against pathogens, maintain body temperature, etc. The blood [perfor?] the functions through its components. Our blood has three major [p?] plasma, white blood cells and red blood cells.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p037-b03",
+      "printed_page": 37,
+      "pdf_page": 40,
+      "part": "content",
+      "kind": "heading",
+      "text": "Plasma",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p037-b04",
+      "printed_page": 37,
+      "pdf_page": 40,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The liquid state of blood is called plasma. It appears as whitish [yell?] colour when separated. It consists of salts, nutrients, water and [enzy?] Addition to these, blood plasma has several proteins such as serum [alb?] serum globulin, and fibrinogen. Hence, blood plasma transfusions are [?] to patients with liver failure and life-threatening injuries.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p037-b05",
+      "printed_page": 37,
+      "pdf_page": 40,
+      "part": "content",
+      "kind": "heading",
+      "text": "Red blood cells (Erythrocytes)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p037-b06",
+      "printed_page": 37,
+      "pdf_page": 40,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The red part of the blood are red blood cells also known as [erythroc?] These RBCs contain a protein called a hemoglobin. They are [produc?] bone marrow (spongy part of the bone). They carry and transport [ox?] and carbon dioxide.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p037-b07",
+      "printed_page": 37,
+      "pdf_page": 40,
+      "part": "content",
+      "kind": "heading",
+      "text": "White blood cells (leukocytes)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p037-b08",
+      "printed_page": 37,
+      "pdf_page": 40,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "It is the thinnest portion of the blood, consists of defense force [o?] body known as leukocytes.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p037-b09",
+      "printed_page": 37,
+      "pdf_page": 40,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Leukocytes are group of cells. Each cell performs a specific [func?] These are as follows:",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p037-b10",
+      "printed_page": 37,
+      "pdf_page": 40,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Neutrophils engulf pathogens and save body from infections.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p037-b11",
+      "printed_page": 37,
+      "pdf_page": 40,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Basophil releases histamine during allergic reactions.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p038-b01",
+      "printed_page": 38,
+      "pdf_page": 41,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "not combat by neutrophils.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p038-b02",
+      "printed_page": 38,
+      "pdf_page": 41,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Monocytes are also phagocytic cells that lack granules in [?] cytoplasm.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p038-b03",
+      "printed_page": 38,
+      "pdf_page": 41,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Lymphocytes are of two types: B-lymphocytes and T-lymphocytes. [?] keep the memory of invading pathogens.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p038-b04",
+      "printed_page": 38,
+      "pdf_page": 41,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Macrophages are a type of monocytes and destroy the dead remains of pathogens.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p038-b05",
+      "printed_page": 38,
+      "pdf_page": 41,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Dendritic cells engulf the pathogens and pass their information in the form of antigens to T cells.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p038-b06",
+      "printed_page": 38,
+      "pdf_page": 41,
+      "part": "content",
+      "kind": "figure",
+      "text": "Monocyte / Eosinophil / [Basop?] / Lymphocytes / Neutrophil — Fig. 2.11 White blood cells",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p038-b07",
+      "printed_page": 38,
+      "pdf_page": 41,
+      "part": "content",
+      "kind": "heading",
+      "text": "Platelets",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p038-b08",
+      "printed_page": 38,
+      "pdf_page": 41,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Platelets are small, colourless, disc shaped cells. They help in blood clotting and stop bleeding to heal wound [?apidly]. Normal platelet count is important for healthy persons.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p038-b09",
+      "printed_page": 38,
+      "pdf_page": 41,
+      "part": "content",
+      "kind": "figure",
+      "text": "Platelets — Fig. 2.12 Platelets",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p038-b10",
+      "printed_page": 38,
+      "pdf_page": 41,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Supervised Activity 4 Who Does What?] Divide students in groups and ask each student to research the people who [wor?] relation to the respiratory and circulatory systems (pulmonologists, [cardiolog?] respiratory therapists etc.). Ask the groups to prepare a short presentation to [pre?] their findings.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p039-b01",
+      "printed_page": 39,
+      "pdf_page": 42,
+      "part": "key_points",
+      "kind": "heading",
+      "text": "Key Points",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p039-b02",
+      "printed_page": 39,
+      "pdf_page": 42,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Circulatory system provides food, prevents diseases and stabilizes temperature and pH of the body.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p039-b03",
+      "printed_page": 39,
+      "pdf_page": 42,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Breathing is the process to inhale and exhale air into the lungs to help gaseous exchange.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p039-b04",
+      "printed_page": 39,
+      "pdf_page": 42,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Transport system is known as circulatory system or cardiovascular system in humans.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p039-b05",
+      "printed_page": 39,
+      "pdf_page": 42,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Human circulatory system consists of heart and blood vessels to transport materials.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p039-b06",
+      "printed_page": 39,
+      "pdf_page": 42,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Oxygenated blood appears reddish in colour whereas, deoxygenated blood appears bluish in colour.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p039-b07",
+      "printed_page": 39,
+      "pdf_page": 42,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "There are three types of blood vessels that arise from heart. These are arteries, veins and capillaries.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p039-b08",
+      "printed_page": 39,
+      "pdf_page": 42,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Aerobic respiration takes place in presence of oxygen while anaerobic respiration takes place in absence of oxygen.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p039-b09",
+      "printed_page": 39,
+      "pdf_page": 42,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Blood is a fluid of connective tissues that consists of plasma, red blood cells, white blood cells and platelets.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p039-b10",
+      "printed_page": 39,
+      "pdf_page": 42,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "Exercise",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p039-b11",
+      "printed_page": 39,
+      "pdf_page": 42,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "A Choose the correct option against each statement.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p039-b12",
+      "printed_page": 39,
+      "pdf_page": 42,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?] Gaseous exchange takes place at: a. lungs b. trachea c. bronchi d. alveoli",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p039-b13",
+      "printed_page": 39,
+      "pdf_page": 42,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?] Asthmatic airways cause: a. chest pain b. fever c. heart failure d. shortness of breath",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p039-b14",
+      "printed_page": 39,
+      "pdf_page": 42,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?] Gaseous exchange in respiratory system takes place through: a. suction pressure b. osmosis c. diffusion d. breathing",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p039-b15",
+      "printed_page": 39,
+      "pdf_page": 42,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?] In the heart, the mixing of oxygenated and deoxygenated blood is prevented by: a. septum b. valves c. aorta d. pulmonary vein",
+      "has_gaps": true
+    },
+    {
+      "id": "ch02-p040-b01",
+      "printed_page": 40,
+      "pdf_page": 43,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "5. Identify the changes that truly represent Exhalation. a. Diaphragm relaxes, chest cavity reduces b. Diaphragm contracts, chest cavity expands c. Diaphragm relaxes, chest cavity expands d. Diaphragm contracts, chest cavity reduces",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p040-b02",
+      "printed_page": 40,
+      "pdf_page": 43,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "6. Dust and soot particles deposit in the air ways and cause: a. heart failure b. coughing c. high blood pressure d. none of these",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p040-b03",
+      "printed_page": 40,
+      "pdf_page": 43,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "7. Identify the correct direction of blood flow: a. right atrium → right ventricle → pulmonary artery b. right atrium → left atrium → pulmonary artery c. left ventricle → pulmonary artery → aorta d. left ventricle → left atrium → aorta",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p040-b04",
+      "printed_page": 40,
+      "pdf_page": 43,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "8. When an infection occurs in the body, the number of white blood cells increase, because: a. pathogens are greater in number. b. pathogens are of large size. c. they fight pathogens and destroy. d. they are weaker than pathogens.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p040-b05",
+      "printed_page": 40,
+      "pdf_page": 43,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "9. Deficiency of red blood cells leads to: a. anemia b. heart attack c. stroke d. diabetes",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p040-b06",
+      "printed_page": 40,
+      "pdf_page": 43,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "10. What is the task of red blood cells? a. Fight disease b. Carry oxygen and carbon dioxide c. Clot blood d. Nourish the lungs",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p040-b07",
+      "printed_page": 40,
+      "pdf_page": 43,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "11. In which part of the blood, proteins and minerals can be present? a. Platelets b. WBCs c. RBCs d. Plasma",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p040-b08",
+      "printed_page": 40,
+      "pdf_page": 43,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "12. All veins carry deoxygenated blood, in general. However, the pulmonary vein carries oxygenated blood. Why? a. It receives oxygen from the lungs. b. It provides oxygen to the lungs. c. It takes oxygen-rich blood to the body. d. It receives oxygen-rich blood from the aorta.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p041-b01",
+      "printed_page": 41,
+      "pdf_page": 44,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "B Answer the following questions briefly.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p041-b02",
+      "printed_page": 41,
+      "pdf_page": 44,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "1. The figure below shows healthy airways and diseased airways: i. Identify the disease. ii. How does the part-B show structural variation from part- A? iii. Write any two symptoms of the disease.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p041-b03",
+      "printed_page": 41,
+      "pdf_page": 44,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "2. The blood is a transport medium. Do you agree with the notion? Give reason.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p041-b04",
+      "printed_page": 41,
+      "pdf_page": 44,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "3. How do the valves in the heart prevent the backflow of blood?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p041-b05",
+      "printed_page": 41,
+      "pdf_page": 44,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "4. Why is the blood pressure high in arteries?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p041-b06",
+      "printed_page": 41,
+      "pdf_page": 44,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "6. How do circulatory system and respiratory system coordinate each other?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p041-b07",
+      "printed_page": 41,
+      "pdf_page": 44,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "7. Define pulmonary circulation.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p041-b08",
+      "printed_page": 41,
+      "pdf_page": 44,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "8. a. What are platelets? b. What functions do they perform?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p041-b09",
+      "printed_page": 41,
+      "pdf_page": 44,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "9. What is diaphragm?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p041-b10",
+      "printed_page": 41,
+      "pdf_page": 44,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "10. Differentiate between breathing and respiration.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p041-b11",
+      "printed_page": 41,
+      "pdf_page": 44,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "11. How will you differentiate between inhalation and exhalation?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p041-b12",
+      "printed_page": 41,
+      "pdf_page": 44,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "12. Define circulatory system.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p041-b13",
+      "printed_page": 41,
+      "pdf_page": 44,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "C Answer the following questions in detail.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p041-b14",
+      "printed_page": 41,
+      "pdf_page": 44,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "1. Explain the mechanism of respiration in humans.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p041-b15",
+      "printed_page": 41,
+      "pdf_page": 44,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "2. Explain the circulatory system in humans.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p041-b16",
+      "printed_page": 41,
+      "pdf_page": 44,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "3. Describe the structure and function of heart and blood vessels.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p041-b17",
+      "printed_page": 41,
+      "pdf_page": 44,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "4. Explain the structure and functions of respiratory system.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch02-p041-b18",
+      "printed_page": 41,
+      "pdf_page": 44,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "5. Describe the composition of the blood and their functions.",
+      "has_gaps": false
+    }
+  ]
+}

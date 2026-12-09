@@ -31,7 +31,14 @@ export const questionSchema = z
     source: z.enum(["exercise", "generated"]),
     generated_note: z.string(),
     question_page: z.number().int().min(1),
-    answer_sources: z.array(answerSource).min(1),
+    answer_sources: z.array(answerSource),
+    /** exercise answer the chapter never states, checked online (Izan, 2026-12-08) */
+    not_in_book: z
+      .strictObject({
+        note: z.string().min(1),
+        sources: z.array(z.strictObject({ title: z.string().min(1), url: z.string().startsWith("https://") })).min(1),
+      })
+      .optional(),
     figure: z
       .string()
       .regex(/^figures\/ch\d{2}-[a-z0-9-]+\.png$/)
@@ -48,6 +55,12 @@ export const questionSchema = z
       if (!q.options.includes(q.answer)) ctx.addIssue({ code: "custom", path: ["answer"], message: "MCQ answer must be one of the options" });
     } else if (q.options.length > 0) {
       ctx.addIssue({ code: "custom", path: ["options"], message: `a ${q.type} question must not have options` });
+    }
+    if (q.answer_sources.length === 0 && !q.not_in_book) {
+      ctx.addIssue({ code: "custom", path: ["answer_sources"], message: "needs at least one book quote" });
+    }
+    if (q.not_in_book && q.source !== "exercise") {
+      ctx.addIssue({ code: "custom", path: ["not_in_book"], message: "only exercise questions may have an answer that is not in the book" });
     }
     if ((q.source === "generated") !== (q.generated_note.length > 0)) {
       ctx.addIssue({ code: "custom", path: ["generated_note"], message: "only generated questions have a note, and they must have one" });

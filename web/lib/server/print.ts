@@ -65,6 +65,8 @@ export interface KeyQuestion {
   text: string;
   answer: string;
   pages: number[];
+  /** the chapter does not state the answer; it was checked online */
+  notInBook: boolean;
   level: string;
   slos: string[];
   note: string;
@@ -145,6 +147,7 @@ export function buildAnswerKey(request: PrintRequest, dataDir: string = defaultD
       text: q.text,
       answer: q.type === "mcq" ? `(${"abcd"[q.options.indexOf(q.answer)]}) ${q.answer}` : q.answer,
       pages: [...new Set(q.answer_sources.map((s) => s.page))].sort((a, b) => a - b),
+      notInBook: q.not_in_book !== undefined,
       level: q.cognitive_level,
       slos: q.slo_ids,
       note: q.generated_note,

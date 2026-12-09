@@ -1,0 +1,19 @@
+# Chapter 2 – Human Respiratory and Circulatory Systems – SLOs (book page 20)
+# Typed by Claude from the book page image (data/pages/p023.png), exactly as printed, one per line,
+# and from the client's coded SLO list (docs/client-slo-list.md) for the code and level.
+# Each line: number and a full stop, then the statement, then | client code | cognitive level.
+# Codes and levels come from the client's coded SLO list (the book prints none).
+# Here each book SLO has its own code (S-07-A-09 ... S-07-A-19), in the same order.
+# Lines starting with # are ignored.
+
+1. Differentiate between the processes of respiration and breathing. | S-07-A-09 | Analyze
+2. Differentiate between aerobic and anaerobic respiration. | S-07-A-10 | Analyze
+3. Trace the path of air in and out of the body and how the oxygen it contains is used during the process of respiration. | S-07-A-11 | Application
+4. Sketch and label the human circulatory system. | S-07-A-12 | Knowledge
+5. Hypothesize how exercises of varying intensity (from rest to high-intensity interval training) would impact their pulse rate, test their hypothesis, calculate their pulse rate and record their findings. | S-07-A-13 | Affective (Organizing)
+6. Describe the role and functions of major organs in the human respiratory system including trachea, lungs and alveoli (air sacs). | S-07-A-14 | Knowledge
+7. Explain that living organisms have a complex transport system for transfer of various solids, liquids, and gases across the body. | S-07-A-15 | Understanding
+8. Describe the structure and function of the human heart. | S-07-A-16 | Knowledge
+9. Explain how blood circulates in the human body through a network of vessels (arteries, veins and capillaries), and transports gases, nutrients, wastes and heat. | S-07-A-17 | Understanding
+10. Compare and contrast arteries, veins and capillaries. | S-07-A-18 | Understanding
+11. Describe the composition of blood and the functions of red blood cells, white blood cells, platelets and plasma. | S-07-A-19 | Knowledge

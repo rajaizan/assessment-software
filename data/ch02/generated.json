@@ -1,0 +1,90 @@
+{
+  "chapter": 2,
+  "note": "Questions for the SLO codes the exercise does not cover (S-07-A-12, S-07-A-13): 1 MCQ + 1 short question each, written by Claude only from the chapter text and checked against the page images, 2026-12-06.",
+  "questions": [
+    {
+      "id": "ch02-q901",
+      "chapter": 2,
+      "type": "mcq",
+      "text": "In a sketch of the human circulatory system, which blood vessel takes blood from the left ventricle to the whole body?",
+      "options": [
+        "Pulmonary vein",
+        "Aorta",
+        "Inferior vena cava",
+        "Pulmonary artery"
+      ],
+      "answer": "Aorta",
+      "marks": 1,
+      "slo_ids": ["S-07-A-12"],
+      "cognitive_level": "Knowledge",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-A-12, not covered in exercise)",
+      "question_page": 35,
+      "answer_sources": [
+        {"page": 35, "excerpt": "blood to left ventricle. On"},
+        {"page": 35, "excerpt": "to the aorta. Aorta provides"},
+        {"page": 35, "excerpt": "Fig. 2.10 Human circulatory system"}
+      ]
+    },
+    {
+      "id": "ch02-q902",
+      "chapter": 2,
+      "type": "short",
+      "text": "Sketch the human circulatory system. Label the heart, right lung, left lung, pulmonary artery, aorta and inferior vena cava.",
+      "options": [],
+      "answer": "A sketch like Fig. 2.10: the heart in the middle with the right lung and left lung above it. The pulmonary artery goes from the heart to the lungs (pulmonary circulation). The aorta leaves the heart and gives blood to the upper body and lower body (systemic circulation). The inferior vena cava takes blood from the lower body back to the right atrium.",
+      "marks": 2,
+      "slo_ids": ["S-07-A-12"],
+      "cognitive_level": "Knowledge",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-A-12, not covered in exercise)",
+      "question_page": 35,
+      "answer_sources": [
+        {"page": 35, "excerpt": "Right lung / Pulmonary artery / Carotid artery / Left lung / Aorta / Pulmonary circulation"},
+        {"page": 35, "excerpt": "Inferior vena cava / Mesenteric Artery / Renal Artery / Iliac Artery / Systemic circulation / Lower body"},
+        {"page": 32, "excerpt": "receives blood from the lower trunk and drain into right atrium of the heart."}
+      ]
+    },
+    {
+      "id": "ch02-q903",
+      "chapter": 2,
+      "type": "mcq",
+      "text": "To check the pulse at the wrist, where do you place two fingers?",
+      "options": [
+        "Over the windpipe",
+        "On the left side of the chest",
+        "Over the radial artery on the thumb side of the wrist",
+        "Over the bone marrow"
+      ],
+      "answer": "Over the radial artery on the thumb side of the wrist",
+      "marks": 1,
+      "slo_ids": ["S-07-A-13"],
+      "cognitive_level": "Affective (Organizing)",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-A-13, not covered in exercise)",
+      "question_page": 36,
+      "answer_sources": [
+        {"page": 36, "excerpt": "To check the pulse at the wrist, place two fingers between the bone and the tendon over the radial artery — which is located on the thumb side of the wrist."}
+      ]
+    },
+    {
+      "id": "ch02-q904",
+      "chapter": 2,
+      "type": "short",
+      "text": "How can you find the effect of exercise on your pulse rate? Write the steps.",
+      "options": [],
+      "answer": "Place two fingers over the radial artery on the thumb side of the wrist (or the index and third fingers on the neck to the side of the windpipe). Count the heartbeats, up to 15 at least, at rest. Then do some activity, such as running around the ground or jumping jacks, and check the pulse again. Calculate the pulse rate before and after exercise and compare the differences.",
+      "marks": 2,
+      "slo_ids": ["S-07-A-13"],
+      "cognitive_level": "Affective (Organizing)",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-A-13, not covered in exercise)",
+      "question_page": 36,
+      "answer_sources": [
+        {"page": 36, "excerpt": "Ask students to count the heartbeats up to 15 at least."},
+        {"page": 36, "excerpt": "Ask students to engage in some activity, such as running around the ground, doing jumping jacks etc. and ask them to recheck their pulse."},
+        {"page": 36, "excerpt": "Compare the differences by calculating the pulse rate before and after exercise."}
+      ]
+    }
+  ]
+}

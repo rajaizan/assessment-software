@@ -13,7 +13,7 @@ Other chapters are added one at a time, only after approval. The screens work in
 English and Urdu (switch EN ⇄ اردو, Urdu right-to-left; ADR 0005); book content and
 printed papers stay English. Later (NOT now): Classes 8-9, more subjects, Urdu papers,
 Term Exam mode, offline install, AI chat.
-Plan and status: docs/PLAN.md. Big decisions: docs/adr/ (latest: ADR 0007).
+Plan and status: docs/PLAN.md. Big decisions: docs/adr/ (latest: ADR 0008).
 
 ## Truth rules (most important)
 1. The book is the only source. Never use outside knowledge, facts or terms.
@@ -43,6 +43,9 @@ Plan and status: docs/PLAN.md. Big decisions: docs/adr/ (latest: ADR 0007).
    sentences, and carry a bracketed note, e.g. "(Newly generated - SLO S-07-A-05, not
    covered in exercise)". Exercise questions carry no note.
 6. Every answer comes from the chapter text and stores its page and exact quote.
+   Exception (Izan, 2026-12-08, ADR 0008): an EXERCISE question whose answer the chapter never
+   states keeps the correct answer after checking it online; it stores `not_in_book` (note +
+   web sources) and the answer key says "Not stated in the chapter (checked online)".
 7. Every question stores: id, chapter, type (mcq | short | long), text, options (MCQ),
    answer, slo_ids[], cognitive_level, source ("exercise" | "generated"), generated_note.
    No topics or sub-topics (ADR 0002). No true/false.

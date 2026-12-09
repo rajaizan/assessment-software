@@ -85,7 +85,10 @@ function KeySection({ section, showCodes }: { section: Section<KeyQuestion>; sho
                   {q.answer}
                 </p>
                 <p className="mt-1 text-xs text-neutral-700">
-                  Book page {q.pages.join(", ")} · Level: {q.level}
+                  {q.notInBook
+                    ? `Not stated in the chapter (checked online)${q.pages.length > 0 ? `; see book page ${q.pages.join(", ")}` : ""}`
+                    : `Book page ${q.pages.join(", ")}`}{" "}
+                  · Level: {q.level}
                   {showCodes ? ` · SLO ${q.slos.join(", ")}` : ""}
                 </p>
                 {q.note && <p className="mt-0.5 text-xs italic text-neutral-700">{q.note}</p>}

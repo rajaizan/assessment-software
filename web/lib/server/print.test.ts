@@ -56,6 +56,13 @@ describe("print data (task 2.7)", () => {
     expect(mcq[1].note).toBe("(Newly generated - SLO S-07-A-03, extra MCQ)");
   });
 
+  it("marks an answer the chapter does not state (checked online) in the answer key", () => {
+    const key = buildAnswerKey({ book: "class7-science", chapter: 2, ids: ["ch02-q004", "ch02-q005"] }, DATA);
+    const [septum, exhalation] = key.sections[0].questions;
+    expect(septum).toMatchObject({ answer: "(a) septum", notInBook: true, pages: [33] });
+    expect(exhalation.notInBook).toBe(false);
+  });
+
   it("refuses unknown, repeated or empty question lists", () => {
     expect(() => buildStudentPaper(request(["ch01-q999"]), DATA)).toThrow(/not in the approved bank: ch01-q999/);
     expect(() => buildStudentPaper(request(["ch01-q005", "ch01-q005"]), DATA)).toThrow(/twice/);

@@ -1,0 +1,304 @@
+{
+  "chapter": 2,
+  "status": "approved",
+  "note": "Made by Claude from the chapter text; checked by Claude against the page images, 2026-12-06. First code = main code (sets the level). pages = book pages that teach it. The book prints section B as 1, 2, 3, 4, 6, 7 ... 12 (no 5); item ids follow the printed numbers, so there is no ch02-ex-b05.",
+  "items": {
+    "ch02-ex-a01": {
+      "slo_ids": [
+        "S-07-A-14"
+      ],
+      "pages": [
+        22,
+        23
+      ],
+      "reason": "Alveoli are the unit of respiration where gases are exchanged: role of alveoli in the respiratory system."
+    },
+    "ch02-ex-a02": {
+      "slo_ids": [
+        "S-07-A-14"
+      ],
+      "pages": [
+        27,
+        28
+      ],
+      "reason": "Asthma narrows the airways and causes shortness of breath: airways of the respiratory system (no code names diseases; the airways are organs of SLO 6)."
+    },
+    "ch02-ex-a03": {
+      "slo_ids": [
+        "S-07-A-14",
+        "S-07-A-11"
+      ],
+      "pages": [
+        22,
+        25
+      ],
+      "reason": "Lungs bring inhaled air into close contact (diffusing) with blood; oxygen diffuses into blood: role of lungs and use of the oxygen in the air."
+    },
+    "ch02-ex-a04": {
+      "slo_ids": [
+        "S-07-A-16"
+      ],
+      "pages": [
+        32,
+        33
+      ],
+      "reason": "The heart keeps oxygenated and deoxygenated blood separate: structure and function of the heart.",
+      "answer_risk": "The book never names the septum; it only says the heart keeps both kinds of blood separate (page 33) and that valves prevent backward flow (page 32)."
+    },
+    "ch02-ex-a05": {
+      "slo_ids": [
+        "S-07-A-11"
+      ],
+      "pages": [
+        24,
+        25
+      ],
+      "reason": "Options are about the diaphragm and the chest cavity in breathing: inhalation and exhalation (path of air in and out of the body).",
+      "answer_risk": "The question line is cut off at the top of the scan (PDF page 43); only the options can be read. Izan must read it from the book."
+    },
+    "ch02-ex-a06": {
+      "slo_ids": [
+        "S-07-A-14"
+      ],
+      "pages": [
+        28
+      ],
+      "reason": "Inhaling dust causes asthma, whose symptoms include coughing: health of the airways."
+    },
+    "ch02-ex-a07": {
+      "slo_ids": [
+        "S-07-A-17",
+        "S-07-A-16"
+      ],
+      "pages": [
+        32,
+        35,
+        36
+      ],
+      "reason": "Blood enters the right atrium, goes to the ventricles and out through the arteries; deoxygenated blood goes to the lungs through pulmonary arteries: blood circulation and heart chambers."
+    },
+    "ch02-ex-a08": {
+      "slo_ids": [
+        "S-07-A-19"
+      ],
+      "pages": [
+        37,
+        38
+      ],
+      "reason": "White blood cells are the defense force of the body and engulf pathogens: functions of white blood cells."
+    },
+    "ch02-ex-a09": {
+      "slo_ids": [
+        "S-07-A-19"
+      ],
+      "pages": [
+        37
+      ],
+      "reason": "Red blood cells carry oxygen: functions of red blood cells.",
+      "answer_risk": "The book never names anemia or any disease caused by too few red blood cells."
+    },
+    "ch02-ex-a10": {
+      "slo_ids": [
+        "S-07-A-19"
+      ],
+      "pages": [
+        37
+      ],
+      "reason": "Red blood cells carry and transport oxygen and carbon dioxide: functions of red blood cells."
+    },
+    "ch02-ex-a11": {
+      "slo_ids": [
+        "S-07-A-19"
+      ],
+      "pages": [
+        37
+      ],
+      "reason": "Plasma consists of salts, nutrients, water and proteins: composition of blood."
+    },
+    "ch02-ex-a12": {
+      "slo_ids": [
+        "S-07-A-17"
+      ],
+      "pages": [
+        35
+      ],
+      "reason": "Blood absorbs oxygen from the lungs and comes to the left atrium through the pulmonary vein: blood circulation."
+    },
+    "ch02-ex-b01": {
+      "slo_ids": [
+        "S-07-A-14"
+      ],
+      "pages": [
+        27,
+        28
+      ],
+      "reason": "Asthma, its narrowed and inflamed airways and its symptoms (Fig. 2.3): airways of the respiratory system."
+    },
+    "ch02-ex-b02": {
+      "slo_ids": [
+        "S-07-A-15",
+        "S-07-A-19"
+      ],
+      "pages": [
+        21,
+        31,
+        37
+      ],
+      "reason": "Blood transports nutrients, oxygen and wastes: transport system and functions of blood."
+    },
+    "ch02-ex-b03": {
+      "slo_ids": [
+        "S-07-A-16"
+      ],
+      "pages": [
+        32
+      ],
+      "reason": "Valves are special openings between the heart chambers that prevent the backward flow of blood: structure of the heart."
+    },
+    "ch02-ex-b04": {
+      "slo_ids": [
+        "S-07-A-18",
+        "S-07-A-17"
+      ],
+      "pages": [
+        33,
+        34,
+        36
+      ],
+      "reason": "Arteries carry blood from the heart at high pressure and have thick walls (Table 2.3): comparing blood vessels; blood pressure in circulation."
+    },
+    "ch02-ex-b06": {
+      "slo_ids": [
+        "S-07-A-15",
+        "S-07-A-11"
+      ],
+      "pages": [
+        21,
+        22,
+        25
+      ],
+      "reason": "Printed B6. Respiratory system gives oxygen, circulatory system carries it to the cells and brings carbon dioxide back to the lungs: transport system and use of oxygen."
+    },
+    "ch02-ex-b07": {
+      "slo_ids": [
+        "S-07-A-17"
+      ],
+      "pages": [
+        35
+      ],
+      "reason": "Printed B7. Pulmonary circulation transfers blood to the lungs (Do you know? box): blood circulation."
+    },
+    "ch02-ex-b08": {
+      "slo_ids": [
+        "S-07-A-19"
+      ],
+      "pages": [
+        38
+      ],
+      "reason": "Printed B8. Platelets and their function in blood clotting: composition of blood."
+    },
+    "ch02-ex-b09": {
+      "slo_ids": [
+        "S-07-A-14",
+        "S-07-A-11"
+      ],
+      "pages": [
+        22,
+        24
+      ],
+      "reason": "Printed B9. Diaphragm: dome-shaped muscle that controls breathing: organs of the respiratory system and breathing in and out."
+    },
+    "ch02-ex-b10": {
+      "slo_ids": [
+        "S-07-A-09"
+      ],
+      "pages": [
+        27
+      ],
+      "reason": "Printed B10. Table 2.2 difference between breathing and respiration."
+    },
+    "ch02-ex-b11": {
+      "slo_ids": [
+        "S-07-A-11"
+      ],
+      "pages": [
+        24,
+        25
+      ],
+      "reason": "Printed B11. Inhalation and exhalation: path of air in and out of the body."
+    },
+    "ch02-ex-b12": {
+      "slo_ids": [
+        "S-07-A-15"
+      ],
+      "pages": [
+        30,
+        31,
+        39
+      ],
+      "reason": "Printed B12. Transport system that moves materials in the body is the circulatory system."
+    },
+    "ch02-ex-c01": {
+      "slo_ids": [
+        "S-07-A-11",
+        "S-07-A-10",
+        "S-07-A-09"
+      ],
+      "pages": [
+        21,
+        24,
+        25,
+        26
+      ],
+      "reason": "The book says the respiratory system has two steps, breathing and cellular respiration: breathing in and out, oxygen used in aerobic respiration, anaerobic respiration without oxygen."
+    },
+    "ch02-ex-c02": {
+      "slo_ids": [
+        "S-07-A-17",
+        "S-07-A-15"
+      ],
+      "pages": [
+        30,
+        31,
+        35,
+        36
+      ],
+      "reason": "Circulatory system as transport system; blood circulation through heart, arteries, capillaries and veins."
+    },
+    "ch02-ex-c03": {
+      "slo_ids": [
+        "S-07-A-16",
+        "S-07-A-18"
+      ],
+      "pages": [
+        31,
+        32,
+        33,
+        34
+      ],
+      "reason": "Structure and functions of the heart; arteries, veins and capillaries (Table 2.3)."
+    },
+    "ch02-ex-c04": {
+      "slo_ids": [
+        "S-07-A-14",
+        "S-07-A-11"
+      ],
+      "pages": [
+        21,
+        22,
+        23
+      ],
+      "reason": "Nose, pharynx, larynx, trachea, lungs, alveoli and diaphragm and their functions; path of air."
+    },
+    "ch02-ex-c05": {
+      "slo_ids": [
+        "S-07-A-19"
+      ],
+      "pages": [
+        37,
+        38
+      ],
+      "reason": "Plasma, red blood cells, white blood cells and platelets and their functions."
+    }
+  }
+}

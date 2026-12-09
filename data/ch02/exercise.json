@@ -1,0 +1,346 @@
+{
+  "chapter": 2,
+  "source": "Copied from the chapter exercise in text.json",
+  "items": [
+    {
+      "id": "ch02-ex-a01",
+      "section": "A",
+      "number": 1,
+      "type": "mcq",
+      "text": "Gaseous exchange takes place at:",
+      "options": [
+        "lungs",
+        "trachea",
+        "bronchi",
+        "alveoli"
+      ],
+      "question_page": 39,
+      "figure": null
+    },
+    {
+      "id": "ch02-ex-a02",
+      "section": "A",
+      "number": 2,
+      "type": "mcq",
+      "text": "Asthmatic airways cause:",
+      "options": [
+        "chest pain",
+        "fever",
+        "heart failure",
+        "shortness of breath"
+      ],
+      "question_page": 39,
+      "figure": null
+    },
+    {
+      "id": "ch02-ex-a03",
+      "section": "A",
+      "number": 3,
+      "type": "mcq",
+      "text": "Gaseous exchange in respiratory system takes place through:",
+      "options": [
+        "suction pressure",
+        "osmosis",
+        "diffusion",
+        "breathing"
+      ],
+      "question_page": 39,
+      "figure": null
+    },
+    {
+      "id": "ch02-ex-a04",
+      "section": "A",
+      "number": 4,
+      "type": "mcq",
+      "text": "In the heart, the mixing of oxygenated and deoxygenated blood is prevented by:",
+      "options": [
+        "septum",
+        "valves",
+        "aorta",
+        "pulmonary vein"
+      ],
+      "question_page": 39,
+      "figure": null
+    },
+    {
+      "id": "ch02-ex-a05",
+      "section": "A",
+      "number": 5,
+      "type": "mcq",
+      "text": "Identify the changes that truly represent Exhalation.",
+      "options": [
+        "Diaphragm relaxes, chest cavity reduces",
+        "Diaphragm contracts, chest cavity expands",
+        "Diaphragm relaxes, chest cavity expands",
+        "Diaphragm contracts, chest cavity reduces"
+      ],
+      "question_page": 40,
+      "figure": null
+    },
+    {
+      "id": "ch02-ex-a06",
+      "section": "A",
+      "number": 6,
+      "type": "mcq",
+      "text": "Dust and soot particles deposit in the air ways and cause:",
+      "options": [
+        "heart failure",
+        "coughing",
+        "high blood pressure",
+        "none of these"
+      ],
+      "question_page": 40,
+      "figure": null
+    },
+    {
+      "id": "ch02-ex-a07",
+      "section": "A",
+      "number": 7,
+      "type": "mcq",
+      "text": "Identify the correct direction of blood flow:",
+      "options": [
+        "right atrium → right ventricle → pulmonary artery",
+        "right atrium → left atrium → pulmonary artery",
+        "left ventricle → pulmonary artery → aorta",
+        "left ventricle → left atrium → aorta"
+      ],
+      "question_page": 40,
+      "figure": null
+    },
+    {
+      "id": "ch02-ex-a08",
+      "section": "A",
+      "number": 8,
+      "type": "mcq",
+      "text": "When an infection occurs in the body, the number of white blood cells increase, because:",
+      "options": [
+        "pathogens are greater in number.",
+        "pathogens are of large size.",
+        "they fight pathogens and destroy.",
+        "they are weaker than pathogens."
+      ],
+      "question_page": 40,
+      "figure": null
+    },
+    {
+      "id": "ch02-ex-a09",
+      "section": "A",
+      "number": 9,
+      "type": "mcq",
+      "text": "Deficiency of red blood cells leads to:",
+      "options": [
+        "anemia",
+        "heart attack",
+        "stroke",
+        "diabetes"
+      ],
+      "question_page": 40,
+      "figure": null
+    },
+    {
+      "id": "ch02-ex-a10",
+      "section": "A",
+      "number": 10,
+      "type": "mcq",
+      "text": "What is the task of red blood cells?",
+      "options": [
+        "Fight disease",
+        "Carry oxygen and carbon dioxide",
+        "Clot blood",
+        "Nourish the lungs"
+      ],
+      "question_page": 40,
+      "figure": null
+    },
+    {
+      "id": "ch02-ex-a11",
+      "section": "A",
+      "number": 11,
+      "type": "mcq",
+      "text": "In which part of the blood, proteins and minerals can be present?",
+      "options": [
+        "Platelets",
+        "WBCs",
+        "RBCs",
+        "Plasma"
+      ],
+      "question_page": 40,
+      "figure": null
+    },
+    {
+      "id": "ch02-ex-a12",
+      "section": "A",
+      "number": 12,
+      "type": "mcq",
+      "text": "All veins carry deoxygenated blood, in general. However, the pulmonary vein carries oxygenated blood. Why?",
+      "options": [
+        "It receives oxygen from the lungs.",
+        "It provides oxygen to the lungs.",
+        "It takes oxygen-rich blood to the body.",
+        "It receives oxygen-rich blood from the aorta."
+      ],
+      "question_page": 40,
+      "figure": null
+    },
+    {
+      "id": "ch02-ex-b01",
+      "section": "B",
+      "number": 1,
+      "type": "short",
+      "text": "The figure below shows healthy airways and diseased airways: i. Identify the disease. ii. How does the part-B show structural variation from part- A? iii. Write any two symptoms of the disease.",
+      "options": [],
+      "question_page": 41,
+      "figure": "figures/ch02-short01.png"
+    },
+    {
+      "id": "ch02-ex-b02",
+      "section": "B",
+      "number": 2,
+      "type": "short",
+      "text": "The blood is a transport medium. Do you agree with the notion? Give reason.",
+      "options": [],
+      "question_page": 41,
+      "figure": null
+    },
+    {
+      "id": "ch02-ex-b03",
+      "section": "B",
+      "number": 3,
+      "type": "short",
+      "text": "How do the valves in the heart prevent the backflow of blood?",
+      "options": [],
+      "question_page": 41,
+      "figure": null
+    },
+    {
+      "id": "ch02-ex-b04",
+      "section": "B",
+      "number": 4,
+      "type": "short",
+      "text": "Why is the blood pressure high in arteries?",
+      "options": [],
+      "question_page": 41,
+      "figure": null
+    },
+    {
+      "id": "ch02-ex-b06",
+      "section": "B",
+      "number": 6,
+      "type": "short",
+      "text": "How do circulatory system and respiratory system coordinate each other?",
+      "options": [],
+      "question_page": 41,
+      "figure": null
+    },
+    {
+      "id": "ch02-ex-b07",
+      "section": "B",
+      "number": 7,
+      "type": "short",
+      "text": "Define pulmonary circulation.",
+      "options": [],
+      "question_page": 41,
+      "figure": null
+    },
+    {
+      "id": "ch02-ex-b08",
+      "section": "B",
+      "number": 8,
+      "type": "short",
+      "text": "a. What are platelets? b. What functions do they perform?",
+      "options": [],
+      "question_page": 41,
+      "figure": null
+    },
+    {
+      "id": "ch02-ex-b09",
+      "section": "B",
+      "number": 9,
+      "type": "short",
+      "text": "What is diaphragm?",
+      "options": [],
+      "question_page": 41,
+      "figure": null
+    },
+    {
+      "id": "ch02-ex-b10",
+      "section": "B",
+      "number": 10,
+      "type": "short",
+      "text": "Differentiate between breathing and respiration.",
+      "options": [],
+      "question_page": 41,
+      "figure": null
+    },
+    {
+      "id": "ch02-ex-b11",
+      "section": "B",
+      "number": 11,
+      "type": "short",
+      "text": "How will you differentiate between inhalation and exhalation?",
+      "options": [],
+      "question_page": 41,
+      "figure": null
+    },
+    {
+      "id": "ch02-ex-b12",
+      "section": "B",
+      "number": 12,
+      "type": "short",
+      "text": "Define circulatory system.",
+      "options": [],
+      "question_page": 41,
+      "figure": null
+    },
+    {
+      "id": "ch02-ex-c01",
+      "section": "C",
+      "number": 1,
+      "type": "long",
+      "text": "Explain the mechanism of respiration in humans.",
+      "options": [],
+      "question_page": 41,
+      "figure": null
+    },
+    {
+      "id": "ch02-ex-c02",
+      "section": "C",
+      "number": 2,
+      "type": "long",
+      "text": "Explain the circulatory system in humans.",
+      "options": [],
+      "question_page": 41,
+      "figure": null
+    },
+    {
+      "id": "ch02-ex-c03",
+      "section": "C",
+      "number": 3,
+      "type": "long",
+      "text": "Describe the structure and function of heart and blood vessels.",
+      "options": [],
+      "question_page": 41,
+      "figure": null
+    },
+    {
+      "id": "ch02-ex-c04",
+      "section": "C",
+      "number": 4,
+      "type": "long",
+      "text": "Explain the structure and functions of respiratory system.",
+      "options": [],
+      "question_page": 41,
+      "figure": null
+    },
+    {
+      "id": "ch02-ex-c05",
+      "section": "C",
+      "number": 5,
+      "type": "long",
+      "text": "Describe the composition of the blood and their functions.",
+      "options": [],
+      "question_page": 41,
+      "figure": null
+    }
+  ]
+}

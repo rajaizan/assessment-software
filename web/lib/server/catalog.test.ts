@@ -1,4 +1,4 @@
-import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
@@ -33,9 +33,13 @@ describe("listBooks", () => {
 describe("listChapters", () => {
   const list = listChapters(BOOK, REAL_DATA);
 
-  it("lists all 12 chapters with only Chapter 1 active", () => {
+  it("lists all 12 chapters; a chapter is active when its bank.json exists", () => {
     expect(list.chapters).toHaveLength(12);
-    expect(list.chapters.filter((c) => c.active).map((c) => c.number)).toEqual([1]);
+    const withBank = list.chapters
+      .map((c) => c.number)
+      .filter((n) => existsSync(path.join(REAL_DATA, `ch${String(n).padStart(2, "0")}`, "bank.json")));
+    expect(list.chapters.filter((c) => c.active).map((c) => c.number)).toEqual(withBank);
+    expect(withBank).toContain(1);
     expect(list.chapters[0]).toEqual({ number: 1, title: "Plant System", pages: [1, 19], active: true });
   });
 

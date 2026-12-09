@@ -19,20 +19,20 @@ def block(text, kind="list_item", page=18):
 
 
 def test_parse_mcq_with_full_stops_inside_options():
-    text, options = parse_item("8. The importance of respiration in plants is that: a. it provides oxygen to plants. "
+    _, text, options = parse_item("8. The importance of respiration in plants is that: a. it provides oxygen to plants. "
                                "b. it provides energy. c. it releases carbon dioxide. d. all of the above", "mcq", 8)
     assert text == "The importance of respiration in plants is that:"
     assert options == ["it provides oxygen to plants.", "it provides energy.", "it releases carbon dioxide.", "all of the above"]
 
 
 def test_parse_short_keeps_its_parts_as_printed():
-    text, options = parse_item("7. a. Define translocation. b. Enlist the cells.", "short", 7)
+    _, text, options = parse_item("7. a. Define translocation. b. Enlist the cells.", "short", 7)
     assert text == "a. Define translocation. b. Enlist the cells."
     assert options == []
 
 
 def test_cut_off_number_uses_the_position():
-    assert parse_item("[?2.] Why is the photosynthesis important?", "short", 12)[0] == "Why is the photosynthesis important?"
+    assert parse_item("[?2.] Why is the photosynthesis important?", "short", 12)[1] == "Why is the photosynthesis important?"
 
 
 def test_wrong_printed_number_stops():
@@ -78,3 +78,8 @@ def test_chapter_1_short_5_has_its_picture():
     with_figure = {i.id: i.figure for i in exercise.items if i.figure}
     assert with_figure == {"ch01-ex-b05": "figures/ch01-short05.png"}
     assert (WEB / "figures" / "ch01-short05.png").is_file()
+
+
+def test_a_number_the_book_skips_is_kept():
+    # Ch2 section B prints 4 then 6: item ids follow the printed numbers
+    assert parse_item("6. How do they coordinate?", "short", 5) == (6, "How do they coordinate?", [])

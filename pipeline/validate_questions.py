@@ -187,7 +187,8 @@ def check_question(raw: dict, ctx: Context) -> list[str]:
         if trouble:
             problems.append(f"answer source {n}: excerpt {trouble}")
 
-    texts = [q.answer] if not (q.source == "exercise" and q.type == "mcq") else []
+    # an answer checked online (not_in_book) may use a word the chapter lacks, e.g. "anemia"
+    texts = [q.answer] if not (q.source == "exercise" and (q.type == "mcq" or q.not_in_book)) else []
     if q.source == "generated":
         texts += [q.text, *q.options]
         for sentence in re.split(r"(?<=[.?!])\s+", q.text):

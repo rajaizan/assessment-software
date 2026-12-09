@@ -86,7 +86,7 @@ mapping and answers after checking the page images; Izan is asked only for real 
 | # | Task | Done when | Pri | Status |
 |---|---|---|---|---|
 | 5.0 | Four level groups, Evaluate/Analysis shown as Application, one chapter at a time in step 1 (ADR 0007) | Tests pass; Ch1 shows Application; 4 groups on the difficulty step EN + UR | M | done (2026-12-06: presets 60/30/5/5, 40/40/10/10, 20/40/20/20; 87 pytest + 107 Vitest; checked in the browser EN + UR) |
-| 5.2 | Chapter 2 bank | `run_chapter.py 2` passes; app shows Ch2 | M | todo |
+| 5.2 | Chapter 2 bank | `run_chapter.py 2` passes; app shows Ch2 | M | done (2026-12-08: 11 codes; exercise 12 MCQ + 11 short + 5 long, all kept; S-07-A-12 and S-07-A-13 uncovered → 1 MCQ + 1 short each; 32 questions pass and approved; MCQ 4/9 answers checked online (ADR 0008); MCQ 5 line typed by Izan; book skips short Q5; paper + key printed, 3 presets generated) |
 | 5.3 | Chapter 3 bank | same | M | todo |
 | 5.4 | Chapter 4 bank | same | M | todo |
 | 5.5 | Chapter 5 bank | same | M | todo |

@@ -1,0 +1,22 @@
+{
+  "chapter": 2,
+  "status": "confirmed",
+  "notes": [
+    "Printed book pages that teach each SLO. Made by Claude from the transcripts and checked against the page images (2026-12-06).",
+    "A question's source page must be in its SLO's list. Pages may appear under more than one SLO.",
+    "Page 39 holds the Key Points; exercise pages 39-41 are never a question source."
+  ],
+  "pages": {
+    "ch02-slo01": {"pages": [21, 25, 26, 27, 39], "why": "breathing and cellular respiration as the two steps; 2.1 breathing; 2.2 cellular respiration; 2.3 and Table 2.2 difference between breathing and respiration; key point on breathing"},
+    "ch02-slo02": {"pages": [25, 26, 39], "why": "aerobic respiration (Krebs cycle, 34/38 ATP); anaerobic respiration, lactic acid; Table 2.1; key point"},
+    "ch02-slo03": {"pages": [21, 22, 23, 24, 25, 26, 39], "why": "path of air: nose, pharynx, larynx, trachea, lungs, alveoli; Fig. 2.1 (e) flow sheet; inhalation and exhalation; oxygen used in cellular respiration; key point on breathing"},
+    "ch02-slo04": {"pages": [31, 32, 35, 36], "why": "Fig. 2.6 circulatory system; Fig. 2.8 internal structure of heart; Fig. 2.10 human circulatory system with labels; stages of heartbeat figure"},
+    "ch02-slo05": {"pages": [36], "why": "heart beats 70 times in a minute; Supervised Activity 3 Measuring the Pulse (before and after exercise)"},
+    "ch02-slo06": {"pages": [21, 22, 23, 27, 28, 29, 30], "why": "respiratory system and its organs: nose, pharynx, larynx, trachea, lungs, alveoli, diaphragm; Fig. 2.1; diseases of the airways, lungs and alveoli; health of respiratory system"},
+    "ch02-slo07": {"pages": [21, 30, 31, 37, 39], "why": "complex transport system for solids, liquids and gases; B. circulatory system as transport system; functions of blood; key points"},
+    "ch02-slo08": {"pages": [31, 32, 33, 36], "why": "2.6.1 structure of heart, internal structure, chambers, valves, vena cava; functions of heart; semilunar valve and stages of heartbeat"},
+    "ch02-slo09": {"pages": [33, 34, 35, 36, 39], "why": "2.6.2 blood vessels; 2.7 blood circulation in the body; pulmonary and systemic circulation; blood pressure; key points"},
+    "ch02-slo10": {"pages": [33, 34, 39], "why": "arteries, veins and capillaries; Table 2.3 comparison; key point on the three blood vessels"},
+    "ch02-slo11": {"pages": [37, 38, 39], "why": "2.8 composition of blood: plasma, red blood cells, white blood cells, platelets; key point"}
+  }
+}
