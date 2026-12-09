@@ -1,0 +1,102 @@
+{
+  "chapter": 5,
+  "title": "Physical and Chemical Changes",
+  "printed_page": 77,
+  "source": "Statements from the book's SLO list (chapter's first page); codes and levels from the client's coded SLO list, docs/client-slo-list.md",
+  "pages_status": "confirmed",
+  "slos": [
+    {
+      "id": "ch05-slo01",
+      "number": 1,
+      "text": "Differentiate between physical and chemical changes while considering daily life examples.",
+      "code": "S-07-B-12",
+      "level": "Application",
+      "client_level": "Analyze",
+      "pages": [
+        78,
+        79,
+        80,
+        81,
+        89
+      ]
+    },
+    {
+      "id": "ch05-slo02",
+      "number": 2,
+      "text": "Recognise that oxygen is needed in combustion, rusting and tarnishing.",
+      "code": "S-07-B-13",
+      "level": "Knowledge",
+      "client_level": "Knowledge",
+      "pages": [
+        79,
+        81,
+        82,
+        83,
+        84,
+        85
+      ]
+    },
+    {
+      "id": "ch05-slo03",
+      "number": 3,
+      "text": "Explore methods of preventing rusting.",
+      "code": "S-07-B-14",
+      "level": "Understanding",
+      "client_level": "Understanding",
+      "pages": [
+        83,
+        84
+      ]
+    },
+    {
+      "id": "ch05-slo04",
+      "number": 4,
+      "text": "Relate uses of materials to their chemical properties (e.g., tendency to rust, flammability).",
+      "code": "S-07-B-15",
+      "level": "Application",
+      "client_level": "Evaluate",
+      "pages": [
+        88
+      ]
+    },
+    {
+      "id": "ch05-slo05",
+      "number": 5,
+      "text": "Evaluate impact of combustion reaction on environment.",
+      "code": "S-07-B-16",
+      "level": "Application",
+      "client_level": "Evaluate",
+      "pages": [
+        81,
+        82
+      ]
+    },
+    {
+      "id": "ch05-slo06",
+      "number": 6,
+      "text": "Relate uses of materials to their physical properties (e.g., melting point, boiling point, solubility, thermal conductivity).",
+      "code": "S-07-B-17",
+      "level": "Application",
+      "client_level": "Evaluate",
+      "pages": [
+        85,
+        86,
+        87,
+        89
+      ]
+    },
+    {
+      "id": "ch05-slo07",
+      "number": 7,
+      "text": "Distinguish between physical and chemical properties of matter.",
+      "code": "S-07-B-18",
+      "level": "Application",
+      "client_level": "Analyze",
+      "pages": [
+        85,
+        88,
+        89
+      ]
+    }
+  ]
+}

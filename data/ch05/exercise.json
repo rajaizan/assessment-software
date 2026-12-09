@@ -1,0 +1,311 @@
+{
+  "chapter": 5,
+  "source": "Copied from the chapter exercise in text.json",
+  "items": [
+    {
+      "id": "ch05-ex-a01",
+      "section": "A",
+      "number": 1,
+      "type": "mcq",
+      "text": "The change in matter that can be reversed is called:",
+      "options": [
+        "chemical change",
+        "physical change",
+        "permanent change",
+        "physical but permanent"
+      ],
+      "question_page": 90,
+      "figure": null
+    },
+    {
+      "id": "ch05-ex-a02",
+      "section": "A",
+      "number": 2,
+      "type": "mcq",
+      "text": "“Bread becoming toast” is a chemical change. Which of the following features proves it as chemical change?",
+      "options": [
+        "The colour of bread changes.",
+        "Toast cannot be returned into slice.",
+        "The size of bread changes.",
+        "Heating did not change its composition"
+      ],
+      "question_page": 90,
+      "figure": null
+    },
+    {
+      "id": "ch05-ex-a03",
+      "section": "A",
+      "number": 3,
+      "type": "mcq",
+      "text": "Identify the process indicating chemical change:",
+      "options": [
+        "sublimation",
+        "condensation",
+        "freezing",
+        "photosynthesis"
+      ],
+      "question_page": 90,
+      "figure": null
+    },
+    {
+      "id": "ch05-ex-a04",
+      "section": "A",
+      "number": 4,
+      "type": "mcq",
+      "text": "A marble statue damaged when acid rain fell on it. It is a chemical change because",
+      "options": [
+        "composition of marble changed.",
+        "marble can be returned to original state",
+        "state of marble changed.",
+        "CO₂ gas produced."
+      ],
+      "question_page": 90,
+      "figure": null
+    },
+    {
+      "id": "ch05-ex-a05",
+      "section": "A",
+      "number": 5,
+      "type": "mcq",
+      "text": "CH₄ + 2O₂ → CO₂ + 2H₂O In the above equation, which compound undergoes combustion reaction?",
+      "options": [
+        "CH₄",
+        "O₂",
+        "CO₂",
+        "H₂O"
+      ],
+      "question_page": 90,
+      "figure": null
+    },
+    {
+      "id": "ch05-ex-a06",
+      "section": "A",
+      "number": 6,
+      "type": "mcq",
+      "text": "Which of these are a reversible change?",
+      "options": [
+        "metal rusting",
+        "baking a cake",
+        "freezing orange juice to make ice lolly",
+        "wood burning"
+      ],
+      "question_page": 90,
+      "figure": null
+    },
+    {
+      "id": "ch05-ex-a07",
+      "section": "A",
+      "number": 7,
+      "type": "mcq",
+      "text": "Which of the following symbol is the representation of reversible reactions?",
+      "options": [
+        "→",
+        "↔",
+        "⇌",
+        "None of these"
+      ],
+      "question_page": 90,
+      "figure": null
+    },
+    {
+      "id": "ch05-ex-a08",
+      "section": "A",
+      "number": 8,
+      "type": "mcq",
+      "text": "Which of the following would be a reversible change while a candle is burning?",
+      "options": [
+        "The solid wax melts.",
+        "The liquid wax in the wick burns.",
+        "The flame produces smoke.",
+        "All of the above."
+      ],
+      "question_page": 90,
+      "figure": null
+    },
+    {
+      "id": "ch05-ex-a09",
+      "section": "A",
+      "number": 9,
+      "type": "mcq",
+      "text": "Which of the following processes takes place in the presence of oxygen?",
+      "options": [
+        "Tarnishing",
+        "Combustion",
+        "Rusting",
+        "All of these"
+      ],
+      "question_page": 90,
+      "figure": null
+    },
+    {
+      "id": "ch05-ex-a10",
+      "section": "A",
+      "number": 10,
+      "type": "mcq",
+      "text": "Which of the following properties will be taken into account while manufacturing a water toy?",
+      "options": [
+        "Flammability",
+        "Melting point",
+        "Boiling point",
+        "Rusting"
+      ],
+      "question_page": 91,
+      "figure": null
+    },
+    {
+      "id": "ch05-ex-a11",
+      "section": "A",
+      "number": 11,
+      "type": "mcq",
+      "text": "Which of the following metal/substance undergoes tarnishing:",
+      "options": [
+        "Iron",
+        "Steel",
+        "Brass",
+        "Paper"
+      ],
+      "question_page": 91,
+      "figure": null
+    },
+    {
+      "id": "ch05-ex-b01",
+      "section": "B",
+      "number": 1,
+      "type": "short",
+      "text": "Draw a word equation for rust formation.",
+      "options": [],
+      "question_page": 91,
+      "figure": null
+    },
+    {
+      "id": "ch05-ex-b02",
+      "section": "B",
+      "number": 2,
+      "type": "short",
+      "text": "Why is it important to have knowledge of the melting points of compounds?",
+      "options": [],
+      "question_page": 91,
+      "figure": null
+    },
+    {
+      "id": "ch05-ex-b03",
+      "section": "B",
+      "number": 3,
+      "type": "short",
+      "text": "Give brief measures to deal with rust.",
+      "options": [],
+      "question_page": 91,
+      "figure": null
+    },
+    {
+      "id": "ch05-ex-b04",
+      "section": "B",
+      "number": 4,
+      "type": "short",
+      "text": "Define physical changes and give some examples.",
+      "options": [],
+      "question_page": 91,
+      "figure": null
+    },
+    {
+      "id": "ch05-ex-b05",
+      "section": "B",
+      "number": 5,
+      "type": "short",
+      "text": "Define chemical change.",
+      "options": [],
+      "question_page": 91,
+      "figure": null
+    },
+    {
+      "id": "ch05-ex-b06",
+      "section": "B",
+      "number": 6,
+      "type": "short",
+      "text": "Give word equation for combustion reaction.",
+      "options": [],
+      "question_page": 91,
+      "figure": null
+    },
+    {
+      "id": "ch05-ex-b07",
+      "section": "B",
+      "number": 7,
+      "type": "short",
+      "text": "Could any chemical change be reversible? If yes, give example.",
+      "options": [],
+      "question_page": 91,
+      "figure": null
+    },
+    {
+      "id": "ch05-ex-b08",
+      "section": "B",
+      "number": 8,
+      "type": "short",
+      "text": "Differentiate between rusting and tarnishing.",
+      "options": [],
+      "question_page": 91,
+      "figure": null
+    },
+    {
+      "id": "ch05-ex-b09",
+      "section": "B",
+      "number": 9,
+      "type": "short",
+      "text": "What is combustion?",
+      "options": [],
+      "question_page": 91,
+      "figure": null
+    },
+    {
+      "id": "ch05-ex-b10",
+      "section": "B",
+      "number": 10,
+      "type": "short",
+      "text": "How does combustion reaction affect our environment?",
+      "options": [],
+      "question_page": 91,
+      "figure": null
+    },
+    {
+      "id": "ch05-ex-b11",
+      "section": "B",
+      "number": 11,
+      "type": "short",
+      "text": "Differentiate between physical and chemical changes.",
+      "options": [],
+      "question_page": 91,
+      "figure": null
+    },
+    {
+      "id": "ch05-ex-c01",
+      "section": "C",
+      "number": 1,
+      "type": "long",
+      "text": "Differentiate between physical and chemical properties.",
+      "options": [],
+      "question_page": 91,
+      "figure": null
+    },
+    {
+      "id": "ch05-ex-c02",
+      "section": "C",
+      "number": 2,
+      "type": "long",
+      "text": "Describe the use of materials on the basis of: a. Flammability b. Solubility",
+      "options": [],
+      "question_page": 91,
+      "figure": null
+    },
+    {
+      "id": "ch05-ex-c03",
+      "section": "C",
+      "number": 3,
+      "type": "long",
+      "text": "Write a brief note on rusting.",
+      "options": [],
+      "question_page": 91,
+      "figure": null
+    }
+  ]
+}

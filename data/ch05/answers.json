@@ -1,0 +1,485 @@
+{
+  "chapter": 5,
+  "note": "Answers to the exercise, written by Claude only from the chapter text and checked by Claude against the page images, 2026-12-08. Each source = printed page + exact words. not_in_book = the chapter never states the answer; checked online (ADR 0008). needs_izan = the scan or the book does not settle it; Izan decides.",
+  "answers": {
+    "ch05-ex-a01": {
+      "answer": "physical change",
+      "answer_sources": [
+        {
+          "page": 89,
+          "excerpt": "Physical changes are reversible changes in a matter when new substances are not formed."
+        },
+        {
+          "page": 79,
+          "excerpt": "in state of water are reversible i.e. can"
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch05-ex-a02": {
+      "answer": "Toast cannot be returned into slice.",
+      "answer_sources": [
+        {
+          "page": 80,
+          "excerpt": "These changes are chemical changes."
+        },
+        {
+          "page": 81,
+          "excerpt": "Some chemical changes are irreversible."
+        }
+      ],
+      "check_note": "Chosen by Claude (2026-12-08): the book's test for a chemical change is that it cannot be returned to the previous substance (p. 80, Table 5.1 p. 81). A colour change (option a) is also listed as a sign on p. 89, but colour can change in physical changes too, so b is what proves it. Izan told about this choice."
+    },
+    "ch05-ex-a03": {
+      "answer": "photosynthesis",
+      "answer_sources": [
+        {
+          "page": 78,
+          "excerpt": "Fig. 5.1 Physical changes in water. Labels: Gas; Solid; Liquid; Sublimation; Deposition; Condensation; Evaporation; Melting; Freezing"
+        }
+      ],
+      "not_in_book": {
+        "note": "The chapter never mentions photosynthesis. It shows sublimation, condensation and freezing as physical changes of water (Fig. 5.1, page 78), so they are not chemical changes. Photosynthesis makes new substances (sugar and oxygen from carbon dioxide and water), so it is a chemical change.",
+        "sources": [
+          {
+            "title": "LibreTexts: Chemical Change vs. Physical Change",
+            "url": "https://chem.libretexts.org/Core/Analytical_Chemistry/Qualitative_Analysis/Chemical_Change_vs._Physical_Change"
+          },
+          {
+            "title": "The Physics Classroom: Physical and Chemical Changes",
+            "url": "https://www.physicsclassroom.com/Chemistry-Tutorial/Matter/Physical-Chemical-Changes"
+          }
+        ]
+      },
+      "check_note": "Answer not stated in the chapter; checked online (ADR 0008). The other three options are changes of state shown in Fig. 5.1."
+    },
+    "ch05-ex-a04": {
+      "answer": "composition of marble changed.",
+      "answer_sources": [
+        {
+          "page": 80,
+          "excerpt": "Chemical changes affect the chemical composition of the substances."
+        }
+      ],
+      "check_note": "One letter at the right edge is cut off twice: 'becaus' + cut letter (reading: 'because', followed by the options) and option b 'stat' + cut letter (reading: 'state'). Marble and acid rain are not in the chapter; the answer follows the book's definition. Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch05-ex-a05": {
+      "answer": "CH₄",
+      "answer_sources": [
+        {
+          "page": 81,
+          "excerpt": "Combustion is burning of a substance in the presence of oxygen."
+        },
+        {
+          "page": 81,
+          "excerpt": "contain carbon and Hydrogen atoms as well as some other elements such as sulphur and Nitrogen. These fuels burn to produce oxides of sulphur and Nitrogen, carbon dioxide and water in"
+        }
+      ],
+      "check_note": "CH₄ (methane) is not named in the chapter; it is the only option with carbon and hydrogen that burns in oxygen (O₂) to give CO₂ and H₂O. Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch05-ex-a06": {
+      "answer": "freezing orange juice to make ice lolly",
+      "answer_sources": [
+        {
+          "page": 79,
+          "excerpt": "in state of water are reversible i.e. can"
+        },
+        {
+          "page": 89,
+          "excerpt": "Physical changes are reversible changes in a matter when new substances are not formed."
+        }
+      ],
+      "check_note": "Freezing is a change of state (Fig. 5.1); rusting, burning (and baking) are chemical changes in the chapter. Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch05-ex-a07": {
+      "answer": "⇌",
+      "answer_sources": [
+        {
+          "page": 79,
+          "excerpt": "A reversible arrow (⇌) is used to"
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch05-ex-a08": {
+      "answer": "The solid wax melts.",
+      "answer_sources": [
+        {
+          "page": 78,
+          "excerpt": "When we melt an ice cube (H₂O)(s), we perform a physical"
+        },
+        {
+          "page": 89,
+          "excerpt": "Physical changes are reversible changes in a matter when new substances are not formed."
+        }
+      ],
+      "check_note": "Candle wax is not in the chapter; melting is the book's example of a physical (reversible) change, burning and smoke are chemical. Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch05-ex-a09": {
+      "answer": "All of these",
+      "answer_sources": [
+        {
+          "page": 81,
+          "excerpt": "Combustion is burning of a substance in the presence of oxygen."
+        },
+        {
+          "page": 79,
+          "excerpt": "Iron forms rust when it reacts with oxygen in the presence of water."
+        },
+        {
+          "page": 84,
+          "excerpt": "atmospheric elements such as oxygen, sulphur and water."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch05-ex-a10": {
+      "answer": "Rusting",
+      "answer_sources": [
+        {
+          "page": 88,
+          "excerpt": "For example, tendency of a material to get rust decides its use in moist environments followed by subsequent preventions."
+        }
+      ],
+      "check_note": "A water toy is not in the chapter; a toy used in water is a moist environment, where page 88 says the tendency to rust decides the use. Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch05-ex-a11": {
+      "answer": "Brass",
+      "answer_sources": [
+        {
+          "page": 84,
+          "excerpt": "undergo tarnishing are copper, aluminium, magnesium and brass alloy,"
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch05-ex-b01": {
+      "answer": "oxygen + iron + water → hydrated iron oxide (rust). O₂ + Fe + H₂O → Fe₂O₃(H₂O)",
+      "answer_sources": [
+        {
+          "page": 83,
+          "excerpt": "oxygen + iron + water → hydrated iron"
+        },
+        {
+          "page": 83,
+          "excerpt": "O₂ + Fe + H₂O → Fe₂O₃(H₂O)"
+        },
+        {
+          "page": 82,
+          "excerpt": "is a layer of iron oxide which forms"
+        }
+      ],
+      "check_note": "The last word of the book's word equation is cut at the right edge ('hydrated iron oxi'); 'iron oxide' is whole on page 82. Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch05-ex-b02": {
+      "answer": "Melting point is taken into account where temperature changes matter. All metals have different melting points, so it helps in making alloys: in making brass, copper (melts at 1083°C) is melted first and then zinc is added, so the zinc does not boil away. The melting point of steel is important for its use in making furnaces and boilers.",
+      "answer_sources": [
+        {
+          "page": 85,
+          "excerpt": "Melting point of substances is taken into account where temperature changes are matter of concern."
+        },
+        {
+          "page": 85,
+          "excerpt": "All metals have different melting points. This creates some difficulty in alloy formation."
+        },
+        {
+          "page": 86,
+          "excerpt": "To avoid this, first, we have to melt the metal with high temperature,"
+        },
+        {
+          "page": 86,
+          "excerpt": "Steel is an alloy of iron and carbon."
+        },
+        {
+          "page": 86,
+          "excerpt": "point is important for its use in manufacturing furnaces and boilers."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch05-ex-b03": {
+      "answer": "Painting the surface (the most effective way); oiling, e.g. bicycle chains; greasing, e.g. nuts and bolts; coating with a thin layer of plastic; coating with a layer of metal, e.g. food cans plated with tin; galvanizing, i.e. coating with a thin layer of zinc.",
+      "answer_sources": [
+        {
+          "page": 83,
+          "excerpt": "Painting surface is most effective way to avoid rust,"
+        },
+        {
+          "page": 83,
+          "excerpt": "oiling – for example, oiling of bicycle chains"
+        },
+        {
+          "page": 83,
+          "excerpt": "greasing – for example, greasing nuts and bolts"
+        },
+        {
+          "page": 83,
+          "excerpt": "coating with a thin layer of plastic"
+        },
+        {
+          "page": 83,
+          "excerpt": "coating with a layer of metal for example, food cans are plated with a thin layer of tin."
+        },
+        {
+          "page": 83,
+          "excerpt": "coated with a thin layer of zinc."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch05-ex-b04": {
+      "answer": "Physical changes alter a substance without changing its chemical composition; no new product is formed. Examples: melting an ice cube, boiling water into vapour, freezing, condensation and sublimation.",
+      "answer_sources": [
+        {
+          "page": 79,
+          "excerpt": "Physical changes alter a substance without changing its"
+        },
+        {
+          "page": 81,
+          "excerpt": "No new product is formed."
+        },
+        {
+          "page": 78,
+          "excerpt": "When we melt an ice cube (H₂O)(s), we perform a physical"
+        },
+        {
+          "page": 78,
+          "excerpt": "Similarly, when water gets boiled, it changes its state from"
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch05-ex-b05": {
+      "answer": "Chemical change is a change that affects the chemical composition of the substances; new substances are formed and it is permanent, e.g. burning of a log, rusting of iron.",
+      "answer_sources": [
+        {
+          "page": 80,
+          "excerpt": "Chemical changes affect the chemical composition of the substances."
+        },
+        {
+          "page": 89,
+          "excerpt": "Chemical changes are permanent changes in which new substances are formed."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch05-ex-b06": {
+      "answer": "fuel (carbon and hydrogen) + oxygen → carbon dioxide + water (and oxides of sulphur and nitrogen)",
+      "answer_sources": [
+        {
+          "page": 81,
+          "excerpt": "Combustion is burning of a substance in the presence of oxygen."
+        },
+        {
+          "page": 81,
+          "excerpt": "These fuels burn to produce oxides of sulphur and Nitrogen, carbon dioxide and water in"
+        }
+      ],
+      "check_note": "The chapter prints no word equation for combustion; this one uses only the words of page 81 (exercise A5 shows CH₄ + 2O₂ → CO₂ + 2H₂O). Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch05-ex-b07": {
+      "answer": "Yes. Some chemical changes are reversible: products change into reactants and reactants combine to give products. Example: formation of ammonia, N₂(g) + 3H₂(g) ⇌ 2NH₃(g).",
+      "answer_sources": [
+        {
+          "page": 81,
+          "excerpt": "For example, formation of ammonia is a reversible chemical change."
+        },
+        {
+          "page": 81,
+          "excerpt": "N₂(g) + 3H₂(g) ⇌ 2NH₃(g)"
+        },
+        {
+          "page": 80,
+          "excerpt": "There are some chemical reactions where products can change into"
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch05-ex-b08": {
+      "answer": "Rusting: iron reacts with moisture and oxygen and forms a layer of iron oxide that corrodes the surface of iron. Tarnishing: the corrosion of the surface of metals other than iron (copper, aluminium, magnesium, brass) by oxygen, sulphur and water; it is self-limiting, the tarnish layer protects the layers under it.",
+      "answer_sources": [
+        {
+          "page": 82,
+          "excerpt": "is a layer of iron oxide which forms"
+        },
+        {
+          "page": 82,
+          "excerpt": "Rust formation corrodes the"
+        },
+        {
+          "page": 84,
+          "excerpt": "Tarnishing is the corrosion of metal surface other than iron due"
+        },
+        {
+          "page": 85,
+          "excerpt": "Tarnishing is a surface phenomenon that is self-limiting, unlike rust."
+        },
+        {
+          "page": 85,
+          "excerpt": "the layer of tarnish seals and protects the underlying layers from reacting."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch05-ex-b09": {
+      "answer": "Combustion is burning of a substance in the presence of oxygen.",
+      "answer_sources": [
+        {
+          "page": 81,
+          "excerpt": "Combustion is burning of a substance in the presence of oxygen."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch05-ex-b10": {
+      "answer": "Burning of fossil fuels produces oxides of sulphur and nitrogen, carbon dioxide and water; power stations produce smoke with carbon and other oxides. Carbon dioxide is a gas that causes global warming, so we should burn less fossil fuel, litter and wood.",
+      "answer_sources": [
+        {
+          "page": 81,
+          "excerpt": "These fuels burn to produce oxides of sulphur and Nitrogen, carbon dioxide and water in"
+        },
+        {
+          "page": 82,
+          "excerpt": "gas that causes global"
+        },
+        {
+          "page": 82,
+          "excerpt": "Fig. 5.3 Coal, oil and gas based power stations produce smoke containing carbon and other oxides."
+        },
+        {
+          "page": 82,
+          "excerpt": "fossil fuels, litter, wood or"
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch05-ex-b11": {
+      "answer": "Physical changes change physical properties such as shape and size; no new product is formed; some are reversible. Chemical changes change the chemical composition; new products are formed; some are irreversible.",
+      "answer_sources": [
+        {
+          "page": 81,
+          "excerpt": "Physical changes result in the change of physical properties, e.g., shape and size."
+        },
+        {
+          "page": 81,
+          "excerpt": "No new product is formed."
+        },
+        {
+          "page": 81,
+          "excerpt": "Some of the physical changes are reversible."
+        },
+        {
+          "page": 81,
+          "excerpt": "New products are formed."
+        },
+        {
+          "page": 81,
+          "excerpt": "Some chemical changes are irreversible."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch05-ex-c01": {
+      "answer": "Physical properties are related to the appearance of a substance, bring about physical changes that give no new substances, need no chemical reaction and are used to identify or describe a substance (e.g. boiling point, melting point, density, colour, solubility). Chemical properties are related to the type and composition of substances, bring about chemical changes that yield new substances, need a chemical reaction to be shown and are used to predict how substances react (e.g. flammability, toxicity, reactivity, heat of combustion).",
+      "answer_sources": [
+        {
+          "page": 88,
+          "excerpt": "Physical properties are related to appearance of substance."
+        },
+        {
+          "page": 88,
+          "excerpt": "Chemical properties are related to type and composition of"
+        },
+        {
+          "page": 88,
+          "excerpt": "Physical properties bring about physical changes that do not give new substances."
+        },
+        {
+          "page": 88,
+          "excerpt": "Chemical properties bring about chemical changes that yield new substances."
+        },
+        {
+          "page": 88,
+          "excerpt": "A chemical reaction needs to be conducted to show the property."
+        },
+        {
+          "page": 89,
+          "excerpt": "It is mostly used in identifying or describing the substance."
+        },
+        {
+          "page": 89,
+          "excerpt": "It can be used to predict how substances react."
+        },
+        {
+          "page": 89,
+          "excerpt": "Compressibility, radioactivity, toxicity, flammability, heat of combustion and reactivity of substances."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch05-ex-c02": {
+      "answer": "a. Flammability: flammable materials such as silk and nylon are avoided near fire to avoid the risk of catching fire; for burning, flammable materials such as coal and oil are preferred; materials that are not flammable cannot be used to cook meal. Wood is flammable, iron is not. b. Solubility: the amount of solute dissolved in 100g of a solvent at a particular temperature; it is used to separate mixtures, e.g. oil is separated from water by dissolving it in a solvent such as acetone, and nail polish is removed with a solvent.",
+      "answer_sources": [
+        {
+          "page": 88,
+          "excerpt": "Flammable materials such as silk, nylon, etc. are avoided to put on"
+        },
+        {
+          "page": 88,
+          "excerpt": "materials are preferred such as coal and oil, etc."
+        },
+        {
+          "page": 88,
+          "excerpt": "On the other hand, wood is flammable while iron is not"
+        },
+        {
+          "page": 87,
+          "excerpt": "Solubility is important in separating mixtures,"
+        },
+        {
+          "page": 87,
+          "excerpt": "example, to separate oil from water, it is dissolved in a solvent such"
+        },
+        {
+          "page": 87,
+          "excerpt": "Nail polish is removed from"
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch05-ex-c03": {
+      "answer": "Rust is a layer of iron oxide that forms when iron is exposed to the atmosphere and reacts with moisture and oxygen; it corrodes the surface of iron. Word equation: oxygen + iron + water → hydrated iron oxide (O₂ + Fe + H₂O → Fe₂O₃(H₂O)). Oxygen and water are necessary for rusting. Prevention: painting, oiling, greasing, coating with plastic, plating with tin, galvanizing with zinc.",
+      "answer_sources": [
+        {
+          "page": 82,
+          "excerpt": "is a layer of iron oxide which forms"
+        },
+        {
+          "page": 82,
+          "excerpt": "Rust formation corrodes the"
+        },
+        {
+          "page": 83,
+          "excerpt": "O₂ + Fe + H₂O → Fe₂O₃(H₂O)"
+        },
+        {
+          "page": 83,
+          "excerpt": "Oxygen is a necessary component in this reaction."
+        },
+        {
+          "page": 83,
+          "excerpt": "Oxygen and water are necessary for rusting."
+        },
+        {
+          "page": 83,
+          "excerpt": "Painting surface is most effective way to avoid rust,"
+        },
+        {
+          "page": 83,
+          "excerpt": "coated with a thin layer of zinc."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    }
+  }
+}

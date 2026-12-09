@@ -1,0 +1,9 @@
+Tarnishing is a surface phenomenon that is self-limiting, unlike rust. Only the top few layers of the metal react and the layer of tarnish seals and protects the underlying layers from reacting.
+[FIG] Fig. 5.6 Tarnished object. Labels: A; B
+## 5.6 Physical and Chemical Properties of Matter
+Physical changes involve changes in physical properties such as [chan?] in state refers to the melting and boiling points of the substances. [Solutio?] formation depends upon solubility. How much a substance becomes hot [?] cold depends upon its thermal conductivity. All these are physical [properti?] that bring about physical changes. These properties are more related to [t?] change in shape, size and state of substance.
+## 5.6.1 Physical Properties and Uses of Materials
+Use of a material for a specific purpose is proposed by physical properties.
+## i. Melting point
+Melting point of substances is taken into account where temperature changes are matter of concern. For example: The majority of alloys are prepared by mixing different metals in the molten state and then are solidified. All metals have different melting points. This creates some difficulty in alloy formation. For example, copper melts at 1083°C, while zinc melts at 419°C and boils at 907°C. So, in making brass
+[FIG] Fig. 5.7 Alloy formation

@@ -1,0 +1,1321 @@
+{
+  "chapter": 5,
+  "title": "Physical and Chemical Changes",
+  "source": "Transcribed by Claude from page images; spot-checked by Izan",
+  "blocks": [
+    {
+      "id": "ch05-p077-b01",
+      "printed_page": 77,
+      "pdf_page": 80,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "Chapter 5",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p077-b02",
+      "printed_page": 77,
+      "pdf_page": 80,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "Physical and Chemical Changes",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p077-b03",
+      "printed_page": 77,
+      "pdf_page": 80,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "After studying this chapter, students will be able to:",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p077-b04",
+      "printed_page": 77,
+      "pdf_page": 80,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Differentiate between physical and chemical changes while considering daily life examples.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p077-b05",
+      "printed_page": 77,
+      "pdf_page": 80,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Recognise that oxygen is needed in combustion, rusting and tarnishing.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p077-b06",
+      "printed_page": 77,
+      "pdf_page": 80,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Explore methods of preventing rusting.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p077-b07",
+      "printed_page": 77,
+      "pdf_page": 80,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Relate uses of materials to their chemical properties (e.g., tendency to rust, flammability).",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p077-b08",
+      "printed_page": 77,
+      "pdf_page": 80,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Evaluate impact of combustion reaction on environment.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p077-b09",
+      "printed_page": 77,
+      "pdf_page": 80,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Relate uses of materials to their physical properties (e.g., melting point, boiling point, solubility, thermal conductivity).",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p077-b10",
+      "printed_page": 77,
+      "pdf_page": 80,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Distinguish between physical and chemical properties of matter.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p077-b11",
+      "printed_page": 77,
+      "pdf_page": 80,
+      "part": "slo_list",
+      "kind": "figure",
+      "text": "Physical changes; Chemical Changes",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p078-b01",
+      "printed_page": 78,
+      "pdf_page": 81,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?ysical changes alter a substance without changing its chemical] [?ompositions]. In terms of size, shape, state, density and solubility, etc. On [?e] other hand chemical change is one that affects the chemical composition [?f] the substances. In this chapter, we shall study the physical and chemical [?anges] while considering daily life examples.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p078-b02",
+      "printed_page": 78,
+      "pdf_page": 81,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?5].1 Physical Changes",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p078-b03",
+      "printed_page": 78,
+      "pdf_page": 81,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "When we melt an ice cube (H₂O)(s), we perform a physical [?ange] because we change the state of water and not the [?emical] composition of water molecule. As the water [?olecules] remain still some having two hydrogen and one [?xygen] atom. Similarly, when water gets boiled, it changes its state from [?quid] to gas. Heating does not alter the chemical composition of water. It [?mains] as H₂O even in vapour state.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p078-b04",
+      "printed_page": 78,
+      "pdf_page": 81,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 5.1 Physical changes in water. Labels: Gas; Solid; Liquid; Sublimation; Deposition; Condensation; Evaporation; Melting; Freezing",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p078-b05",
+      "printed_page": 78,
+      "pdf_page": 81,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?a.] In solid state, chemical composition of water is H₂O. These molecules are locked into rigid positions.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p078-b06",
+      "printed_page": 78,
+      "pdf_page": 81,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?b.] Heat changes, solid ice into liquid. But chemical composition of water remains the same i.e. H₂O.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p078-b07",
+      "printed_page": 78,
+      "pdf_page": 81,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?c.] By applying more heat intermolecular spaces become very large and water changes into steam gas [?ut] chemical composition dose not change. It is still H₂O.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p079-b01",
+      "printed_page": 79,
+      "pdf_page": 82,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Physical changes alter a substance without changing its [chemica?] [?omposition]. It may change some characteristics such as size, shape, [state?] [?ensity], luster and solubility etc. These characteristics are called [physica?] [?haracteristics]. Physical changes are caused by different factors such [a?] [?emperature], light and pressure, etc. It will be interesting to note in [th?] [?iagram] (5.1) that arrows point in both directions. This indicates [tha?] [?hanges] in state of water are reversible i.e. can [?asily] be returned because structure of [?olecule] does not change. So, no new product [?s] formed. A reversible arrow (⇌) is used to [?how] a reversible change. However, all [?hysical] changes cannot be reversed.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p079-b02",
+      "printed_page": 79,
+      "pdf_page": 82,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Do you know?] Melting, boiling, freezing[?] condensation and [sublimatio?] are the processes that [change?] the state of matter.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p079-b03",
+      "printed_page": 79,
+      "pdf_page": 82,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Independent Activity # 1] Make a List of physical changes of different materials. Paste relevant pictures in your note book.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p079-b04",
+      "printed_page": 79,
+      "pdf_page": 82,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?5].2 Chemical Changes",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p079-b05",
+      "printed_page": 79,
+      "pdf_page": 82,
+      "part": "content",
+      "kind": "list_item",
+      "text": "[?a.] When the log burns, materials in the wood combine with oxygen in [th?] air and form ash, smoke and carbon dioxide. These substances [ar?] different from wood and cannot be converted back to wood. As [show?] in fig. 5.2 (a).",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p079-b06",
+      "printed_page": 79,
+      "pdf_page": 82,
+      "part": "content",
+      "kind": "list_item",
+      "text": "[?b.] Iron forms rust when it reacts with oxygen in the presence of water. [Rus?] is not iron or oxygen. It is a new material. As shown in fig. 5.2 (b).",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p079-b07",
+      "printed_page": 79,
+      "pdf_page": 82,
+      "part": "content",
+      "kind": "list_item",
+      "text": "[?c.] When an apple is cut, it gets brown after some time, due to the [reactio?] between air, water and iron present in apple. As shown in fig. 5.2 (c).",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p079-b08",
+      "printed_page": 79,
+      "pdf_page": 82,
+      "part": "content",
+      "kind": "list_item",
+      "text": "[?d.] Black tarnish forms on the surface of the silver spoon. This tarnish [i?] different from silver. As shown in fig. 5.2 (d).",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p080-b01",
+      "printed_page": 80,
+      "pdf_page": 83,
+      "part": "content",
+      "kind": "figure",
+      "text": "[?Fi]g. 5.2 (a) Burning [?] log; Fig. 5.2 (b) Rusted iron pan; Fig. 5.2 (c) Browning in apple; Fig. 5.2 (d) Tarnished spoon",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p080-b02",
+      "printed_page": 80,
+      "pdf_page": 83,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "In all the above mentioned examples, original substances have changed [?o] new substances. These changes cannot be returned to previous [?stances]. These changes are chemical changes.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p080-b03",
+      "printed_page": 80,
+      "pdf_page": 83,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Chemical changes affect the chemical composition of the substances. [?w] compounds are formed as a result of chemical change. These new [?npounds] exhibit properties that are different from parent (reacting) [?stances]. Because atoms and electron rearrange themselves.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p080-b04",
+      "printed_page": 80,
+      "pdf_page": 83,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Here is another example of chemical [?nge]. We use vinegar and baking soda [?] clean kitchen shelves. When vinegar [?etic] acid) comes in contact with baking [?la] (sodium bicarbonate), bubbles arise [?d] sodium acetate forms. These bubbles are due to the release of carbon [?xide] gas. It is a change that cannot be reversed. It shows the irreversible [?mical] change. Such changes are denoted by solid arrow ( ). It means [?t] the products cannot go back to give reactants.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p080-b05",
+      "printed_page": 80,
+      "pdf_page": 83,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Interesting information] Tarnish produces shell like enveloping layer, covering and protecting inner parts of metal.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p080-b06",
+      "printed_page": 80,
+      "pdf_page": 83,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?versible] chemical changes",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p080-b07",
+      "printed_page": 80,
+      "pdf_page": 83,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "There are some chemical reactions where products can change into [?ctants] and reactants combine to give products. Such reactions are called [?ersible] chemical reactions that move in both directions until a state of [?uilibrium] is achieved. A reversible arrow ( ) represent such reactions.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p080-b08",
+      "printed_page": 80,
+      "pdf_page": 83,
+      "part": "content",
+      "kind": "figure",
+      "text": "⇌",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p081-b01",
+      "printed_page": 81,
+      "pdf_page": 84,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "For example, formation of ammonia is a reversible chemical change.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p081-b02",
+      "printed_page": 81,
+      "pdf_page": 84,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "N₂(g) + 3H₂(g) ⇌ 2NH₃(g)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p081-b03",
+      "printed_page": 81,
+      "pdf_page": 84,
+      "part": "content",
+      "kind": "table",
+      "text": "Table 5.1: Difference between physical and chemical changes",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p081-b04",
+      "printed_page": 81,
+      "pdf_page": 84,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| No. | Physical changes | Chemical changes |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p081-b05",
+      "printed_page": 81,
+      "pdf_page": 84,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| 1 | Physical changes result in the change of physical properties, e.g., shape and size. | Chemical changes result in a [chang?] in chemical composition. |",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p081-b06",
+      "printed_page": 81,
+      "pdf_page": 84,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| 2 | No new product is formed. | New products are formed. |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p081-b07",
+      "printed_page": 81,
+      "pdf_page": 84,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| 3 | Some of the physical changes are reversible. | Some chemical changes are irreversible. |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p081-b08",
+      "printed_page": 81,
+      "pdf_page": 84,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Independent Activity # 2] Identification of chemical change. Material: 3 empty cups, An apple (cut it into three slices) Chemicals: water, oil, vinegar What to do: Take little amount of water, oil and vinegar in separate cups. Put one slice of apple [i?] a cup of oil, other in vinegar and third one in water. Stay them unshaken for one [hour?] Observe what happens to the apple slices. Questions to think 1. What would happen to each slice of apple in different substances? 2. Which of the three chemicals speed up or slow down the chemical change?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p081-b09",
+      "printed_page": 81,
+      "pdf_page": 84,
+      "part": "content",
+      "kind": "heading",
+      "text": "5.3 Combustion and its effects",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p081-b10",
+      "printed_page": 81,
+      "pdf_page": 84,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Combustion is burning of a substance in the presence of oxygen. All the fossil fuels (coal, petroleum oil, natural gas) contain carbon and Hydrogen atoms as well as some other elements such as sulphur and Nitrogen. These fuels burn to produce oxides of sulphur and Nitrogen, carbon dioxide and water in [hu?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p082-b01",
+      "printed_page": 82,
+      "pdf_page": 85,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?mounts. Carbon dioxide (CO₂) is a] [?reenhouse] gas that causes global [?arming]. So, in order to reduce the [?lobal] warming, we should reduce [?ombusting] fossil fuels, litter, wood or [?ny] other material having carbon and [?ydrogen] as its constituents.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p082-b02",
+      "printed_page": 82,
+      "pdf_page": 85,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 5.3 Coal, oil and gas based power stations produce smoke containing carbon and other oxides.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p082-b03",
+      "printed_page": 82,
+      "pdf_page": 85,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Interesting information] Combustion is an example of an oxidation reaction. An oxidation reaction is one in which a substance reacts with oxygen and produces oxides. An oxide is a chemical compound that contains at least one oxygen atom and one other element in its chemical formula.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p082-b04",
+      "printed_page": 82,
+      "pdf_page": 85,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Supervised Activity] Make a poster highlighting the impact of combustion on the environment.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p082-b05",
+      "printed_page": 82,
+      "pdf_page": 85,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?5].4 Rusting",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p082-b06",
+      "printed_page": 82,
+      "pdf_page": 85,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Look at the Fig. 5.4. Both types of [?hains] are made of iron of similar quality. [?hat] is the difference between the both? [?he] chain in section-A has been rusted. [?ust] is a layer of iron oxide which forms [?hen] iron is exposed to atmosphere and [?eacts] with moisture and oxygen in the [?tmosphere]. Rust formation corrodes the [?urface] of iron.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p082-b07",
+      "printed_page": 82,
+      "pdf_page": 85,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 5.4 Iron chains having different appearances. Labels: A; B",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p082-b08",
+      "printed_page": 82,
+      "pdf_page": 85,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Here is the word equation for the reaction:",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p083-b01",
+      "printed_page": 83,
+      "pdf_page": 86,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "UNREADABLE (top line cut off by the scan)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p083-b02",
+      "printed_page": 83,
+      "pdf_page": 86,
+      "part": "content",
+      "kind": "figure",
+      "text": "O₂ + Fe + H₂O → Fe₂O₃(H₂O)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p083-b03",
+      "printed_page": 83,
+      "pdf_page": 86,
+      "part": "content",
+      "kind": "figure",
+      "text": "oxygen + iron + water → hydrated iron [oxi?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p083-b04",
+      "printed_page": 83,
+      "pdf_page": 86,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Oxygen is a necessary component in this reaction. The [experiment?] proves this notation.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p083-b05",
+      "printed_page": 83,
+      "pdf_page": 86,
+      "part": "content",
+      "kind": "heading",
+      "text": "Prevention of rust",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p083-b06",
+      "printed_page": 83,
+      "pdf_page": 86,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Painting surface is most effective way to avoid rust, so it protects the surface of iron objects from direct atmospheric contact. Paint layer acts as a barrier between atmosphere and metal, thus protects it from corrosion. Some other ways are as follows:",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p083-b07",
+      "printed_page": 83,
+      "pdf_page": 86,
+      "part": "content",
+      "kind": "list_item",
+      "text": "i. oiling – for example, oiling of bicycle chains",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p083-b08",
+      "printed_page": 83,
+      "pdf_page": 86,
+      "part": "content",
+      "kind": "list_item",
+      "text": "ii. greasing – for example, greasing nuts and bolts",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p083-b09",
+      "printed_page": 83,
+      "pdf_page": 86,
+      "part": "content",
+      "kind": "list_item",
+      "text": "iii. coating with a thin layer of plastic",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p083-b10",
+      "printed_page": 83,
+      "pdf_page": 86,
+      "part": "content",
+      "kind": "list_item",
+      "text": "iv. coating with a layer of metal for example, food cans are plated with a thin layer of tin.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p083-b11",
+      "printed_page": 83,
+      "pdf_page": 86,
+      "part": "content",
+      "kind": "list_item",
+      "text": "v. galvanizing is a method of rust prevention. The iron or steel objects [?] coated with a thin layer of zinc. This stops oxygen and water [reach?] the metal underneath.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p083-b12",
+      "printed_page": 83,
+      "pdf_page": 86,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 5.5 Galvanized [?] cans",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p083-b13",
+      "printed_page": 83,
+      "pdf_page": 86,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Experiment - 1] Oxygen and water are necessary for rusting. Materials: 1. 3 test tubes with corks 2. 3 iron nails 3. tap water 4. boiled water 5. oil 6. anhydrous calcium chloride",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p084-b01",
+      "printed_page": 84,
+      "pdf_page": 87,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Experiment - 1 (continued)] Procedure Step-1: i. Label the three test tubes as A, B and C. ii. Fill in the test tube-A by half with water. iii. Put one iron nail into it. Place the cork and keep it in the test tube rack undisturbed. Step-2: i. Fill in the test tube-B more than the length of the iron nail with hot boiled water. ii. Put one iron nail into it. iii. Add 3 ml oil into the test tube-B. Place the cork and keep it in the test tube rack undisturbed. Step-3: i. In the test tube-C, add anhydrous calcium chloride and no water. ii. Place the iron nail into it. Place the cork and keep it in the test tube rack undisturbed. Keep it undisturbed for at least 3 days.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p084-b02",
+      "printed_page": 84,
+      "pdf_page": 87,
+      "part": "content",
+      "kind": "figure",
+      "text": "Labels: A: Air and water; B: Water, no air; Oil; Boiled water; C: Air, no water; Anhydrous calcium chloride",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p084-b03",
+      "printed_page": 84,
+      "pdf_page": 87,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Experiment - 1 (continued)] Observation: What did you observe after 3 days? Fill in the table below. | Nail in test tube-A | Nail in test tube-B | Nail in test tube-C | Conclusion: What did you conclude? Hint: Boiling the water removes the oxygen and the layer of oil prevents it from re-entering. Anhydrous calcium chloride removes water vapours from the air.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p084-b04",
+      "printed_page": 84,
+      "pdf_page": 87,
+      "part": "content",
+      "kind": "heading",
+      "text": "5.5 Tarnishing",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p084-b05",
+      "printed_page": 84,
+      "pdf_page": 87,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Tarnishing is the corrosion of metal surface other than iron due [t?] atmospheric elements such as oxygen, sulphur and water. The metals [tha?] undergo tarnishing are copper, aluminium, magnesium and brass alloy, [et?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p085-b01",
+      "printed_page": 85,
+      "pdf_page": 88,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Tarnishing is a surface phenomenon that is self-limiting, unlike rust. Only the top few layers of the metal react and the layer of tarnish seals and protects the underlying layers from reacting.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p085-b02",
+      "printed_page": 85,
+      "pdf_page": 88,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 5.6 Tarnished object. Labels: A; B",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p085-b03",
+      "printed_page": 85,
+      "pdf_page": 88,
+      "part": "content",
+      "kind": "heading",
+      "text": "5.6 Physical and Chemical Properties of Matter",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p085-b04",
+      "printed_page": 85,
+      "pdf_page": 88,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Physical changes involve changes in physical properties such as [chan?] in state refers to the melting and boiling points of the substances. [Solutio?] formation depends upon solubility. How much a substance becomes hot [?] cold depends upon its thermal conductivity. All these are physical [properti?] that bring about physical changes. These properties are more related to [t?] change in shape, size and state of substance.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p085-b05",
+      "printed_page": 85,
+      "pdf_page": 88,
+      "part": "content",
+      "kind": "heading",
+      "text": "5.6.1 Physical Properties and Uses of Materials",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p085-b06",
+      "printed_page": 85,
+      "pdf_page": 88,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Use of a material for a specific purpose is proposed by physical properties.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p085-b07",
+      "printed_page": 85,
+      "pdf_page": 88,
+      "part": "content",
+      "kind": "heading",
+      "text": "i. Melting point",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p085-b08",
+      "printed_page": 85,
+      "pdf_page": 88,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Melting point of substances is taken into account where temperature changes are matter of concern. For example: The majority of alloys are prepared by mixing different metals in the molten state and then are solidified. All metals have different melting points. This creates some difficulty in alloy formation. For example, copper melts at 1083°C, while zinc melts at 419°C and boils at 907°C. So, in making brass",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p085-b09",
+      "printed_page": 85,
+      "pdf_page": 88,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 5.7 Alloy formation",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p086-b01",
+      "printed_page": 86,
+      "pdf_page": 89,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "UNREADABLE (top line cut off by the scan) 1083°C, the liquid zinc will boil away.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p086-b02",
+      "printed_page": 86,
+      "pdf_page": 89,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "To avoid this, first, we have to melt the metal with high temperature, [i.e?] copper, and when copper comes to a molten state, the solid zinc is added [t?] it, and it is quickly dissolved in liquid copper before much of zinc is [boile?] away. Steel is an alloy of iron and carbon. The knowledge of its [meltin?] point is important for its use in manufacturing furnaces and boilers. [Wha?] will happen if the furnace melts along its content?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p086-b03",
+      "printed_page": 86,
+      "pdf_page": 89,
+      "part": "content",
+      "kind": "heading",
+      "text": "ii. Boiling point",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p086-b04",
+      "printed_page": 86,
+      "pdf_page": 89,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Boiling point is taken into account when higher temperature [change?] are of considerable value, such as storage of liquid fuel or chemical. [Yo?] might have heard about the accidents due to bursting of gas [cylinder?] mostly in summers or in hot areas. It is because the gas inside the [cylinde?] has attained the temperature at which it may start boiling. It exerts [pressur?] on the walls of cylinder and resultantly it bursts.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p086-b05",
+      "printed_page": 86,
+      "pdf_page": 89,
+      "part": "content",
+      "kind": "heading",
+      "text": "a. Use of Pressure Cooker and/or Salt",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p086-b06",
+      "printed_page": 86,
+      "pdf_page": 89,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "At mountains, boiling point of water approaches early because of [whic?] meal takes much time for cooking. To avoid the unpleasant situation, salt [?] added in to the water before the water reaches to its boiling point. [Additio?] of salt delays the boiling point, hence the meal is properly cooked.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p086-b07",
+      "printed_page": 86,
+      "pdf_page": 89,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "A pressure cooker also prevents boiling of water at lower [temperatur?] the food cooks properly in lesser time.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p086-b08",
+      "printed_page": 86,
+      "pdf_page": 89,
+      "part": "content",
+      "kind": "heading",
+      "text": "b. Fractional distillation of Petroleum",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p086-b09",
+      "printed_page": 86,
+      "pdf_page": 89,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Petroleum oil extracted from the ground, is a mixture of various [usef?] components or fractions which are obtained through fractional [distillatio?] In this technique, raw petroleum is boiled, the fraction with lower [boilin?] point evaporates and separates out followed by high boiling point [fraction?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p087-b01",
+      "printed_page": 87,
+      "pdf_page": 90,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The component with the highest boiling point separates at last.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p087-b02",
+      "printed_page": 87,
+      "pdf_page": 90,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 5.8 Fractional distillation of petroleum. Labels: Crude Oil; Furnace; <25°C Petroleum Gas; <25-60°C Gasoline; <60-180°C Naphtha; <180-220°C Paraffin; < 220-250°C Diesel; < 250-300°C Fuel Oil; < 300-350°C Lubricating Oil; < 350°C Bitumen; Temperature increases",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p087-b03",
+      "printed_page": 87,
+      "pdf_page": 90,
+      "part": "content",
+      "kind": "heading",
+      "text": "iii. Solubility",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p087-b04",
+      "printed_page": 87,
+      "pdf_page": 90,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Solubility is the amount of solute to be dissolved in 100g of a solvent [?] a particular temperature. Solubility is important in separating mixtures, [f?] example, to separate oil from water, it is dissolved in a solvent such [?] acetone or other in which oil gets dissolved. Nail polish is removed from [th?] nails using a solvent having affinity with chemical structure of nail polish.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p087-b05",
+      "printed_page": 87,
+      "pdf_page": 90,
+      "part": "content",
+      "kind": "heading",
+      "text": "iv. Thermal conductivity",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p087-b06",
+      "printed_page": 87,
+      "pdf_page": 90,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Thermal conductivity is the ability of a substance to allow heat to [pas?] through. The property helps to choose the material for a particular range [?] temperature. For example:",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p087-b07",
+      "printed_page": 87,
+      "pdf_page": 90,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "For cooking purpose, aluminum and stainless steel are used [becaus?] they can bear more than 500°C temperature required for cooking. But [th?] same grade steel and aluminum cannot be used in industrial boilers [?] furnace because they cannot bear high temperature of 2000°C or above.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p088-b01",
+      "printed_page": 88,
+      "pdf_page": 91,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?5.6.2 Chemical Properties and Uses of Materials]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p088-b02",
+      "printed_page": 88,
+      "pdf_page": 91,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "There are some chemical properties that bring about chemical changes. For example, tendency of a material to get rust decides its use in moist environments followed by subsequent preventions. Ability of a material to get on flame decides its utilization. Chemical properties are based upon the [chemi?] composition of a substance for example iron gets rusted and wood lacks [t?] ability. On the other hand, wood is flammable while iron is not [becaus?] does not have hydrocarbons. The use of materials on the basis of [th?] chemical properties is given below:",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p088-b03",
+      "printed_page": 88,
+      "pdf_page": 91,
+      "part": "content",
+      "kind": "heading",
+      "text": "Tendency to get rusted",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p088-b04",
+      "printed_page": 88,
+      "pdf_page": 91,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Tendency of a material to get rust prevents its use at places where [dir?] contact with moisture or oxygen takes place. If used, special rust [preventi?] measures are practiced. For example, iron is coated or greased.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p088-b05",
+      "printed_page": 88,
+      "pdf_page": 91,
+      "part": "content",
+      "kind": "heading",
+      "text": "Flammability",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p088-b06",
+      "printed_page": 88,
+      "pdf_page": 91,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Flammable materials such as silk, nylon, etc. are avoided to put on [?] fire, to avoid the risk of catching fire. For burning purposes, [flammab?] materials are preferred such as coal and oil, etc. We cannot use [no?] flammable materials to cook meal.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p088-b07",
+      "printed_page": 88,
+      "pdf_page": 91,
+      "part": "content",
+      "kind": "table",
+      "text": "Table 5.2: Difference between physical and chemical [properties?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p088-b08",
+      "printed_page": 88,
+      "pdf_page": 91,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| No. | Physical properties | Chemical properties |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p088-b09",
+      "printed_page": 88,
+      "pdf_page": 91,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| 1 | Physical properties are related to appearance of substance. | Chemical properties are related to type and composition of [substances?] |",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p088-b10",
+      "printed_page": 88,
+      "pdf_page": 91,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| 2 | Physical properties bring about physical changes that do not give new substances. | Chemical properties bring about chemical changes that yield new substances. |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p088-b11",
+      "printed_page": 88,
+      "pdf_page": 91,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| 3 | No chemical reaction is needed here. | A chemical reaction needs to be conducted to show the property. |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p089-b01",
+      "printed_page": 89,
+      "pdf_page": 92,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| 4 | It is mostly used in identifying or describing the substance. | It can be used to predict how substances react. |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p089-b02",
+      "printed_page": 89,
+      "pdf_page": 92,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| 5 | Examples Molecular weight, boiling point, melting point, freezing point, volume, mass, length, density, texture, colour, odour, shape and solubility etc. | Examples Compressibility, radioactivity, toxicity, flammability, heat of combustion and reactivity of substances. |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p089-b03",
+      "printed_page": 89,
+      "pdf_page": 92,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Project - 1] Students work in groups to investigate the use of chemical changes and their application in everyday life by exploring the recycling process. Each group will choose one material (plastic, glass or paper) and research the origin, process, and end product.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p089-b04",
+      "printed_page": 89,
+      "pdf_page": 92,
+      "part": "key_points",
+      "kind": "heading",
+      "text": "Key Points",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p089-b05",
+      "printed_page": 89,
+      "pdf_page": 92,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Physical changes are reversible changes in a matter when new substances are not formed.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p089-b06",
+      "printed_page": 89,
+      "pdf_page": 92,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Chemical changes are permanent changes in which new substances are formed.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p089-b07",
+      "printed_page": 89,
+      "pdf_page": 92,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Chemical changes can be identified by observing change in temperature, colour, formation of bubbles and formation of a solid.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p089-b08",
+      "printed_page": 89,
+      "pdf_page": 92,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "The temperature at which a substance undergoes a solid to liquid phase is called its melting point.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p089-b09",
+      "printed_page": 89,
+      "pdf_page": 92,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "The temperature at which the vapour pressure of a liquid becomes equal to the atomospheric pressure is called boiling point.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p089-b10",
+      "printed_page": 89,
+      "pdf_page": 92,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Solubility is defined as the maximum amount of a solute which can be dissolved in 100g of a solvent at a particular temperature.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p089-b11",
+      "printed_page": 89,
+      "pdf_page": 92,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "The knowledge about physical and chemical properties of substances predicts and improves their utilization.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p090-b01",
+      "printed_page": 90,
+      "pdf_page": 93,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "Exercise",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p090-b02",
+      "printed_page": 90,
+      "pdf_page": 93,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "A Choose the correct option against each statement.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p090-b03",
+      "printed_page": 90,
+      "pdf_page": 93,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "1. The change in matter that can be reversed is called: a. chemical change b. physical change c. permanent change d. physical but permanent",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p090-b04",
+      "printed_page": 90,
+      "pdf_page": 93,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "2. “Bread becoming toast” is a chemical change. Which of the following features proves it as chemical change? a. The colour of bread changes. b. Toast cannot be returned into slice. c. The size of bread changes. d. Heating did not change its composition",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p090-b05",
+      "printed_page": 90,
+      "pdf_page": 93,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "3. Identify the process indicating chemical change: a. sublimation b. condensation c. freezing d. photosynthesis",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p090-b06",
+      "printed_page": 90,
+      "pdf_page": 93,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "4. A marble statue damaged when acid rain fell on it. It is a chemical change because a. composition of marble changed. b. marble can be returned to original state c. state of marble changed. d. CO₂ gas produced.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p090-b07",
+      "printed_page": 90,
+      "pdf_page": 93,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "5. CH₄ + 2O₂ → CO₂ + 2H₂O In the above equation, which compound undergoes combustion reaction? a. CH₄ b. O₂ c. CO₂ d. H₂O",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p090-b08",
+      "printed_page": 90,
+      "pdf_page": 93,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "6. Which of these are a reversible change? a. metal rusting b. baking a cake c. freezing orange juice to make ice lolly d. wood burning",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p090-b09",
+      "printed_page": 90,
+      "pdf_page": 93,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "7. Which of the following symbol is the representation of reversible reactions? a. → b. ↔ c. ⇌ d. None of these",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p090-b10",
+      "printed_page": 90,
+      "pdf_page": 93,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "8. Which of the following would be a reversible change while a candle is burning? a. The solid wax melts. b. The liquid wax in the wick burns. c. The flame produces smoke. d. All of the above.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p090-b11",
+      "printed_page": 90,
+      "pdf_page": 93,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "9. Which of the following processes takes place in the presence of oxygen? a. Tarnishing b. Combustion c. Rusting d. All of these",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p091-b01",
+      "printed_page": 91,
+      "pdf_page": 94,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?10.] Which of the following properties will be taken into account while manufacturing a water toy? a. Flammability b. Melting point c. Boiling point d. Rusting",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p091-b02",
+      "printed_page": 91,
+      "pdf_page": 94,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?11.] Which of the following metal/substance undergoes tarnishing: a. Iron b. Steel c. Brass d. Paper",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p091-b03",
+      "printed_page": 91,
+      "pdf_page": 94,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "B Answer the following questions briefly.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p091-b04",
+      "printed_page": 91,
+      "pdf_page": 94,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?1.] Draw a word equation for rust formation.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p091-b05",
+      "printed_page": 91,
+      "pdf_page": 94,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?2.] Why is it important to have knowledge of the melting points of compounds?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p091-b06",
+      "printed_page": 91,
+      "pdf_page": 94,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?3.] Give brief measures to deal with rust.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p091-b07",
+      "printed_page": 91,
+      "pdf_page": 94,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?4.] Define physical changes and give some examples.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p091-b08",
+      "printed_page": 91,
+      "pdf_page": 94,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?5.] Define chemical change.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p091-b09",
+      "printed_page": 91,
+      "pdf_page": 94,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?6.] Give word equation for combustion reaction.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p091-b10",
+      "printed_page": 91,
+      "pdf_page": 94,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?7.] Could any chemical change be reversible? If yes, give example.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p091-b11",
+      "printed_page": 91,
+      "pdf_page": 94,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?8.] Differentiate between rusting and tarnishing.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p091-b12",
+      "printed_page": 91,
+      "pdf_page": 94,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?9.] What is combustion?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p091-b13",
+      "printed_page": 91,
+      "pdf_page": 94,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?10.] How does combustion reaction affect our environment?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p091-b14",
+      "printed_page": 91,
+      "pdf_page": 94,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?11.] Differentiate between physical and chemical changes.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p091-b15",
+      "printed_page": 91,
+      "pdf_page": 94,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "C Answer the following questions in detail.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch05-p091-b16",
+      "printed_page": 91,
+      "pdf_page": 94,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?1.] Differentiate between physical and chemical properties.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p091-b17",
+      "printed_page": 91,
+      "pdf_page": 94,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?2.] Describe the use of materials on the basis of: a. Flammability b. Solubility",
+      "has_gaps": true
+    },
+    {
+      "id": "ch05-p091-b18",
+      "printed_page": 91,
+      "pdf_page": 94,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?3.] Write a brief note on rusting.",
+      "has_gaps": true
+    }
+  ]
+}

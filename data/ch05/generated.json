@@ -1,0 +1,211 @@
+{
+  "chapter": 5,
+  "note": "The exercise covers every SLO code (S-07-B-12 ... S-07-B-18), so 1 extra MCQ per code, written by Claude only from the chapter text and checked against the page images, 2026-12-08.",
+  "questions": [
+    {
+      "id": "ch05-q901",
+      "chapter": 5,
+      "type": "mcq",
+      "text": "Which of these is a chemical change?",
+      "options": [
+        "melting of ice",
+        "boiling of water",
+        "burning of a log",
+        "freezing of water"
+      ],
+      "answer": "burning of a log",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-12"
+      ],
+      "cognitive_level": "Application",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-12, extra MCQ)",
+      "question_page": 79,
+      "answer_sources": [
+        {
+          "page": 79,
+          "excerpt": "When the log burns, materials in the wood combine with oxygen in"
+        },
+        {
+          "page": 79,
+          "excerpt": "different from wood and cannot be converted back to wood."
+        }
+      ]
+    },
+    {
+      "id": "ch05-q902",
+      "chapter": 5,
+      "type": "mcq",
+      "text": "Rust is a layer of:",
+      "options": [
+        "iron oxide",
+        "zinc",
+        "tin",
+        "plastic"
+      ],
+      "answer": "iron oxide",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-13"
+      ],
+      "cognitive_level": "Knowledge",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-13, extra MCQ)",
+      "question_page": 82,
+      "answer_sources": [
+        {
+          "page": 82,
+          "excerpt": "is a layer of iron oxide which forms"
+        },
+        {
+          "page": 82,
+          "excerpt": "with moisture and oxygen in the"
+        }
+      ]
+    },
+    {
+      "id": "ch05-q903",
+      "chapter": 5,
+      "type": "mcq",
+      "text": "Food cans are plated with a thin layer of:",
+      "options": [
+        "zinc",
+        "plastic",
+        "oil",
+        "tin"
+      ],
+      "answer": "tin",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-14"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-14, extra MCQ)",
+      "question_page": 83,
+      "answer_sources": [
+        {
+          "page": 83,
+          "excerpt": "coating with a layer of metal for example, food cans are plated with a thin layer of tin."
+        }
+      ]
+    },
+    {
+      "id": "ch05-q904",
+      "chapter": 5,
+      "type": "mcq",
+      "text": "For burning purposes, which material is preferred?",
+      "options": [
+        "iron",
+        "coal",
+        "steel",
+        "aluminum"
+      ],
+      "answer": "coal",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-15"
+      ],
+      "cognitive_level": "Application",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-15, extra MCQ)",
+      "question_page": 88,
+      "answer_sources": [
+        {
+          "page": 88,
+          "excerpt": "materials are preferred such as coal and oil, etc."
+        }
+      ]
+    },
+    {
+      "id": "ch05-q905",
+      "chapter": 5,
+      "type": "mcq",
+      "text": "Burning of fossil fuels gives a gas that causes:",
+      "options": [
+        "global warming",
+        "rusting",
+        "tarnishing",
+        "galvanizing"
+      ],
+      "answer": "global warming",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-16"
+      ],
+      "cognitive_level": "Application",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-16, extra MCQ)",
+      "question_page": 82,
+      "answer_sources": [
+        {
+          "page": 82,
+          "excerpt": "gas that causes global"
+        },
+        {
+          "page": 81,
+          "excerpt": "These fuels burn to produce oxides of sulphur and Nitrogen, carbon dioxide and water in"
+        }
+      ]
+    },
+    {
+      "id": "ch05-q906",
+      "chapter": 5,
+      "type": "mcq",
+      "text": "Aluminum and stainless steel are used for cooking. Which property helps to choose them?",
+      "options": [
+        "solubility",
+        "flammability",
+        "thermal conductivity",
+        "boiling point"
+      ],
+      "answer": "thermal conductivity",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-17"
+      ],
+      "cognitive_level": "Application",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-17, extra MCQ)",
+      "question_page": 87,
+      "answer_sources": [
+        {
+          "page": 87,
+          "excerpt": "Thermal conductivity is the ability of a substance to allow heat to"
+        },
+        {
+          "page": 87,
+          "excerpt": "For cooking purpose, aluminum and stainless steel are used"
+        }
+      ]
+    },
+    {
+      "id": "ch05-q907",
+      "chapter": 5,
+      "type": "mcq",
+      "text": "Which of these is a chemical property?",
+      "options": [
+        "boiling point",
+        "flammability",
+        "density",
+        "colour"
+      ],
+      "answer": "flammability",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-18"
+      ],
+      "cognitive_level": "Application",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-18, extra MCQ)",
+      "question_page": 89,
+      "answer_sources": [
+        {
+          "page": 89,
+          "excerpt": "Compressibility, radioactivity, toxicity, flammability, heat of combustion and reactivity of substances."
+        }
+      ]
+    }
+  ]
+}

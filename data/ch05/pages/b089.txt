@@ -1,0 +1,11 @@
+| 4 | It is mostly used in identifying or describing the substance. | It can be used to predict how substances react. |
+| 5 | Examples Molecular weight, boiling point, melting point, freezing point, volume, mass, length, density, texture, colour, odour, shape and solubility etc. | Examples Compressibility, radioactivity, toxicity, flammability, heat of combustion and reactivity of substances. |
+[BOX Project - 1] Students work in groups to investigate the use of chemical changes and their application in everyday life by exploring the recycling process. Each group will choose one material (plastic, glass or paper) and research the origin, process, and end product.
+## Key Points
+- Physical changes are reversible changes in a matter when new substances are not formed.
+- Chemical changes are permanent changes in which new substances are formed.
+- Chemical changes can be identified by observing change in temperature, colour, formation of bubbles and formation of a solid.
+- The temperature at which a substance undergoes a solid to liquid phase is called its melting point.
+- The temperature at which the vapour pressure of a liquid becomes equal to the atomospheric pressure is called boiling point.
+- Solubility is defined as the maximum amount of a solute which can be dissolved in 100g of a solvent at a particular temperature.
+- The knowledge about physical and chemical properties of substances predicts and improves their utilization.

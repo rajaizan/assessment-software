@@ -1,0 +1,276 @@
+{
+  "chapter": 5,
+  "status": "approved",
+  "note": "Made by Claude from the chapter text; checked by Claude against the page images, 2026-12-08. First code = main code (sets the level). pages = book pages that teach it.",
+  "items": {
+    "ch05-ex-a01": {
+      "slo_ids": [
+        "S-07-B-12"
+      ],
+      "pages": [
+        79,
+        89
+      ],
+      "reason": "Physical changes are reversible; changes in state of water are reversible (key point)."
+    },
+    "ch05-ex-a02": {
+      "slo_ids": [
+        "S-07-B-12"
+      ],
+      "pages": [
+        80,
+        81,
+        89
+      ],
+      "reason": "Chemical change: cannot be returned to previous substances; signs of chemical change (key point).",
+      "answer_risk": "Option d is cut at the right edge ('compositio' + cut letter). The book supports two options: 'cannot be returned' (p. 80, Table 5.1 irreversible) and 'change in colour' (key point p. 89)."
+    },
+    "ch05-ex-a03": {
+      "slo_ids": [
+        "S-07-B-12"
+      ],
+      "pages": [
+        78,
+        79,
+        80
+      ],
+      "reason": "Sublimation, condensation and freezing are physical changes of state (Fig. 5.1); chemical change makes new substances.",
+      "answer_risk": "Photosynthesis is not in this chapter."
+    },
+    "ch05-ex-a04": {
+      "slo_ids": [
+        "S-07-B-12"
+      ],
+      "pages": [
+        80
+      ],
+      "reason": "Chemical changes affect the chemical composition of the substances.",
+      "answer_risk": "The line and option b are cut at the right edge by one letter ('becaus', 'stat')."
+    },
+    "ch05-ex-a05": {
+      "slo_ids": [
+        "S-07-B-13",
+        "S-07-B-16"
+      ],
+      "pages": [
+        81
+      ],
+      "reason": "Combustion is burning of a substance in the presence of oxygen; fuels with carbon and hydrogen burn to carbon dioxide and water.",
+      "answer_risk": "CH4 (methane) is not named in the chapter; the book says fossil fuels contain carbon and hydrogen and burn to carbon dioxide and water."
+    },
+    "ch05-ex-a06": {
+      "slo_ids": [
+        "S-07-B-12"
+      ],
+      "pages": [
+        78,
+        79,
+        89
+      ],
+      "reason": "Freezing is a change of state; changes in state of water are reversible.",
+      "answer_risk": "Orange juice and ice lolly are not in the chapter."
+    },
+    "ch05-ex-a07": {
+      "slo_ids": [
+        "S-07-B-12"
+      ],
+      "pages": [
+        79,
+        80
+      ],
+      "reason": "A reversible arrow is used to show a reversible change."
+    },
+    "ch05-ex-a08": {
+      "slo_ids": [
+        "S-07-B-12"
+      ],
+      "pages": [
+        78,
+        79,
+        89
+      ],
+      "reason": "Melting is a physical change of state and is reversible; burning is a chemical change.",
+      "answer_risk": "Candle and wax are not in the chapter."
+    },
+    "ch05-ex-a09": {
+      "slo_ids": [
+        "S-07-B-13"
+      ],
+      "pages": [
+        79,
+        81,
+        82,
+        84
+      ],
+      "reason": "Oxygen is needed in combustion, rusting and tarnishing."
+    },
+    "ch05-ex-a10": {
+      "slo_ids": [
+        "S-07-B-15"
+      ],
+      "pages": [
+        88
+      ],
+      "reason": "Tendency of a material to get rust decides its use in moist environments.",
+      "answer_risk": "A water toy is not in the chapter; the answer rests on page 88 (moist environments)."
+    },
+    "ch05-ex-a11": {
+      "slo_ids": [
+        "S-07-B-13",
+        "S-07-B-15"
+      ],
+      "pages": [
+        84
+      ],
+      "reason": "The metals that undergo tarnishing include brass alloy."
+    },
+    "ch05-ex-b01": {
+      "slo_ids": [
+        "S-07-B-13",
+        "S-07-B-14"
+      ],
+      "pages": [
+        82,
+        83
+      ],
+      "reason": "Word equation: oxygen + iron + water gives hydrated iron oxide (rust).",
+      "answer_risk": "The last word of the word equation is cut at the right edge ('hydrated iron oxi'); page 82 gives 'iron oxide'."
+    },
+    "ch05-ex-b02": {
+      "slo_ids": [
+        "S-07-B-17"
+      ],
+      "pages": [
+        85,
+        86
+      ],
+      "reason": "Melting point is taken into account where temperature changes matter: alloy (brass) formation, furnaces and boilers."
+    },
+    "ch05-ex-b03": {
+      "slo_ids": [
+        "S-07-B-14"
+      ],
+      "pages": [
+        83
+      ],
+      "reason": "Prevention of rust: painting, oiling, greasing, plastic coating, tin plating, galvanizing."
+    },
+    "ch05-ex-b04": {
+      "slo_ids": [
+        "S-07-B-12"
+      ],
+      "pages": [
+        78,
+        79,
+        89
+      ],
+      "reason": "Physical changes alter a substance without changing its chemical composition; ice melting, water boiling."
+    },
+    "ch05-ex-b05": {
+      "slo_ids": [
+        "S-07-B-12"
+      ],
+      "pages": [
+        80,
+        89
+      ],
+      "reason": "Chemical changes affect the chemical composition; new substances are formed."
+    },
+    "ch05-ex-b06": {
+      "slo_ids": [
+        "S-07-B-13",
+        "S-07-B-16"
+      ],
+      "pages": [
+        79,
+        81
+      ],
+      "reason": "Fuels burn in the presence of oxygen to produce carbon dioxide and water.",
+      "answer_risk": "The chapter gives no word equation for combustion; the answer is built from the words on page 81."
+    },
+    "ch05-ex-b07": {
+      "slo_ids": [
+        "S-07-B-12"
+      ],
+      "pages": [
+        80,
+        81
+      ],
+      "reason": "Reversible chemical changes: formation of ammonia."
+    },
+    "ch05-ex-b08": {
+      "slo_ids": [
+        "S-07-B-13"
+      ],
+      "pages": [
+        82,
+        84,
+        85
+      ],
+      "reason": "Rust: iron with moisture and oxygen, corrodes the surface; tarnishing: metals other than iron, self-limiting."
+    },
+    "ch05-ex-b09": {
+      "slo_ids": [
+        "S-07-B-13"
+      ],
+      "pages": [
+        81,
+        82
+      ],
+      "reason": "Combustion is burning of a substance in the presence of oxygen; oxidation reaction."
+    },
+    "ch05-ex-b10": {
+      "slo_ids": [
+        "S-07-B-16"
+      ],
+      "pages": [
+        81,
+        82
+      ],
+      "reason": "Combustion of fossil fuels produces oxides and carbon dioxide, a greenhouse gas that causes global warming."
+    },
+    "ch05-ex-b11": {
+      "slo_ids": [
+        "S-07-B-12"
+      ],
+      "pages": [
+        81,
+        89
+      ],
+      "reason": "Table 5.1 difference between physical and chemical changes."
+    },
+    "ch05-ex-c01": {
+      "slo_ids": [
+        "S-07-B-18"
+      ],
+      "pages": [
+        88,
+        89
+      ],
+      "reason": "Table 5.2 difference between physical and chemical properties."
+    },
+    "ch05-ex-c02": {
+      "slo_ids": [
+        "S-07-B-15",
+        "S-07-B-17"
+      ],
+      "pages": [
+        87,
+        88
+      ],
+      "reason": "Flammability (chemical property) and solubility (physical property) decide uses of materials."
+    },
+    "ch05-ex-c03": {
+      "slo_ids": [
+        "S-07-B-13",
+        "S-07-B-14"
+      ],
+      "pages": [
+        82,
+        83,
+        84
+      ],
+      "reason": "5.4 Rusting: iron oxide, moisture and oxygen, word equation, prevention, Experiment 1."
+    }
+  }
+}

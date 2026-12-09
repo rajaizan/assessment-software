@@ -1,0 +1,7 @@
+The component with the highest boiling point separates at last.
+[FIG] Fig. 5.8 Fractional distillation of petroleum. Labels: Crude Oil; Furnace; <25°C Petroleum Gas; <25-60°C Gasoline; <60-180°C Naphtha; <180-220°C Paraffin; < 220-250°C Diesel; < 250-300°C Fuel Oil; < 300-350°C Lubricating Oil; < 350°C Bitumen; Temperature increases
+## iii. Solubility
+Solubility is the amount of solute to be dissolved in 100g of a solvent [?] a particular temperature. Solubility is important in separating mixtures, [f?] example, to separate oil from water, it is dissolved in a solvent such [?] acetone or other in which oil gets dissolved. Nail polish is removed from [th?] nails using a solvent having affinity with chemical structure of nail polish.
+## iv. Thermal conductivity
+Thermal conductivity is the ability of a substance to allow heat to [pas?] through. The property helps to choose the material for a particular range [?] temperature. For example:
+For cooking purpose, aluminum and stainless steel are used [becaus?] they can bear more than 500°C temperature required for cooking. But [th?] same grade steel and aluminum cannot be used in industrial boilers [?] furnace because they cannot bear high temperature of 2000°C or above.

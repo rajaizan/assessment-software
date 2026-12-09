@@ -1,0 +1,16 @@
+# Chapter 5 – Physical and Chemical Changes – SLOs (book page 77)
+# Typed by Claude from the book page image (data/pages/p080.png), exactly as printed, one per line,
+# and from the client's coded SLO list (docs/client-slo-list.md) for the code and level.
+# Each line: number and a full stop, then the statement, then | client code | cognitive level.
+# Codes and levels come from the client's coded SLO list (the book prints none).
+# Here each book SLO has its own code (S-07-B-12 ... S-07-B-18), in the same order; matched by meaning
+# (the wording is the same apart from "Recognise"/"Recognize" and "impact"/"Impact"; the book's wording is kept).
+# Lines starting with # are ignored.
+
+1. Differentiate between physical and chemical changes while considering daily life examples. | S-07-B-12 | Analyze
+2. Recognise that oxygen is needed in combustion, rusting and tarnishing. | S-07-B-13 | Knowledge
+3. Explore methods of preventing rusting. | S-07-B-14 | Understanding
+4. Relate uses of materials to their chemical properties (e.g., tendency to rust, flammability). | S-07-B-15 | Evaluate
+5. Evaluate impact of combustion reaction on environment. | S-07-B-16 | Evaluate
+6. Relate uses of materials to their physical properties (e.g., melting point, boiling point, solubility, thermal conductivity). | S-07-B-17 | Evaluate
+7. Distinguish between physical and chemical properties of matter. | S-07-B-18 | Analyze

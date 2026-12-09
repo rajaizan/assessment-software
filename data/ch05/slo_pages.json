@@ -1,0 +1,18 @@
+{
+  "chapter": 5,
+  "status": "confirmed",
+  "notes": [
+    "Printed book pages that teach each SLO. Made by Claude from the transcripts and checked against the page images (2026-12-08).",
+    "A question's source page must be in its SLO's list. Pages may appear under more than one SLO.",
+    "Page 89 holds the Key Points; exercise pages 90-91 are never a question source."
+  ],
+  "pages": {
+    "ch05-slo01": {"pages": [78, 79, 80, 81, 89], "why": "introduction; 5.1 physical changes (ice, boiling water, Fig. 5.1, reversible arrow); 5.2 chemical changes (burning log, rust, apple, tarnish, vinegar and baking soda, solid arrow); reversible chemical changes (ammonia); Table 5.1 difference; key points"},
+    "ch05-slo02": {"pages": [79, 81, 82, 83, 84, 85], "why": "wood combines with oxygen; iron reacts with oxygen; 5.3 combustion is burning in the presence of oxygen; oxidation box; 5.4 rust: moisture and oxygen; word equation, oxygen is a necessary component; Experiment 1 (oxygen and water are necessary for rusting); 5.5 tarnishing due to oxygen, sulphur and water; tarnish is self-limiting, unlike rust (p. 85)"},
+    "ch05-slo03": {"pages": [83, 84], "why": "Prevention of rust: painting, oiling, greasing, plastic coating, tin plating, galvanizing; Experiment 1 hint (oil layer, anhydrous calcium chloride)"},
+    "ch05-slo04": {"pages": [88], "why": "5.6.2 chemical properties and uses of materials: tendency to get rusted, flammability"},
+    "ch05-slo05": {"pages": [81, 82], "why": "5.3 combustion and its effects: fossil fuels produce oxides of sulphur and nitrogen, carbon dioxide and water; CO2 greenhouse gas, global warming; Fig. 5.3; supervised activity"},
+    "ch05-slo06": {"pages": [85, 86, 87, 89], "why": "5.6 physical properties; 5.6.1 uses of materials: melting point (brass, steel), boiling point (gas cylinders, pressure cooker, salt, fractional distillation), solubility, thermal conductivity; key points (melting point, boiling point, solubility)"},
+    "ch05-slo07": {"pages": [85, 88, 89], "why": "5.6 physical and chemical properties of matter; chemical properties based on composition; Table 5.2 difference between physical and chemical properties; key point"}
+  }
+}

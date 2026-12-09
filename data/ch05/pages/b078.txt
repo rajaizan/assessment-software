@@ -1,0 +1,7 @@
+[?ysical changes alter a substance without changing its chemical] [?ompositions]. In terms of size, shape, state, density and solubility, etc. On [?e] other hand chemical change is one that affects the chemical composition [?f] the substances. In this chapter, we shall study the physical and chemical [?anges] while considering daily life examples.
+## [?5].1 Physical Changes
+When we melt an ice cube (H₂O)(s), we perform a physical [?ange] because we change the state of water and not the [?emical] composition of water molecule. As the water [?olecules] remain still some having two hydrogen and one [?xygen] atom. Similarly, when water gets boiled, it changes its state from [?quid] to gas. Heating does not alter the chemical composition of water. It [?mains] as H₂O even in vapour state.
+[FIG] Fig. 5.1 Physical changes in water. Labels: Gas; Solid; Liquid; Sublimation; Deposition; Condensation; Evaporation; Melting; Freezing
+[?a.] In solid state, chemical composition of water is H₂O. These molecules are locked into rigid positions.
+[?b.] Heat changes, solid ice into liquid. But chemical composition of water remains the same i.e. H₂O.
+[?c.] By applying more heat intermolecular spaces become very large and water changes into steam gas [?ut] chemical composition dose not change. It is still H₂O.
