@@ -1,0 +1,18 @@
+[?in] their food either by decomposing dead organic matter or living as a [?asite] on a host. Some of their members also cause diseases.
+[TABLE] [?e] 3.3: Diseases caused by fungi
+| [?thogen] | Disease | Symptoms | Mode of transmission |
+| [?Fungi] | Eczema | Thick, scaly, cracked skin | Open wound |
+| [?Fungi] | Ringworm | Circular shaped itching spots appear on skin | Physical contact with surfaces especially damp places |
+| [?Fungi] | Athlete's foot | Scaly, rash, burning of the skin between the toe | Because of sweaty feet |
+## [?asites]
+[?Parasites] are organisms that feed on other living organisms and spread [?ases] among them. They include worms (fluke worms, tapeworms, [?dworms], etc), insects (ticks, etc.) and protozoans (paramecium, amoeba [?] Here are some diseases caused by protozoans.
+[TABLE] [?e] 3.4: Diseases caused by parasites
+| Pathogen | Disease | Organisms |
+| Protozoa | Malaria | Plasmodium |
+| Worm | Ascariasis | Ascariasis lumbricoides |
+| Insect as vector | Typhus, relapsing fever | Bacteria |
+| Insect | Spotted-fever | Ticks |
+## [?] Infectious diseases
+[?] diseases caused by pathogens, directly or indirectly are [?d] infectious diseases.
+[?Here], we will study the causes, treatment and prevention [?] [?me] of the infectious diseases.
+[?Hepatitis]: Hepatitis is the inflammation of liver. It is caused by a virus [?ed] according to its types as hepatitis A virus is named as HAV, B as [?] C as HCV, D as HDV, and E as HEV.

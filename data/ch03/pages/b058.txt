@@ -1,0 +1,7 @@
+[BOX [?] (heading cut off at the top of the scan)] Make cloth masks and face shields with the help of students.
+[BOX Project - 2 Immunity builder foods] Make a logbook of all the healthy foods you take to build your immunity.
+[BOX Independent Activity # 4] Ask students to research and bring possible things that can help to enhance [th?] immunity of the body. These things can be used externally (masks, sanitizers) [an?] internally (medicines, supplements). Discuss the functions of each thing with [whol?] class.
+## 3.5 Parts of the Immune System
+The immune system consists of many parts that work together to defend the body against pathogens. The primary parts of the immune system include bone marrow, thymus and lymph nodes. The bone marrow is the pulp of the bone. All the blood cells (including T and B lymphocytes) develop in the bone marrow. B-lymphocytes mature here, while T-lymphocytes travel to the thymus.
+The thymus is a bi-lobed gland located above the heart, behind the sternum and between the lungs. It is a place
+[FIG] Tonsils / Thymus / Lymph nodes / Spleen / GALT / Bone marrow — Fig. 3.11 Parts of immune system

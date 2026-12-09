@@ -1,0 +1,170 @@
+{
+  "chapter": 3,
+  "note": "Review status per question. build_bank.py copies it into bank.json. A3 and A6 (q003, q006) wait for Izan (needs_izan in answers.json) and are not listed.",
+  "questions": {
+    "ch03-q001": {
+      "status": "approved",
+      "note": "Answer not stated in the chapter; checked online by Claude (ADR 0008), 2026-12-08"
+    },
+    "ch03-q002": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q003": {
+      "status": "approved",
+      "note": "Answer not stated in the chapter; checked online by Claude (ADR 0008)"
+    },
+    "ch03-q004": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q005": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q006": {
+      "status": "approved",
+      "note": "Question line typed by Izan (2026-12-08); answer checked by Claude against pages 53, 55, 57, 61"
+    },
+    "ch03-q007": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q008": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q009": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q010": {
+      "status": "approved",
+      "note": "Answer not stated in the chapter; checked online by Claude (ADR 0008), 2026-12-08"
+    },
+    "ch03-q011": {
+      "status": "approved",
+      "note": "Answer not stated in the chapter; checked online by Claude (ADR 0008), 2026-12-08"
+    },
+    "ch03-q012": {
+      "status": "approved",
+      "note": "Answer not stated in the chapter; checked online by Claude (ADR 0008), 2026-12-08"
+    },
+    "ch03-q101": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q102": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q103": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q104": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q105": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q106": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q107": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q108": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q109": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q110": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q111": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q112": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q113": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q114": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q115": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q201": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q202": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q203": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q204": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q205": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q901": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q902": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q903": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q904": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q905": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q906": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q907": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q908": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch03-q909": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    }
+  }
+}

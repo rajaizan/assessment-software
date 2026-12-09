@@ -1,0 +1,11 @@
+[BOX Supervised Activity] [?ill] a container with sand. In the sand, place medium-sized pieces of paper, dry pasta, [?om-poms] etc. Use two differently sized tweezers, a small tweezer and a large one, for [?his] activity. Ask students to come one by one and use the small tweezers to try and [?ick] up any of the different things in the sand (paper, pasta etc.) with their eyes [?losed]. After that, repeat the activity but with the bigger tweezers and with the [?tudent's] eyes open. Compare the difficulty and ease of picking up the material before [?nd] after with the reaction of the human body to pathogens before and after [?eveloping] antibodies.
+## [?3].4.3 Passive immunity
+Passive immunity is short-lived immunity. It develops when a person [?ceives] antibodies externally rather than producing them inside the body's [?mune] system. The immunity of a newborn is also termed passive [?munity]. It disappears after six months. Vaccinations against coronavirus [?ovide] passive immunity.
+[FIG] [?ody] Immunity → Innate / Adaptive / Passive
+[FIG] Innate: Pathogen non-specific / Quick response / Present at the time of birth
+[FIG] Adaptive: Pathogen specific / Delayed response / Stay for longer / Develops with time
+[FIG] Passive: Borrowed / Short lived
+[FIG] First line of defense: Physical barriers / Chemical barrier / Microbiota
+[FIG] 2nd line of defense: Neutrophils / Basophil / Eosinophil / Macrophage / Dendritic cells / Proteins
+[FIG] 3rd line of defense: B- Lymphocytes / T-Lymphocytes / Antibodies / Memory cells
+[FIG] Fig. 3.10 Summary of immune system

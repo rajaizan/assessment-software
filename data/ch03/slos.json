@@ -1,0 +1,158 @@
+{
+  "chapter": 3,
+  "title": "Immunity and Diseases",
+  "printed_page": 42,
+  "source": "Statements from the book's SLO list (chapter's first page); codes and levels from the client's coded SLO list, docs/client-slo-list.md",
+  "pages_status": "confirmed",
+  "slos": [
+    {
+      "id": "ch03-slo01",
+      "number": 1,
+      "text": "Explain the various lines of defenses that the body has against pathogens.",
+      "code": "S-07-A-20",
+      "level": "Understanding",
+      "client_level": "Understanding",
+      "pages": [
+        53,
+        54,
+        55,
+        57,
+        61
+      ]
+    },
+    {
+      "id": "ch03-slo02",
+      "number": 2,
+      "text": "Describe the three types of immunity in humans innate, adaptive and passive.",
+      "code": "S-07-A-21",
+      "level": "Knowledge",
+      "client_level": "Knowledge",
+      "pages": [
+        53,
+        55,
+        56,
+        57,
+        61
+      ]
+    },
+    {
+      "id": "ch03-slo03",
+      "number": 3,
+      "text": "Identify the various types of pathogens that cause infectious diseases.",
+      "code": "S-07-A-22",
+      "level": "Knowledge",
+      "client_level": "Knowledge",
+      "pages": [
+        43,
+        44,
+        45,
+        61
+      ]
+    },
+    {
+      "id": "ch03-slo04",
+      "number": 4,
+      "text": "Describe the parts of the immunity system and how they function to produce an immune response.",
+      "code": "S-07-A-23",
+      "level": "Understanding",
+      "client_level": "Understanding",
+      "pages": [
+        43,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        61
+      ]
+    },
+    {
+      "id": "ch03-slo05",
+      "number": 5,
+      "text": "Illustrate how adaptive immunity develops over time.",
+      "code": "S-07-A-24",
+      "level": "Understanding",
+      "client_level": "Understanding",
+      "pages": [
+        55,
+        56,
+        57,
+        59,
+        60,
+        61
+      ]
+    },
+    {
+      "id": "ch03-slo06",
+      "number": 6,
+      "text": "Visualize the ways to add additional layers of defense (such as wearing masks, using sanitizers, etc.).",
+      "code": "S-07-A-25",
+      "level": "P-M Mechanism",
+      "client_level": "P-M Mechanism",
+      "pages": [
+        47,
+        48,
+        49,
+        51,
+        52,
+        58,
+        61
+      ]
+    },
+    {
+      "id": "ch03-slo07",
+      "number": 7,
+      "text": "Propose some common strategies for strengthening their immune system.",
+      "code": "S-07-A-26",
+      "level": "Application",
+      "client_level": "Evaluate",
+      "pages": [
+        47,
+        52,
+        56,
+        58,
+        59,
+        60,
+        61
+      ]
+    },
+    {
+      "id": "ch03-slo08",
+      "number": 8,
+      "text": "Explain how infectious diseases such as hepatitis, covid-19, typhoid, and dengue are caused /contracted, how they are tested and diagnosed, and how they can be prevented.",
+      "code": "S-07-A-27",
+      "level": "Understanding",
+      "client_level": "Understanding",
+      "pages": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        61
+      ]
+    },
+    {
+      "id": "ch03-slo09",
+      "number": 9,
+      "text": "Suggest ways in which communities of people can safeguard against the spread of infectious diseases.",
+      "code": "S-07-A-28",
+      "level": "Create",
+      "client_level": "Create",
+      "pages": [
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        61
+      ]
+    }
+  ]
+}

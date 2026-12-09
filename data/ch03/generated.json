@@ -1,0 +1,273 @@
+{
+  "chapter": 3,
+  "note": "The exercise covers every SLO code (S-07-A-20 ... S-07-A-28), so 1 extra MCQ per code, written by Claude only from the chapter text and checked against the page images, 2026-12-08.",
+  "questions": [
+    {
+      "id": "ch03-q901",
+      "chapter": 3,
+      "type": "mcq",
+      "text": "Skin, sweat, saliva and tears stop pathogens from entering the body. Which line of defense do they make?",
+      "options": [
+        "First line of defense",
+        "Second line of defense",
+        "Third line of defense",
+        "Passive immunity"
+      ],
+      "answer": "First line of defense",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-20"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-A-20, extra MCQ)",
+      "question_page": 53,
+      "answer_sources": [
+        {
+          "page": 53,
+          "excerpt": "Physical and chemical barriers-the first line of defense"
+        },
+        {
+          "page": 53,
+          "excerpt": "such as sweat, saliva, tears, sebum (body oil), mucous of"
+        }
+      ]
+    },
+    {
+      "id": "ch03-q902",
+      "chapter": 3,
+      "type": "mcq",
+      "text": "What is the immunity of a newborn called?",
+      "options": [
+        "Innate immunity",
+        "Adaptive immunity",
+        "Cell mediated immunity",
+        "Passive immunity"
+      ],
+      "answer": "Passive immunity",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-21"
+      ],
+      "cognitive_level": "Knowledge",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-A-21, extra MCQ)",
+      "question_page": 57,
+      "answer_sources": [
+        {
+          "page": 57,
+          "excerpt": "The immunity of a newborn is also termed passive"
+        }
+      ]
+    },
+    {
+      "id": "ch03-q903",
+      "chapter": 3,
+      "type": "mcq",
+      "text": "Which organism causes malaria?",
+      "options": [
+        "Yeast",
+        "Bacteriophage",
+        "Plasmodium",
+        "Ticks"
+      ],
+      "answer": "Plasmodium",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-22"
+      ],
+      "cognitive_level": "Knowledge",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-A-22, extra MCQ)",
+      "question_page": 45,
+      "answer_sources": [
+        {
+          "page": 45,
+          "excerpt": "| Protozoa | Malaria | Plasmodium |"
+        }
+      ]
+    },
+    {
+      "id": "ch03-q904",
+      "chapter": 3,
+      "type": "mcq",
+      "text": "Where do B-lymphocytes mature?",
+      "options": [
+        "Thymus",
+        "Bone marrow",
+        "Spleen",
+        "Lymph nodes"
+      ],
+      "answer": "Bone marrow",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-23"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-A-23, extra MCQ)",
+      "question_page": 58,
+      "answer_sources": [
+        {
+          "page": 58,
+          "excerpt": "B-lymphocytes mature here, while T-lymphocytes travel to the thymus."
+        },
+        {
+          "page": 58,
+          "excerpt": "develop in the bone marrow."
+        }
+      ]
+    },
+    {
+      "id": "ch03-q905",
+      "chapter": 3,
+      "type": "mcq",
+      "text": "Adaptive immunity is called a delayed immunity because it:",
+      "options": [
+        "disappears after six months",
+        "is present at the time of birth",
+        "takes days or even weeks to become established",
+        "cannot identify pathogens"
+      ],
+      "answer": "takes days or even weeks to become established",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-24"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-A-24, extra MCQ)",
+      "question_page": 56,
+      "answer_sources": [
+        {
+          "page": 56,
+          "excerpt": "hence, is called a delayed immunity."
+        }
+      ]
+    },
+    {
+      "id": "ch03-q906",
+      "chapter": 3,
+      "type": "mcq",
+      "text": "Respiratory hygiene stops dirt and germs from entering the body. What should you use properly for it?",
+      "options": [
+        "Face masks",
+        "Sebum",
+        "Gastric secretions",
+        "Antibiotic treatment"
+      ],
+      "answer": "Face masks",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-25"
+      ],
+      "cognitive_level": "P-M Mechanism",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-A-25, extra MCQ)",
+      "question_page": 52,
+      "answer_sources": [
+        {
+          "page": 52,
+          "excerpt": "using face masks properly."
+        },
+        {
+          "page": 49,
+          "excerpt": "Cover the mouth properly in public places."
+        }
+      ]
+    },
+    {
+      "id": "ch03-q907",
+      "chapter": 3,
+      "type": "mcq",
+      "text": "Which of the following helps to develop immunity in your body?",
+      "options": [
+        "Sharing toothbrushes",
+        "Eating half cooked food",
+        "Keeping stagnant water",
+        "Getting proper vaccination"
+      ],
+      "answer": "Getting proper vaccination",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-26"
+      ],
+      "cognitive_level": "Application",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-A-26, extra MCQ)",
+      "question_page": 47,
+      "answer_sources": [
+        {
+          "page": 47,
+          "excerpt": "develop immunity in your body."
+        },
+        {
+          "page": 47,
+          "excerpt": "Vaccination: Get proper vaccination for hepatitis A and B."
+        }
+      ]
+    },
+    {
+      "id": "ch03-q908",
+      "chapter": 3,
+      "type": "mcq",
+      "text": "How does the dengue virus enter a healthy person?",
+      "options": [
+        "Through contaminated food and water",
+        "Through the bite of an infected Aedes mosquito",
+        "Through sharing toothbrushes",
+        "Through person to person contact"
+      ],
+      "answer": "Through the bite of an infected Aedes mosquito",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-27"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-A-27, extra MCQ)",
+      "question_page": 47,
+      "answer_sources": [
+        {
+          "page": 47,
+          "excerpt": "It spreads through mosquito bites."
+        },
+        {
+          "page": 47,
+          "excerpt": "When the infected mosquito bites another healthy person,"
+        }
+      ]
+    },
+    {
+      "id": "ch03-q909",
+      "chapter": 3,
+      "type": "mcq",
+      "text": "Which of these helps a community to stop the spread of infectious diseases?",
+      "options": [
+        "Do not accumulate heaps of garbage and stagnant water",
+        "Use newspaper to store food",
+        "Keep waste in the streets",
+        "Share personal used items"
+      ],
+      "answer": "Do not accumulate heaps of garbage and stagnant water",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-28"
+      ],
+      "cognitive_level": "Create",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-A-28, extra MCQ)",
+      "question_page": 52,
+      "answer_sources": [
+        {
+          "page": 52,
+          "excerpt": "Grow plants. Do not accumulate heaps of garbage"
+        },
+        {
+          "page": 51,
+          "excerpt": "demands collaboration and teamwork at family and community levels."
+        }
+      ]
+    }
+  ]
+}

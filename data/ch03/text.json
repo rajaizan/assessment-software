@@ -1,0 +1,2374 @@
+{
+  "chapter": 3,
+  "title": "Immunity and Diseases",
+  "source": "Transcribed by Claude from page images; spot-checked by Izan",
+  "blocks": [
+    {
+      "id": "ch03-p042-b01",
+      "printed_page": 42,
+      "pdf_page": 45,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "Chapter 3",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p042-b02",
+      "printed_page": 42,
+      "pdf_page": 45,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "Immunity and Diseases",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p042-b03",
+      "printed_page": 42,
+      "pdf_page": 45,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "After studying this chapter, students will be able to:",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p042-b04",
+      "printed_page": 42,
+      "pdf_page": 45,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Explain the various lines of defenses that the body has against pathogens.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p042-b05",
+      "printed_page": 42,
+      "pdf_page": 45,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Describe the three types of immunity in humans innate, adaptive and passive.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p042-b06",
+      "printed_page": 42,
+      "pdf_page": 45,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Identify the various types of pathogens that cause infectious diseases.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p042-b07",
+      "printed_page": 42,
+      "pdf_page": 45,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Describe the parts of the immunity system and how they function to produce an immune response.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p042-b08",
+      "printed_page": 42,
+      "pdf_page": 45,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Illustrate how adaptive immunity develops over time.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p042-b09",
+      "printed_page": 42,
+      "pdf_page": 45,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Visualize the ways to add additional layers of defense (such as wearing masks, using sanitizers, etc.).",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p042-b10",
+      "printed_page": 42,
+      "pdf_page": 45,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Propose some common strategies for strengthening their immune system.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p042-b11",
+      "printed_page": 42,
+      "pdf_page": 45,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Explain how infectious diseases such as hepatitis, covid-19, typhoid, and dengue are caused /contracted, how they are tested and diagnosed, and how they can be prevented.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p042-b12",
+      "printed_page": 42,
+      "pdf_page": 45,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Suggest ways in which communities of people can safeguard against the spread of infectious diseases.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p043-b01",
+      "printed_page": 43,
+      "pdf_page": 46,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Immunity is the ability of the human body to fight against diseases. [Th?] organ system that develops immunity is called the immune system. [Th?] immune system consists of specialized cells such as lymphocytes, [an?] leukocytes, tissues such as lymph, and organs such as the spleen, [thymu?] bone marrow, etc. In this chapter, we will study components and working [?] immune system, we will also discuss causes, and prevention of [infectio?] diseases etc.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p043-b02",
+      "printed_page": 43,
+      "pdf_page": 46,
+      "part": "content",
+      "kind": "heading",
+      "text": "A. Diseases",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p043-b03",
+      "printed_page": 43,
+      "pdf_page": 46,
+      "part": "content",
+      "kind": "heading",
+      "text": "3.1 Pathogens and Their Types",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p043-b04",
+      "printed_page": 43,
+      "pdf_page": 46,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Pathogens are disease causing organisms. They are viruses, some bacteria, fungi, parasites, and worms.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p043-b05",
+      "printed_page": 43,
+      "pdf_page": 46,
+      "part": "content",
+      "kind": "heading",
+      "text": "1. Virus",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p043-b06",
+      "printed_page": 43,
+      "pdf_page": 46,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Viruses are the smallest pathogenic organisms. They are [cosmopolit?] i.e. found everywhere. Viruses need a living body or cell of an organism [t?] reproduce and survive, which is called a host. Outside the host's body, [?] virus cannot survive. Some viruses are corona virus, tobacco mosaic [viru?] bacteriophage, adeno-virus, etc. They have different shapes.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p043-b07",
+      "printed_page": 43,
+      "pdf_page": 46,
+      "part": "content",
+      "kind": "figure",
+      "text": "(a) Round shape of corona-virus / (b) Rod shape of tobacco mosaic virus / (c) Tadpole shape of bacteriophage virus / (d) Polyhedral shape of adeno-virus — Fig. 3.1 Different shapes and types of viruses",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p043-b08",
+      "printed_page": 43,
+      "pdf_page": 46,
+      "part": "content",
+      "kind": "table",
+      "text": "Table 3.1: Diseases caused by viruses",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p043-b09",
+      "printed_page": 43,
+      "pdf_page": 46,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Pathogens | Disease | Symptoms | Mode of transmission |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p043-b10",
+      "printed_page": 43,
+      "pdf_page": 46,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Viruses | COVID-19 | Fever, dry cough, tiredness, shortness of breath | Through air, cough, sneeze and contaminated surfaces |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p044-b01",
+      "printed_page": 44,
+      "pdf_page": 47,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Viruses | Polio | Disability in person's body, a person may become paralyzed | Through contact with [infecte?] stool |",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p044-b02",
+      "printed_page": 44,
+      "pdf_page": 47,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Viruses | Measles | Red , flat spot spreads downwards your body. | Through air or [contaminate?] surfaces |",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p044-b03",
+      "printed_page": 44,
+      "pdf_page": 47,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Viruses | Hepatits | Damages your liver | By food or water [contamina?] with fecal matter |",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p044-b04",
+      "printed_page": 44,
+      "pdf_page": 47,
+      "part": "content",
+      "kind": "heading",
+      "text": "2. Bacteria",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p044-b05",
+      "printed_page": 44,
+      "pdf_page": 47,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Bacteria are unicellular organisms. They are also cosmopolitan. [S?] species of bacteria cause diseases. Examples are vibrio [chole?] mycobacterium tuberculosis, streptococcus pneumoniae and [helicoba?] pylori. They are found in different shapes.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p044-b06",
+      "printed_page": 44,
+      "pdf_page": 47,
+      "part": "content",
+      "kind": "figure",
+      "text": "(a) Round shape bacteria / (b) Rod shape bacteria / (c) Spiral shape bacteria / (d) Comma [shap?] bacteria — Fig. 3.2 Different shapes of bacteria",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p044-b07",
+      "printed_page": 44,
+      "pdf_page": 47,
+      "part": "content",
+      "kind": "table",
+      "text": "Table 3.2: Diseases caused by bacteria",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p044-b08",
+      "printed_page": 44,
+      "pdf_page": 47,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Pathogen | Disease | Symptoms | Mode of transmission |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p044-b09",
+      "printed_page": 44,
+      "pdf_page": 47,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Bacteria | Cholera | Causes diarrhoea or loss of fluid | Through contaminated food [?] water |",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p044-b10",
+      "printed_page": 44,
+      "pdf_page": 47,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Bacteria | Tetanus | Pain and muscular contraction lead to lockjaw of jaw or neck | Enters the body through [wou?] and cuts on skin |",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p044-b11",
+      "printed_page": 44,
+      "pdf_page": 47,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Bacteria | Typhoid | Causes vomiting or high fever | Frequent where there is less hand washing, [contaminated?] |",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p044-b12",
+      "printed_page": 44,
+      "pdf_page": 47,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Bacteria | Tuberculosis | Attacks lungs | Through air, cough or [sneeze?] |",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p044-b13",
+      "printed_page": 44,
+      "pdf_page": 47,
+      "part": "content",
+      "kind": "heading",
+      "text": "3. Fungi",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p044-b14",
+      "printed_page": 44,
+      "pdf_page": 47,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Fungi are unicellular, multicellular heterotrophic, and [saproph?] organisms. Only one member called yeast is a unicellular. Members of [f?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p045-b01",
+      "printed_page": 45,
+      "pdf_page": 48,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?in] their food either by decomposing dead organic matter or living as a [?asite] on a host. Some of their members also cause diseases.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p045-b02",
+      "printed_page": 45,
+      "pdf_page": 48,
+      "part": "content",
+      "kind": "table",
+      "text": "[?e] 3.3: Diseases caused by fungi",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p045-b03",
+      "printed_page": 45,
+      "pdf_page": 48,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| [?thogen] | Disease | Symptoms | Mode of transmission |",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p045-b04",
+      "printed_page": 45,
+      "pdf_page": 48,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| [?Fungi] | Eczema | Thick, scaly, cracked skin | Open wound |",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p045-b05",
+      "printed_page": 45,
+      "pdf_page": 48,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| [?Fungi] | Ringworm | Circular shaped itching spots appear on skin | Physical contact with surfaces especially damp places |",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p045-b06",
+      "printed_page": 45,
+      "pdf_page": 48,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| [?Fungi] | Athlete's foot | Scaly, rash, burning of the skin between the toe | Because of sweaty feet |",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p045-b07",
+      "printed_page": 45,
+      "pdf_page": 48,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?asites]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p045-b08",
+      "printed_page": 45,
+      "pdf_page": 48,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?Parasites] are organisms that feed on other living organisms and spread [?ases] among them. They include worms (fluke worms, tapeworms, [?dworms], etc), insects (ticks, etc.) and protozoans (paramecium, amoeba [?] Here are some diseases caused by protozoans.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p045-b09",
+      "printed_page": 45,
+      "pdf_page": 48,
+      "part": "content",
+      "kind": "table",
+      "text": "[?e] 3.4: Diseases caused by parasites",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p045-b10",
+      "printed_page": 45,
+      "pdf_page": 48,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Pathogen | Disease | Organisms |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p045-b11",
+      "printed_page": 45,
+      "pdf_page": 48,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Protozoa | Malaria | Plasmodium |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p045-b12",
+      "printed_page": 45,
+      "pdf_page": 48,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Worm | Ascariasis | Ascariasis lumbricoides |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p045-b13",
+      "printed_page": 45,
+      "pdf_page": 48,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Insect as vector | Typhus, relapsing fever | Bacteria |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p045-b14",
+      "printed_page": 45,
+      "pdf_page": 48,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Insect | Spotted-fever | Ticks |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p045-b15",
+      "printed_page": 45,
+      "pdf_page": 48,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?] Infectious diseases",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p045-b16",
+      "printed_page": 45,
+      "pdf_page": 48,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?] diseases caused by pathogens, directly or indirectly are [?d] infectious diseases.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p045-b17",
+      "printed_page": 45,
+      "pdf_page": 48,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?Here], we will study the causes, treatment and prevention [?] [?me] of the infectious diseases.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p045-b18",
+      "printed_page": 45,
+      "pdf_page": 48,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?Hepatitis]: Hepatitis is the inflammation of liver. It is caused by a virus [?ed] according to its types as hepatitis A virus is named as HAV, B as [?] C as HCV, D as HDV, and E as HEV.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p046-b01",
+      "printed_page": 46,
+      "pdf_page": 49,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?ymptoms]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p046-b02",
+      "printed_page": 46,
+      "pdf_page": 49,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Many people with hepatitis do not have [?ymptoms]. They generally appear in decades, [?owever], they include fatigue, loss of appetite, [?ausea], vomiting, abdominal pain, dark urine, [?ght-colored] stools, joint pain, and jaundice.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p046-b03",
+      "printed_page": 46,
+      "pdf_page": 49,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 3.3 A Hepatitis virus",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p046-b04",
+      "printed_page": 46,
+      "pdf_page": 49,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?pread]: Spread of all five types of hepatitis is [?ifferent].",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p046-b05",
+      "printed_page": 46,
+      "pdf_page": 49,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Hepatitis-A and E spread when a person ingests food and water [?ontaminated] by feces or stool from an infected person.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p046-b06",
+      "printed_page": 46,
+      "pdf_page": 49,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Hepatitis-B, C and D spread when body fluids such as blood, saliva, [?tc]. from an infected person enters the body of healthy persons even in [?icroscopic] amount. The transmission source may be birth to an infected [?other], mutual sharing of toothbrushes or razors, use of contaminated [?quipment] such as needles, syringes, and glucose monitors, etc., [?ontaminated] blood transfusion or organ transplant.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p046-b07",
+      "printed_page": 46,
+      "pdf_page": 49,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?est] and diagnosis: The key symptoms such as abdominal pain and [?ellow] skin leads to the laboratory test that may include:",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p046-b08",
+      "printed_page": 46,
+      "pdf_page": 49,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Blood test: Blood tests are performed to look for the signs of presence of infection. These tests aid in evaluation of liver function leading to detect the prevailing stage of the infection.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p046-b09",
+      "printed_page": 46,
+      "pdf_page": 49,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Ultrasound: Doctors may conduct an ultrasound to observe, whether the liver is inflamed or not and its level of inflammation.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p046-b10",
+      "printed_page": 46,
+      "pdf_page": 49,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Liver biopsy: Sometimes ultrasound studies are failed to provide the detailed condition of liver damage in case of hepatitis. In such scenario, liver biopsy is performed. The doctor injects a local anesthesia into the skin to numb it, and then inserts a needle through the skin and into the",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p047-b01",
+      "printed_page": 47,
+      "pdf_page": 50,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "liver, removing a tiny sample of liver tissue. This tissue sample [?] analyzed in laboratory.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p047-b02",
+      "printed_page": 47,
+      "pdf_page": 50,
+      "part": "content",
+      "kind": "heading",
+      "text": "Prevention",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p047-b03",
+      "printed_page": 47,
+      "pdf_page": 50,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The prevention is better than treatment. There are many ways that [hel?] to reduce the risk of infections:",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p047-b04",
+      "printed_page": 47,
+      "pdf_page": 50,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Vaccination: Get proper vaccination for hepatitis A and B. It [w?] develop immunity in your body.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p047-b05",
+      "printed_page": 47,
+      "pdf_page": 50,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Do not share or use the personal used item of others such as [toothbrus?] needles, toothpicks, comb, handkerchief, etc.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p047-b06",
+      "printed_page": 47,
+      "pdf_page": 50,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Ensure good personal hygiene.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p047-b07",
+      "printed_page": 47,
+      "pdf_page": 50,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Eat well washed fruit, properly cooked vegetables and meat.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p047-b08",
+      "printed_page": 47,
+      "pdf_page": 50,
+      "part": "content",
+      "kind": "heading",
+      "text": "ii. Dengue",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p047-b09",
+      "printed_page": 47,
+      "pdf_page": 50,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Dengue is an acute infectious disease caused by flavivirus dengue in tropical and subtropical regions. The virus resides in Aedes mosquito with characteristic white stripes on its legs.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p047-b10",
+      "printed_page": 47,
+      "pdf_page": 50,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 3.4 Dengue mosquito",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p047-b11",
+      "printed_page": 47,
+      "pdf_page": 50,
+      "part": "content",
+      "kind": "heading",
+      "text": "Symptoms",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p047-b12",
+      "printed_page": 47,
+      "pdf_page": 50,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The symptoms of dengue fever include fever, nausea, vomiting, rash, pains (eye pain, typically behind the eyes, muscle, joint, or bone pain).",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p047-b13",
+      "printed_page": 47,
+      "pdf_page": 50,
+      "part": "content",
+      "kind": "heading",
+      "text": "Cause",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p047-b14",
+      "printed_page": 47,
+      "pdf_page": 50,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Dengue fever is infectious but not the contagious i.e. it does not [sprea?] by person to person contact. It spreads through mosquito bites. When [?] mosquito bites a person infected with a dengue virus, the virus enters [int?] the mosquito. When the infected mosquito bites another healthy person, [th?] virus enters that person's bloodstream and causes an infection.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p048-b01",
+      "printed_page": 48,
+      "pdf_page": 51,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The symptoms of dengue fever resemble to that of Malaria. However, [?e] doctor runs a few tests to confirm the presence of dengue virus in the [?dy]. These may include:",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p048-b02",
+      "printed_page": 48,
+      "pdf_page": 51,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Dengue Virus Antigen Detection (NS1): Dengue virus releases specific protein in the body. Its level increases within five days after onset of the disease. The detection of these proteins through NS1 test provides evidence of the presence of dengue virus. The test is performed on blood serum.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p048-b03",
+      "printed_page": 48,
+      "pdf_page": 51,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Nucleic Acid Amplification Test (NAAT): It is the preferred method of diagnosis, because it can provide confirmed evidence of infection. The test sample may include blood serum, blood plasma, whole blood and cerebrospinal fluid.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p048-b04",
+      "printed_page": 48,
+      "pdf_page": 51,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?revention]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p048-b05",
+      "printed_page": 48,
+      "pdf_page": 51,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The only prevention from dengue [?ver] is the prevention from the mosquito [?tes]. The following tips may help to [?duce] the risk of mosquito bites:",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p048-b06",
+      "printed_page": 48,
+      "pdf_page": 51,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Wear protective clothing.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p048-b07",
+      "printed_page": 48,
+      "pdf_page": 51,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Use mosquito repellent.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p048-b08",
+      "printed_page": 48,
+      "pdf_page": 51,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Reduce mosquito habitats such as stagnant water. Remove stagnant water.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p048-b09",
+      "printed_page": 48,
+      "pdf_page": 51,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Learn more] Here is a booklet in the given link. Download the book, read it to know more about dengue: https://bit.ly/3xL8Rwc",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p048-b10",
+      "printed_page": 48,
+      "pdf_page": 51,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?i]. COVID-19",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p048-b11",
+      "printed_page": 48,
+      "pdf_page": 51,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Corona virus (COVID-19) is an infectious as well as [?ntagious] disease. It is an illness of respiratory tract. It is [?used] by SARS-CoV-2 virus.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p049-b01",
+      "printed_page": 49,
+      "pdf_page": 52,
+      "part": "content",
+      "kind": "heading",
+      "text": "Symptoms",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p049-b02",
+      "printed_page": 49,
+      "pdf_page": 52,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The characteristic symptoms of corona virus disease include fever or chills, cough, shortness of breath tiredness, body aches, loss of taste or smell, sore throat, congestion or runny nose, nausea or vomiting and diarrhea.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p049-b03",
+      "printed_page": 49,
+      "pdf_page": 52,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 3.5 A Corona virus",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p049-b04",
+      "printed_page": 49,
+      "pdf_page": 52,
+      "part": "content",
+      "kind": "heading",
+      "text": "Spread/contraction",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p049-b05",
+      "printed_page": 49,
+      "pdf_page": 52,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Corona virus is present in air or at various surfaces. It enters into a [bo?] through inhalation (mouth, nose), eyes, and by touching the [contaminat?] surfaces. Inside the body, it multiplies and damages the lungs and [oth?] organs.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p049-b06",
+      "printed_page": 49,
+      "pdf_page": 52,
+      "part": "content",
+      "kind": "heading",
+      "text": "Test and diagnosis",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p049-b07",
+      "printed_page": 49,
+      "pdf_page": 52,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "COVID-19 is diagnosed with a laboratory test. A sample of saliva or [?] sample of swab of the affected person's nose or throat is subjected [?] analysis.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p049-b08",
+      "printed_page": 49,
+      "pdf_page": 52,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Prevention: The corona virus disease can be prevented by adopting [t?] following measurements:",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p049-b09",
+      "printed_page": 49,
+      "pdf_page": 52,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Avoid social gatherings.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p049-b10",
+      "printed_page": 49,
+      "pdf_page": 52,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Have corona virus vaccination course.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p049-b11",
+      "printed_page": 49,
+      "pdf_page": 52,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Cover the mouth properly in public places.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p049-b12",
+      "printed_page": 49,
+      "pdf_page": 52,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Ensure good personal hygiene i.e. use hand sanitizer frequently or [was?] hands for at least 20 seconds.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p049-b13",
+      "printed_page": 49,
+      "pdf_page": 52,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Sanitize your environment/commonly used objects such as [mobi?] phones, keys, door knobs, etc.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p049-b14",
+      "printed_page": 49,
+      "pdf_page": 52,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Maintain 6-feet distance while greeting.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p049-b15",
+      "printed_page": 49,
+      "pdf_page": 52,
+      "part": "content",
+      "kind": "list_item",
+      "text": "If you're prone to sickness or have a weakened immune system, [sta?] away from large crowds of people.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p050-b01",
+      "printed_page": 50,
+      "pdf_page": 53,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?Typhoid]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p050-b02",
+      "printed_page": 50,
+      "pdf_page": 53,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Typhoid is a fever also known as enteric [?er]. It is a bacterial infection in intestinal [?ct] or in bloodstream. It is caused by a rod [?aped] bacteria named as Salmonella [?hi].",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p050-b03",
+      "printed_page": 50,
+      "pdf_page": 53,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 3.6 Typhoid causing bacteria",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p050-b04",
+      "printed_page": 50,
+      "pdf_page": 53,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?mptoms]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p050-b05",
+      "printed_page": 50,
+      "pdf_page": 53,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Symptoms of typhoid fever are high [?ver], headache, stomach pain and [?nstipation] or diarrhea. The symptoms develop gradually [?en] one to three weeks after exposure to the disease. Most [?ople] who have typhoid fever feel better a few days after [?ey] start antibiotic treatment.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p050-b06",
+      "printed_page": 50,
+      "pdf_page": 53,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?ansmission]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p050-b07",
+      "printed_page": 50,
+      "pdf_page": 53,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The S. typhi bacterium found in the tissues and blood of the patient. It [?nsmits] through ingestion of food and water contaminated with the [?cteria]. It also spreads through flies landing on exposed sewage. They pick [?] the bacteria and contaminate the food and water that later on, is [?nsumed] by humans.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p050-b08",
+      "printed_page": 50,
+      "pdf_page": 53,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?st] and diagnosis",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p050-b09",
+      "printed_page": 50,
+      "pdf_page": 53,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The doctor first, observes the physical symptoms. The typhoid is [?nfirmed] through laboratory tests of blood and feces. It examines the [?ndition] of the S. typhi bacteria in your body.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p050-b10",
+      "printed_page": 50,
+      "pdf_page": 53,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?evention]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p050-b11",
+      "printed_page": 50,
+      "pdf_page": 53,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Safe drinking water, improved sanitation and adequate medical care [?n] help prevent and control typhoid fever. A vaccine is recommended if you [?e] in or traveling to areas where the risk of getting typhoid fever is high.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p051-b01",
+      "printed_page": 51,
+      "pdf_page": 54,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Homework] Here is the information about whooping cough and measles. Find out the [diagnos?] techniques or methods as well as their prevention. Collect the pictures related to [t?] disease as well. Demonstrate it in the next class.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p051-b02",
+      "printed_page": 51,
+      "pdf_page": 54,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Pathogens | Diseases | Symptoms | Transmission |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p051-b03",
+      "printed_page": 51,
+      "pdf_page": 54,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Bacteria | Whooping cough (kaali khansi) | runny nose, vomiting, low-grade fever, and cough lasting for more than 8 weeks, blue or purple skin around the mouth | Through cough, and sneeze |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p051-b04",
+      "printed_page": 51,
+      "pdf_page": 54,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Virus | Measles | Red, flat spots spread downwards the body | Through air or surfaces |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p051-b05",
+      "printed_page": 51,
+      "pdf_page": 54,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Independent Activity # 1] Divide students in groups and ask them to prepare a skit that demonstrates how [?] sick person should be taken care of in case of different diseases. Each group [shou?] prepare for at least one disease.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p051-b06",
+      "printed_page": 51,
+      "pdf_page": 54,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Independent Activity # 2] Divide students in groups and ask them to make two-charts, one that represents [t?] spread of an unmitigated infection and the other that represents how infections [c?] be cured using vaccines etc. Each group should prepare for a different disease.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p051-b07",
+      "printed_page": 51,
+      "pdf_page": 54,
+      "part": "content",
+      "kind": "heading",
+      "text": "3.3 Role of communities in prevention of infectious diseases",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p051-b08",
+      "printed_page": 51,
+      "pdf_page": 54,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The only principle to prevent the spread of infectious diseases is to maintain hygiene at various levels. It is a challenge that demands collaboration and teamwork at family and community levels.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p051-b09",
+      "printed_page": 51,
+      "pdf_page": 54,
+      "part": "content",
+      "kind": "heading",
+      "text": "Personal hygiene (Individual task)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p051-b10",
+      "printed_page": 51,
+      "pdf_page": 54,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "First of all, everyone must ensure his own body hygiene. It is the first [li?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p052-b01",
+      "printed_page": 52,
+      "pdf_page": 55,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "UNREADABLE (top half of this line is cut off in the scan)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p052-b02",
+      "printed_page": 52,
+      "pdf_page": 55,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Hand hygiene: wash hands before and after eating, after using [toilet?] after, sneezing, etc.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p052-b03",
+      "printed_page": 52,
+      "pdf_page": 55,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Respiratory hygiene: prevent dirt and germs enter into the body [b?] using face masks properly.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p052-b04",
+      "printed_page": 52,
+      "pdf_page": 55,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?ood] hygiene: (Individual and family level)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p052-b05",
+      "printed_page": 52,
+      "pdf_page": 55,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Food hygiene develops immunity and prevents food and water [borne?] [?iseases]. It includes:",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p052-b06",
+      "printed_page": 52,
+      "pdf_page": 55,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Choice of food: Choose fresh meat and vegetables and avoid [fas?] foods.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p052-b07",
+      "printed_page": 52,
+      "pdf_page": 55,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Preparation of food: Practice healthy cooking techniques such [a?] baking, steaming, grilling etc.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p052-b08",
+      "printed_page": 52,
+      "pdf_page": 55,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Do not use half cooked food.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p052-b09",
+      "printed_page": 52,
+      "pdf_page": 55,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Storage of food: Store food in clean, well-covered container [a?] appropriate temperature. Do not use newspaper, unclean paper [an?] coloured plastic bags.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p052-b10",
+      "printed_page": 52,
+      "pdf_page": 55,
+      "part": "content",
+      "kind": "heading",
+      "text": "Environmental hygiene",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p052-b11",
+      "printed_page": 52,
+      "pdf_page": 55,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Keep houses, streets, parks and hospital's clean. Use waste disposal [bin?] at public places. Grow plants. Do not accumulate heaps of garbage [an?] stagnant water in any case.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p052-b12",
+      "printed_page": 52,
+      "pdf_page": 55,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Project - 1] Work in group, make posters /pamphlets/ placards/charts. Distribute them in your locality and make them understand their role in saving the society from infectious diseases.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p052-b13",
+      "printed_page": 52,
+      "pdf_page": 55,
+      "part": "content",
+      "kind": "figure",
+      "text": "PLEASE USE HAND SANITIZER AND WEAR A FACE MASK",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p053-b01",
+      "printed_page": 53,
+      "pdf_page": 56,
+      "part": "content",
+      "kind": "heading",
+      "text": "B. Immunity",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p053-b02",
+      "printed_page": 53,
+      "pdf_page": 56,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Immunity is the resistance or barrier against pathogens to protect [th?] body against infections and diseases.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p053-b03",
+      "printed_page": 53,
+      "pdf_page": 56,
+      "part": "content",
+      "kind": "heading",
+      "text": "3.4 Immunity and its Parts",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p053-b04",
+      "printed_page": 53,
+      "pdf_page": 56,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "There are three lines of defense making up two types of immune systems i.e. innate immune system and adaptive immune system. Here, we will discuss the immune system in detail.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p053-b05",
+      "printed_page": 53,
+      "pdf_page": 56,
+      "part": "content",
+      "kind": "heading",
+      "text": "3.4.1 Innate Immune System",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p053-b06",
+      "printed_page": 53,
+      "pdf_page": 56,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Innate immune system or immunity is the defense system with [whic?] [?ou] are born. It is non-specific i.e. cannot identify pathogens. Therefore, [?] [?esponds] and checks all the pathogens entering into the body. It has [tw?] [?arts] i.e.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p053-b07",
+      "printed_page": 53,
+      "pdf_page": 56,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Physical and chemical barriers-the first line of defense",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p053-b08",
+      "printed_page": 53,
+      "pdf_page": 56,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Response (white blood) cells-the second line of defense",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p053-b09",
+      "printed_page": 53,
+      "pdf_page": 56,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?] Physical Barriers- the First Line of Defense",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p053-b10",
+      "printed_page": 53,
+      "pdf_page": 56,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Physical barriers are the skin and chemical barriers secreted by [differen?] [?rgans] such as sweat, saliva, tears, sebum (body oil), mucous of [nasa?] [?avity], respiratory and digestive tract and micro-biota. Skin [mechanicall?] [?hecks] the pathogens while the mucous and secretions trap/hold them [?atural] micro-biota (microorganisms present in gastrointestinal tract) [ea?] [?hem] whereas, gastric secretions make the environment unsuitable to [liv?] [?or] pathogens by lowering the pH. Hence, they make the first line of [defens?] [?hat] physically prevent the pathogens from entering into the body.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p053-b11",
+      "printed_page": 53,
+      "pdf_page": 56,
+      "part": "content",
+      "kind": "heading",
+      "text": "Removal of Trapped Pathogens",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p053-b12",
+      "printed_page": 53,
+      "pdf_page": 56,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "It is necessary to remove the trapped pathogens. The task accomplishes",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p054-b01",
+      "printed_page": 54,
+      "pdf_page": 57,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "UNREADABLE (top half of this line is cut off in the scan)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p054-b02",
+      "printed_page": 54,
+      "pdf_page": 57,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "flushing of body fluid e.g. tearing, urination, bowel excretion, etc.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p054-b03",
+      "printed_page": 54,
+      "pdf_page": 57,
+      "part": "content",
+      "kind": "heading",
+      "text": "ii. Response cells-the second line of defense",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p054-b04",
+      "printed_page": 54,
+      "pdf_page": 57,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The pathogens that escape from the physical barriers are [ne?] encountered by the leucocytes (WBCs) and proteins. These are the [secon?] line of defense. Leucocytes engulf the pathogens through a [phenomen?] known as phagocytosis. The phagocytic cells are neutrophils, [macropha?] and dendritic cells. It is a complex process. Its summary is given in fig [3.?] Among all these cells, dendritic cells pick up the antigens (information [abo?] pathogen) and present them to T-lymphocytes in lymph nodes. That is [wh?] they are called antigen-presenting cells (APCs). Meanwhile, new [monocyte?] neutrophils, eosinophil and basophil reach to the reaction sites. As a [resu?] swelling, pain or redness occur, which is the localized response of [th?] infection.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p054-b05",
+      "printed_page": 54,
+      "pdf_page": 57,
+      "part": "content",
+      "kind": "figure",
+      "text": "T cell receptor / T cell / (4) The proteins, now carrying antigens, are released to the outer surface of the cell. / The dendritic cell (protein) presents antigens to T cells / (3) The antigens binds with proteins. / Protein / (2) Lysosome release digestive enzymes to digest pathogen and release antigens. / Vesicles / Pathogen / (1) Dendrites of a dendritic cell engulf pathogens, and place it into vesicle. — Fig. 3.7 A dendritic cell performing phagocytosis",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p055-b01",
+      "printed_page": 55,
+      "pdf_page": 58,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Some pathogens hide in other cells and escape from phagocytes.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p055-b02",
+      "printed_page": 55,
+      "pdf_page": 58,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?3].4.2 Adaptive immune system",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p055-b03",
+      "printed_page": 55,
+      "pdf_page": 58,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "In the lymph nodes, the dendritic cells hand over the [?athogenic] antigens to the T-cells. It initiates adaptive immune [?esponse] which is the third line of defense. Components of [?daptive] immunity are B-lymphocytes [?nd] T-lymphocytes. Adaptive [?mmunity] is pathogen specific. It can [?ecognise] the pathogens and respond [?ccordingly]. Adaptive response is of [?wo] types:",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p055-b04",
+      "printed_page": 55,
+      "pdf_page": 58,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Cell mediated immunity response",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p055-b05",
+      "printed_page": 55,
+      "pdf_page": 58,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Antibodies mediated immunity response",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p055-b06",
+      "printed_page": 55,
+      "pdf_page": 58,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Interesting information] Different Antigens / Different Antigens / Upper section of antibody is complementary to a specific antigen",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p055-b07",
+      "printed_page": 55,
+      "pdf_page": 58,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 3.8 Antigen-antibody specificity",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p055-b08",
+      "printed_page": 55,
+      "pdf_page": 58,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?] Cell mediated immunity response",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p055-b09",
+      "printed_page": 55,
+      "pdf_page": 58,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "In cell mediated immunity response, the T cells identify and kill the virus [?ontaining] (host) cells instead of killing the virus. Hence, eliminating the [?ances] of a virus to replicate. Thus, make a virus unable to cause infection.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p055-b10",
+      "printed_page": 55,
+      "pdf_page": 58,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?] Antibodies mediated immunity response",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p055-b11",
+      "printed_page": 55,
+      "pdf_page": 58,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "In antibody responses, the T-cells receive antigens from dendritic cells [?nd] activate B cells to secrete antibodies. Antibodies are proteins that bind [?nd] lock the antigens, make them unable to cause infections (Fig. 3.9).",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p055-b12",
+      "printed_page": 55,
+      "pdf_page": 58,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Some of these B-cells become memory cells. Memory B cells live in the [?ody] for a long time and respond quickly whenever the pathogen attacks [?gain]. It is now called Immunity.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p055-b13",
+      "printed_page": 55,
+      "pdf_page": 58,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "When the infection is gone, the immune system needs to be calm down.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p056-b01",
+      "printed_page": 56,
+      "pdf_page": 59,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "UNREADABLE (top half of this line is cut off in the scan)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p056-b02",
+      "printed_page": 56,
+      "pdf_page": 59,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "immune systems to save the healthy cells.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p056-b03",
+      "printed_page": 56,
+      "pdf_page": 59,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Adaptive immunity takes days or even weeks to become established hence, is called a delayed immunity.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p056-b04",
+      "printed_page": 56,
+      "pdf_page": 59,
+      "part": "content",
+      "kind": "heading",
+      "text": "Adaptive immunity develops over time",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p056-b05",
+      "printed_page": 56,
+      "pdf_page": 59,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Adaptive immunity develops in the body through two ways:",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p056-b06",
+      "printed_page": 56,
+      "pdf_page": 59,
+      "part": "content",
+      "kind": "list_item",
+      "text": "a. By exposing to pathogens: Exposure/attck of pathogen develops antibodies that stay longer in the body. For example, in case of measles.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p056-b07",
+      "printed_page": 56,
+      "pdf_page": 59,
+      "part": "content",
+      "kind": "list_item",
+      "text": "b. Through vaccination which triggers the adaptive immunity. That is the reason the children having vaccines of polio, measles, etc. do not develop these diseases.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p056-b08",
+      "printed_page": 56,
+      "pdf_page": 59,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "And, once you have chicken pox you would never have it again in [yo?] life time.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p056-b09",
+      "printed_page": 56,
+      "pdf_page": 59,
+      "part": "content",
+      "kind": "figure",
+      "text": "[?] / Virus-infected host cell / innate immune responses + Virus / (a) antibody response / (b) cell-medicated response / B cell / T cell / antibody / dead virus infected [ce?] — Fig. 3.9 Types of adaptive immunity (a) cell mediated immunity (b) antibody mediated immunity",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p056-b10",
+      "printed_page": 56,
+      "pdf_page": 59,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Learn more] Click the following link and learn about immunity and lines of defenses https://bit.ly/3ReCn4n To boost immune system, click the following link: https://bit.ly/3E0JZ7A",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p057-b01",
+      "printed_page": 57,
+      "pdf_page": 60,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Supervised Activity] [?ill] a container with sand. In the sand, place medium-sized pieces of paper, dry pasta, [?om-poms] etc. Use two differently sized tweezers, a small tweezer and a large one, for [?his] activity. Ask students to come one by one and use the small tweezers to try and [?ick] up any of the different things in the sand (paper, pasta etc.) with their eyes [?losed]. After that, repeat the activity but with the bigger tweezers and with the [?tudent's] eyes open. Compare the difficulty and ease of picking up the material before [?nd] after with the reaction of the human body to pathogens before and after [?eveloping] antibodies.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p057-b02",
+      "printed_page": 57,
+      "pdf_page": 60,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?3].4.3 Passive immunity",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p057-b03",
+      "printed_page": 57,
+      "pdf_page": 60,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Passive immunity is short-lived immunity. It develops when a person [?ceives] antibodies externally rather than producing them inside the body's [?mune] system. The immunity of a newborn is also termed passive [?munity]. It disappears after six months. Vaccinations against coronavirus [?ovide] passive immunity.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p057-b04",
+      "printed_page": 57,
+      "pdf_page": 60,
+      "part": "content",
+      "kind": "figure",
+      "text": "[?ody] Immunity → Innate / Adaptive / Passive",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p057-b05",
+      "printed_page": 57,
+      "pdf_page": 60,
+      "part": "content",
+      "kind": "figure",
+      "text": "Innate: Pathogen non-specific / Quick response / Present at the time of birth",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p057-b06",
+      "printed_page": 57,
+      "pdf_page": 60,
+      "part": "content",
+      "kind": "figure",
+      "text": "Adaptive: Pathogen specific / Delayed response / Stay for longer / Develops with time",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p057-b07",
+      "printed_page": 57,
+      "pdf_page": 60,
+      "part": "content",
+      "kind": "figure",
+      "text": "Passive: Borrowed / Short lived",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p057-b08",
+      "printed_page": 57,
+      "pdf_page": 60,
+      "part": "content",
+      "kind": "figure",
+      "text": "First line of defense: Physical barriers / Chemical barrier / Microbiota",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p057-b09",
+      "printed_page": 57,
+      "pdf_page": 60,
+      "part": "content",
+      "kind": "figure",
+      "text": "2nd line of defense: Neutrophils / Basophil / Eosinophil / Macrophage / Dendritic cells / Proteins",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p057-b10",
+      "printed_page": 57,
+      "pdf_page": 60,
+      "part": "content",
+      "kind": "figure",
+      "text": "3rd line of defense: B- Lymphocytes / T-Lymphocytes / Antibodies / Memory cells",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p057-b11",
+      "printed_page": 57,
+      "pdf_page": 60,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 3.10 Summary of immune system",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p058-b01",
+      "printed_page": 58,
+      "pdf_page": 61,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX [?] (heading cut off at the top of the scan)] Make cloth masks and face shields with the help of students.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p058-b02",
+      "printed_page": 58,
+      "pdf_page": 61,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Project - 2 Immunity builder foods] Make a logbook of all the healthy foods you take to build your immunity.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p058-b03",
+      "printed_page": 58,
+      "pdf_page": 61,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Independent Activity # 4] Ask students to research and bring possible things that can help to enhance [th?] immunity of the body. These things can be used externally (masks, sanitizers) [an?] internally (medicines, supplements). Discuss the functions of each thing with [whol?] class.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p058-b04",
+      "printed_page": 58,
+      "pdf_page": 61,
+      "part": "content",
+      "kind": "heading",
+      "text": "3.5 Parts of the Immune System",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p058-b05",
+      "printed_page": 58,
+      "pdf_page": 61,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The immune system consists of many parts that work together to defend the body against pathogens. The primary parts of the immune system include bone marrow, thymus and lymph nodes. The bone marrow is the pulp of the bone. All the blood cells (including T and B lymphocytes) develop in the bone marrow. B-lymphocytes mature here, while T-lymphocytes travel to the thymus.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p058-b06",
+      "printed_page": 58,
+      "pdf_page": 61,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The thymus is a bi-lobed gland located above the heart, behind the sternum and between the lungs. It is a place",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p058-b07",
+      "printed_page": 58,
+      "pdf_page": 61,
+      "part": "content",
+      "kind": "figure",
+      "text": "Tonsils / Thymus / Lymph nodes / Spleen / GALT / Bone marrow — Fig. 3.11 Parts of immune system",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p059-b01",
+      "printed_page": 59,
+      "pdf_page": 62,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?here] T-lymphocytes become mature.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p059-b02",
+      "printed_page": 59,
+      "pdf_page": 62,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "After the maturation of T and B lymphocytes, they travel to the lymph [?des] and spleen where they remain until the immune system is activated.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p059-b03",
+      "printed_page": 59,
+      "pdf_page": 62,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Lymph nodes are small bean-shaped tissues found along the [?mphatic] vessels. They perform two functions:",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p059-b04",
+      "printed_page": 59,
+      "pdf_page": 62,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Check the fluid of lymph arriving at each node for pathogens.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p059-b05",
+      "printed_page": 59,
+      "pdf_page": 62,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Eliminate pathogens before they can cause any damage to the body.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p059-b06",
+      "printed_page": 59,
+      "pdf_page": 62,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The spleen is located in the upper left area of the abdomen. Spleen [?ters] the blood for damaged red blood cells that are broken down by [?acrophages]. The spleen serves as a storage unit for platelets and white [?ood] cells as well.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p059-b07",
+      "printed_page": 59,
+      "pdf_page": 62,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "In addition, Mucosal Associated lymphoid tissues (MALTs) and Gut [?sociated] lymphoid tissues (GALTs) play a vital role in the immune system, [?ALTs] are lymphoid tissues found where mucosa is present, such as the [?testines], eyes, nose, skin and mouth. They contain lymphocytes and [?acrophages] that defend against pathogens attempting to enter from [?tside] the body. GALTs are found in the gastro-intestinal tract. The tonsils [?n] stop germs entering the body through the mouth or the nose.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p059-b08",
+      "printed_page": 59,
+      "pdf_page": 62,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?3].6 Vaccines",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p059-b09",
+      "printed_page": 59,
+      "pdf_page": 62,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "We know that our immune system develops antibodies [?ainst] pathogens that remain in the body for a long time. [?ccines] serve the same purpose. Vaccines are weakened, [?active] (non-dangerous) pathogens or their fragments, [?oteins] or antigens, etc. As the pathogens or their parts are [?ade] weekend, they are unable to cause infection. However, they activate [?e] immune system and develop antibodies against it. Whenever a real [?thogen] enters into the body, the antibodies developed as a result of",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p060-b01",
+      "printed_page": 60,
+      "pdf_page": 63,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "UNREADABLE (a line is cut off at the top of the scan)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p060-b02",
+      "printed_page": 60,
+      "pdf_page": 63,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "from infection. Some vaccines remain effective for life time such as polio and mumps, while others develop a short lived immunity e.g. tetanus (5 years), whooping cough (4-6 years), [diphtheri?] [?around] 10 years) etc. A vaccine can be made using various approaches. [?] few are in the given table below.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p060-b03",
+      "printed_page": 60,
+      "pdf_page": 63,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX [?] (heading cut off at the top of the scan)] Smallpox was the first infectious disease of humans to have been eradicated by vaccination.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p060-b04",
+      "printed_page": 60,
+      "pdf_page": 63,
+      "part": "content",
+      "kind": "table",
+      "text": "Table 3.5: Approaches to prepare vaccines",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p060-b05",
+      "printed_page": 60,
+      "pdf_page": 63,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| No. | Approach/strategy | Description | Example |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p060-b06",
+      "printed_page": 60,
+      "pdf_page": 63,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| 1 | Weaken the virus | Viruses are made too weak to reproduce in the body. However, they are enough to trigger the immune response. | Measles, mumps, [chicke?] pox, polio, influenza |",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p060-b07",
+      "printed_page": 60,
+      "pdf_page": 63,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| 2 | Inactivate the virus | Virus are completely killed, so they do not reproduce at all. However, trigger the immune response. | Hepatitis -A, Rabies |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p060-b08",
+      "printed_page": 60,
+      "pdf_page": 63,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| 3 | Use part of protein of a virus | Instead of whole virus, a part of it, generally protein is used to trigger the immune response. Such vaccines need more than two doses. | Hepatitis – B, a-type [o?] influenza vaccine |",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p060-b09",
+      "printed_page": 60,
+      "pdf_page": 63,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| 4 | Use toxin of the bacteria | Toxin released by some of the bacteria is made inactivated (now called toxoid), hence it no longer cause disease. | Diphtheria, tetanus |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p060-b10",
+      "printed_page": 60,
+      "pdf_page": 63,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| 5 | Use part of the bacteria | Sugar coating (polysaccharide) of the bacteria is used to develop antibodies against it. | Pneumococcal, meningococcal influenza type - B |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p060-b11",
+      "printed_page": 60,
+      "pdf_page": 63,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| 6 | Using genetic information | Genetic code of the virus is provided to the person. Using the information, the vaccinated person makes virus proteins and then develop immunity against it. | COVID-19 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p060-b12",
+      "printed_page": 60,
+      "pdf_page": 63,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| 7 | Vector virus vaccine | In this approach, genetic information of threating virus is put into another virus who is already weakened to replicate. | Adenovirus, a type [o?] COVID-19 |",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p061-b01",
+      "printed_page": 61,
+      "pdf_page": 64,
+      "part": "key_points",
+      "kind": "heading",
+      "text": "Key Points",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p061-b02",
+      "printed_page": 61,
+      "pdf_page": 64,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "A complex network of cells, tissues, organs that helps the body fight infections and other diseases is called immune system.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p061-b03",
+      "printed_page": 61,
+      "pdf_page": 64,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Virus, bacteria, fungi, worms, etc. are some pathogens.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p061-b04",
+      "printed_page": 61,
+      "pdf_page": 64,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Hepatitis, Covid-19, dengue, typhoid, etc. are infectious diseases.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p061-b05",
+      "printed_page": 61,
+      "pdf_page": 64,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "We should observe cleanliness, and use mask to avoid infectious diseases.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p061-b06",
+      "printed_page": 61,
+      "pdf_page": 64,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "White blood cells, also called leukocytes, play an important role in the immune system.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p061-b07",
+      "printed_page": 61,
+      "pdf_page": 64,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "First line of defense prevents pathogens enter into the body.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p061-b08",
+      "printed_page": 61,
+      "pdf_page": 64,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Second line of defense fights against all types of pathogens. It is called innate immunity.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p061-b09",
+      "printed_page": 61,
+      "pdf_page": 64,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Third line of defense is pathogen specific. It is called adaptive immunity.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p061-b10",
+      "printed_page": 61,
+      "pdf_page": 64,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Vaccines develop adaptive immunity.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p061-b11",
+      "printed_page": 61,
+      "pdf_page": 64,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "Exercise",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p061-b12",
+      "printed_page": 61,
+      "pdf_page": 64,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "A Choose the correct option against each statement.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p061-b13",
+      "printed_page": 61,
+      "pdf_page": 64,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "1. Which of the following is both a phagocyte and an antigen-presenting cell? a. RBC b. Eosinophil c. Neutrophil d. Macrophage",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p061-b14",
+      "printed_page": 61,
+      "pdf_page": 64,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "2. Foreign particles circulating in the blood are filtered by the: a. spleen b. lymph nodes c. MALT d. Lymph",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p061-b15",
+      "printed_page": 61,
+      "pdf_page": 64,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "3. A toothbrush from a child with coronavirus is likely to be contaminated with the COVID-19 virus. What is the toothbrush called? a. Parasite b. host c. pathogen d. vector",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p061-b16",
+      "printed_page": 61,
+      "pdf_page": 64,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "4. Maturation of T- cells takes place in: a. bone marrow b. lymph nodes c. thymus d. spleen",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p061-b17",
+      "printed_page": 61,
+      "pdf_page": 64,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "5. The second line of defense helps to: a. stop pathogens before they cause infection. b. fight small pathogens only c. fight all pathogens d. remember pathogens",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p062-b01",
+      "printed_page": 62,
+      "pdf_page": 65,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?6.] A special feature of adaptive immunity is: a. quick response b. to distinguish good and bad microorganisms c. to distinguish virus and protozoans d. remove all information about the pathogen",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p062-b02",
+      "printed_page": 62,
+      "pdf_page": 65,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?7.] Antibody-stimulating cells are produced by: a. interacting with a virus b. interacting with a bacteria c. interacting with a t-helper cell d. interacting with a tumor cell",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p062-b03",
+      "printed_page": 62,
+      "pdf_page": 65,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?8.] Antibodies are: a. phagocytic cells b. dendritic cells c. proteins d. carbohydrates",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p062-b04",
+      "printed_page": 62,
+      "pdf_page": 65,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?9.] Vaccines contain antigens to develop: a. first line of defense b. innate immunity c. adaptive immunity d. combined immunity",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p062-b05",
+      "printed_page": 62,
+      "pdf_page": 65,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?0.] Which of the following cell of the immune system do not perform phagocytosis? a. Macrophage b. Neutrophil c. Eosinophil d. Basophil",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p062-b06",
+      "printed_page": 62,
+      "pdf_page": 65,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?1.] The branch of biology, which involves the study of immune system in all organisms, is called: a. Zoology b. Microbiology c. Immunology d. Biotechnology",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p062-b07",
+      "printed_page": 62,
+      "pdf_page": 65,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?2.] Which of the following is a barrier against pathogens provided by the skin? a. high pH b. mucus c. tears d. desiccation",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p062-b08",
+      "printed_page": 62,
+      "pdf_page": 65,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "B Answer the following questions briefly.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p062-b09",
+      "printed_page": 62,
+      "pdf_page": 65,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?1.] Differentiate between: a. Antigens and antibodies b. Specific and non-specific immunity c. Infectious and non-infectious diseases d. Cell-mediated and antibody-mediated immunity response",
+      "has_gaps": true
+    },
+    {
+      "id": "ch03-p063-b01",
+      "printed_page": 63,
+      "pdf_page": 66,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "2. What are the cellular components of the adaptive immune system?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p063-b02",
+      "printed_page": 63,
+      "pdf_page": 66,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "3. How do innate and adaptive immune systems work together?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p063-b03",
+      "printed_page": 63,
+      "pdf_page": 66,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "4. Draw a flow sheet to show the working of vaccines.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p063-b04",
+      "printed_page": 63,
+      "pdf_page": 66,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "5. Why the leukocytes are called the second line of defense?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p063-b05",
+      "printed_page": 63,
+      "pdf_page": 66,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "6. Mr. and Mrs. Ali are going for Hajj this year. They are asked by the hajj ministry to get vaccinated. Why is it important for the couple to get immunized before the pilgrimage?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p063-b06",
+      "printed_page": 63,
+      "pdf_page": 66,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "7. a. Define phagocytosis. b. Enlist the phagocytic cells",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p063-b07",
+      "printed_page": 63,
+      "pdf_page": 66,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "8. Make a list of pathogens. Give examples.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p063-b08",
+      "printed_page": 63,
+      "pdf_page": 66,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "9. What are the roles of following phagocytes in the innate immune system? (Neutrophils, macrophages, basophils)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p063-b09",
+      "printed_page": 63,
+      "pdf_page": 66,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "10. How is an inflammatory response made?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p063-b10",
+      "printed_page": 63,
+      "pdf_page": 66,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "11. Give preventive measures for: a. Hepatitis b. Typhoid c. Dengue",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p063-b11",
+      "printed_page": 63,
+      "pdf_page": 66,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "12. Why is it important to have T-lymphocytes with different receptors?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p063-b12",
+      "printed_page": 63,
+      "pdf_page": 66,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "13. Describe and compare the types of immunity.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p063-b13",
+      "printed_page": 63,
+      "pdf_page": 66,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "14. Relate the cause and effect in the contraction of an infection.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p063-b14",
+      "printed_page": 63,
+      "pdf_page": 66,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "15. Define immune system.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p063-b15",
+      "printed_page": 63,
+      "pdf_page": 66,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "C Answer the following questions in detail.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p063-b16",
+      "printed_page": 63,
+      "pdf_page": 66,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "1. Describe the ways, the body prevents pathogens from getting in.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p063-b17",
+      "printed_page": 63,
+      "pdf_page": 66,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "2. Which tests one will conduct to diagnose: a. Dengue b. Hepatitis c. Corona virus",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p063-b18",
+      "printed_page": 63,
+      "pdf_page": 66,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "3. Describe a few strategies to make a vaccine.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p063-b19",
+      "printed_page": 63,
+      "pdf_page": 66,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "4. Explain the various defenses body has against pathogens.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch03-p063-b20",
+      "printed_page": 63,
+      "pdf_page": 66,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "5. Describe the contraction of a typhoid and corona.",
+      "has_gaps": false
+    }
+  ]
+}

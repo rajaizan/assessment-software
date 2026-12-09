@@ -1,0 +1,10 @@
+Immunity is the ability of the human body to fight against diseases. [Th?] organ system that develops immunity is called the immune system. [Th?] immune system consists of specialized cells such as lymphocytes, [an?] leukocytes, tissues such as lymph, and organs such as the spleen, [thymu?] bone marrow, etc. In this chapter, we will study components and working [?] immune system, we will also discuss causes, and prevention of [infectio?] diseases etc.
+## A. Diseases
+## 3.1 Pathogens and Their Types
+Pathogens are disease causing organisms. They are viruses, some bacteria, fungi, parasites, and worms.
+## 1. Virus
+Viruses are the smallest pathogenic organisms. They are [cosmopolit?] i.e. found everywhere. Viruses need a living body or cell of an organism [t?] reproduce and survive, which is called a host. Outside the host's body, [?] virus cannot survive. Some viruses are corona virus, tobacco mosaic [viru?] bacteriophage, adeno-virus, etc. They have different shapes.
+[FIG] (a) Round shape of corona-virus / (b) Rod shape of tobacco mosaic virus / (c) Tadpole shape of bacteriophage virus / (d) Polyhedral shape of adeno-virus — Fig. 3.1 Different shapes and types of viruses
+[TABLE] Table 3.1: Diseases caused by viruses
+| Pathogens | Disease | Symptoms | Mode of transmission |
+| Viruses | COVID-19 | Fever, dry cough, tiredness, shortness of breath | Through air, cough, sneeze and contaminated surfaces |

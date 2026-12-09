@@ -1,0 +1,17 @@
+## Key Points
+- A complex network of cells, tissues, organs that helps the body fight infections and other diseases is called immune system.
+- Virus, bacteria, fungi, worms, etc. are some pathogens.
+- Hepatitis, Covid-19, dengue, typhoid, etc. are infectious diseases.
+- We should observe cleanliness, and use mask to avoid infectious diseases.
+- White blood cells, also called leukocytes, play an important role in the immune system.
+- First line of defense prevents pathogens enter into the body.
+- Second line of defense fights against all types of pathogens. It is called innate immunity.
+- Third line of defense is pathogen specific. It is called adaptive immunity.
+- Vaccines develop adaptive immunity.
+## Exercise
+## A Choose the correct option against each statement.
+- 1. Which of the following is both a phagocyte and an antigen-presenting cell? a. RBC b. Eosinophil c. Neutrophil d. Macrophage
+- 2. Foreign particles circulating in the blood are filtered by the: a. spleen b. lymph nodes c. MALT d. Lymph
+- 3. A toothbrush from a child with coronavirus is likely to be contaminated with the COVID-19 virus. What is the toothbrush called? a. Parasite b. host c. pathogen d. vector
+- 4. Maturation of T- cells takes place in: a. bone marrow b. lymph nodes c. thymus d. spleen
+- 5. The second line of defense helps to: a. stop pathogens before they cause infection. b. fight small pathogens only c. fight all pathogens d. remember pathogens

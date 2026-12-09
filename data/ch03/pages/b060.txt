@@ -1,0 +1,12 @@
+UNREADABLE (a line is cut off at the top of the scan)
+from infection. Some vaccines remain effective for life time such as polio and mumps, while others develop a short lived immunity e.g. tetanus (5 years), whooping cough (4-6 years), [diphtheri?] [?around] 10 years) etc. A vaccine can be made using various approaches. [?] few are in the given table below.
+[BOX [?] (heading cut off at the top of the scan)] Smallpox was the first infectious disease of humans to have been eradicated by vaccination.
+[TABLE] Table 3.5: Approaches to prepare vaccines
+| No. | Approach/strategy | Description | Example |
+| 1 | Weaken the virus | Viruses are made too weak to reproduce in the body. However, they are enough to trigger the immune response. | Measles, mumps, [chicke?] pox, polio, influenza |
+| 2 | Inactivate the virus | Virus are completely killed, so they do not reproduce at all. However, trigger the immune response. | Hepatitis -A, Rabies |
+| 3 | Use part of protein of a virus | Instead of whole virus, a part of it, generally protein is used to trigger the immune response. Such vaccines need more than two doses. | Hepatitis – B, a-type [o?] influenza vaccine |
+| 4 | Use toxin of the bacteria | Toxin released by some of the bacteria is made inactivated (now called toxoid), hence it no longer cause disease. | Diphtheria, tetanus |
+| 5 | Use part of the bacteria | Sugar coating (polysaccharide) of the bacteria is used to develop antibodies against it. | Pneumococcal, meningococcal influenza type - B |
+| 6 | Using genetic information | Genetic code of the virus is provided to the person. Using the information, the vaccinated person makes virus proteins and then develop immunity against it. | COVID-19 |
+| 7 | Vector virus vaccine | In this approach, genetic information of threating virus is put into another virus who is already weakened to replicate. | Adenovirus, a type [o?] COVID-19 |

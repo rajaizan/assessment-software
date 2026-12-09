@@ -1,0 +1,13 @@
+Some pathogens hide in other cells and escape from phagocytes.
+## [?3].4.2 Adaptive immune system
+In the lymph nodes, the dendritic cells hand over the [?athogenic] antigens to the T-cells. It initiates adaptive immune [?esponse] which is the third line of defense. Components of [?daptive] immunity are B-lymphocytes [?nd] T-lymphocytes. Adaptive [?mmunity] is pathogen specific. It can [?ecognise] the pathogens and respond [?ccordingly]. Adaptive response is of [?wo] types:
+- Cell mediated immunity response
+- Antibodies mediated immunity response
+[BOX Interesting information] Different Antigens / Different Antigens / Upper section of antibody is complementary to a specific antigen
+[FIG] Fig. 3.8 Antigen-antibody specificity
+## [?] Cell mediated immunity response
+In cell mediated immunity response, the T cells identify and kill the virus [?ontaining] (host) cells instead of killing the virus. Hence, eliminating the [?ances] of a virus to replicate. Thus, make a virus unable to cause infection.
+## [?] Antibodies mediated immunity response
+In antibody responses, the T-cells receive antigens from dendritic cells [?nd] activate B cells to secrete antibodies. Antibodies are proteins that bind [?nd] lock the antigens, make them unable to cause infections (Fig. 3.9).
+Some of these B-cells become memory cells. Memory B cells live in the [?ody] for a long time and respond quickly whenever the pathogen attacks [?gain]. It is now called Immunity.
+When the infection is gone, the immune system needs to be calm down.

@@ -1,0 +1,1490 @@
+{
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "ch03-q001",
+      "chapter": 3,
+      "type": "mcq",
+      "text": "Which of the following is both a phagocyte and an antigen-presenting cell?",
+      "options": [
+        "RBC",
+        "Eosinophil",
+        "Neutrophil",
+        "Macrophage"
+      ],
+      "answer": "Macrophage",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-23"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 61,
+      "answer_sources": [
+        {
+          "page": 57,
+          "excerpt": "2nd line of defense: Neutrophils / Basophil / Eosinophil / Macrophage / Dendritic cells / Proteins"
+        },
+        {
+          "page": 54,
+          "excerpt": "they are called antigen-presenting cells (APCs)"
+        }
+      ],
+      "not_in_book": {
+        "note": "The chapter lists macrophages among the phagocytic cells (Fig. 3.10, page 57; the word is cut at the right edge of page 54) but names only dendritic cells as antigen-presenting cells (page 54). Macrophages are both phagocytes and antigen-presenting cells; RBCs are neither, and neutrophils and eosinophils are not counted as antigen-presenting cells.",
+        "sources": [
+          {
+            "title": "Wikipedia: Macrophage (professional phagocytes and professional antigen presenting cells)",
+            "url": "https://en.wikipedia.org/wiki/Macrophage"
+          },
+          {
+            "title": "MSD Manual: Innate Immunity (macrophages ingest bacteria and help T cells recognize invaders)",
+            "url": "https://www.msdmanuals.com/home/immune-disorders/biology-of-the-immune-system/innate-immunity"
+          }
+        ]
+      },
+      "review_status": "approved",
+      "review_note": "Answer not stated in the chapter; checked online by Claude (ADR 0008), 2026-12-08"
+    },
+    {
+      "id": "ch03-q002",
+      "chapter": 3,
+      "type": "mcq",
+      "text": "Foreign particles circulating in the blood are filtered by the:",
+      "options": [
+        "spleen",
+        "lymph nodes",
+        "MALT",
+        "Lymph"
+      ],
+      "answer": "spleen",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-23"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 61,
+      "answer_sources": [
+        {
+          "page": 59,
+          "excerpt": "the blood for damaged red blood cells that are broken down by"
+        },
+        {
+          "page": 59,
+          "excerpt": "The spleen serves as a storage unit for platelets and white"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q003",
+      "chapter": 3,
+      "type": "mcq",
+      "text": "A toothbrush from a child with coronavirus is likely to be contaminated with the COVID-19 virus. What is the toothbrush called?",
+      "options": [
+        "Parasite",
+        "host",
+        "pathogen",
+        "vector"
+      ],
+      "answer": "vector",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-27",
+        "S-07-A-22"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 61,
+      "answer_sources": [],
+      "not_in_book": {
+        "note": "The chapter never calls a contaminated object a vector; page 45 (Table 3.4) uses vector for insects that carry disease. A contaminated object such as a toothbrush is a fomite, also called a passive vector; vector is the only option that fits (parasite, host and pathogen do not).",
+        "sources": [
+          {
+            "title": "Wikipedia: Fomite (also called passive vector)",
+            "url": "https://en.wikipedia.org/wiki/Fomite"
+          },
+          {
+            "title": "Merriam-Webster: fomite",
+            "url": "https://www.merriam-webster.com/dictionary/fomite"
+          }
+        ]
+      },
+      "review_status": "approved",
+      "review_note": "Answer not stated in the chapter; checked online by Claude (ADR 0008)"
+    },
+    {
+      "id": "ch03-q004",
+      "chapter": 3,
+      "type": "mcq",
+      "text": "Maturation of T- cells takes place in:",
+      "options": [
+        "bone marrow",
+        "lymph nodes",
+        "thymus",
+        "spleen"
+      ],
+      "answer": "thymus",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-23"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 61,
+      "answer_sources": [
+        {
+          "page": 58,
+          "excerpt": "while T-lymphocytes travel to the thymus."
+        },
+        {
+          "page": 59,
+          "excerpt": "T-lymphocytes become mature."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q005",
+      "chapter": 3,
+      "type": "mcq",
+      "text": "The second line of defense helps to:",
+      "options": [
+        "stop pathogens before they cause infection.",
+        "fight small pathogens only",
+        "fight all pathogens",
+        "remember pathogens"
+      ],
+      "answer": "fight all pathogens",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-20"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 61,
+      "answer_sources": [
+        {
+          "page": 61,
+          "excerpt": "Second line of defense fights against all types of pathogens."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q006",
+      "chapter": 3,
+      "type": "mcq",
+      "text": "A special feature of adaptive immunity is:",
+      "options": [
+        "quick response",
+        "to distinguish good and bad microorganisms",
+        "to distinguish virus and protozoans",
+        "remove all information about the pathogen"
+      ],
+      "answer": "to distinguish virus and protozoans",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-21"
+      ],
+      "cognitive_level": "Knowledge",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 62,
+      "answer_sources": [
+        {
+          "page": 61,
+          "excerpt": "Third line of defense is pathogen specific. It is called adaptive immunity."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Question line typed by Izan (2026-12-08); answer checked by Claude against pages 53, 55, 57, 61"
+    },
+    {
+      "id": "ch03-q007",
+      "chapter": 3,
+      "type": "mcq",
+      "text": "Antibody-stimulating cells are produced by:",
+      "options": [
+        "interacting with a virus",
+        "interacting with a bacteria",
+        "interacting with a t-helper cell",
+        "interacting with a tumor cell"
+      ],
+      "answer": "interacting with a t-helper cell",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-23"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 62,
+      "answer_sources": [
+        {
+          "page": 55,
+          "excerpt": "the T-cells receive antigens from dendritic cells"
+        },
+        {
+          "page": 55,
+          "excerpt": "activate B cells to secrete antibodies."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q008",
+      "chapter": 3,
+      "type": "mcq",
+      "text": "Antibodies are:",
+      "options": [
+        "phagocytic cells",
+        "dendritic cells",
+        "proteins",
+        "carbohydrates"
+      ],
+      "answer": "proteins",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-23"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 62,
+      "answer_sources": [
+        {
+          "page": 55,
+          "excerpt": "Antibodies are proteins that bind"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q009",
+      "chapter": 3,
+      "type": "mcq",
+      "text": "Vaccines contain antigens to develop:",
+      "options": [
+        "first line of defense",
+        "innate immunity",
+        "adaptive immunity",
+        "combined immunity"
+      ],
+      "answer": "adaptive immunity",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-24"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 62,
+      "answer_sources": [
+        {
+          "page": 61,
+          "excerpt": "Vaccines develop adaptive immunity."
+        },
+        {
+          "page": 56,
+          "excerpt": "Through vaccination which triggers the adaptive immunity."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q010",
+      "chapter": 3,
+      "type": "mcq",
+      "text": "Which of the following cell of the immune system do not perform phagocytosis?",
+      "options": [
+        "Macrophage",
+        "Neutrophil",
+        "Eosinophil",
+        "Basophil"
+      ],
+      "answer": "Basophil",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-23"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 62,
+      "answer_sources": [
+        {
+          "page": 54,
+          "excerpt": "neutrophils, eosinophil and basophil reach to the reaction sites."
+        },
+        {
+          "page": 57,
+          "excerpt": "2nd line of defense: Neutrophils / Basophil / Eosinophil / Macrophage / Dendritic cells / Proteins"
+        }
+      ],
+      "not_in_book": {
+        "note": "The chapter names neutrophils, macrophages and dendritic cells as phagocytic cells (page 54) and never says which cell does not perform phagocytosis. Basophils do not ingest foreign cells, while eosinophils can ingest bacteria, so basophil is the answer. (Exercise B9 calls basophils phagocytes; the book is not consistent.)",
+        "sources": [
+          {
+            "title": "MSD Manual: Innate Immunity (basophils do not ingest foreign cells; eosinophils can ingest bacteria)",
+            "url": "https://www.msdmanuals.com/home/immune-disorders/biology-of-the-immune-system/innate-immunity"
+          }
+        ]
+      },
+      "review_status": "approved",
+      "review_note": "Answer not stated in the chapter; checked online by Claude (ADR 0008), 2026-12-08"
+    },
+    {
+      "id": "ch03-q011",
+      "chapter": 3,
+      "type": "mcq",
+      "text": "The branch of biology, which involves the study of immune system in all organisms, is called:",
+      "options": [
+        "Zoology",
+        "Microbiology",
+        "Immunology",
+        "Biotechnology"
+      ],
+      "answer": "Immunology",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-23"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 62,
+      "answer_sources": [
+        {
+          "page": 61,
+          "excerpt": "A complex network of cells, tissues, organs that helps the body fight infections and other diseases is called immune system."
+        }
+      ],
+      "not_in_book": {
+        "note": "The chapter never names the branch of biology that studies the immune system. Immunology is the study of immune systems in all organisms.",
+        "sources": [
+          {
+            "title": "Wikipedia: Immunology (branch of biology and medicine that covers the study of immune systems in all organisms)",
+            "url": "https://en.wikipedia.org/wiki/Immunology"
+          },
+          {
+            "title": "BYJU'S: Immunology",
+            "url": "https://byjus.com/biology/immunology/"
+          }
+        ]
+      },
+      "review_status": "approved",
+      "review_note": "Answer not stated in the chapter; checked online by Claude (ADR 0008), 2026-12-08"
+    },
+    {
+      "id": "ch03-q012",
+      "chapter": 3,
+      "type": "mcq",
+      "text": "Which of the following is a barrier against pathogens provided by the skin?",
+      "options": [
+        "high pH",
+        "mucus",
+        "tears",
+        "desiccation"
+      ],
+      "answer": "desiccation",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-20"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 62,
+      "answer_sources": [
+        {
+          "page": 53,
+          "excerpt": "Physical barriers are the skin and chemical barriers secreted by"
+        }
+      ],
+      "not_in_book": {
+        "note": "The chapter says the skin is a physical barrier that mechanically checks pathogens (page 53) but never says how. Skin kills pathogens by desiccation (drying) and its acidity (low pH, so 'high pH' is wrong); mucus and tears come from other organs, not the skin. A previous owner inked 'mucus', which is wrong.",
+        "sources": [
+          {
+            "title": "LibreTexts Microbiology 11.2B: Physical and Chemical Barriers (pathogens are killed on the skin by desiccation and acidity)",
+            "url": "https://bio.libretexts.org/Bookshelves/Microbiology/Microbiology_(Boundless)/11%3A_Immunology/11.02%3A_The_Innate_Immune_Response/11.2B%3A_Physical_and_Chemical_Barriers"
+          }
+        ]
+      },
+      "review_status": "approved",
+      "review_note": "Answer not stated in the chapter; checked online by Claude (ADR 0008), 2026-12-08"
+    },
+    {
+      "id": "ch03-q101",
+      "chapter": 3,
+      "type": "short",
+      "text": "Differentiate between: a. Antigens and antibodies b. Specific and non-specific immunity c. Infectious and non-infectious diseases d. Cell-mediated and antibody-mediated immunity response",
+      "options": [],
+      "answer": "a. Antigens are the information about a pathogen; dendritic cells pick them up and present them to T-lymphocytes. Antibodies are proteins made by B cells that bind and lock the antigens, so they cannot cause infection. b. Non-specific (innate) immunity is the defense system we are born with; it cannot identify pathogens and checks all pathogens entering the body. Specific (adaptive) immunity is pathogen specific; it can identify each pathogen and respond to it. c. Infectious diseases are caused by pathogens, directly or indirectly; non-infectious diseases are not caused by pathogens. d. In cell-mediated immunity response, T cells identify and kill the virus containing (host) cells. In antibody-mediated immunity response, T-cells activate B cells to secrete antibodies that bind and lock the antigens.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-A-23",
+        "S-07-A-21",
+        "S-07-A-22"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 62,
+      "answer_sources": [
+        {
+          "page": 54,
+          "excerpt": "dendritic cells pick up the antigens (information"
+        },
+        {
+          "page": 55,
+          "excerpt": "Antibodies are proteins that bind"
+        },
+        {
+          "page": 53,
+          "excerpt": "It is non-specific i.e. cannot identify pathogens."
+        },
+        {
+          "page": 55,
+          "excerpt": "is pathogen specific. It can"
+        },
+        {
+          "page": 45,
+          "excerpt": "diseases caused by pathogens, directly or indirectly are"
+        },
+        {
+          "page": 55,
+          "excerpt": "In cell mediated immunity response, the T cells identify and kill the virus"
+        },
+        {
+          "page": 55,
+          "excerpt": "activate B cells to secrete antibodies."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q102",
+      "chapter": 3,
+      "type": "short",
+      "text": "What are the cellular components of the adaptive immune system?",
+      "options": [],
+      "answer": "The cellular components of the adaptive immune system are B-lymphocytes and T-lymphocytes. B cells secrete antibodies and some B-cells become memory cells (third line of defense: B-lymphocytes, T-lymphocytes, antibodies, memory cells).",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-A-23"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 63,
+      "answer_sources": [
+        {
+          "page": 55,
+          "excerpt": "immunity are B-lymphocytes"
+        },
+        {
+          "page": 55,
+          "excerpt": "Some of these B-cells become memory cells."
+        },
+        {
+          "page": 57,
+          "excerpt": "3rd line of defense: B- Lymphocytes / T-Lymphocytes / Antibodies / Memory cells"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q103",
+      "chapter": 3,
+      "type": "short",
+      "text": "How do innate and adaptive immune systems work together?",
+      "options": [],
+      "answer": "The innate immune system works first: leucocytes engulf the pathogens by phagocytosis. Dendritic cells pick up the antigens and present them to T-lymphocytes in lymph nodes. In the lymph nodes, the dendritic cells hand over the antigens to the T-cells. This starts the adaptive immune response (third line of defense): T cells kill virus containing cells, and B cells secrete antibodies (Fig. 3.9: innate immune responses lead to antibody response and cell-mediated response).",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-A-23",
+        "S-07-A-20"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 63,
+      "answer_sources": [
+        {
+          "page": 54,
+          "excerpt": "pathogen) and present them to T-lymphocytes in lymph nodes."
+        },
+        {
+          "page": 55,
+          "excerpt": "In the lymph nodes, the dendritic cells hand over the"
+        },
+        {
+          "page": 56,
+          "excerpt": "innate immune responses + Virus / (a) antibody response / (b) cell-medicated response"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q104",
+      "chapter": 3,
+      "type": "short",
+      "text": "Draw a flow sheet to show the working of vaccines.",
+      "options": [],
+      "answer": "Flow sheet: Vaccine (weakened pathogens or their parts, proteins or antigens) → given to the body → cannot cause infection → activates the immune system → antibodies develop and remain in the body → real pathogen enters the body → antibodies protect the body from infection.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-A-24",
+        "S-07-A-26"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 63,
+      "answer_sources": [
+        {
+          "page": 59,
+          "excerpt": "Vaccines are weakened,"
+        },
+        {
+          "page": 59,
+          "excerpt": "they are unable to cause infection. However, they activate"
+        },
+        {
+          "page": 59,
+          "excerpt": "immune system and develop antibodies against it. Whenever a real"
+        },
+        {
+          "page": 60,
+          "excerpt": "from infection. Some vaccines remain effective for life time"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q105",
+      "chapter": 3,
+      "type": "short",
+      "text": "Why the leukocytes are called the second line of defense?",
+      "options": [],
+      "answer": "The pathogens that escape from the physical barriers (first line of defense) are encountered by the leucocytes (WBCs) and proteins. Leucocytes engulf the pathogens by phagocytosis. So, leucocytes are called the second line of defense.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-A-20"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 63,
+      "answer_sources": [
+        {
+          "page": 54,
+          "excerpt": "encountered by the leucocytes (WBCs) and proteins."
+        },
+        {
+          "page": 53,
+          "excerpt": "Response (white blood) cells-the second line of defense"
+        },
+        {
+          "page": 54,
+          "excerpt": "Leucocytes engulf the pathogens through a"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q106",
+      "chapter": 3,
+      "type": "short",
+      "text": "Mr. and Mrs. Ali are going for Hajj this year. They are asked by the hajj ministry to get vaccinated. Why is it important for the couple to get immunized before the pilgrimage?",
+      "options": [],
+      "answer": "Vaccination develops immunity in the body. Vaccines activate the immune system to develop antibodies, and memory cells respond quickly when the pathogen attacks. Adaptive immunity takes days or even weeks to become established, so the couple must get vaccinated before the pilgrimage. Then they are protected from infections that spread in large crowds of people.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-A-26",
+        "S-07-A-24",
+        "S-07-A-28"
+      ],
+      "cognitive_level": "Application",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 63,
+      "answer_sources": [
+        {
+          "page": 47,
+          "excerpt": "Get proper vaccination for hepatitis A and B."
+        },
+        {
+          "page": 56,
+          "excerpt": "Adaptive immunity takes days or even weeks to become established"
+        },
+        {
+          "page": 55,
+          "excerpt": "Memory B cells live in the"
+        },
+        {
+          "page": 49,
+          "excerpt": "away from large crowds of people."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q107",
+      "chapter": 3,
+      "type": "short",
+      "text": "a. Define phagocytosis. b. Enlist the phagocytic cells",
+      "options": [],
+      "answer": "a. Phagocytosis is the process in which leucocytes engulf the pathogens. b. The phagocytic cells are neutrophils, macrophages and dendritic cells.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-A-23",
+        "S-07-A-20"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 63,
+      "answer_sources": [
+        {
+          "page": 54,
+          "excerpt": "Leucocytes engulf the pathogens through a"
+        },
+        {
+          "page": 54,
+          "excerpt": "known as phagocytosis. The phagocytic cells are neutrophils,"
+        },
+        {
+          "page": 54,
+          "excerpt": "and dendritic cells. It is a complex process."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q108",
+      "chapter": 3,
+      "type": "short",
+      "text": "Make a list of pathogens. Give examples.",
+      "options": [],
+      "answer": "Pathogens are disease causing organisms. They are: viruses (e.g. corona virus, tobacco mosaic virus, bacteriophage, adeno-virus); bacteria (e.g. mycobacterium tuberculosis, streptococcus pneumoniae); fungi (e.g. yeast; fungi cause eczema, ringworm and athlete's foot); parasites such as worms (fluke worms, tapeworms), insects (ticks) and protozoans (paramecium, amoeba, plasmodium).",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-A-22"
+      ],
+      "cognitive_level": "Knowledge",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 63,
+      "answer_sources": [
+        {
+          "page": 43,
+          "excerpt": "Pathogens are disease causing organisms. They are viruses, some bacteria, fungi, parasites, and worms."
+        },
+        {
+          "page": 43,
+          "excerpt": "Some viruses are corona virus, tobacco mosaic"
+        },
+        {
+          "page": 44,
+          "excerpt": "mycobacterium tuberculosis, streptococcus pneumoniae and"
+        },
+        {
+          "page": 44,
+          "excerpt": "Only one member called yeast is a unicellular."
+        },
+        {
+          "page": 45,
+          "excerpt": "They include worms (fluke worms, tapeworms,"
+        },
+        {
+          "page": 45,
+          "excerpt": "insects (ticks, etc.) and protozoans (paramecium, amoeba"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q109",
+      "chapter": 3,
+      "type": "short",
+      "text": "What are the roles of following phagocytes in the innate immune system? (Neutrophils, macrophages, basophils)",
+      "options": [],
+      "answer": "Neutrophils and macrophages are phagocytic cells of the second line of defense; they engulf the pathogens by phagocytosis. Macrophages (with lymphocytes in MALTs) defend against pathogens trying to enter the body. Neutrophils, eosinophil and basophil reach the reaction sites, and swelling, pain or redness occur, which is the localized response of the infection.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-A-23"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 63,
+      "answer_sources": [
+        {
+          "page": 54,
+          "excerpt": "known as phagocytosis. The phagocytic cells are neutrophils,"
+        },
+        {
+          "page": 59,
+          "excerpt": "that defend against pathogens attempting to enter from"
+        },
+        {
+          "page": 54,
+          "excerpt": "neutrophils, eosinophil and basophil reach to the reaction sites."
+        },
+        {
+          "page": 54,
+          "excerpt": "swelling, pain or redness occur, which is the localized response of"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q110",
+      "chapter": 3,
+      "type": "short",
+      "text": "How is an inflammatory response made?",
+      "options": [],
+      "answer": "When pathogens escape the physical barriers, leucocytes engulf them. Meanwhile, neutrophils, eosinophil and basophil reach the reaction sites. As a result, swelling, pain or redness occur. This is the localized response of the infection.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-A-23",
+        "S-07-A-20"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 63,
+      "answer_sources": [
+        {
+          "page": 54,
+          "excerpt": "neutrophils, eosinophil and basophil reach to the reaction sites."
+        },
+        {
+          "page": 54,
+          "excerpt": "swelling, pain or redness occur, which is the localized response of"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q111",
+      "chapter": 3,
+      "type": "short",
+      "text": "Give preventive measures for: a. Hepatitis b. Typhoid c. Dengue",
+      "options": [],
+      "answer": "a. Hepatitis: get proper vaccination for hepatitis A and B; do not share personal items such as toothbrushes, needles, comb; ensure good personal hygiene; eat well washed fruit and properly cooked vegetables and meat. b. Typhoid: safe drinking water, improved sanitation and adequate medical care; a vaccine if you live in or travel to areas where the risk is high. c. Dengue: prevent mosquito bites: wear protective clothing, use mosquito repellent, reduce mosquito habitats and remove stagnant water.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-A-27",
+        "S-07-A-25",
+        "S-07-A-28"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 63,
+      "answer_sources": [
+        {
+          "page": 47,
+          "excerpt": "Get proper vaccination for hepatitis A and B."
+        },
+        {
+          "page": 47,
+          "excerpt": "needles, toothpicks, comb, handkerchief, etc."
+        },
+        {
+          "page": 47,
+          "excerpt": "Eat well washed fruit, properly cooked vegetables and meat."
+        },
+        {
+          "page": 50,
+          "excerpt": "Safe drinking water, improved sanitation and adequate medical care"
+        },
+        {
+          "page": 48,
+          "excerpt": "Wear protective clothing."
+        },
+        {
+          "page": 48,
+          "excerpt": "Use mosquito repellent."
+        },
+        {
+          "page": 48,
+          "excerpt": "Reduce mosquito habitats such as stagnant water. Remove stagnant water."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q112",
+      "chapter": 3,
+      "type": "short",
+      "text": "Why is it important to have T-lymphocytes with different receptors?",
+      "options": [],
+      "answer": "Adaptive immunity is pathogen specific: each receptor is complementary to a specific antigen, just as the upper section of an antibody is complementary to a specific antigen (Fig. 3.8). With different receptors, T-lymphocytes can identify many different pathogens and respond to each of them.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-A-23",
+        "S-07-A-24"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 63,
+      "answer_sources": [
+        {
+          "page": 55,
+          "excerpt": "is pathogen specific. It can"
+        },
+        {
+          "page": 55,
+          "excerpt": "Upper section of antibody is complementary to a specific antigen"
+        },
+        {
+          "page": 54,
+          "excerpt": "T cell receptor / T cell"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q113",
+      "chapter": 3,
+      "type": "short",
+      "text": "Describe and compare the types of immunity.",
+      "options": [],
+      "answer": "There are three types of immunity. Innate immunity: we are born with it; it is pathogen non-specific, gives a quick response and has the first and second lines of defense. Adaptive immunity: it is pathogen specific, a delayed response (takes days or weeks), stays for longer and develops with time; it is the third line of defense (B- and T-lymphocytes, antibodies, memory cells). Passive immunity: it is borrowed and short-lived; antibodies come from outside, as in a newborn, and it disappears after six months.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-A-21"
+      ],
+      "cognitive_level": "Knowledge",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 63,
+      "answer_sources": [
+        {
+          "page": 57,
+          "excerpt": "Innate: Pathogen non-specific / Quick response / Present at the time of birth"
+        },
+        {
+          "page": 57,
+          "excerpt": "Adaptive: Pathogen specific / Delayed response / Stay for longer / Develops with time"
+        },
+        {
+          "page": 57,
+          "excerpt": "Passive: Borrowed / Short lived"
+        },
+        {
+          "page": 57,
+          "excerpt": "Passive immunity is short-lived immunity."
+        },
+        {
+          "page": 57,
+          "excerpt": "It disappears after six months."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q114",
+      "chapter": 3,
+      "type": "short",
+      "text": "Relate the cause and effect in the contraction of an infection.",
+      "options": [],
+      "answer": "Cause: a pathogen (virus, bacteria, fungi, parasite) enters the body, e.g. through air, contaminated food and water, contaminated surfaces or mosquito bites. Effect: inside the body it multiplies and damages organs, and the person gets the disease with its symptoms. For example, corona virus enters through inhalation and damages the lungs; dengue virus enters the bloodstream through a mosquito bite and causes an infection.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-A-27",
+        "S-07-A-22"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 63,
+      "answer_sources": [
+        {
+          "page": 43,
+          "excerpt": "Pathogens are disease causing organisms."
+        },
+        {
+          "page": 49,
+          "excerpt": "surfaces. Inside the body, it multiplies and damages the lungs and"
+        },
+        {
+          "page": 47,
+          "excerpt": "virus enters that person's bloodstream and causes an infection."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q115",
+      "chapter": 3,
+      "type": "short",
+      "text": "Define immune system.",
+      "options": [],
+      "answer": "The immune system is a complex network of cells, tissues and organs that helps the body fight infections and other diseases. It is the organ system that develops immunity.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-A-23"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 63,
+      "answer_sources": [
+        {
+          "page": 61,
+          "excerpt": "A complex network of cells, tissues, organs that helps the body fight infections and other diseases is called immune system."
+        },
+        {
+          "page": 43,
+          "excerpt": "organ system that develops immunity is called the immune system."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q201",
+      "chapter": 3,
+      "type": "long",
+      "text": "Describe the ways, the body prevents pathogens from getting in.",
+      "options": [],
+      "answer": "The body stops pathogens at the first line of defense (physical and chemical barriers). Skin checks the pathogens. Sweat, saliva, tears, sebum (body oil) and mucous of the respiratory and digestive tract trap and hold them. Micro-biota in the gastrointestinal tract eat them. Gastric secretions lower the pH and make the environment unsuitable for pathogens. The trapped pathogens are removed by flushing of body fluid, e.g. tearing, urination and bowel excretion.",
+      "marks": 5,
+      "slo_ids": [
+        "S-07-A-20"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 63,
+      "answer_sources": [
+        {
+          "page": 53,
+          "excerpt": "Physical barriers are the skin and chemical barriers secreted by"
+        },
+        {
+          "page": 53,
+          "excerpt": "such as sweat, saliva, tears, sebum (body oil), mucous of"
+        },
+        {
+          "page": 53,
+          "excerpt": "the pathogens while the mucous and secretions trap/hold them"
+        },
+        {
+          "page": 53,
+          "excerpt": "whereas, gastric secretions make the environment unsuitable to"
+        },
+        {
+          "page": 53,
+          "excerpt": "It is necessary to remove the trapped pathogens."
+        },
+        {
+          "page": 54,
+          "excerpt": "flushing of body fluid e.g. tearing, urination, bowel excretion, etc."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q202",
+      "chapter": 3,
+      "type": "long",
+      "text": "Which tests one will conduct to diagnose: a. Dengue b. Hepatitis c. Corona virus",
+      "options": [],
+      "answer": "a. Dengue: Dengue Virus Antigen Detection (NS1) test on blood serum; Nucleic Acid Amplification Test (NAAT) on blood serum, blood plasma, whole blood or cerebrospinal fluid. b. Hepatitis: blood test, ultrasound and liver biopsy. c. Corona virus: a laboratory test of a sample of saliva or a swab of the nose or throat.",
+      "marks": 5,
+      "slo_ids": [
+        "S-07-A-27"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 63,
+      "answer_sources": [
+        {
+          "page": 48,
+          "excerpt": "The test is performed on blood serum."
+        },
+        {
+          "page": 48,
+          "excerpt": "It is the preferred method of diagnosis, because it can provide confirmed evidence of infection."
+        },
+        {
+          "page": 46,
+          "excerpt": "Blood tests are performed to look for the signs of presence of infection."
+        },
+        {
+          "page": 46,
+          "excerpt": "Doctors may conduct an ultrasound to observe"
+        },
+        {
+          "page": 46,
+          "excerpt": "liver biopsy is performed."
+        },
+        {
+          "page": 49,
+          "excerpt": "COVID-19 is diagnosed with a laboratory test."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q203",
+      "chapter": 3,
+      "type": "long",
+      "text": "Describe a few strategies to make a vaccine.",
+      "options": [],
+      "answer": "Vaccines can be made in different ways (Table 3.5): 1. weaken the virus (measles, mumps, polio); 2. inactivate (kill) the virus (hepatitis-A, rabies); 3. use part of protein of a virus (hepatitis-B); 4. use toxin of the bacteria made inactivated as toxoid (diphtheria, tetanus); 5. use part of the bacteria, its sugar coating (pneumococcal); 6. use genetic information of the virus (COVID-19); 7. vector virus vaccine, where genetic information is put into another weakened virus (adenovirus).",
+      "marks": 5,
+      "slo_ids": [
+        "S-07-A-24",
+        "S-07-A-26"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 63,
+      "answer_sources": [
+        {
+          "page": 60,
+          "excerpt": "Viruses are made too weak to reproduce in the body."
+        },
+        {
+          "page": 60,
+          "excerpt": "Virus are completely killed, so they do not reproduce at all."
+        },
+        {
+          "page": 60,
+          "excerpt": "Instead of whole virus, a part of it, generally protein is used to trigger the immune response."
+        },
+        {
+          "page": 60,
+          "excerpt": "Toxin released by some of the bacteria is made inactivated (now called toxoid)"
+        },
+        {
+          "page": 60,
+          "excerpt": "Sugar coating (polysaccharide) of the bacteria is used to develop antibodies against it."
+        },
+        {
+          "page": 60,
+          "excerpt": "Genetic code of the virus is provided to the person."
+        },
+        {
+          "page": 60,
+          "excerpt": "genetic information of threating virus is put into another virus"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q204",
+      "chapter": 3,
+      "type": "long",
+      "text": "Explain the various defenses body has against pathogens.",
+      "options": [],
+      "answer": "The body has three lines of defense in two types of immune system. Innate immune system: first line of defense, physical and chemical barriers (skin, sweat, saliva, tears, mucous, micro-biota, gastric secretions) that stop pathogens entering the body; second line of defense, response (white blood) cells and proteins: leucocytes engulf pathogens by phagocytosis and cause a localized response. Adaptive immune system: third line of defense: dendritic cells give antigens to T-cells; T cells kill virus containing cells (cell-mediated) and B cells secrete antibodies (antibody-mediated); memory B cells respond quickly when the pathogen attacks again.",
+      "marks": 5,
+      "slo_ids": [
+        "S-07-A-20",
+        "S-07-A-21",
+        "S-07-A-23"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 63,
+      "answer_sources": [
+        {
+          "page": 53,
+          "excerpt": "There are three lines of defense making up two types of immune systems"
+        },
+        {
+          "page": 53,
+          "excerpt": "Physical and chemical barriers-the first line of defense"
+        },
+        {
+          "page": 53,
+          "excerpt": "Response (white blood) cells-the second line of defense"
+        },
+        {
+          "page": 55,
+          "excerpt": "which is the third line of defense."
+        },
+        {
+          "page": 55,
+          "excerpt": "Memory B cells live in the"
+        },
+        {
+          "page": 61,
+          "excerpt": "Third line of defense is pathogen specific."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q205",
+      "chapter": 3,
+      "type": "long",
+      "text": "Describe the contraction of a typhoid and corona.",
+      "options": [],
+      "answer": "Typhoid: the S. typhi bacterium is found in the tissues and blood of the patient. It spreads through food and water contaminated with the bacteria, and through flies landing on exposed sewage that pick up the bacteria and contaminate food and water later used by humans. Corona: corona virus is present in air or on surfaces. It enters the body through inhalation (mouth, nose), eyes and by touching contaminated surfaces; inside the body it multiplies and damages the lungs and other organs.",
+      "marks": 5,
+      "slo_ids": [
+        "S-07-A-27"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 63,
+      "answer_sources": [
+        {
+          "page": 50,
+          "excerpt": "The S. typhi bacterium found in the tissues and blood of the patient."
+        },
+        {
+          "page": 50,
+          "excerpt": "through ingestion of food and water contaminated with the"
+        },
+        {
+          "page": 50,
+          "excerpt": "It also spreads through flies landing on exposed sewage."
+        },
+        {
+          "page": 49,
+          "excerpt": "Corona virus is present in air or at various surfaces."
+        },
+        {
+          "page": 49,
+          "excerpt": "through inhalation (mouth, nose), eyes, and by touching the"
+        },
+        {
+          "page": 49,
+          "excerpt": "surfaces. Inside the body, it multiplies and damages the lungs and"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q901",
+      "chapter": 3,
+      "type": "mcq",
+      "text": "Skin, sweat, saliva and tears stop pathogens from entering the body. Which line of defense do they make?",
+      "options": [
+        "First line of defense",
+        "Second line of defense",
+        "Third line of defense",
+        "Passive immunity"
+      ],
+      "answer": "First line of defense",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-20"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-A-20, extra MCQ)",
+      "question_page": 53,
+      "answer_sources": [
+        {
+          "page": 53,
+          "excerpt": "Physical and chemical barriers-the first line of defense"
+        },
+        {
+          "page": 53,
+          "excerpt": "such as sweat, saliva, tears, sebum (body oil), mucous of"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q902",
+      "chapter": 3,
+      "type": "mcq",
+      "text": "What is the immunity of a newborn called?",
+      "options": [
+        "Innate immunity",
+        "Adaptive immunity",
+        "Cell mediated immunity",
+        "Passive immunity"
+      ],
+      "answer": "Passive immunity",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-21"
+      ],
+      "cognitive_level": "Knowledge",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-A-21, extra MCQ)",
+      "question_page": 57,
+      "answer_sources": [
+        {
+          "page": 57,
+          "excerpt": "The immunity of a newborn is also termed passive"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q903",
+      "chapter": 3,
+      "type": "mcq",
+      "text": "Which organism causes malaria?",
+      "options": [
+        "Yeast",
+        "Bacteriophage",
+        "Plasmodium",
+        "Ticks"
+      ],
+      "answer": "Plasmodium",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-22"
+      ],
+      "cognitive_level": "Knowledge",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-A-22, extra MCQ)",
+      "question_page": 45,
+      "answer_sources": [
+        {
+          "page": 45,
+          "excerpt": "| Protozoa | Malaria | Plasmodium |"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q904",
+      "chapter": 3,
+      "type": "mcq",
+      "text": "Where do B-lymphocytes mature?",
+      "options": [
+        "Thymus",
+        "Bone marrow",
+        "Spleen",
+        "Lymph nodes"
+      ],
+      "answer": "Bone marrow",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-23"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-A-23, extra MCQ)",
+      "question_page": 58,
+      "answer_sources": [
+        {
+          "page": 58,
+          "excerpt": "B-lymphocytes mature here, while T-lymphocytes travel to the thymus."
+        },
+        {
+          "page": 58,
+          "excerpt": "develop in the bone marrow."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q905",
+      "chapter": 3,
+      "type": "mcq",
+      "text": "Adaptive immunity is called a delayed immunity because it:",
+      "options": [
+        "disappears after six months",
+        "is present at the time of birth",
+        "takes days or even weeks to become established",
+        "cannot identify pathogens"
+      ],
+      "answer": "takes days or even weeks to become established",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-24"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-A-24, extra MCQ)",
+      "question_page": 56,
+      "answer_sources": [
+        {
+          "page": 56,
+          "excerpt": "hence, is called a delayed immunity."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q906",
+      "chapter": 3,
+      "type": "mcq",
+      "text": "Respiratory hygiene stops dirt and germs from entering the body. What should you use properly for it?",
+      "options": [
+        "Face masks",
+        "Sebum",
+        "Gastric secretions",
+        "Antibiotic treatment"
+      ],
+      "answer": "Face masks",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-25"
+      ],
+      "cognitive_level": "P-M Mechanism",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-A-25, extra MCQ)",
+      "question_page": 52,
+      "answer_sources": [
+        {
+          "page": 52,
+          "excerpt": "using face masks properly."
+        },
+        {
+          "page": 49,
+          "excerpt": "Cover the mouth properly in public places."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q907",
+      "chapter": 3,
+      "type": "mcq",
+      "text": "Which of the following helps to develop immunity in your body?",
+      "options": [
+        "Sharing toothbrushes",
+        "Eating half cooked food",
+        "Keeping stagnant water",
+        "Getting proper vaccination"
+      ],
+      "answer": "Getting proper vaccination",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-26"
+      ],
+      "cognitive_level": "Application",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-A-26, extra MCQ)",
+      "question_page": 47,
+      "answer_sources": [
+        {
+          "page": 47,
+          "excerpt": "develop immunity in your body."
+        },
+        {
+          "page": 47,
+          "excerpt": "Vaccination: Get proper vaccination for hepatitis A and B."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q908",
+      "chapter": 3,
+      "type": "mcq",
+      "text": "How does the dengue virus enter a healthy person?",
+      "options": [
+        "Through contaminated food and water",
+        "Through the bite of an infected Aedes mosquito",
+        "Through sharing toothbrushes",
+        "Through person to person contact"
+      ],
+      "answer": "Through the bite of an infected Aedes mosquito",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-27"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-A-27, extra MCQ)",
+      "question_page": 47,
+      "answer_sources": [
+        {
+          "page": 47,
+          "excerpt": "It spreads through mosquito bites."
+        },
+        {
+          "page": 47,
+          "excerpt": "When the infected mosquito bites another healthy person,"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    {
+      "id": "ch03-q909",
+      "chapter": 3,
+      "type": "mcq",
+      "text": "Which of these helps a community to stop the spread of infectious diseases?",
+      "options": [
+        "Do not accumulate heaps of garbage and stagnant water",
+        "Use newspaper to store food",
+        "Keep waste in the streets",
+        "Share personal used items"
+      ],
+      "answer": "Do not accumulate heaps of garbage and stagnant water",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-A-28"
+      ],
+      "cognitive_level": "Create",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-A-28, extra MCQ)",
+      "question_page": 52,
+      "answer_sources": [
+        {
+          "page": 52,
+          "excerpt": "Grow plants. Do not accumulate heaps of garbage"
+        },
+        {
+          "page": 51,
+          "excerpt": "demands collaboration and teamwork at family and community levels."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-08"
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "chapter": 3,
+  "status": "approved",
+  "note": "Made by Claude from the chapter text; checked by Claude against the page images, 2026-12-08. First code = main code (sets the level). pages = book pages that teach it. B1 starts on page 62 and its parts c and d are printed at the top of page 63; the transcript keeps the whole question on page 62 so the extractor reads it as one item.",
+  "items": {
+    "ch03-ex-a01": {
+      "slo_ids": [
+        "S-07-A-23"
+      ],
+      "pages": [
+        54,
+        57
+      ],
+      "reason": "Phagocytic cells are neutrophils, macrophages and dendritic cells; dendritic cells present antigens (APCs): parts of the immune system and how they work.",
+      "answer_risk": "The book calls macrophages phagocytic but names only dendritic cells as antigen-presenting cells."
+    },
+    "ch03-ex-a02": {
+      "slo_ids": [
+        "S-07-A-23"
+      ],
+      "pages": [
+        59
+      ],
+      "reason": "The spleen [fil]ters the blood and stores platelets and white blood cells: parts of the immune system.",
+      "answer_risk": "The verb is cut at the left edge of the scan ('[?ters] the blood'); foreign particles are not named."
+    },
+    "ch03-ex-a03": {
+      "slo_ids": [
+        "S-07-A-27",
+        "S-07-A-22"
+      ],
+      "pages": [
+        43,
+        46,
+        49
+      ],
+      "reason": "Corona virus spreads through contaminated surfaces; sharing toothbrushes spreads hepatitis: how infectious diseases are contracted.",
+      "answer_risk": "The right term for a contaminated object is 'fomite', which is not an option; the book uses 'vector' only for insects (Table 3.4)."
+    },
+    "ch03-ex-a04": {
+      "slo_ids": [
+        "S-07-A-23"
+      ],
+      "pages": [
+        58,
+        59
+      ],
+      "reason": "T-lymphocytes travel to the thymus, where they become mature: parts of the immune system."
+    },
+    "ch03-ex-a05": {
+      "slo_ids": [
+        "S-07-A-20"
+      ],
+      "pages": [
+        54,
+        61
+      ],
+      "reason": "Key point: second line of defense fights against all types of pathogens: lines of defense."
+    },
+    "ch03-ex-a06": {
+      "slo_ids": [
+        "S-07-A-21"
+      ],
+      "pages": [
+        57
+      ],
+      "reason": "Options are features of the innate immune system (quick response, Fig. 3.10): types of immunity.",
+      "answer_risk": "The question line is cut off between the scans of pages 61 and 62 (PDF pages 64-65); only the options can be read. Izan must read it from the book."
+    },
+    "ch03-ex-a07": {
+      "slo_ids": [
+        "S-07-A-23"
+      ],
+      "pages": [
+        55
+      ],
+      "reason": "T-cells receive antigens from dendritic cells and activate B cells to secrete antibodies: how parts of the immune system produce an immune response."
+    },
+    "ch03-ex-a08": {
+      "slo_ids": [
+        "S-07-A-23"
+      ],
+      "pages": [
+        55
+      ],
+      "reason": "Antibodies are proteins that bind and lock the antigens: parts of the immune system."
+    },
+    "ch03-ex-a09": {
+      "slo_ids": [
+        "S-07-A-24"
+      ],
+      "pages": [
+        56,
+        61
+      ],
+      "reason": "Vaccination triggers the adaptive immunity; key point: vaccines develop adaptive immunity: how adaptive immunity develops."
+    },
+    "ch03-ex-a10": {
+      "slo_ids": [
+        "S-07-A-23"
+      ],
+      "pages": [
+        54,
+        57
+      ],
+      "reason": "Phagocytic cells are neutrophils, macrophages and dendritic cells; basophils reach the reaction sites: cells of the immune system.",
+      "answer_risk": "The book never says which cell does not perform phagocytosis; basophil and eosinophil are both missing from its list of phagocytic cells."
+    },
+    "ch03-ex-a11": {
+      "slo_ids": [
+        "S-07-A-23"
+      ],
+      "pages": [
+        43
+      ],
+      "reason": "Study of the immune system.",
+      "answer_risk": "The chapter never names immunology."
+    },
+    "ch03-ex-a12": {
+      "slo_ids": [
+        "S-07-A-20"
+      ],
+      "pages": [
+        53
+      ],
+      "reason": "Skin is a physical barrier, the first line of defense: lines of defense.",
+      "answer_risk": "The book does not say the skin works by desiccation (drying)."
+    },
+    "ch03-ex-b01": {
+      "slo_ids": [
+        "S-07-A-23",
+        "S-07-A-21",
+        "S-07-A-22"
+      ],
+      "pages": [
+        45,
+        53,
+        54,
+        55
+      ],
+      "reason": "Antigens and antibodies, cell-mediated and antibody-mediated response (parts of the immune response); specific (adaptive) and non-specific (innate) immunity; infectious diseases caused by pathogens.",
+      "answer_risk": "The book does not define non-infectious diseases; the answer gives only the plain opposite."
+    },
+    "ch03-ex-b02": {
+      "slo_ids": [
+        "S-07-A-23"
+      ],
+      "pages": [
+        55,
+        57
+      ],
+      "reason": "Components of adaptive immunity are B-lymphocytes and T-lymphocytes; Fig. 3.10 third line of defense."
+    },
+    "ch03-ex-b03": {
+      "slo_ids": [
+        "S-07-A-23",
+        "S-07-A-20"
+      ],
+      "pages": [
+        54,
+        55,
+        56
+      ],
+      "reason": "Dendritic cells (innate) present antigens to T-cells in lymph nodes, which starts the adaptive response; Fig. 3.9."
+    },
+    "ch03-ex-b04": {
+      "slo_ids": [
+        "S-07-A-24",
+        "S-07-A-26"
+      ],
+      "pages": [
+        59,
+        60
+      ],
+      "reason": "3.6 vaccines: weakened pathogens activate the immune system to develop antibodies that remain in the body: adaptive immunity through vaccination."
+    },
+    "ch03-ex-b05": {
+      "slo_ids": [
+        "S-07-A-20"
+      ],
+      "pages": [
+        53,
+        54,
+        61
+      ],
+      "reason": "Leucocytes (WBCs) meet the pathogens that escape the physical barriers: second line of defense."
+    },
+    "ch03-ex-b06": {
+      "slo_ids": [
+        "S-07-A-26",
+        "S-07-A-24",
+        "S-07-A-28"
+      ],
+      "pages": [
+        47,
+        49,
+        55,
+        56,
+        59
+      ],
+      "reason": "Vaccination develops immunity before exposure; adaptive immunity takes days or weeks to become established; staying safe in large crowds of people: strategy for strengthening the immune system and safeguarding against spread.",
+      "answer_risk": "Two words at the right edge of the question are cut off in the scan ('ministry [t?]', 'before [th?]')."
+    },
+    "ch03-ex-b07": {
+      "slo_ids": [
+        "S-07-A-23",
+        "S-07-A-20"
+      ],
+      "pages": [
+        54,
+        57
+      ],
+      "reason": "Leucocytes engulf pathogens by phagocytosis; phagocytic cells are neutrophils, macrophages and dendritic cells."
+    },
+    "ch03-ex-b08": {
+      "slo_ids": [
+        "S-07-A-22"
+      ],
+      "pages": [
+        43,
+        44,
+        45
+      ],
+      "reason": "3.1 pathogens and their types with examples: viruses, bacteria, fungi, parasites."
+    },
+    "ch03-ex-b09": {
+      "slo_ids": [
+        "S-07-A-23"
+      ],
+      "pages": [
+        54,
+        57,
+        59
+      ],
+      "reason": "Neutrophils and macrophages are phagocytic cells; neutrophils, eosinophil and basophil reach the reaction sites: how immune cells work.",
+      "answer_risk": "The book gives no separate role for basophils except reaching the reaction sites (localized response)."
+    },
+    "ch03-ex-b10": {
+      "slo_ids": [
+        "S-07-A-23",
+        "S-07-A-20"
+      ],
+      "pages": [
+        54
+      ],
+      "reason": "New monocytes, neutrophils, eosinophil and basophil reach the reaction site; swelling, pain or redness is the localized response: second line of defense."
+    },
+    "ch03-ex-b11": {
+      "slo_ids": [
+        "S-07-A-27",
+        "S-07-A-25",
+        "S-07-A-28"
+      ],
+      "pages": [
+        47,
+        48,
+        50
+      ],
+      "reason": "Prevention of hepatitis, typhoid and dengue; includes added layers of defense (protective clothing, mosquito repellent) and community measures (safe drinking water, improved sanitation, removing stagnant water)."
+    },
+    "ch03-ex-b12": {
+      "slo_ids": [
+        "S-07-A-23",
+        "S-07-A-24"
+      ],
+      "pages": [
+        54,
+        55
+      ],
+      "reason": "Adaptive immunity is pathogen specific; T cell receptor (Fig. 3.7); antigen-antibody specificity (Fig. 3.8).",
+      "answer_risk": "The book does not say in words why different receptors are needed; the answer is drawn from 'pathogen specific' and Fig. 3.8."
+    },
+    "ch03-ex-b13": {
+      "slo_ids": [
+        "S-07-A-21"
+      ],
+      "pages": [
+        53,
+        55,
+        56,
+        57
+      ],
+      "reason": "Innate, adaptive and passive immunity and Fig. 3.10 summary."
+    },
+    "ch03-ex-b14": {
+      "slo_ids": [
+        "S-07-A-27",
+        "S-07-A-22"
+      ],
+      "pages": [
+        43,
+        47,
+        49
+      ],
+      "reason": "Pathogens cause infectious diseases; how dengue and corona enter the body and cause infection."
+    },
+    "ch03-ex-b15": {
+      "slo_ids": [
+        "S-07-A-23"
+      ],
+      "pages": [
+        43,
+        61
+      ],
+      "reason": "The organ system that develops immunity is the immune system; key point definition."
+    },
+    "ch03-ex-c01": {
+      "slo_ids": [
+        "S-07-A-20"
+      ],
+      "pages": [
+        53,
+        54
+      ],
+      "reason": "First line of defense: skin, chemical barriers, micro-biota; removal of trapped pathogens."
+    },
+    "ch03-ex-c02": {
+      "slo_ids": [
+        "S-07-A-27"
+      ],
+      "pages": [
+        46,
+        48,
+        49
+      ],
+      "reason": "Test and diagnosis of hepatitis, dengue and COVID-19."
+    },
+    "ch03-ex-c03": {
+      "slo_ids": [
+        "S-07-A-24",
+        "S-07-A-26"
+      ],
+      "pages": [
+        59,
+        60
+      ],
+      "reason": "Table 3.5 approaches to prepare vaccines; vaccines develop immunity."
+    },
+    "ch03-ex-c04": {
+      "slo_ids": [
+        "S-07-A-20",
+        "S-07-A-21",
+        "S-07-A-23"
+      ],
+      "pages": [
+        53,
+        54,
+        55,
+        57,
+        61
+      ],
+      "reason": "Three lines of defense in innate and adaptive immunity; Fig. 3.10."
+    },
+    "ch03-ex-c05": {
+      "slo_ids": [
+        "S-07-A-27"
+      ],
+      "pages": [
+        49,
+        50
+      ],
+      "reason": "Spread/contraction of corona virus and transmission of typhoid."
+    }
+  }
+}
