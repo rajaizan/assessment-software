@@ -1,0 +1,53 @@
+{
+  "chapter": 6,
+  "title": "Chemical Bonds",
+  "printed_page": 92,
+  "source": "Statements from the book's SLO list (chapter's first page); codes and levels from the client's coded SLO list, docs/client-slo-list.md",
+  "pages_status": "confirmed",
+  "slos": [
+    {
+      "id": "ch06-slo01",
+      "number": 1,
+      "text": "Define valency and explain the formation of ions.",
+      "code": "S-07-B-09",
+      "level": "Knowledge",
+      "client_level": "Knowledge",
+      "pages": [
+        93,
+        94,
+        95,
+        96,
+        100
+      ]
+    },
+    {
+      "id": "ch06-slo02",
+      "number": 2,
+      "text": "Write chemical formulae on the basis of valency of the constituent elements such as H₂O, NaCl, NH₃, CO₂, CO, etc.",
+      "code": "S-07-B-10",
+      "level": "Understanding",
+      "client_level": "Understanding",
+      "pages": [
+        94,
+        96,
+        97,
+        98,
+        100
+      ]
+    },
+    {
+      "id": "ch06-slo03",
+      "number": 3,
+      "text": "Recognise that a chemical bond results from the attraction between elements in a compound and that the atoms’ electrons are involved in its bonding.",
+      "code": "S-07-B-11",
+      "level": "Knowledge",
+      "client_level": "Knowledge",
+      "pages": [
+        93,
+        98,
+        99,
+        100
+      ]
+    }
+  ]
+}

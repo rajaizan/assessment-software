@@ -1,0 +1,13 @@
+# Chapter 6 – Chemical Bonds – SLOs (book page 92)
+# Typed by Claude from the book page image (data/pages/p095.png), exactly as printed, one per line,
+# and from the client's coded SLO list (docs/client-slo-list.md) for the code and level.
+# Each line: number and a full stop, then the statement, then | client code | cognitive level.
+# Codes and levels come from the client's coded SLO list (the book prints none).
+# Here each book SLO has its own code (S-07-B-09 ... S-07-B-11), in the same order; matched by meaning
+# (book: "Recognise", "between elements in a compound", "in its bonding", "etc."; client: "Recognize",
+# "between atoms in a compound", "in this bonding"; the book's wording is kept).
+# Lines starting with # are ignored.
+
+1. Define valency and explain the formation of ions. | S-07-B-09 | Knowledge
+2. Write chemical formulae on the basis of valency of the constituent elements such as H₂O, NaCl, NH₃, CO₂, CO, etc. | S-07-B-10 | Understanding
+3. Recognise that a chemical bond results from the attraction between elements in a compound and that the atoms’ electrons are involved in its bonding. | S-07-B-11 | Knowledge

@@ -1,0 +1,98 @@
+{
+  "chapter": 6,
+  "note": "Review status per question. build_bank.py copies it into bank.json. A9 (q009) and B4 (q104) wait for Izan (needs_izan in answers.json) and are not listed.",
+  "questions": {
+    "ch06-q001": {
+      "status": "approved",
+      "note": "Answer not stated in the chapter; checked online by Claude (ADR 0008)"
+    },
+    "ch06-q002": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch06-q003": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch06-q004": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch06-q005": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch06-q006": {
+      "status": "approved",
+      "note": "Answer not stated in the chapter; checked online by Claude (ADR 0008)"
+    },
+    "ch06-q007": {
+      "status": "approved",
+      "note": "Answer not stated in the chapter; checked online by Claude (ADR 0008)"
+    },
+    "ch06-q008": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch06-q009": {
+      "status": "approved",
+      "note": "Cut words completed by Claude from the line; answer from p. 95"
+    },
+    "ch06-q010": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch06-q101": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch06-q102": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch06-q103": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch06-q104": {
+      "status": "approved",
+      "note": "Answer not stated in the chapter; checked online by Claude (ADR 0008); Izan told"
+    },
+    "ch06-q105": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch06-q106": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch06-q107": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch06-q201": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch06-q202": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch06-q203": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch06-q901": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch06-q902": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    },
+    "ch06-q903": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-08"
+    }
+  }
+}

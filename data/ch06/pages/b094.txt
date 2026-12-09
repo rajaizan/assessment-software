@@ -1,0 +1,12 @@
+[FIG] [?xygen] [?tal] electrons = 08; ‘K’ [?ell] = 2 electrons; [?] shell = 6 electrons; [?]. of electrons missing; [?] L shell = 2 electrons. Labels: O
+[FIG] Fluorine Total electrons = 17; K shell = 02; L shell = 08; M shell = 07. Labels: Cl
+Oxygen needs two electrons while Chlorine needs one electron [t?] [?mplete] their valence shell. So, valency of oxygen is (2–) and that of [Chlorin?] [?1⁻)]. From the above examples, we can define valency as: “The ability due [t?] [?hich] the number of electrons an atom gains, loses or shares to make [itse?] [?able] (outer shell complete) is called its valency”.
+Here, we should remember that while describing the valency, loss [o?] [?ctrons] is shown by “+” sign and gain of electrons is represented by“–”[sign?] [?]. Sodium loses one electron, its valency is ‘1+’ and chlorine receives [o?] [?ctron], its valency is ‘1-’. Valency and its [?n] are written as superscript to the right [?e] of the element’s symbol. Valency [?mes] first then comes its sign. Valencies [?] some common elements are given in the [?ble] below.
+[BOX Interesting information] The valency of an atom can [b?] found from periodic table. [Grou?] number of an atom indicates [it?] valency number as well.
+[TABLE] [?ble] 6.1 Valency of some elements
+| Element | Symbol | Valency | Element | Symbol | [Valenc?] |
+| Hydrogen | H | 1+ | Aluminum | Al | 3+ |
+| Potassium | K | 1+ | Chlorine | Cl | 1– |
+| Sodium | Na | 1+ | Oxygen | O | 2– |
+| Copper | Cu | 2+ | Fluorine | F | 1– |
+| Magnesium | Mg | 2+ | Nitrogen | N | 3– |

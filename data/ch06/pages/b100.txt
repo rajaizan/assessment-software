@@ -1,0 +1,15 @@
+[BOX] [?ake] 3-D models of ionic and covalent bonds by using straws, skewer sticks, ping [?ng] balls etc. (in groups/pairs/individual)
+## Key Points
+- The number of electrons an atom gains, lose or share to make it stable is called valency.
+- An electrically charged substance with extra or missing electrons is called an ion.
+- Chemical formula is the simplest but comprehensive notation that tells which element and how many atoms of each element make up a molecule.
+- The types of chemical bonds vary in strength and properties.
+- Ionic bonding is a type of chemical bonding which involves a transfer of electrons from one atom or molecule to another.
+- A covalent bond indicates the sharing of electrons between atoms.
+## Exercise
+## A Choose the correct option against each statement.
+- [?] Valency of group - 8 elements is zero because: a. they have no electrons. b. they are gases. c. their valence shell is complete. d. they have zero valence electrons.
+- [?] The electronic configuration of Phosphorus (P) is '2, 8,5'. Its possible valency is: a. 5⁺ b. 5⁻ c. 3⁺ d. 3⁻
+- [?] The chemical formula of lithium nitride is Li₃N. What is the valency of nitrogen in it? a. 1⁺ b. 1⁻ c. 3⁺ d. 3⁻
+- [?] K₂O is an ionic compound because: a. It has one metal and one non-metal. b. It has two non-metals. c. It has two metals. d. It has one metal and one metalloid.
+- [?] Identify the correct electron transfer to make an ionic bond: a. metal to non-metal b. non-metal to metal c. metal to metal d. non-metal to non-metal

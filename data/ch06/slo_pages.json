@@ -1,0 +1,14 @@
+{
+  "chapter": 6,
+  "status": "confirmed",
+  "notes": [
+    "Printed book pages that teach each SLO. Made by Claude from the transcripts and checked against the page images (2026-12-08).",
+    "A question's source page must be in its SLO's list. Pages may appear under more than one SLO.",
+    "Page 100 holds the Key Points; exercise pages 100-101 are never a question source."
+  ],
+  "pages": {
+    "ch06-slo01": {"pages": [93, 94, 95, 96, 100], "why": "6.1 valency: stable outer shell, Na and Mg lose electrons, O and Cl gain; definition of valency, + and - signs, Table 6.1; ions: definition, Na⁺ and Cl⁻ formation (Fig. 6.1), cation and anion; table of simple cations and anions; poly-atomic ions; key points (valency, ion)"},
+    "ch06-slo02": {"pages": [94, 96, 97, 98, 100], "why": "Table 6.1 valencies; table of ions and their charges; 6.2 writing chemical formula: Step-1 symbols, Step-2 valency, Step-3 crisscross method (NH₃, CO₂, NaCl, H₂O, CO); activity table of cations and anions; key point (chemical formula)"},
+    "ch06-slo03": {"pages": [93, 98, 99, 100], "why": "chemical bonds are forces of attraction, valence electrons interact; 6.3 chemical bonds: share or transfer electrons; covalent bond and its formation (H₂, Fig. 6.2); ionic bond (NaCl, magnesium oxide, Fig. 6.3); key points (bond types, ionic bonding, covalent bond)"}
+  }
+}

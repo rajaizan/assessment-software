@@ -1,0 +1,233 @@
+{
+  "chapter": 6,
+  "status": "approved",
+  "note": "Made by Claude from the chapter text; checked by Claude against the page images, 2026-12-08. First code = main code (sets the level). pages = book pages that teach it.",
+  "items": {
+    "ch06-ex-a01": {
+      "slo_ids": [
+        "S-07-B-09"
+      ],
+      "pages": [
+        93,
+        94,
+        100
+      ],
+      "reason": "Valency is the number of electrons gained, lost or shared to make the outer shell complete; a complete shell is stable.",
+      "answer_risk": "Group 8 elements are not named in the chapter; the chapter never says their valence shell is complete."
+    },
+    "ch06-ex-a02": {
+      "slo_ids": [
+        "S-07-B-09",
+        "S-07-B-10"
+      ],
+      "pages": [
+        94,
+        96
+      ],
+      "reason": "Atoms with five valence electrons gain three: P³⁻ is listed among ions formed by gaining three electrons; nitrogen has valency 3– (Table 6.1)."
+    },
+    "ch06-ex-a03": {
+      "slo_ids": [
+        "S-07-B-10",
+        "S-07-B-09"
+      ],
+      "pages": [
+        94,
+        96,
+        97
+      ],
+      "reason": "Valency of nitrogen is 3– (Table 6.1); N³⁻ in the table of ions; crisscross method.",
+      "answer_risk": "Lithium nitride is not in the chapter."
+    },
+    "ch06-ex-a04": {
+      "slo_ids": [
+        "S-07-B-11",
+        "S-07-B-09"
+      ],
+      "pages": [
+        95,
+        99,
+        100
+      ],
+      "reason": "Metal atoms release electrons, non-metal atoms gain electrons; ionic bonding is a transfer of electrons.",
+      "answer_risk": "The chapter does not say in so many words that an ionic compound has a metal and a non-metal; K₂O is not in the chapter."
+    },
+    "ch06-ex-a05": {
+      "slo_ids": [
+        "S-07-B-11",
+        "S-07-B-09"
+      ],
+      "pages": [
+        95,
+        99,
+        100
+      ],
+      "reason": "Metal atoms release electrons and non-metal atoms gain them; ionic bond = complete transfer of electrons (Na to Cl, Mg to O)."
+    },
+    "ch06-ex-a06": {
+      "slo_ids": [
+        "S-07-B-11"
+      ],
+      "pages": [
+        98,
+        99,
+        100
+      ],
+      "reason": "A covalent bond takes two electrons, one from each bonding atom.",
+      "answer_risk": "Hydrogen chloride is not named in the chapter as a covalent compound."
+    },
+    "ch06-ex-a07": {
+      "slo_ids": [
+        "S-07-B-11"
+      ],
+      "pages": [
+        98,
+        99,
+        100
+      ],
+      "reason": "Covalent bond: mutual sharing of electrons between non-metallic atoms.",
+      "answer_risk": "The chapter never says that the bond between hydrogen and chlorine is covalent."
+    },
+    "ch06-ex-a08": {
+      "slo_ids": [
+        "S-07-B-09"
+      ],
+      "pages": [
+        95,
+        100
+      ],
+      "reason": "An electrically charged substance with extra or missing electrons is called an ion."
+    },
+    "ch06-ex-a09": {
+      "slo_ids": [
+        "S-07-B-09"
+      ],
+      "pages": [
+        95
+      ],
+      "reason": "Fewer electrons than protons: the atom gets a positive charge (sodium gets +ve charge).",
+      "answer_risk": "The question line and option d are cut at the right edge ('the c', 'double nega')."
+    },
+    "ch06-ex-a10": {
+      "slo_ids": [
+        "S-07-B-10"
+      ],
+      "pages": [
+        94,
+        96,
+        97,
+        98
+      ],
+      "reason": "Ca²⁺ and Cl⁻; crisscross method gives the formula.",
+      "answer_risk": "Calcium chloride is in the activity table (p. 98) but its formula is not printed."
+    },
+    "ch06-ex-b01": {
+      "slo_ids": [
+        "S-07-B-09",
+        "S-07-B-11"
+      ],
+      "pages": [
+        94,
+        95,
+        98,
+        99,
+        100
+      ],
+      "reason": "Definitions of valency, ion (6.1, key points), ionic bond and covalent bond (6.3, key points)."
+    },
+    "ch06-ex-b02": {
+      "slo_ids": [
+        "S-07-B-11",
+        "S-07-B-09"
+      ],
+      "pages": [
+        93,
+        94,
+        98,
+        99
+      ],
+      "reason": "Atoms with a complete outer shell are stable; atoms make bonds by sharing or transferring electrons to get stable."
+    },
+    "ch06-ex-b03": {
+      "slo_ids": [
+        "S-07-B-09"
+      ],
+      "pages": [
+        95,
+        96
+      ],
+      "reason": "Cation: atom releases electrons, positive charge, metals; anion: atom gains electrons, negative charge, non-metals."
+    },
+    "ch06-ex-b04": {
+      "slo_ids": [
+        "S-07-B-11"
+      ],
+      "pages": [
+        100
+      ],
+      "reason": "Key point: the types of chemical bonds vary in strength and properties.",
+      "answer_risk": "The chapter never says which bond is stronger."
+    },
+    "ch06-ex-b05": {
+      "slo_ids": [
+        "S-07-B-11"
+      ],
+      "pages": [
+        93,
+        98
+      ],
+      "reason": "Chemical bonds are the forces of attraction that hold atoms together."
+    },
+    "ch06-ex-b06": {
+      "slo_ids": [
+        "S-07-B-11"
+      ],
+      "pages": [
+        99
+      ],
+      "reason": "Ionic bond examples: sodium chloride (Fig. 6.1) and magnesium oxide (Fig. 6.3)."
+    },
+    "ch06-ex-b07": {
+      "slo_ids": [
+        "S-07-B-09"
+      ],
+      "pages": [
+        96
+      ],
+      "reason": "Poly-atomic ions: ions having more than one atom; examples; valency is the charge on these ions."
+    },
+    "ch06-ex-c01": {
+      "slo_ids": [
+        "S-07-B-09"
+      ],
+      "pages": [
+        93,
+        94,
+        95
+      ],
+      "reason": "Formation of Na⁺ (loses one electron) and Cl⁻ (gains one electron), Fig. 6.1; cation and anion."
+    },
+    "ch06-ex-c02": {
+      "slo_ids": [
+        "S-07-B-11"
+      ],
+      "pages": [
+        98,
+        99,
+        100
+      ],
+      "reason": "Covalent bond formation: sharing of electrons, hydrogen molecule (Fig. 6.2)."
+    },
+    "ch06-ex-c03": {
+      "slo_ids": [
+        "S-07-B-10"
+      ],
+      "pages": [
+        96,
+        97
+      ],
+      "reason": "6.2 Steps to write a chemical formula: symbols, valency, crisscross method (NH₃, CO₂, H₂O, CO).",
+      "answer_risk": "The book's steps are for any chemical formula, not only covalent compounds; its worked examples include the covalent NH₃, CO₂, H₂O and CO."
+    }
+  }
+}

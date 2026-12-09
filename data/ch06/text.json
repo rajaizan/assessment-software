@@ -1,0 +1,1168 @@
+{
+  "chapter": 6,
+  "title": "Chemical Bonds",
+  "source": "Transcribed by Claude from page images; spot-checked by Izan",
+  "blocks": [
+    {
+      "id": "ch06-p092-b01",
+      "printed_page": 92,
+      "pdf_page": 95,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "Chapter 6",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p092-b02",
+      "printed_page": 92,
+      "pdf_page": 95,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "Chemical Bonds",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p092-b03",
+      "printed_page": 92,
+      "pdf_page": 95,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "After studying this chapter, students will be able to:",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p092-b04",
+      "printed_page": 92,
+      "pdf_page": 95,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Define valency and explain the formation of ions.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p092-b05",
+      "printed_page": 92,
+      "pdf_page": 95,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Write chemical formulae on the basis of valency of the constituent elements such as H₂O, NaCl, NH₃, CO₂, CO, etc.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p092-b06",
+      "printed_page": 92,
+      "pdf_page": 95,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Recognise that a chemical bond results from the attraction between elements in a compound and that the atoms’ electrons are involved in its bonding.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p093-b01",
+      "printed_page": 93,
+      "pdf_page": 96,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?hemical] bonds are the forces of attraction that hold atoms together. Bonds [?re] formed when valence electrons of an atom, (the electrons in the [?utermost] electronic “shell” of an atom), interact with valence electrons of [?nother] atom. The following chapter discusses the removal, addition and [?nteraction] of electrons.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p093-b02",
+      "printed_page": 93,
+      "pdf_page": 96,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?6].1 Valency and Ions",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p093-b03",
+      "printed_page": 93,
+      "pdf_page": 96,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?alency]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p093-b04",
+      "printed_page": 93,
+      "pdf_page": 96,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "When valance (the outermost) shell of an atom is [?omplete], it becomes stable (happy). Let’s study the examples [?f] Sodium (Na₁₁) and Magnesium (Mg ₁₂). Their electronic [?tructures] are as follows:",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p093-b05",
+      "printed_page": 93,
+      "pdf_page": 96,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Sodium | Magnesium |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p093-b06",
+      "printed_page": 93,
+      "pdf_page": 96,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Electrons = 11 | Total electrons = 12 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p093-b07",
+      "printed_page": 93,
+      "pdf_page": 96,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Filled shells = 02 | Filled shells = 02 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p093-b08",
+      "printed_page": 93,
+      "pdf_page": 96,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Electron in 3rd shell = 01 | Electrons in 3rd shell = 02 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p093-b09",
+      "printed_page": 93,
+      "pdf_page": 96,
+      "part": "content",
+      "kind": "figure",
+      "text": "Electronic structures of Na and Mg. Labels: Na; Mg",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p093-b10",
+      "printed_page": 93,
+      "pdf_page": 96,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "In order to be stable, both atoms have two possibilities:",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p093-b11",
+      "printed_page": 93,
+      "pdf_page": 96,
+      "part": "content",
+      "kind": "list_item",
+      "text": "[?)] They can get electrons to fill their shells.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p093-b12",
+      "printed_page": 93,
+      "pdf_page": 96,
+      "part": "content",
+      "kind": "list_item",
+      "text": "[?)] They can donate electrons and have complete outer most second shell.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p093-b13",
+      "printed_page": 93,
+      "pdf_page": 96,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "In case of Sodium, there is one electron in ‘M’ shell. It is easy to lose [?ingle] electron and complete ‘L’ shell. Sodium loses this electron. So, its valency is [?]. Similarly, Magnesium will lose two electrons and its valency is 2.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p093-b14",
+      "printed_page": 93,
+      "pdf_page": 96,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "There are many other atoms, which gain electrons. Oxygen (O₈) and",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p094-b01",
+      "printed_page": 94,
+      "pdf_page": 97,
+      "part": "content",
+      "kind": "figure",
+      "text": "[?xygen] [?tal] electrons = 08; ‘K’ [?ell] = 2 electrons; [?] shell = 6 electrons; [?]. of electrons missing; [?] L shell = 2 electrons. Labels: O",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p094-b02",
+      "printed_page": 94,
+      "pdf_page": 97,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fluorine Total electrons = 17; K shell = 02; L shell = 08; M shell = 07. Labels: Cl",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p094-b03",
+      "printed_page": 94,
+      "pdf_page": 97,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Oxygen needs two electrons while Chlorine needs one electron [t?] [?mplete] their valence shell. So, valency of oxygen is (2–) and that of [Chlorin?] [?1⁻)]. From the above examples, we can define valency as: “The ability due [t?] [?hich] the number of electrons an atom gains, loses or shares to make [itse?] [?able] (outer shell complete) is called its valency”.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p094-b04",
+      "printed_page": 94,
+      "pdf_page": 97,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Here, we should remember that while describing the valency, loss [o?] [?ctrons] is shown by “+” sign and gain of electrons is represented by“–”[sign?] [?]. Sodium loses one electron, its valency is ‘1+’ and chlorine receives [o?] [?ctron], its valency is ‘1-’. Valency and its [?n] are written as superscript to the right [?e] of the element’s symbol. Valency [?mes] first then comes its sign. Valencies [?] some common elements are given in the [?ble] below.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p094-b05",
+      "printed_page": 94,
+      "pdf_page": 97,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Interesting information] The valency of an atom can [b?] found from periodic table. [Grou?] number of an atom indicates [it?] valency number as well.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p094-b06",
+      "printed_page": 94,
+      "pdf_page": 97,
+      "part": "content",
+      "kind": "table",
+      "text": "[?ble] 6.1 Valency of some elements",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p094-b07",
+      "printed_page": 94,
+      "pdf_page": 97,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Element | Symbol | Valency | Element | Symbol | [Valenc?] |",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p094-b08",
+      "printed_page": 94,
+      "pdf_page": 97,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Hydrogen | H | 1+ | Aluminum | Al | 3+ |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p094-b09",
+      "printed_page": 94,
+      "pdf_page": 97,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Potassium | K | 1+ | Chlorine | Cl | 1– |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p094-b10",
+      "printed_page": 94,
+      "pdf_page": 97,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Sodium | Na | 1+ | Oxygen | O | 2– |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p094-b11",
+      "printed_page": 94,
+      "pdf_page": 97,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Copper | Cu | 2+ | Fluorine | F | 1– |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p094-b12",
+      "printed_page": 94,
+      "pdf_page": 97,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Magnesium | Mg | 2+ | Nitrogen | N | 3– |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p095-b01",
+      "printed_page": 95,
+      "pdf_page": 98,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?Ion]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p095-b02",
+      "printed_page": 95,
+      "pdf_page": 98,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Valency and ions are closely related. The number of [?ained] or lost electrons is called valency and when an atom [?eceives] or gives up electrons, it becomes an ion. So, “ions are the atoms with extra electrons or missing electrons”,as [?ompared] to neutral atom. A neutral atom is an atom having [numbe?] [?lectrons] equal to its number of protons. Let us study the Sodium [at?] [?gain].",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p095-b03",
+      "printed_page": 95,
+      "pdf_page": 98,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "As valency of sodium is ‘1+’ (it loses one electron), the [numbe?] [?lectron] decreases than protons. Now, sodium has become an ion. As [?] [?umber] of protons (positive charge) increases, sodium gets “+ve” [cha?] [?imilarly], when Chlorine gains one electron, its number of [electr?] [?ncreases] than that of protons. Chlorine is now an ion. By gaining [?] [?lectron] negative charge increases. Therefore, chlorine gets negative [sign?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p095-b04",
+      "printed_page": 95,
+      "pdf_page": 98,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 6.1 Ion formation. Labels: No. of electrons=11; Sodium atom (Na); one electron transfer; No. of electrons=17; Chlorine atom Cl; No. of electrons=10 (cation); Sodium ion (Na⁺); [No. of electrons=1?] (Anion); [Chlorine ion ?]; Outer shells are now complete.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p095-b05",
+      "printed_page": 95,
+      "pdf_page": 98,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Ions are of two types: 1. cation 2. anion",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p095-b06",
+      "printed_page": 95,
+      "pdf_page": 98,
+      "part": "content",
+      "kind": "list_item",
+      "text": "[?1.] When an atom releases electron(s), it becomes a cation. A cation [car?] positive charge. Examples are Sodium (Na⁺), Potassium (K⁺), Calcium [(C?] etc. Usually, metal atoms release electrons.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p095-b07",
+      "printed_page": 95,
+      "pdf_page": 98,
+      "part": "content",
+      "kind": "list_item",
+      "text": "[?2.] When an atom gains electron(s), it becomes an anion. It carries [nega?] charge. Non-metal atoms gain electrons. The name of the [anio?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p096-b01",
+      "printed_page": 96,
+      "pdf_page": 99,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?] simple anions and cations:",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p096-b02",
+      "printed_page": 96,
+      "pdf_page": 99,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| [?] | Ions formed by losing electrons (cations) | Ions formed by [gainin?] electrons (anions) |",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p096-b03",
+      "printed_page": 96,
+      "pdf_page": 99,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| [?oss]/gain of one electron | H⁺, Na⁺, K⁺, Ag⁺, Au⁺ | F⁻, Cl⁻, Br⁻, I⁻ |",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p096-b04",
+      "printed_page": 96,
+      "pdf_page": 99,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| [?oss]/gain of two electrons | Mg²⁺, Ca²⁺, Sr²⁺, Fe²⁺, Co²⁺, Ni²⁺ | O²⁻, S²⁻ |",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p096-b05",
+      "printed_page": 96,
+      "pdf_page": 99,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| [?oss]/gain of three electrons | Fe³⁺, Au³⁺, Al³⁺ | N³⁻, P³⁻ |",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p096-b06",
+      "printed_page": 96,
+      "pdf_page": 99,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?ly-atomic] ions",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p096-b07",
+      "printed_page": 96,
+      "pdf_page": 99,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The ions you have studied above are [?ono-atomic] ions. There are some ions [?ving] more than one atom such as [?droxide] ions (OH⁻¹), sulfate ions (SO₄)²⁻, [?rate] ions (NO₃)¹⁻, carbonate ions (CO₃)²⁻, [?monium] ions (NH₄)⁺, and bicarbonate ions (HCO₃)⁻, etc. These ions are [calle?] [?ly-atomic] ions. The valency of poly-atomic ions is the charge on these ions.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p096-b08",
+      "printed_page": 96,
+      "pdf_page": 99,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Brain Storming] Why do metal atoms lose electrons? Why do non-metal atoms [gai?] electrons? Hint: recall octet rule and [atomi?] structure of metals and non-metals.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p096-b09",
+      "printed_page": 96,
+      "pdf_page": 99,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?2] Writing Chemical Formula",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p096-b10",
+      "printed_page": 96,
+      "pdf_page": 99,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The atoms in a molecule and their number can be shown [?rough] a chemical formula. A chemical formula is the [?plest] but comprehensive notation that tells which [?ements] and how many atoms of each element make up a [?olecule]. In a chemical formula, elements making up a molecule [a?] [?noted] by their symbols, whereas, number of atoms of each element [a?] [?itten] as subscripts beside each atom. Following steps should be [followe?] [?] write the chemical formula.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p096-b11",
+      "printed_page": 96,
+      "pdf_page": 99,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?ep-1]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p096-b12",
+      "printed_page": 96,
+      "pdf_page": 99,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?rite] the symbols of the constituent elements first.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p097-b01",
+      "printed_page": 97,
+      "pdf_page": 100,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Molecules/Compounds | Constituent atoms | Symbols |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p097-b02",
+      "printed_page": 97,
+      "pdf_page": 100,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Ammonia | Nitrogen, Hydrogen | N H |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p097-b03",
+      "printed_page": 97,
+      "pdf_page": 100,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Carbon dioxide | Carbon, Oxygen | C O |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p097-b04",
+      "printed_page": 97,
+      "pdf_page": 100,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Sodium chloride | Sodium, Chlorine | Na Cl |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p097-b05",
+      "printed_page": 97,
+      "pdf_page": 100,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Water | Hydrogen, Oxygen | H O |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p097-b06",
+      "printed_page": 97,
+      "pdf_page": 100,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Carbon monoxide | Carbon, Oxygen | C O |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p097-b07",
+      "printed_page": 97,
+      "pdf_page": 100,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?ote]: Write cation first followed by anion.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p097-b08",
+      "printed_page": 97,
+      "pdf_page": 100,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?tep-2]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p097-b09",
+      "printed_page": 97,
+      "pdf_page": 100,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Identify the valency of each atom (use [?eriodic] table to find valency).",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p097-b10",
+      "printed_page": 97,
+      "pdf_page": 100,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Put the valency of each ion without [?harge] on its top right side.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p097-b11",
+      "printed_page": 97,
+      "pdf_page": 100,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Symbols | Valency |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p097-b12",
+      "printed_page": 97,
+      "pdf_page": 100,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| N , H | N³ H¹ |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p097-b13",
+      "printed_page": 97,
+      "pdf_page": 100,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| C , O | C⁴ O² |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p097-b14",
+      "printed_page": 97,
+      "pdf_page": 100,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Na , Cl | Na¹ Cl¹ |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p097-b15",
+      "printed_page": 97,
+      "pdf_page": 100,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| H , O | H¹ O² |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p097-b16",
+      "printed_page": 97,
+      "pdf_page": 100,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| C , O | C² O² |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p097-b17",
+      "printed_page": 97,
+      "pdf_page": 100,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?tep-3]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p097-b18",
+      "printed_page": 97,
+      "pdf_page": 100,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The crisscross method is used to write formulas using valency. In [t?] [?ethod], interchange the valency number of both ions and write them [?] [?ubscript] on left side of each ion. (Charges of ions are omitted.) Reduce [?] [?atio] of the numbers by a common factor where needed.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p097-b19",
+      "printed_page": 97,
+      "pdf_page": 100,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Symbols | Valency | Crisscross the valency | [Formul?] |",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p097-b20",
+      "printed_page": 97,
+      "pdf_page": 100,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| N H | N³ H¹ | N³ H¹ [arrows cross the numbers] | NH₃ |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p097-b21",
+      "printed_page": 97,
+      "pdf_page": 100,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| C O | C⁴ O² | C⁴ O² → C² O¹ [arrows cross the numbers] | CO₂ |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p097-b22",
+      "printed_page": 97,
+      "pdf_page": 100,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Na Cl | Na¹ Cl¹ | Na Cl | NaCl |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p097-b23",
+      "printed_page": 97,
+      "pdf_page": 100,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| H O | H¹ O² | H¹ O² [arrows cross the numbers] | H₂O |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p097-b24",
+      "printed_page": 97,
+      "pdf_page": 100,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| C O | C² O² | C² O² → C O | CO |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p098-b01",
+      "printed_page": 98,
+      "pdf_page": 101,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?ake] compounds and write chemical formula from the given list of anions and cations.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p098-b02",
+      "printed_page": 98,
+      "pdf_page": 101,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| No. | Cations(+) / Anions (-) | Chloride (Cl⁻) | Oxide (O²⁻) | Iodide (I⁻) | Sulfide (S²⁻) |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p098-b03",
+      "printed_page": 98,
+      "pdf_page": 101,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| 1 | Sodium (Na⁺) | | | | |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p098-b04",
+      "printed_page": 98,
+      "pdf_page": 101,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| 2 | Magnesium (Mg²⁺) | | | | |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p098-b05",
+      "printed_page": 98,
+      "pdf_page": 101,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| 3 | Calcium (Ca²⁺) | | | | |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p098-b06",
+      "printed_page": 98,
+      "pdf_page": 101,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| 4 | Copper (Cu²⁺) | | | | |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p098-b07",
+      "printed_page": 98,
+      "pdf_page": 101,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| 5 | Iron (Fe³⁺) | | | | |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p098-b08",
+      "printed_page": 98,
+      "pdf_page": 101,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?3] Chemical Bonds",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p098-b09",
+      "printed_page": 98,
+      "pdf_page": 101,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "When an atom receives, donates or shares electrons to [?other] atom, it makes (chemical) bond with that atom. A [?emical] bond is the attraction between atoms that keeps [?em] joined and satisfied. Atoms make bonds when they:",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p098-b10",
+      "printed_page": 98,
+      "pdf_page": 101,
+      "part": "content",
+      "kind": "list_item",
+      "text": "[?] share their electrons",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p098-b11",
+      "printed_page": 98,
+      "pdf_page": 101,
+      "part": "content",
+      "kind": "list_item",
+      "text": "[?] transfer or accept electrons from other atoms",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p098-b12",
+      "printed_page": 98,
+      "pdf_page": 101,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Hence, we have two main types of chemical bonds i.e. covalent bond [an?] [?ic] bond respectively that we are discussed in detail here.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p098-b13",
+      "printed_page": 98,
+      "pdf_page": 101,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?] Covalent Bond",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p098-b14",
+      "printed_page": 98,
+      "pdf_page": 101,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Covalent bond is defined as combining of atoms (same or different) [b?] [?tual] sharing of electrons. Non-metallic atoms join chemically by [makin?] [?valent] bonds such as H₂, O₂, N₂, H₂O, NH₃ (ammonia), CO₂ (carbon [dioxid?] [?d] CO (carbon monoxide), etc. The covalent bond results in molecules.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p098-b15",
+      "printed_page": 98,
+      "pdf_page": 101,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?rmation] of Covalent Bond",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p098-b16",
+      "printed_page": 98,
+      "pdf_page": 101,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "To understand the formation of covalent bond, let’s take the [simples?] [?ample] of hydrogen molecule (H₂). Look at its structure or [electroni?] [?nfiguration]. Each hydrogen atom has single electron in its valence shell.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p099-b01",
+      "printed_page": 99,
+      "pdf_page": 102,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Each of the atom needs one more electron to get stabilized. They [c?] [?either] donate its only electron due to attraction (pull) of proton from [t?] [?ucleus] nor receive electron completely as it will become unstable. The [o?] [?ption] for them is to share their electrons. It takes two electrons to [mak?] [?ovalent] bond, one from each bonding atom.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p099-b02",
+      "printed_page": 99,
+      "pdf_page": 102,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 6.2 Formation of covalent bond in hydrogen molecule. Labels: Hydrogen Atom; Hydrogen Atom; Hydrogen Molecule; H• + ×H → H×•H or H - H or H₂",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p099-b03",
+      "printed_page": 99,
+      "pdf_page": 102,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?onic] bond",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p099-b04",
+      "printed_page": 99,
+      "pdf_page": 102,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "A chemical bond made by the complete transfer of electrons is [cal?] [?onic] bond. For example, chlorine atom receives its missing electron [fr?] [?odium] atom, thus makes ionic bond with it. As a result, a compound, [N?] [?s] formed (see Fig. 6.1.) Another example of ionic bond is [formatio?] [?agnesium] oxide.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p099-b05",
+      "printed_page": 99,
+      "pdf_page": 102,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 6.3 Formation of magnesium oxide through ionic bond. Labels: [?agnesium] atom, (Mg); Oxygen atom, (O); Magnesium ion, (Mg²⁺); Oxide ion, (O²⁻); 2+",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p099-b06",
+      "printed_page": 99,
+      "pdf_page": 102,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Supervised Activity] Use illustrations/flashcards/secondary resources (YouTube videos, simulations) [?] show the types of chemical bonds and how they are formed.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p100-b01",
+      "printed_page": 100,
+      "pdf_page": 103,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX] [?ake] 3-D models of ionic and covalent bonds by using straws, skewer sticks, ping [?ng] balls etc. (in groups/pairs/individual)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p100-b02",
+      "printed_page": 100,
+      "pdf_page": 103,
+      "part": "key_points",
+      "kind": "heading",
+      "text": "Key Points",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p100-b03",
+      "printed_page": 100,
+      "pdf_page": 103,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "The number of electrons an atom gains, lose or share to make it stable is called valency.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p100-b04",
+      "printed_page": 100,
+      "pdf_page": 103,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "An electrically charged substance with extra or missing electrons is called an ion.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p100-b05",
+      "printed_page": 100,
+      "pdf_page": 103,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Chemical formula is the simplest but comprehensive notation that tells which element and how many atoms of each element make up a molecule.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p100-b06",
+      "printed_page": 100,
+      "pdf_page": 103,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "The types of chemical bonds vary in strength and properties.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p100-b07",
+      "printed_page": 100,
+      "pdf_page": 103,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Ionic bonding is a type of chemical bonding which involves a transfer of electrons from one atom or molecule to another.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p100-b08",
+      "printed_page": 100,
+      "pdf_page": 103,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "A covalent bond indicates the sharing of electrons between atoms.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p100-b09",
+      "printed_page": 100,
+      "pdf_page": 103,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "Exercise",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p100-b10",
+      "printed_page": 100,
+      "pdf_page": 103,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "A Choose the correct option against each statement.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p100-b11",
+      "printed_page": 100,
+      "pdf_page": 103,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?] Valency of group - 8 elements is zero because: a. they have no electrons. b. they are gases. c. their valence shell is complete. d. they have zero valence electrons.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p100-b12",
+      "printed_page": 100,
+      "pdf_page": 103,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?] The electronic configuration of Phosphorus (P) is '2, 8,5'. Its possible valency is: a. 5⁺ b. 5⁻ c. 3⁺ d. 3⁻",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p100-b13",
+      "printed_page": 100,
+      "pdf_page": 103,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?] The chemical formula of lithium nitride is Li₃N. What is the valency of nitrogen in it? a. 1⁺ b. 1⁻ c. 3⁺ d. 3⁻",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p100-b14",
+      "printed_page": 100,
+      "pdf_page": 103,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?] K₂O is an ionic compound because: a. It has one metal and one non-metal. b. It has two non-metals. c. It has two metals. d. It has one metal and one metalloid.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p100-b15",
+      "printed_page": 100,
+      "pdf_page": 103,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?] Identify the correct electron transfer to make an ionic bond: a. metal to non-metal b. non-metal to metal c. metal to metal d. non-metal to non-metal",
+      "has_gaps": true
+    },
+    {
+      "id": "ch06-p101-b01",
+      "printed_page": 101,
+      "pdf_page": 104,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "6. How many electrons participate in the reaction between hydrogen (H) and chlorine (Cl) to make hydrogen chloride (HCl)? H + Cl → HCl a. 2 b. 9 c. 8 d. 1",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p101-b02",
+      "printed_page": 101,
+      "pdf_page": 104,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "7. To make the bond between hydrogen and chlorine: a. hydrogen loses electrons. b. chlorine gains electrons. c. electrons were transferred. d. electrons were mutually shared.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p101-b03",
+      "printed_page": 101,
+      "pdf_page": 104,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "8. A charged atom or molecule is known as: a. ion b. electron c. isotope d. compound",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p101-b04",
+      "printed_page": 101,
+      "pdf_page": 104,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "9. If the number of electrons in an atom are less than number of protons, the charge on the atom will be: a. negative b. positive c. zero d. double negative",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p101-b05",
+      "printed_page": 101,
+      "pdf_page": 104,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "10. The chemical formula of calcium chloride is: a. CaCl b. CaCl₂ c. Ca₂Cl d. Ca₂Cl₂",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p101-b06",
+      "printed_page": 101,
+      "pdf_page": 104,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "B Answer the following questions briefly.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p101-b07",
+      "printed_page": 101,
+      "pdf_page": 104,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "1. Define: I. valency ii. ions iii. ionic bonds iv. covalent bond",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p101-b08",
+      "printed_page": 101,
+      "pdf_page": 104,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "2. Why do atoms make bonds?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p101-b09",
+      "printed_page": 101,
+      "pdf_page": 104,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "3. Differentiate between an anion and a cation.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p101-b10",
+      "printed_page": 101,
+      "pdf_page": 104,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "4. Which type of bonding is stronger? Ionic or covalent? Give reason.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p101-b11",
+      "printed_page": 101,
+      "pdf_page": 104,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "5. Define chemical bonds.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p101-b12",
+      "printed_page": 101,
+      "pdf_page": 104,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "6. Name two ionic compounds.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p101-b13",
+      "printed_page": 101,
+      "pdf_page": 104,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "7. What are poly-atomic ions? Give examples.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p101-b14",
+      "printed_page": 101,
+      "pdf_page": 104,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "C Answer the following questions in detail.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p101-b15",
+      "printed_page": 101,
+      "pdf_page": 104,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "1. Explain the formation of cations and anions.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p101-b16",
+      "printed_page": 101,
+      "pdf_page": 104,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "2. How do covalent bonds form?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch06-p101-b17",
+      "printed_page": 101,
+      "pdf_page": 104,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "3. Enlist steps to write the formula of covalent compounds.",
+      "has_gaps": false
+    }
+  ]
+}

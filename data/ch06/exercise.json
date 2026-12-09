@@ -1,0 +1,256 @@
+{
+  "chapter": 6,
+  "source": "Copied from the chapter exercise in text.json",
+  "items": [
+    {
+      "id": "ch06-ex-a01",
+      "section": "A",
+      "number": 1,
+      "type": "mcq",
+      "text": "Valency of group - 8 elements is zero because:",
+      "options": [
+        "they have no electrons.",
+        "they are gases.",
+        "their valence shell is complete.",
+        "they have zero valence electrons."
+      ],
+      "question_page": 100,
+      "figure": null
+    },
+    {
+      "id": "ch06-ex-a02",
+      "section": "A",
+      "number": 2,
+      "type": "mcq",
+      "text": "The electronic configuration of Phosphorus (P) is '2, 8,5'. Its possible valency is:",
+      "options": [
+        "5⁺",
+        "5⁻",
+        "3⁺",
+        "3⁻"
+      ],
+      "question_page": 100,
+      "figure": null
+    },
+    {
+      "id": "ch06-ex-a03",
+      "section": "A",
+      "number": 3,
+      "type": "mcq",
+      "text": "The chemical formula of lithium nitride is Li₃N. What is the valency of nitrogen in it?",
+      "options": [
+        "1⁺",
+        "1⁻",
+        "3⁺",
+        "3⁻"
+      ],
+      "question_page": 100,
+      "figure": null
+    },
+    {
+      "id": "ch06-ex-a04",
+      "section": "A",
+      "number": 4,
+      "type": "mcq",
+      "text": "K₂O is an ionic compound because:",
+      "options": [
+        "It has one metal and one non-metal.",
+        "It has two non-metals.",
+        "It has two metals.",
+        "It has one metal and one metalloid."
+      ],
+      "question_page": 100,
+      "figure": null
+    },
+    {
+      "id": "ch06-ex-a05",
+      "section": "A",
+      "number": 5,
+      "type": "mcq",
+      "text": "Identify the correct electron transfer to make an ionic bond:",
+      "options": [
+        "metal to non-metal",
+        "non-metal to metal",
+        "metal to metal",
+        "non-metal to non-metal"
+      ],
+      "question_page": 100,
+      "figure": null
+    },
+    {
+      "id": "ch06-ex-a06",
+      "section": "A",
+      "number": 6,
+      "type": "mcq",
+      "text": "How many electrons participate in the reaction between hydrogen (H) and chlorine (Cl) to make hydrogen chloride (HCl)? H + Cl → HCl",
+      "options": [
+        "2",
+        "9",
+        "8",
+        "1"
+      ],
+      "question_page": 101,
+      "figure": null
+    },
+    {
+      "id": "ch06-ex-a07",
+      "section": "A",
+      "number": 7,
+      "type": "mcq",
+      "text": "To make the bond between hydrogen and chlorine:",
+      "options": [
+        "hydrogen loses electrons.",
+        "chlorine gains electrons.",
+        "electrons were transferred.",
+        "electrons were mutually shared."
+      ],
+      "question_page": 101,
+      "figure": null
+    },
+    {
+      "id": "ch06-ex-a08",
+      "section": "A",
+      "number": 8,
+      "type": "mcq",
+      "text": "A charged atom or molecule is known as:",
+      "options": [
+        "ion",
+        "electron",
+        "isotope",
+        "compound"
+      ],
+      "question_page": 101,
+      "figure": null
+    },
+    {
+      "id": "ch06-ex-a09",
+      "section": "A",
+      "number": 9,
+      "type": "mcq",
+      "text": "If the number of electrons in an atom are less than number of protons, the charge on the atom will be:",
+      "options": [
+        "negative",
+        "positive",
+        "zero",
+        "double negative"
+      ],
+      "question_page": 101,
+      "figure": null
+    },
+    {
+      "id": "ch06-ex-a10",
+      "section": "A",
+      "number": 10,
+      "type": "mcq",
+      "text": "The chemical formula of calcium chloride is:",
+      "options": [
+        "CaCl",
+        "CaCl₂",
+        "Ca₂Cl",
+        "Ca₂Cl₂"
+      ],
+      "question_page": 101,
+      "figure": null
+    },
+    {
+      "id": "ch06-ex-b01",
+      "section": "B",
+      "number": 1,
+      "type": "short",
+      "text": "Define: I. valency ii. ions iii. ionic bonds iv. covalent bond",
+      "options": [],
+      "question_page": 101,
+      "figure": null
+    },
+    {
+      "id": "ch06-ex-b02",
+      "section": "B",
+      "number": 2,
+      "type": "short",
+      "text": "Why do atoms make bonds?",
+      "options": [],
+      "question_page": 101,
+      "figure": null
+    },
+    {
+      "id": "ch06-ex-b03",
+      "section": "B",
+      "number": 3,
+      "type": "short",
+      "text": "Differentiate between an anion and a cation.",
+      "options": [],
+      "question_page": 101,
+      "figure": null
+    },
+    {
+      "id": "ch06-ex-b04",
+      "section": "B",
+      "number": 4,
+      "type": "short",
+      "text": "Which type of bonding is stronger? Ionic or covalent? Give reason.",
+      "options": [],
+      "question_page": 101,
+      "figure": null
+    },
+    {
+      "id": "ch06-ex-b05",
+      "section": "B",
+      "number": 5,
+      "type": "short",
+      "text": "Define chemical bonds.",
+      "options": [],
+      "question_page": 101,
+      "figure": null
+    },
+    {
+      "id": "ch06-ex-b06",
+      "section": "B",
+      "number": 6,
+      "type": "short",
+      "text": "Name two ionic compounds.",
+      "options": [],
+      "question_page": 101,
+      "figure": null
+    },
+    {
+      "id": "ch06-ex-b07",
+      "section": "B",
+      "number": 7,
+      "type": "short",
+      "text": "What are poly-atomic ions? Give examples.",
+      "options": [],
+      "question_page": 101,
+      "figure": null
+    },
+    {
+      "id": "ch06-ex-c01",
+      "section": "C",
+      "number": 1,
+      "type": "long",
+      "text": "Explain the formation of cations and anions.",
+      "options": [],
+      "question_page": 101,
+      "figure": null
+    },
+    {
+      "id": "ch06-ex-c02",
+      "section": "C",
+      "number": 2,
+      "type": "long",
+      "text": "How do covalent bonds form?",
+      "options": [],
+      "question_page": 101,
+      "figure": null
+    },
+    {
+      "id": "ch06-ex-c03",
+      "section": "C",
+      "number": 3,
+      "type": "long",
+      "text": "Enlist steps to write the formula of covalent compounds.",
+      "options": [],
+      "question_page": 101,
+      "figure": null
+    }
+  ]
+}

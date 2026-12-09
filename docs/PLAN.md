@@ -90,7 +90,7 @@ mapping and answers after checking the page images; Izan is asked only for real 
 | 5.3 | Chapter 3 bank | same | M | done (2026-12-08: 9 codes, 1:1 with the book's SLOs; exercise 12 MCQ + 15 short + 5 long, all kept; every code covered → 9 extra MCQs; 41 questions pass and approved; MCQ 1, 3, 10, 11, 12 answers checked online (ADR 0008); MCQ 6 line and Short 6 words typed by Izan, MCQ 6 answered from pp. 53-61; paper + key printed) |
 | 5.4 | Chapter 4 bank | same | M | done (2026-12-08: 8 codes, 1:1 with the book's SLOs; exercise 10 MCQ + 10 short + 4 long, all kept; every code covered → 8 extra MCQs; 32 questions pass and approved; MCQ 1 and 10 answers checked online (ADR 0008); Short 6 typed by Izan; three words cut by one letter at the page edge completed from the line; answer key printed) |
 | 5.5 | Chapter 5 bank | same | M | done (2026-12-08: 7 codes, 1:1 with the book's SLOs; exercise 11 MCQ + 11 short + 3 long, all kept; every code covered → 7 extra MCQs; 32 questions pass and approved; MCQ 3 answer checked online (ADR 0008); MCQ 2 answered b from pp. 80-81 (Claude's choice, Izan told); three words cut by one letter on p. 90 completed from the line) |
-| 5.6 | Chapter 6 bank | same | M | todo |
+| 5.6 | Chapter 6 bank | same | M | done (2026-12-08: 3 codes, 1:1 with the book's SLOs; exercise 10 MCQ + 7 short + 3 long, all kept; every code covered → 3 extra MCQs; 23 questions pass and approved; MCQ 1, 6, 7 and Short 4 answers checked online (ADR 0008; Short 4 ionic-stronger is Claude's choice, Izan told); two words cut on p. 101 completed from the line) |
 | 5.7 | Chapter 7 bank | same | M | todo |
 | 5.8 | Chapter 8 bank | same | M | todo |
 | 5.9 | Chapter 9 bank | same | M | todo |

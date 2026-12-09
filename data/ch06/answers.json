@@ -1,0 +1,422 @@
+{
+  "chapter": 6,
+  "note": "Answers to the exercise, written by Claude only from the chapter text and checked by Claude against the page images, 2026-12-08. Each source = printed page + exact words. not_in_book = the chapter never states the answer; checked online (ADR 0008). needs_izan = the scan or the book does not settle it; Izan decides.",
+  "answers": {
+    "ch06-ex-a01": {
+      "answer": "their valence shell is complete.",
+      "answer_sources": [
+        {
+          "page": 94,
+          "excerpt": "(outer shell complete) is called its valency"
+        },
+        {
+          "page": 100,
+          "excerpt": "The number of electrons an atom gains, lose or share to make it stable is called valency."
+        }
+      ],
+      "not_in_book": {
+        "note": "The chapter never names group-8 elements or says that their valence shell is complete. It defines valency as the number of electrons an atom gains, loses or shares to make its outer shell complete (pages 94, 100), so an atom whose valence shell is already complete has valency zero. Group-8 (noble gas) atoms have a full outer shell, so their valency is zero.",
+        "sources": [
+          {
+            "title": "Wikipedia: Noble gas",
+            "url": "https://en.wikipedia.org/wiki/Noble_gas"
+          },
+          {
+            "title": "BYJU'S: What is the valency of the elements that are placed in group 18?",
+            "url": "https://byjus.com/question-answer/what-is-the-valency-of-the-elements-that-are-placed-in-group-18"
+          }
+        ]
+      },
+      "check_note": "Answer not stated in the chapter; checked online (ADR 0008). The other options are wrong: the atoms have electrons and valence electrons (8, or 2 for helium); being gases is not the reason."
+    },
+    "ch06-ex-a02": {
+      "answer": "3⁻",
+      "answer_sources": [
+        {
+          "page": 96,
+          "excerpt": "| Fe³⁺, Au³⁺, Al³⁺ | N³⁻, P³⁻ |"
+        },
+        {
+          "page": 94,
+          "excerpt": "| Magnesium | Mg | 2+ | Nitrogen | N | 3– |"
+        }
+      ],
+      "check_note": "Page 96 lists P³⁻ among ions formed by gaining three electrons. Phosphorus has 5 electrons in its outer shell and gains 3 to complete it, like nitrogen (3–, Table 6.1). Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch06-ex-a03": {
+      "answer": "3⁻",
+      "answer_sources": [
+        {
+          "page": 94,
+          "excerpt": "| Magnesium | Mg | 2+ | Nitrogen | N | 3– |"
+        },
+        {
+          "page": 96,
+          "excerpt": "| Fe³⁺, Au³⁺, Al³⁺ | N³⁻, P³⁻ |"
+        }
+      ],
+      "check_note": "Table 6.1 gives nitrogen valency 3–; in Li₃N three lithium atoms give one electron each to one nitrogen. Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch06-ex-a04": {
+      "answer": "It has one metal and one non-metal.",
+      "answer_sources": [
+        {
+          "page": 95,
+          "excerpt": "Usually, metal atoms release electrons."
+        },
+        {
+          "page": 95,
+          "excerpt": "Non-metal atoms gain electrons."
+        },
+        {
+          "page": 100,
+          "excerpt": "Ionic bonding is a type of chemical bonding which involves a transfer of electrons from one atom or molecule to another."
+        }
+      ],
+      "check_note": "Potassium is a cation (K⁺, p. 95) and oxygen gains electrons (p. 94); a metal gives electrons to a non-metal, which is an ionic bond. Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch06-ex-a05": {
+      "answer": "metal to non-metal",
+      "answer_sources": [
+        {
+          "page": 95,
+          "excerpt": "Usually, metal atoms release electrons."
+        },
+        {
+          "page": 95,
+          "excerpt": "Non-metal atoms gain electrons."
+        },
+        {
+          "page": 99,
+          "excerpt": "atom, thus makes ionic bond with it."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch06-ex-a06": {
+      "answer": "2",
+      "answer_sources": [
+        {
+          "page": 99,
+          "excerpt": "It takes two electrons to"
+        },
+        {
+          "page": 99,
+          "excerpt": "one from each bonding atom."
+        }
+      ],
+      "not_in_book": {
+        "note": "The chapter does not say that hydrogen and chlorine make a covalent bond or how many electrons take part in making HCl. It says a covalent bond takes two electrons, one from each bonding atom (page 99). Hydrogen and chlorine share one pair of electrons, one electron from each atom, so 2 electrons take part.",
+        "sources": [
+          {
+            "title": "Britannica: Covalent bond",
+            "url": "https://www.britannica.com/science/covalent-bond"
+          },
+          {
+            "title": "LibreTexts: Covalent Bonds",
+            "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_%28Physical_and_Theoretical_Chemistry%29/Chemical_Bonding/Fundamentals_of_Chemical_Bonding/Covalent_Bonds"
+          }
+        ]
+      },
+      "check_note": "Answer not stated in the chapter; checked online (ADR 0008)."
+    },
+    "ch06-ex-a07": {
+      "answer": "electrons were mutually shared.",
+      "answer_sources": [
+        {
+          "page": 98,
+          "excerpt": "Covalent bond is defined as combining of atoms (same or different)"
+        },
+        {
+          "page": 100,
+          "excerpt": "A covalent bond indicates the sharing of electrons between atoms."
+        }
+      ],
+      "not_in_book": {
+        "note": "The chapter never says which bond hydrogen and chlorine make. It defines a covalent bond as the mutual sharing of electrons (page 98). The bond in hydrogen chloride is a covalent bond: one pair of electrons is shared, one electron from each atom; no electrons are transferred.",
+        "sources": [
+          {
+            "title": "Britannica: Covalent bond",
+            "url": "https://www.britannica.com/science/covalent-bond"
+          },
+          {
+            "title": "LibreTexts: Covalent Bonds",
+            "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_%28Physical_and_Theoretical_Chemistry%29/Chemical_Bonding/Fundamentals_of_Chemical_Bonding/Covalent_Bonds"
+          }
+        ]
+      },
+      "check_note": "Answer not stated in the chapter; checked online (ADR 0008). Options a-c describe electron transfer (ionic bond)."
+    },
+    "ch06-ex-a08": {
+      "answer": "ion",
+      "answer_sources": [
+        {
+          "page": 100,
+          "excerpt": "An electrically charged substance with extra or missing electrons is called an ion."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch06-ex-a09": {
+      "answer": "positive",
+      "answer_sources": [
+        {
+          "page": 95,
+          "excerpt": "As valency of sodium is ‘1+’ (it loses one electron)"
+        },
+        {
+          "page": 95,
+          "excerpt": "sodium gets “+ve”"
+        }
+      ],
+      "check_note": "Two words cut at the right edge of p. 101 completed from the line and options by Claude (2026-12-08): 'the c… on the atom will be' (options negative/positive/zero) = charge; 'double nega…' = negative."
+    },
+    "ch06-ex-a10": {
+      "answer": "CaCl₂",
+      "answer_sources": [
+        {
+          "page": 96,
+          "excerpt": "Mg²⁺, Ca²⁺, Sr²⁺, Fe²⁺, Co²⁺, Ni²⁺"
+        },
+        {
+          "page": 94,
+          "excerpt": "| Potassium | K | 1+ | Chlorine | Cl | 1– |"
+        },
+        {
+          "page": 97,
+          "excerpt": "interchange the valency number of both ions and write them"
+        }
+      ],
+      "check_note": "Calcium has valency 2+ (Ca²⁺, p. 96) and chlorine 1– (Table 6.1); crisscross gives Ca₁Cl₂ = CaCl₂. Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch06-ex-b01": {
+      "answer": "i. Valency: the number of electrons an atom gains, loses or shares to make it stable (outer shell complete) is called valency.\nii. Ion: an electrically charged substance with extra or missing electrons is called an ion.\niii. Ionic bond: a chemical bond made by the complete transfer of electrons from one atom to another.\niv. Covalent bond: a bond formed by the sharing of electrons between atoms.",
+      "answer_sources": [
+        {
+          "page": 100,
+          "excerpt": "The number of electrons an atom gains, lose or share to make it stable is called valency."
+        },
+        {
+          "page": 100,
+          "excerpt": "An electrically charged substance with extra or missing electrons is called an ion."
+        },
+        {
+          "page": 99,
+          "excerpt": "A chemical bond made by the complete transfer of electrons is"
+        },
+        {
+          "page": 100,
+          "excerpt": "A covalent bond indicates the sharing of electrons between atoms."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch06-ex-b02": {
+      "answer": "Atoms make bonds to become stable. When the outer (valence) shell of an atom is complete, it becomes stable. So atoms share their electrons, or transfer or accept electrons from other atoms, to complete their outer shell.",
+      "answer_sources": [
+        {
+          "page": 93,
+          "excerpt": "When valance (the outermost) shell of an atom is"
+        },
+        {
+          "page": 93,
+          "excerpt": "it becomes stable (happy)."
+        },
+        {
+          "page": 98,
+          "excerpt": "Atoms make bonds when they:"
+        },
+        {
+          "page": 99,
+          "excerpt": "Each of the atom needs one more electron to get stabilized."
+        }
+      ],
+      "check_note": "The two points 'share their electrons' / 'transfer or accept electrons from other atoms' (p. 98) have their bullet marks cut at the left edge, so they are used as words, not quoted. Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch06-ex-b03": {
+      "answer": "Cation: when an atom releases electron(s), it becomes a cation. It carries positive charge, for example Na⁺ and K⁺. Usually, metal atoms release electrons.\nAnion: when an atom gains electron(s), it becomes an anion. It carries negative charge, for example Cl⁻ and O²⁻. Non-metal atoms gain electrons.",
+      "answer_sources": [
+        {
+          "page": 95,
+          "excerpt": "When an atom releases electron(s), it becomes a cation."
+        },
+        {
+          "page": 95,
+          "excerpt": "Usually, metal atoms release electrons."
+        },
+        {
+          "page": 95,
+          "excerpt": "When an atom gains electron(s), it becomes an anion."
+        },
+        {
+          "page": 95,
+          "excerpt": "Non-metal atoms gain electrons."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch06-ex-b04": {
+      "answer": "Ionic bonding is generally stronger, because of the strong attraction between the oppositely charged ions.",
+      "answer_sources": [
+        {
+          "page": 100,
+          "excerpt": "The types of chemical bonds vary in strength and properties."
+        }
+      ],
+      "not_in_book": {
+        "note": "The chapter only says that the types of chemical bonds vary in strength; it never says which is stronger. School sources give ionic bonds as generally stronger because of the electrostatic attraction between oppositely charged ions (a few sources note it depends on the compound).",
+        "sources": [
+          {
+            "title": "BYJU'S: Why are ionic bonds stronger than covalent bonds?",
+            "url": "https://byjus.com/question-answer/why-are-ionic-binds-stronger-than-covalent-bonds"
+          },
+          {
+            "title": "Unacademy: Which bond is stronger, ionic or covalent",
+            "url": "https://unacademy.com/content/question-answer/chemistry/which-bond-is-stronger-ionic-or-covalent/"
+          }
+        ]
+      },
+      "check_note": "Answer not stated in the chapter; Claude chose the standard school answer after checking online (ADR 0008); Izan told."
+    },
+    "ch06-ex-b05": {
+      "answer": "Chemical bonds are the forces of attraction that hold atoms together. A chemical bond is the attraction between atoms that keeps them joined and satisfied.",
+      "answer_sources": [
+        {
+          "page": 93,
+          "excerpt": "bonds are the forces of attraction that hold atoms together."
+        },
+        {
+          "page": 98,
+          "excerpt": "bond is the attraction between atoms that keeps"
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch06-ex-b06": {
+      "answer": "Sodium chloride (NaCl) and magnesium oxide.",
+      "answer_sources": [
+        {
+          "page": 99,
+          "excerpt": "atom, thus makes ionic bond with it."
+        },
+        {
+          "page": 99,
+          "excerpt": "Fig. 6.3 Formation of magnesium oxide through ionic bond"
+        }
+      ],
+      "check_note": "Page 99: chlorine receives an electron from sodium and makes an ionic bond (the compound's name is cut at the edge there; NaCl is printed on p. 97); Fig. 6.3 names magnesium oxide. Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch06-ex-b07": {
+      "answer": "Ions having more than one atom are called poly-atomic ions. Examples: sulfate ions (SO₄)²⁻, carbonate ions (CO₃)²⁻ and bicarbonate ions (HCO₃)⁻. The valency of poly-atomic ions is the charge on these ions.",
+      "answer_sources": [
+        {
+          "page": 96,
+          "excerpt": "more than one atom such as"
+        },
+        {
+          "page": 96,
+          "excerpt": "carbonate ions (CO₃)²⁻,"
+        },
+        {
+          "page": 96,
+          "excerpt": "The valency of poly-atomic ions is the charge on these ions."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch06-ex-c01": {
+      "answer": "When an atom releases electron(s), it becomes a cation; when an atom gains electron(s), it becomes an anion.\nCation: sodium (Na) has one electron in its 'M' shell. It loses this electron and completes its 'L' shell. Now its number of electrons (10) is less than its number of protons (11), so it gets a positive charge and becomes the sodium ion Na⁺. Usually, metal atoms release electrons.\nAnion: chlorine (Cl) needs one electron to complete its valence shell. When it gains one electron, its number of electrons increases than that of protons, so its negative charge increases and it becomes the chlorine ion Cl⁻. Non-metal atoms gain electrons.\nFig. 6.1 shows one electron transfer from the sodium atom to the chlorine atom; the outer shells of both are now complete.",
+      "answer_sources": [
+        {
+          "page": 95,
+          "excerpt": "When an atom releases electron(s), it becomes a cation."
+        },
+        {
+          "page": 95,
+          "excerpt": "When an atom gains electron(s), it becomes an anion."
+        },
+        {
+          "page": 93,
+          "excerpt": "In case of Sodium, there is one electron in ‘M’ shell."
+        },
+        {
+          "page": 95,
+          "excerpt": "decreases than protons. Now, sodium has become an ion."
+        },
+        {
+          "page": 95,
+          "excerpt": "Chlorine is now an ion."
+        },
+        {
+          "page": 95,
+          "excerpt": "Fig. 6.1 Ion formation. Labels: No. of electrons=11; Sodium atom (Na); one electron transfer"
+        }
+      ],
+      "check_note": "Built from pages 93-95 and Fig. 6.1. The figure label for the chlorine ion is cut ('No. of electrons=1'), so the answer gives no number for it. Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch06-ex-c02": {
+      "answer": "A covalent bond forms by sharing of electrons between atoms (same or different). Non-metallic atoms join chemically by making covalent bonds, for example H₂, O₂, N₂, H₂O, NH₃, CO₂ and CO.\nExample: hydrogen molecule (H₂). Each hydrogen atom has single electron in its valence shell and needs one more electron to get stabilized. It does not donate its only electron or receive an electron completely, as it will become unstable. So the two atoms share their electrons. It takes two electrons to make a covalent bond, one from each bonding atom: H• + ×H → H×•H or H - H or H₂ (Fig. 6.2). The covalent bond results in molecules.",
+      "answer_sources": [
+        {
+          "page": 98,
+          "excerpt": "Covalent bond is defined as combining of atoms (same or different)"
+        },
+        {
+          "page": 98,
+          "excerpt": "Each hydrogen atom has single electron in its valence shell."
+        },
+        {
+          "page": 99,
+          "excerpt": "Each of the atom needs one more electron to get stabilized."
+        },
+        {
+          "page": 99,
+          "excerpt": "for them is to share their electrons."
+        },
+        {
+          "page": 99,
+          "excerpt": "It takes two electrons to"
+        },
+        {
+          "page": 99,
+          "excerpt": "one from each bonding atom."
+        },
+        {
+          "page": 98,
+          "excerpt": "The covalent bond results in molecules."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-08."
+    },
+    "ch06-ex-c03": {
+      "answer": "Step 1: Write the symbols of the constituent elements first (cation first, followed by anion). For example, water: H and O.\nStep 2: Identify the valency of each atom (use periodic table to find valency). Put the valency of each atom without charge on its top right side: H¹ O².\nStep 3: Use the crisscross method: interchange the valency numbers of both atoms and write them as subscripts. Reduce the numbers by a common factor where needed. For water this gives H₂O; for carbon dioxide C⁴ O² gives C² O¹, so the formula is CO₂. Other examples: NH₃ and CO.",
+      "answer_sources": [
+        {
+          "page": 96,
+          "excerpt": "the symbols of the constituent elements first."
+        },
+        {
+          "page": 97,
+          "excerpt": "Write cation first followed by anion."
+        },
+        {
+          "page": 97,
+          "excerpt": "Identify the valency of each atom (use"
+        },
+        {
+          "page": 97,
+          "excerpt": "Put the valency of each ion without"
+        },
+        {
+          "page": 97,
+          "excerpt": "The crisscross method is used to write formulas using valency."
+        },
+        {
+          "page": 97,
+          "excerpt": "of the numbers by a common factor where needed."
+        }
+      ],
+      "check_note": "The book's steps (pp. 96-97) are for any chemical formula; its worked examples NH₃, CO₂, H₂O and CO are covalent compounds (p. 98). Step 3 in the book says 'subscript on left side', but its own table writes the numbers as subscripts after the symbols (H₂O); the answer leaves out 'left side'. Checked by Claude against the page images, 2026-12-08."
+    }
+  }
+}

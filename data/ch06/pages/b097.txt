@@ -1,0 +1,24 @@
+| Molecules/Compounds | Constituent atoms | Symbols |
+| Ammonia | Nitrogen, Hydrogen | N H |
+| Carbon dioxide | Carbon, Oxygen | C O |
+| Sodium chloride | Sodium, Chlorine | Na Cl |
+| Water | Hydrogen, Oxygen | H O |
+| Carbon monoxide | Carbon, Oxygen | C O |
+[?ote]: Write cation first followed by anion.
+## [?tep-2]
+Identify the valency of each atom (use [?eriodic] table to find valency).
+Put the valency of each ion without [?harge] on its top right side.
+| Symbols | Valency |
+| N , H | N³ H¹ |
+| C , O | C⁴ O² |
+| Na , Cl | Na¹ Cl¹ |
+| H , O | H¹ O² |
+| C , O | C² O² |
+## [?tep-3]
+The crisscross method is used to write formulas using valency. In [t?] [?ethod], interchange the valency number of both ions and write them [?] [?ubscript] on left side of each ion. (Charges of ions are omitted.) Reduce [?] [?atio] of the numbers by a common factor where needed.
+| Symbols | Valency | Crisscross the valency | [Formul?] |
+| N H | N³ H¹ | N³ H¹ [arrows cross the numbers] | NH₃ |
+| C O | C⁴ O² | C⁴ O² → C² O¹ [arrows cross the numbers] | CO₂ |
+| Na Cl | Na¹ Cl¹ | Na Cl | NaCl |
+| H O | H¹ O² | H¹ O² [arrows cross the numbers] | H₂O |
+| C O | C² O² | C² O² → C O | CO |

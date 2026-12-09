@@ -1,0 +1,95 @@
+{
+  "chapter": 6,
+  "note": "The exercise covers every SLO code (S-07-B-09 ... S-07-B-11), so 1 extra MCQ per code, written by Claude only from the chapter text and checked against the page images, 2026-12-08.",
+  "questions": [
+    {
+      "id": "ch06-q901",
+      "chapter": 6,
+      "type": "mcq",
+      "text": "When an atom gains electron(s), it becomes:",
+      "options": [
+        "a cation",
+        "an anion",
+        "a molecule",
+        "a neutral atom"
+      ],
+      "answer": "an anion",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-09"
+      ],
+      "cognitive_level": "Knowledge",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-09, extra MCQ)",
+      "question_page": 95,
+      "answer_sources": [
+        {
+          "page": 95,
+          "excerpt": "When an atom gains electron(s), it becomes an anion."
+        }
+      ]
+    },
+    {
+      "id": "ch06-q902",
+      "chapter": 6,
+      "type": "mcq",
+      "text": "The valency of carbon is 4 and that of oxygen is 2. Using the crisscross method, the formula of carbon dioxide is:",
+      "options": [
+        "CO",
+        "C₂O",
+        "CO₂",
+        "C₂O₄"
+      ],
+      "answer": "CO₂",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-10"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-10, extra MCQ)",
+      "question_page": 97,
+      "answer_sources": [
+        {
+          "page": 97,
+          "excerpt": "| C O | C⁴ O² | C⁴ O² → C² O¹"
+        },
+        {
+          "page": 97,
+          "excerpt": "of the numbers by a common factor where needed."
+        }
+      ]
+    },
+    {
+      "id": "ch06-q903",
+      "chapter": 6,
+      "type": "mcq",
+      "text": "Hydrogen molecule (H₂) is formed by:",
+      "options": [
+        "covalent bond",
+        "ionic bond",
+        "transfer of electrons",
+        "loss of electrons"
+      ],
+      "answer": "covalent bond",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-11"
+      ],
+      "cognitive_level": "Knowledge",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-11, extra MCQ)",
+      "question_page": 99,
+      "answer_sources": [
+        {
+          "page": 99,
+          "excerpt": "Fig. 6.2 Formation of covalent bond in hydrogen molecule"
+        },
+        {
+          "page": 99,
+          "excerpt": "for them is to share their electrons."
+        }
+      ]
+    }
+  ]
+}

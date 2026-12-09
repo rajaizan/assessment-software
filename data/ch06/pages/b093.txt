@@ -1,0 +1,14 @@
+[?hemical] bonds are the forces of attraction that hold atoms together. Bonds [?re] formed when valence electrons of an atom, (the electrons in the [?utermost] electronic “shell” of an atom), interact with valence electrons of [?nother] atom. The following chapter discusses the removal, addition and [?nteraction] of electrons.
+## [?6].1 Valency and Ions
+## [?alency]
+When valance (the outermost) shell of an atom is [?omplete], it becomes stable (happy). Let’s study the examples [?f] Sodium (Na₁₁) and Magnesium (Mg ₁₂). Their electronic [?tructures] are as follows:
+| Sodium | Magnesium |
+| Electrons = 11 | Total electrons = 12 |
+| Filled shells = 02 | Filled shells = 02 |
+| Electron in 3rd shell = 01 | Electrons in 3rd shell = 02 |
+[FIG] Electronic structures of Na and Mg. Labels: Na; Mg
+In order to be stable, both atoms have two possibilities:
+- [?)] They can get electrons to fill their shells.
+- [?)] They can donate electrons and have complete outer most second shell.
+In case of Sodium, there is one electron in ‘M’ shell. It is easy to lose [?ingle] electron and complete ‘L’ shell. Sodium loses this electron. So, its valency is [?]. Similarly, Magnesium will lose two electrons and its valency is 2.
+There are many other atoms, which gain electrons. Oxygen (O₈) and

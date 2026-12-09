@@ -1,0 +1,16 @@
+[?ake] compounds and write chemical formula from the given list of anions and cations.
+| No. | Cations(+) / Anions (-) | Chloride (Cl⁻) | Oxide (O²⁻) | Iodide (I⁻) | Sulfide (S²⁻) |
+| 1 | Sodium (Na⁺) | | | | |
+| 2 | Magnesium (Mg²⁺) | | | | |
+| 3 | Calcium (Ca²⁺) | | | | |
+| 4 | Copper (Cu²⁺) | | | | |
+| 5 | Iron (Fe³⁺) | | | | |
+## [?3] Chemical Bonds
+When an atom receives, donates or shares electrons to [?other] atom, it makes (chemical) bond with that atom. A [?emical] bond is the attraction between atoms that keeps [?em] joined and satisfied. Atoms make bonds when they:
+- [?] share their electrons
+- [?] transfer or accept electrons from other atoms
+Hence, we have two main types of chemical bonds i.e. covalent bond [an?] [?ic] bond respectively that we are discussed in detail here.
+## [?] Covalent Bond
+Covalent bond is defined as combining of atoms (same or different) [b?] [?tual] sharing of electrons. Non-metallic atoms join chemically by [makin?] [?valent] bonds such as H₂, O₂, N₂, H₂O, NH₃ (ammonia), CO₂ (carbon [dioxid?] [?d] CO (carbon monoxide), etc. The covalent bond results in molecules.
+## [?rmation] of Covalent Bond
+To understand the formation of covalent bond, let’s take the [simples?] [?ample] of hydrogen molecule (H₂). Look at its structure or [electroni?] [?nfiguration]. Each hydrogen atom has single electron in its valence shell.
