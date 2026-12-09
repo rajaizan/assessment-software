@@ -1,0 +1,20 @@
+# Chapter 7 – Solutions – SLOs (book page 102)
+# Typed by Claude from the book page image (data/pages/p105.png), exactly as printed, one per line,
+# and from the client's coded SLO list (docs/client-slo-list.md) for the code and level.
+# Each line: number and a full stop, then the statement, then | client code | cognitive level.
+# Codes and levels come from the client's coded SLO list (the book prints none).
+# Here each book SLO has its own code (S-07-B-19 ... S-07-B-27), in the same order; matched by meaning.
+# The scan cuts the right edge of six lines on page 102 ("unsaturate", "uppe", "recogniz", "give",
+# "stirrin", "an"); the full words are certain from the line and match the client's list.
+# The book's wording is kept (book: "dilute and concentrated"; client: "concentrated and dilute").
+# Lines starting with # are ignored.
+
+1. Demonstrate the process of solution formation (using water as universal solvent). | S-07-B-19 | Application
+2. Distinguish among solute, solvent and solution; saturated and unsaturated solution. | S-07-B-20 | Analyze
+3. Define solubility. | S-07-B-21 | Knowledge
+4. Recognize that amount of solute which dissolves in a given solvent has an upper limit. | S-07-B-22 | Knowledge
+5. Identify the factors which affect the solubility of a solute in a solvent and recognize the importance of these factors at homes and in industries. | S-07-B-23 | Knowledge
+6. Explain what is meant by a dilute and concentrated solution. | S-07-B-24 | Understanding
+7. Identify the ways of accelerating the process of dissolving materials in a given amount of water and provide reasoning (i.e. increasing the temperature, stirring and breaking the solid into smaller pieces increases the process of dissolving). | S-07-B-25 | P-M Set
+8. Explore the effectiveness of various cleaning solutions in cleaning tarnished and oxidized coins. | S-07-B-26 | P-M Mechanism
+9. Make a rock candy with sugar using crystal seeding technique. | S-07-B-27 | P-M Guided Response

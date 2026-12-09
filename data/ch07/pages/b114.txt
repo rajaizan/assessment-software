@@ -1,0 +1,17 @@
+| No. | Solution | Time taken to dissolve solute |
+| 1. | Solution-1 | |
+| 2. | Solution-2 | |
+| 3. | Solution-3 | |
+## Key Points
+- The substance present in greater amount in solution is called are solvent and substance in lesser amount is called solute.
+- Water has the ability to dissolve greater number of substances than any other liquid. Therefore, water is called “universal solvent.”
+- The solution in which no more solute could be dissolved at a specific temperature is called saturated solution.
+- An unsaturated solution contains lesser amount of solute than the saturated solution and is capable of dissolving more solute.
+- The maximum amount of solute which can be dissolved in solvent at particular temperature is called solubility.
+- Solubility depends on the temperature amount of solvent and pressure.
+- The solution that contains a relatively small amount of solute in a given volume of a solvent is called dilute solution.
+- Solution that contains a relatively large amount of the solute in the same volume of a solvent is called concentrated solution.
+- Dissolution of materials in a given amount of water can be increased by increasing temperature, stirring and breaking of solid into smaller pieces.
+## Exercise
+## A Choose the correct option against each statement.
+- 1. The substance in which a solute is dissolved is called: a. solute b. solvent c. mixture d. compound

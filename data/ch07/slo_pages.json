@@ -1,0 +1,21 @@
+{
+  "chapter": 7,
+  "status": "confirmed",
+  "notes": [
+    "Printed book pages that teach each SLO. Made by Claude from the transcripts and checked against the page images (2026-12-09).",
+    "A question's source page must be in its SLO's list. Pages may appear under more than one SLO.",
+    "Page 114 holds the Key Points; exercise pages 114-116 are never a question source.",
+    "SLOs 8 and 9 (STEAM) are taught only by Experiment 5 (coins, pages 116-117) and Project 1 (rock candy, page 117), printed AFTER the exercise. They are transcribed under the heading '## After Exercise', so they count as chapter content (Claude, 2026-12-09)."
+  ],
+  "pages": {
+    "ch07-slo01": {"pages": [103, 104, 105, 109, 112, 113, 114], "why": "solution = homogeneous mixture, solvent and solute, Fig. 7.1 (table salt in water); Table of types of solutions; Experiment 1 solution formation; Independent Activity 1; like dissolves like (water soluble substances); particles move and adjust, stirring distributes solute particles (7.5, Fig. 7.5); key points (solvent/solute, water universal solvent)"},
+    "ch07-slo02": {"pages": [103, 104, 105, 106, 107, 114], "why": "solvent and solute definitions; types of solutions table; 7.2 saturated solution (36.0 g NaCl at 20°C); unsaturated solution, Fig. 7.2; Experiment 2 and fill-in on saturated/unsaturated; key points"},
+    "ch07-slo03": {"pages": [107, 108, 114], "why": "7.3 solubility definition, NaCl 36 g at 20°C, copper sulphate 22 g at 25°C; factors (temperature); key point"},
+    "ch07-slo04": {"pages": [105, 106, 107, 114], "why": "limit to the amount of solute that can be dissolved; maximum amount; extra NaCl stays undissolved (Fig. 7.2); Experiment 2; upper limit of solute definition (p. 107); key points"},
+    "ch07-slo05": {"pages": [107, 108, 109, 110, 114], "why": "7.3.1 factors: temperature (Graphs 7.1, 7.2, pharmaceutical industry, jelly at home), pressure (Fig. 7.3, soda drink, industry), particle size (Graph 7.3, industries, crushed spices), like dissolves like (acetone, nail polish); Experiment 3; key point"},
+    "ch07-slo06": {"pages": [110, 111, 112, 114], "why": "7.4 concentration, dilute and concentrated solution (tap water, ocean water, pinch of salt vs 10 spoons, Fig. 7.4); making dilute concentrated and back; particle-model box; key points"},
+    "ch07-slo07": {"pages": [108, 110, 112, 113, 114], "why": "7.5 ways to increase solubility: heating, stirring, breaking the solute (Fig. 7.5); Experiment 3 heat and sugar; Experiment 4 factors affecting dissolution; key point; temperature reasons (p. 108)"},
+    "ch07-slo08": {"pages": [116, 117], "why": "Experiment 5 Cleaning of tarnished and oxidized coins (white vinegar, baking soda), printed after the exercise; transcribed under ## After Exercise"},
+    "ch07-slo09": {"pages": [117], "why": "Project 1: prepare rock candy with sugar using crystal seeding technique (QR code), printed after the exercise; transcribed under ## After Exercise"}
+  }
+}

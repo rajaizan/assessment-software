@@ -1,0 +1,7 @@
+[?olutions] are homogenous mixtures and can exist in all three states of [?atter]. Solutions are an important section of chemistry because most of [?ur] chemical reactions take place in the form of solutions. Therefore, in [?der] to obtain desired results, we should have knowledge about the phase, [?oncentration], various solvents and their chemical nature, solute and their [?emical] nature, solubility and its related terms, etc. The following chapter [?ves] a deep insight into all these aspects.
+## [?.1] Solution and its Components
+A solution is a homogeneous mixture of two or more [?ubstances]. By homogeneous we mean that the composition is [?ame] throughout the solution. For example when table salt is [?issolved] in water (H₂O), every tiny [?olume] of the solution contains the [?ame] proportions of water and the [?ame] salt (Nacl).
+Each solution has two [?omponents]. In any solution, the [?ubstance] present in greater [?mount] is called the solvent and [?ther] substances which is taken in [?sser] amount called solute. Thus, in the [?alt]–water example, water is the solvent [?nd] salt is the solute. We can say that a [?olution] is a homogeneous mixture of one [?r] more solutes dissolved in a solvent.
+[FIG] Fig. 7.1 Formation of solution. Labels: Table salt; Solute: substance present in lesser amount; Stirrer; Solvent: substance present in greater amount; Water
+[BOX Interesting information] The state of solvent will be the state of the solution.
+[BOX Closed Book Mystery!] [?s] it possible to separate the components of a solution through filtration?

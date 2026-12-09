@@ -37,7 +37,13 @@ def classify(line: str) -> tuple[str, str]:
 
 
 # Headings that switch the part of the chapter (everything after them belongs to it).
-PART_HEADINGS = {"Key Points": "key_points", "Exercise": "exercise"}
+# "After Exercise" marks activities the book prints after its exercise (e.g. experiments,
+# projects): they are chapter content again, so questions may quote them.
+PART_HEADINGS = {"Key Points": "key_points", "Exercise": "exercise", "After Exercise": "content"}
+
+
+def next_part(kind: str, text: str, part: str) -> str:
+    return PART_HEADINGS[text] if kind == "heading" and text in PART_HEADINGS else part
 
 
 def build(chapter: int) -> ChapterText:
@@ -59,8 +65,7 @@ def build(chapter: int) -> ChapterText:
             if not line:
                 continue
             kind, text = classify(line)
-            if kind == "heading" and text in PART_HEADINGS:
-                part = PART_HEADINGS[text]
+            part = next_part(kind, text, part)
             n += 1
             blocks.append({
                 "id": f"ch{chapter:02d}-p{page:03d}-b{n:02d}",

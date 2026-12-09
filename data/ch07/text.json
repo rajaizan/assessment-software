@@ -1,0 +1,1267 @@
+{
+  "chapter": 7,
+  "title": "Solutions",
+  "source": "Transcribed by Claude from page images; spot-checked by Izan",
+  "blocks": [
+    {
+      "id": "ch07-p102-b01",
+      "printed_page": 102,
+      "pdf_page": 105,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "Chapter 7",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p102-b02",
+      "printed_page": 102,
+      "pdf_page": 105,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "Solutions",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p102-b03",
+      "printed_page": 102,
+      "pdf_page": 105,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "After studying this chapter, students will be able to:",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p102-b04",
+      "printed_page": 102,
+      "pdf_page": 105,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Demonstrate the process of solution formation (using water as universal solvent).",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p102-b05",
+      "printed_page": 102,
+      "pdf_page": 105,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Distinguish among solute, solvent and solution; saturated and [unsaturate?] solution.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p102-b06",
+      "printed_page": 102,
+      "pdf_page": 105,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Define solubility.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p102-b07",
+      "printed_page": 102,
+      "pdf_page": 105,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Recognize that amount of solute which dissolves in a given solvent has an [uppe?] limit.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p102-b08",
+      "printed_page": 102,
+      "pdf_page": 105,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Identify the factors which affect the solubility of a solute in a solvent and [recogniz?] the importance of these factors at homes and in industries.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p102-b09",
+      "printed_page": 102,
+      "pdf_page": 105,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Explain what is meant by a dilute and concentrated solution.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p102-b10",
+      "printed_page": 102,
+      "pdf_page": 105,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Identify the ways of accelerating the process of dissolving materials in a [give?] amount of water and provide reasoning (i.e. increasing the temperature, [stirrin?] and breaking the solid into smaller pieces increases the process of dissolving).",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p102-b11",
+      "printed_page": 102,
+      "pdf_page": 105,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Explore the effectiveness of various cleaning solutions in cleaning tarnished [an?] oxidized coins.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p102-b12",
+      "printed_page": 102,
+      "pdf_page": 105,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Make a rock candy with sugar using crystal seeding technique.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p102-b13",
+      "printed_page": 102,
+      "pdf_page": 105,
+      "part": "slo_list",
+      "kind": "figure",
+      "text": "Photo of glass flasks and test tubes holding coloured liquids (no labels)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p103-b01",
+      "printed_page": 103,
+      "pdf_page": 106,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?olutions] are homogenous mixtures and can exist in all three states of [?atter]. Solutions are an important section of chemistry because most of [?ur] chemical reactions take place in the form of solutions. Therefore, in [?der] to obtain desired results, we should have knowledge about the phase, [?oncentration], various solvents and their chemical nature, solute and their [?emical] nature, solubility and its related terms, etc. The following chapter [?ves] a deep insight into all these aspects.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p103-b02",
+      "printed_page": 103,
+      "pdf_page": 106,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?.1] Solution and its Components",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p103-b03",
+      "printed_page": 103,
+      "pdf_page": 106,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "A solution is a homogeneous mixture of two or more [?ubstances]. By homogeneous we mean that the composition is [?ame] throughout the solution. For example when table salt is [?issolved] in water (H₂O), every tiny [?olume] of the solution contains the [?ame] proportions of water and the [?ame] salt (Nacl).",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p103-b04",
+      "printed_page": 103,
+      "pdf_page": 106,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Each solution has two [?omponents]. In any solution, the [?ubstance] present in greater [?mount] is called the solvent and [?ther] substances which is taken in [?sser] amount called solute. Thus, in the [?alt]–water example, water is the solvent [?nd] salt is the solute. We can say that a [?olution] is a homogeneous mixture of one [?r] more solutes dissolved in a solvent.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p103-b05",
+      "printed_page": 103,
+      "pdf_page": 106,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 7.1 Formation of solution. Labels: Table salt; Solute: substance present in lesser amount; Stirrer; Solvent: substance present in greater amount; Water",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p103-b06",
+      "printed_page": 103,
+      "pdf_page": 106,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Interesting information] The state of solvent will be the state of the solution.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p103-b07",
+      "printed_page": 103,
+      "pdf_page": 106,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Closed Book Mystery!] [?s] it possible to separate the components of a solution through filtration?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p104-b01",
+      "printed_page": 104,
+      "pdf_page": 107,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "UNREADABLE (one line cut off at the top of the page)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p104-b02",
+      "printed_page": 104,
+      "pdf_page": 107,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Type of Solution | Example | Solute | Solvent |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p104-b03",
+      "printed_page": 104,
+      "pdf_page": 107,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Gas dissolved in liquid | soda drinks | carbon dioxide | water |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p104-b04",
+      "printed_page": 104,
+      "pdf_page": 107,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Liquid dissolved in gas | moist air | water | air |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p104-b05",
+      "printed_page": 104,
+      "pdf_page": 107,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Liquid dissolved in liquid | vinegar | acetic acid | water |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p104-b06",
+      "printed_page": 104,
+      "pdf_page": 107,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Solid dissolved in liquid | sweet tea | milk, sugar, tea | water |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p104-b07",
+      "printed_page": 104,
+      "pdf_page": 107,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Solid dissolved in solid | alloy | metal | metal |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p104-b08",
+      "printed_page": 104,
+      "pdf_page": 107,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Experiment - 1] Investigation of solution formation. Materials required: Two 150 or 250ml beakers, stirrer, weighing balance, measuring cylinder. Chemicals required. Solvent: water. Solute: alcohol or acetic acid (vinegar), glucose or sucrose (table sugar). Procedure (a) 1. Label one of the beakers as the solid-liquid solution. 2. Measure and add 100ml water to the beaker. 3. Add 2.5g glucose or sucrose to the water. 4. Stirr it well until the solute dissolves completely. Procedure (b) 1. Label the other beakers as the liquid-liquid solution. 2. Measure and add 100ml water to the other beaker. 3. Add 2.5ml alcohol or acetic acid to the water. 4. Stir it well. Observation: Observe the colour of the solution. Questions 1. Did any of the solutions change its colour? 2. Did any gas release from any of the two solutions? 3. Can alcohol be separated from the water? How?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p105-b01",
+      "printed_page": 105,
+      "pdf_page": 108,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Experiment - 1 (continued)] 4. Can glucose be separated from the water? How? 5. Write word equations for both of the procedures. 6. Are the newly formed solutions mixtures or compounds? 7. How did you come to know that a solution has formed?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p105-b02",
+      "printed_page": 105,
+      "pdf_page": 108,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Independent Activity # 1] For each solution, identify the solvent and solute. 1. A fizzy drink is made of sugar, food colours, flavours and carbon dioxide dissolved in water. Solute ______ Solvent ______ 2. Tincture of iodine is an anti-septic made by dissolving iodine in alcohol. Solute ______ Solvent ______ 3. Alishaba was rubbing alcohol on the grass stain that was on her sock. Solute ______ Solvent ______ 4. Anoral swished salt water in her mouth after she lost her tooth in a soccer game. Solute ______ Solvent ______",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p105-b03",
+      "printed_page": 105,
+      "pdf_page": 108,
+      "part": "content",
+      "kind": "heading",
+      "text": "7.2 Saturated and Unsaturated Solutions",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p105-b04",
+      "printed_page": 105,
+      "pdf_page": 108,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "For many solutions, there is a limit to the amount of solute that can be dissolved in the solvent. The solution in which no more solute could be dissolved at a specific temperature is called saturated solution. It is a solution that contains the maximum amount of solute that is capable of being dissolved. At 20°C the maximum amount of NaCl that will dissolve in 100ml of water is 36.0g. If any more NaCl is added above this point, it will not dissolve because the solution is saturated. What will happen",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p105-b05",
+      "printed_page": 105,
+      "pdf_page": 108,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Interesting information] The Dead Sea contains so [muc?] salts that it is impossible to sink [i?] it. It is saturated solution of salts.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p106-b01",
+      "printed_page": 106,
+      "pdf_page": 109,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "UNREADABLE (one line cut off at the top of the page)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p106-b02",
+      "printed_page": 106,
+      "pdf_page": 109,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Now, NaCl would be capable get dissolved in the additional solvent. It [i?] now an unsaturated solution. An unsaturated solution contains [lesse?] amount of solute than the saturated solution and is capable of [dissolvin?] more solute. The figure 7.2 describes the above process and illustrates [th?] difference between the both solutions.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p106-b03",
+      "printed_page": 106,
+      "pdf_page": 109,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 7.2 Difference between saturated and unsaturated solution. Labels: 30.0g NaCl + 100 mL H₂O = Unsaturated solution containing 100 mL H₂O and 30.0g NaCl; 40.0g NaCl + 100 mL H₂O = Saturated solution containing 100 mL H₂O and 36.0g NaCl; The additional 4.0g NaCl remains undissolved",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p106-b04",
+      "printed_page": 106,
+      "pdf_page": 109,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Experiment - 2] Preparation of a saturated solution. Materials required: Clear container, tap water, small packet of sugar, plastic spoon for scooping and stirring. Procedure 1. Measure a half cup of water into the container. 2. Add a teaspoon of sugar to the water. Stir until all the sugar would get dissolved. 3. Add another teaspoon and stir again. 4. Keep adding teaspoons of sugar until no more sugar can dissolve. 5. Filter the solution, if there is some undissolved sugar. (Filtration will purify the solution.)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p107-b01",
+      "printed_page": 107,
+      "pdf_page": 110,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Experiment - 2 (continued)] Food for thought 1. How many spoons did you add until no more sugar dissolved? 2. How did you know that no more sugar could dissolve? Complete the following sentences by writing saturated or unsaturated in the open spaces. 3. When no more solute can dissolve in a solution, we say it is a ______ solution. 4. When more solute can be dissolved in a solution, we say the solution is ______.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p107-b02",
+      "printed_page": 107,
+      "pdf_page": 110,
+      "part": "content",
+      "kind": "heading",
+      "text": "7.3 Solubility",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p107-b03",
+      "printed_page": 107,
+      "pdf_page": 110,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The ability of a solute to make a saturated solution is called its solubility. It is defined as: The maximum amount of a solute which can be dissolved in 100g of a solvent at a particular temperature.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p107-b04",
+      "printed_page": 107,
+      "pdf_page": 110,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "In the previous example, 36g sodium chloride makes its [saturate?] solution at 20°C. So, the solubility of NaCl is 36g at this temperature. If [w?] change the temperature, the solubility also changes. Solubility also [change?] if we add more solvent.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p107-b05",
+      "printed_page": 107,
+      "pdf_page": 110,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "We know from the experiments that 22g of copper sulphate can [b?] dissolved in 100g of water at 25°C. Thus, the solubility of copper sulphate [?] 22 g per 100g of water at 25°C. If 40g of copper sulphate is added in [100?] of water at this temperature, 18g copper sulphate will not dissolve. [Howeve?] if we increase the temperature upto 60°C, this extra amount of [coppe?] sulphate will easily get dissolved. The amount of solute that can be [dissolve?] in given amount of solvent at equilibrium is called upper limit of solute.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p107-b06",
+      "printed_page": 107,
+      "pdf_page": 110,
+      "part": "content",
+      "kind": "heading",
+      "text": "7.3.1 Factors affecting solubility",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p107-b07",
+      "printed_page": 107,
+      "pdf_page": 110,
+      "part": "content",
+      "kind": "heading",
+      "text": "a. Temperature",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p107-b08",
+      "printed_page": 107,
+      "pdf_page": 110,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "In general, solubilities of solid solutes increases with the increase [i?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p108-b01",
+      "printed_page": 108,
+      "pdf_page": 111,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?temperature. The reason is that high temperature weakens the attractiv?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p108-b02",
+      "printed_page": 108,
+      "pdf_page": 111,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "forces of the solute and the solvent makes more room for their [settleme?] easily. (Graph 7.1). Howerver, the solubility of gases decreases with [th?] increase in temperature. The reason is that with an increase in [temperatur?] the kinetic energy of the gaseous molecules increases. The higher [kinet?] energy causes more motion in the molecules which breaks the intermolecular bonds and let them escape out from the solution. Therefore, gases dissolve at lower temperatures.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p108-b03",
+      "printed_page": 108,
+      "pdf_page": 111,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Interesting information] Boiled water tastes “flat” [becaus?] all of the oxygen gas has [bee?] removed by heating.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p108-b04",
+      "printed_page": 108,
+      "pdf_page": 111,
+      "part": "content",
+      "kind": "figure",
+      "text": "Graph 7.1 Affect of temperature on solubility of solids and liquids. Labels: y-axis; Solubility; x-axis; Temperature (°C); Solid and liquid solutes (curve rising with temperature)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p108-b05",
+      "printed_page": 108,
+      "pdf_page": 111,
+      "part": "content",
+      "kind": "figure",
+      "text": "Graph 7.2 Affect of temperature on solubility of gases. Labels: y-axis; Solubility; [x-axi?]; Temperature (°C) (curve falling with temperature)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p108-b06",
+      "printed_page": 108,
+      "pdf_page": 111,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "In pharmaceutical industry, little fluctuations in temperatures change the composition and efficacy of the drug. At home, making of jelly and other sweet dishes are temperature-dependent.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p108-b07",
+      "printed_page": 108,
+      "pdf_page": 111,
+      "part": "content",
+      "kind": "heading",
+      "text": "b. Pressure",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p108-b08",
+      "printed_page": 108,
+      "pdf_page": 111,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Pressure does not affect a lot the solid and liquid solutions. In",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p108-b09",
+      "printed_page": 108,
+      "pdf_page": 111,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 7.3 Effect of pressure on solubility of gases. Labels: P₁; P₂; (a) Low pressure decreases solubility; (b) High pressure decreases [solubilit?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p109-b01",
+      "printed_page": 109,
+      "pdf_page": 112,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?ase] of gaseous solutions, solubility of the gas increases as the pressure [o?] [?he] gas increases, if temperature is kept constant. For example, when [?] [?ottle] of soda drink opens, its pressure reduces and the gas that [wa?] [?issolved] in the drink bubbles out of it.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p109-b02",
+      "printed_page": 109,
+      "pdf_page": 112,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "In industry, the higher pressure increase the concentration of [dissolve?] [?articles] and the rate of product formation that increases the yeild. [?herefore], in the chemical production of various products, pressure must [b?] [?ppropriate].",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p109-b03",
+      "printed_page": 109,
+      "pdf_page": 112,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?]. Particle size",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p109-b04",
+      "printed_page": 109,
+      "pdf_page": 112,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The larger the particles, the [?ower] the solubility will be. [?onversely], the smaller the particles, [?he] greater will be the solubility of [?he] solute, as long as temperature [?nd] pressure remain constant. In the [?harma], cosmetic, and paint [?ndustries], larger particle sizes make [?olubility] of solutes difficult and [?nergy]-consuming. At home, we use crushed spices and sugar for [bette?] [?issolution]. Fruits are cut smaller to prepare juices and shakes,",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p109-b05",
+      "printed_page": 109,
+      "pdf_page": 112,
+      "part": "content",
+      "kind": "figure",
+      "text": "Graph 7.3 Effect of particle size on [solubilit?]. Labels: y-axis; Solubility; [x-axi?]; Temperature (°C) (falling curve)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p109-b06",
+      "printed_page": 109,
+      "pdf_page": 112,
+      "part": "content",
+      "kind": "heading",
+      "text": "d. Like Dissolves like",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p109-b07",
+      "printed_page": 109,
+      "pdf_page": 112,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The solvent and the solute must be similar in nature to get [maximu?] [?olubility]. Water soluble substances dissolve in water at maximum [tha?] [?on]-aqueous substances such as ether, acetone, etc. Similarly, [non-aqueou?] [?ubstances] dissolve at maximum in non-aqueous solvents. Therefore, nature of [?olvent] and solute should be similar.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p109-b08",
+      "printed_page": 109,
+      "pdf_page": 112,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Independent Activity # 2] Try to dissolve salt in water and [oi?] separately. Discuss your results in [clas?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p110-b01",
+      "printed_page": 110,
+      "pdf_page": 113,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "UNREADABLE (one line cut off at the top of the page)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p110-b02",
+      "printed_page": 110,
+      "pdf_page": 113,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?hey] do not dissolve in water-based solvents. At home, we use acetone to [?emove] nail polish because nail polish has no affinity with water.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p110-b03",
+      "printed_page": 110,
+      "pdf_page": 113,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Experiment - 3] Temperature affects solubility. Chemical: water, sugar. Materials required: Beaker, scoopes, measuring cylinders. Procedure: Take 100mL of water in a beaker. Make a saturated solution of sugar at the room temperature. Start heating the solution on a spirit lamp. Add more sugar. You will observe that upon heating the solution, the added sugar will get dissolved. Add some more sugar, it will also dissolve. Food for thought: What do you infer from the above activity? What is the effect of heat on the solubility of sugar?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p110-b04",
+      "printed_page": 110,
+      "pdf_page": 113,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Closed Book Mystery!] a. What would happen to aquatic life, if the water they live in becomes warm? b. In soda drinks, should carbon dioxide be added at high or low temperature? Justify your opinion. Clue: solubility of gases decreases with increase in temperature",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p110-b05",
+      "printed_page": 110,
+      "pdf_page": 113,
+      "part": "content",
+      "kind": "figure",
+      "text": "Photo of fish in water",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p110-b06",
+      "printed_page": 110,
+      "pdf_page": 113,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?.4] Dilute and Concentrated Solution",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p110-b07",
+      "printed_page": 110,
+      "pdf_page": 113,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "If we want to know how much solute has been added in a [?olvent], we use the term concentration. On the basis of the [?oncentration], solutions are of two types:",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p110-b08",
+      "printed_page": 110,
+      "pdf_page": 113,
+      "part": "content",
+      "kind": "list_item",
+      "text": "i. Dilute solution",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p110-b09",
+      "printed_page": 110,
+      "pdf_page": 113,
+      "part": "content",
+      "kind": "list_item",
+      "text": "ii. Concentrated solution",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p111-b01",
+      "printed_page": 111,
+      "pdf_page": 114,
+      "part": "content",
+      "kind": "heading",
+      "text": "i. Dilute solution",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p111-b02",
+      "printed_page": 111,
+      "pdf_page": 114,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "It is a solution that contains a relatively small amount of solute in the given volume of a solvent. Tap water is an example of a dilute solution; it contains very small quantity of dissolved minerals.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p111-b03",
+      "printed_page": 111,
+      "pdf_page": 114,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Do you know?] Concentration is the [amou?] of solute present in a [specif?] amount of the solution.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p111-b04",
+      "printed_page": 111,
+      "pdf_page": 114,
+      "part": "content",
+      "kind": "heading",
+      "text": "ii. Concentrated solution",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p111-b05",
+      "printed_page": 111,
+      "pdf_page": 114,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "It is a solution that contains a relatively large amount of the solute in the same volume of a solvent. Ocean water is a concentrated solution of the mineral salts in water. A dilute solution contains more solvent than an equal volume of concentrated solution does have. Let’s take another example. A pinch of salt in a glass of water will be a dilute solution, whereas mixing 10 [spoo?] of salt in a glass of water will lead to a concentrated solution.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p111-b06",
+      "printed_page": 111,
+      "pdf_page": 114,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Interesting information] Nick name for the dilute solution [i?] weak solution and [fo?] concentrated solutions is [stron?] solution. Stomach acid is a [dilut?] solution of hydrochloric acid. [Thi?] acid aids in the digestion [o?] proteins in food.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p111-b07",
+      "printed_page": 111,
+      "pdf_page": 114,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 7.4 Difference between dilute and concentrated solution. Labels: a little bit of salt particles; Dilute Solution; a lot of salt particles; Concentrated Solution",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p111-b08",
+      "printed_page": 111,
+      "pdf_page": 114,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "A dilute solution can be made a concentrated solution by adding [mo?] solute. While a concentrated solution can be diluted by adding [mo?] solvent.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p112-b01",
+      "printed_page": 112,
+      "pdf_page": 115,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX] Identification of different Solutions through particle model. Use the particle model to draw how the particles of the solute and solvent arrange themselves according to given situations. i. Pure water ii. Water+little sugar (Dilute solution) iii. Water+a lot of sugar (Concentrated solution)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p112-b02",
+      "printed_page": 112,
+      "pdf_page": 115,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?.5] Ways to increase solubility",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p112-b03",
+      "printed_page": 112,
+      "pdf_page": 115,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Dissolving solute into solvent can be increased by [?ncreasing] temperature, stirring and breaking the solute [?nto] smaller pieces.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p112-b04",
+      "printed_page": 112,
+      "pdf_page": 115,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?]. Heating",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p112-b05",
+      "printed_page": 112,
+      "pdf_page": 115,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "You might have observed that sugar dissolves quickly in hot [wate?] [?hile] it takes time to get dissolved in cold water. The reason is [tha?] [?pon] heating, sugar and water particles move faster and [adjus?] [?hemselves] in to each other easily. Whereas, in a cold state, [th?] [?ovement] of particles is very slow, so particles find difficulty [i?] [?djustment] resulting in delayed dissolution. That is why the process [o?] dissolving materials in a certain amount of water increases with [th?] [?ncrease] in temperature.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p112-b06",
+      "printed_page": 112,
+      "pdf_page": 115,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?]. Stirring",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p112-b07",
+      "printed_page": 112,
+      "pdf_page": 115,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The process of dissolving can be increased by stirring because [stirrin?] helps the solid (solute) particles get distributed throughout the water, [an?] thus making it easy to get dissolved.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p112-b08",
+      "printed_page": 112,
+      "pdf_page": 115,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?]. Breaking the solute",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p112-b09",
+      "printed_page": 112,
+      "pdf_page": 115,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Similarly, breaking the solute into smaller pieces increases [th?] process of dissolving because it increases the surface area of the [soli?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p113-b01",
+      "printed_page": 113,
+      "pdf_page": 116,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?o] be exposed to water thus making dissolution easily.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p113-b02",
+      "printed_page": 113,
+      "pdf_page": 116,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig 7.5 Breaking the solids make it easy to dissolve. (two beakers with sugar crystals and magnified water particles)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p113-b03",
+      "printed_page": 113,
+      "pdf_page": 116,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Experiment - 4] To study the factors affecting dissolution of solid substances. Materials required: sugar, pestle and mortar, water, three glasses, spoon, heating system, stop watch. Procedure Step-1 i. Dissolve two tablespoon sugar into a half glass water and stir. ii. Note the time until all sugar dissolves completely. iii. Label it as solution-1. Step-2 [?i.] Grind sugar into powder. [?ii.] Add two tablespoon sugar powder into half glass of water and stir. [?iii.] Note the time until all sugar dissolves completely. [?iv.] Label it as solution-2. [?Step-3] [?i.] Add two tablespoon sugar into half glass of water and stir. [?ii.] Heat it on low flame and slightly stir it. [?iii.] Note the time until all sugar dissolves completely. [?iv.] Label it as solution-3. [?bservation]: Note your observations in the table given on the next page. [?n] which solution, the solute dissolved in the least time? [?n] which solution, the solute dissolved in the more time? [?onclusion]: What did you learn from this activity?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p114-b01",
+      "printed_page": 114,
+      "pdf_page": 117,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| No. | Solution | Time taken to dissolve solute |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p114-b02",
+      "printed_page": 114,
+      "pdf_page": 117,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| 1. | Solution-1 | |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p114-b03",
+      "printed_page": 114,
+      "pdf_page": 117,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| 2. | Solution-2 | |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p114-b04",
+      "printed_page": 114,
+      "pdf_page": 117,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| 3. | Solution-3 | |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p114-b05",
+      "printed_page": 114,
+      "pdf_page": 117,
+      "part": "key_points",
+      "kind": "heading",
+      "text": "Key Points",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p114-b06",
+      "printed_page": 114,
+      "pdf_page": 117,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "The substance present in greater amount in solution is called are solvent and substance in lesser amount is called solute.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p114-b07",
+      "printed_page": 114,
+      "pdf_page": 117,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Water has the ability to dissolve greater number of substances than any other liquid. Therefore, water is called “universal solvent.”",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p114-b08",
+      "printed_page": 114,
+      "pdf_page": 117,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "The solution in which no more solute could be dissolved at a specific temperature is called saturated solution.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p114-b09",
+      "printed_page": 114,
+      "pdf_page": 117,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "An unsaturated solution contains lesser amount of solute than the saturated solution and is capable of dissolving more solute.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p114-b10",
+      "printed_page": 114,
+      "pdf_page": 117,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "The maximum amount of solute which can be dissolved in solvent at particular temperature is called solubility.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p114-b11",
+      "printed_page": 114,
+      "pdf_page": 117,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Solubility depends on the temperature amount of solvent and pressure.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p114-b12",
+      "printed_page": 114,
+      "pdf_page": 117,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "The solution that contains a relatively small amount of solute in a given volume of a solvent is called dilute solution.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p114-b13",
+      "printed_page": 114,
+      "pdf_page": 117,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Solution that contains a relatively large amount of the solute in the same volume of a solvent is called concentrated solution.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p114-b14",
+      "printed_page": 114,
+      "pdf_page": 117,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Dissolution of materials in a given amount of water can be increased by increasing temperature, stirring and breaking of solid into smaller pieces.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p114-b15",
+      "printed_page": 114,
+      "pdf_page": 117,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "Exercise",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p114-b16",
+      "printed_page": 114,
+      "pdf_page": 117,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "A Choose the correct option against each statement.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p114-b17",
+      "printed_page": 114,
+      "pdf_page": 117,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "1. The substance in which a solute is dissolved is called: a. solute b. solvent c. mixture d. compound",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p115-b01",
+      "printed_page": 115,
+      "pdf_page": 118,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "2. The combination that does not make a solution is: a. oil and water b. milk and water c. juice and water d. oxygen and water",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p115-b02",
+      "printed_page": 115,
+      "pdf_page": 118,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "3. Concentration of a dilute solution is: a. high b. low c. moderate d. very high",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p115-b03",
+      "printed_page": 115,
+      "pdf_page": 118,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "4. The universal solvent is: a. milk b. water c. alcohol d. air",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p115-b04",
+      "printed_page": 115,
+      "pdf_page": 118,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "5. Paints dissolved in kerosene oil form: a. solution b. suspension c. compound d. heterogeneous mixture",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p115-b05",
+      "printed_page": 115,
+      "pdf_page": 118,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "6. Solutions are: a. homogeneous mixture b. heterogenous mixture c. formed by chemical bonding d. formed by mechanical bonding",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p115-b06",
+      "printed_page": 115,
+      "pdf_page": 118,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "7. Which of the following mixing will result in a solution? a. chalk and water b. salt and water c. oil and water d. vegetables and fruits",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p115-b07",
+      "printed_page": 115,
+      "pdf_page": 118,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "8. When we increase the temperature, the solubility of gas: a. increases b. decreases c. becomes zero d. show no effect",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p115-b08",
+      "printed_page": 115,
+      "pdf_page": 118,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "9. A saturated solution can be made unsaturated by: a. adding more solute b. adding another solute c. by stirring d. decreasing temperature",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p115-b09",
+      "printed_page": 115,
+      "pdf_page": 118,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "10. The ability of a substance to get dissolved into another substance, is called: a. solubility b. dissolution c. mixing d. binding",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p115-b10",
+      "printed_page": 115,
+      "pdf_page": 118,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "B Answer the following questions briefly.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p115-b11",
+      "printed_page": 115,
+      "pdf_page": 118,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "1. In which class will you classify a finely grounded powder of sugar and floor. Mixture or compound? Give reason.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p115-b12",
+      "printed_page": 115,
+      "pdf_page": 118,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "2. Suppose there is a dust storm due to the wind blowing. Would a sample of the dusty atmosphere be a mixture? Would it be a solution? Give reason.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p115-b13",
+      "printed_page": 115,
+      "pdf_page": 118,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "3. There are some juices in which you add water in order to drink them. What term is used to describe this type of solution, dilute or concentrated? Explain your answer.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p116-b01",
+      "printed_page": 116,
+      "pdf_page": 119,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?4.] Define a dilute solution.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p116-b02",
+      "printed_page": 116,
+      "pdf_page": 119,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?5.] Describe a concentrated solution.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p116-b03",
+      "printed_page": 116,
+      "pdf_page": 119,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?6.] What is a saturated solution?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p116-b04",
+      "printed_page": 116,
+      "pdf_page": 119,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?7.] How can you make a concentrated solution dilute?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p116-b05",
+      "printed_page": 116,
+      "pdf_page": 119,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?8.] When potassium permanganate is stirred in water, it turns to purple. How would you describe whether this mixture is a suspension or a solution?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p116-b06",
+      "printed_page": 116,
+      "pdf_page": 119,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?9.] How can you enhance the solubility of a solute?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p116-b07",
+      "printed_page": 116,
+      "pdf_page": 119,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?10.] What are the effects of temperature on the solubility of gasses in water?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p116-b08",
+      "printed_page": 116,
+      "pdf_page": 119,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?11.] You are given water at two different temperatures, one kept at 50°C and the other at 80°C. In which water would it be possible to dissolve more sugar in less time?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p116-b09",
+      "printed_page": 116,
+      "pdf_page": 119,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?12.] How can you prepare a saturated solution?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p116-b10",
+      "printed_page": 116,
+      "pdf_page": 119,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?13.] Define upper limit of solute.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p116-b11",
+      "printed_page": 116,
+      "pdf_page": 119,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "C Answer the following questions in detail.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p116-b12",
+      "printed_page": 116,
+      "pdf_page": 119,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?1.] How does a solution form? Explain with the help of the particle model of solution.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p116-b13",
+      "printed_page": 116,
+      "pdf_page": 119,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?2.] How would you prepare a concentrated solution of copper sulphate?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p116-b14",
+      "printed_page": 116,
+      "pdf_page": 119,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?3.] Describe the factors that affect the solubility of a solute.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p116-b15",
+      "printed_page": 116,
+      "pdf_page": 119,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?4.] How can dissolution/ solvation of a solute be increased.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p116-b16",
+      "printed_page": 116,
+      "pdf_page": 119,
+      "part": "content",
+      "kind": "heading",
+      "text": "After Exercise",
+      "has_gaps": false
+    },
+    {
+      "id": "ch07-p116-b17",
+      "printed_page": 116,
+      "pdf_page": 119,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Experiment - 5] Cleaning of tarnished and oxidized coins. Chemical required: white vinegar, baking soda, hot water. Materials required: [?lastic] containers, tarnished and oxidized coins, soft-bristled tooth brush, tongs, [?loves], cotton towel. Procedure Step-1: Add 200ml of white vinegar in a plastic container. Soak 4-5 tarnished coins into it. Leave them for overnight.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p117-b01",
+      "printed_page": 117,
+      "pdf_page": 120,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Experiment - 5 (continued)] Step-2: Take out the coins the next day and sprinkle some baking soda over them. Clean the coins with soft-bristled tooth brush. Rinse with hot water. Air-dry the coin by placing them on clean, soft cotton towel. Food for thought: What do you infer from the above activity? What is the effect of white vinegar and baking soda on the tarnished/[oxidiz?] coins?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch07-p117-b02",
+      "printed_page": 117,
+      "pdf_page": 120,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Project - 1] Scan the following QR code and prepare your own rock candy with sugar using crystal seeding technique.",
+      "has_gaps": false
+    }
+  ]
+}

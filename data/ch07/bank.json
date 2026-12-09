@@ -1,0 +1,997 @@
+{
+  "chapter": 7,
+  "questions": [
+    {
+      "id": "ch07-q001",
+      "chapter": 7,
+      "type": "mcq",
+      "text": "The substance in which a solute is dissolved is called:",
+      "options": [
+        "solute",
+        "solvent",
+        "mixture",
+        "compound"
+      ],
+      "answer": "solvent",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-20",
+        "S-07-B-19"
+      ],
+      "cognitive_level": "Application",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 114,
+      "answer_sources": [
+        {
+          "page": 103,
+          "excerpt": "more solutes dissolved in a solvent."
+        },
+        {
+          "page": 114,
+          "excerpt": "The substance present in greater amount in solution is called are solvent"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    {
+      "id": "ch07-q002",
+      "chapter": 7,
+      "type": "mcq",
+      "text": "The combination that does not make a solution is:",
+      "options": [
+        "oil and water",
+        "milk and water",
+        "juice and water",
+        "oxygen and water"
+      ],
+      "answer": "oil and water",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-19",
+        "S-07-B-23"
+      ],
+      "cognitive_level": "Application",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 115,
+      "answer_sources": [
+        {
+          "page": 109,
+          "excerpt": "The solvent and the solute must be similar in nature to get"
+        },
+        {
+          "page": 109,
+          "excerpt": "Water soluble substances dissolve in water at maximum"
+        }
+      ],
+      "not_in_book": {
+        "note": "The chapter never says that oil does not dissolve in water. It only says that the solvent and the solute must be similar in nature (like dissolves like, page 109). Oil and water are immiscible: oil does not dissolve in water, so they do not make a solution but separate into two layers.",
+        "sources": [
+          {
+            "title": "Wikipedia: Miscibility",
+            "url": "https://en.wikipedia.org/wiki/Miscibility"
+          },
+          {
+            "title": "LibreTexts: Liquid-Liquid Solutions",
+            "url": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Book%3A_Introductory_Chemistry_(CK-12)/15%3A_Water/15.06%3A_Liquid-Liquid_Solutions"
+          }
+        ]
+      },
+      "review_status": "approved",
+      "review_note": "Answer not stated in the chapter; checked online by Claude (ADR 0008); cut word at the right edge completed by Claude from the line"
+    },
+    {
+      "id": "ch07-q003",
+      "chapter": 7,
+      "type": "mcq",
+      "text": "Concentration of a dilute solution is:",
+      "options": [
+        "high",
+        "low",
+        "moderate",
+        "very high"
+      ],
+      "answer": "low",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-24"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 115,
+      "answer_sources": [
+        {
+          "page": 111,
+          "excerpt": "It is a solution that contains a relatively small amount of solute in the given volume of a solvent."
+        },
+        {
+          "page": 114,
+          "excerpt": "The solution that contains a relatively small amount of solute in a given volume of a solvent is called dilute solution."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    {
+      "id": "ch07-q004",
+      "chapter": 7,
+      "type": "mcq",
+      "text": "The universal solvent is:",
+      "options": [
+        "milk",
+        "water",
+        "alcohol",
+        "air"
+      ],
+      "answer": "water",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-19"
+      ],
+      "cognitive_level": "Application",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 115,
+      "answer_sources": [
+        {
+          "page": 114,
+          "excerpt": "Therefore, water is called “universal solvent.”"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    {
+      "id": "ch07-q005",
+      "chapter": 7,
+      "type": "mcq",
+      "text": "Paints dissolved in kerosene oil form:",
+      "options": [
+        "solution",
+        "suspension",
+        "compound",
+        "heterogeneous mixture"
+      ],
+      "answer": "solution",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-19",
+        "S-07-B-23"
+      ],
+      "cognitive_level": "Application",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 115,
+      "answer_sources": [
+        {
+          "page": 103,
+          "excerpt": "more solutes dissolved in a solvent."
+        },
+        {
+          "page": 109,
+          "excerpt": "dissolve at maximum in non-aqueous solvents."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    {
+      "id": "ch07-q006",
+      "chapter": 7,
+      "type": "mcq",
+      "text": "Solutions are:",
+      "options": [
+        "homogeneous mixture",
+        "heterogenous mixture",
+        "formed by chemical bonding",
+        "formed by mechanical bonding"
+      ],
+      "answer": "homogeneous mixture",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-19"
+      ],
+      "cognitive_level": "Application",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 115,
+      "answer_sources": [
+        {
+          "page": 103,
+          "excerpt": "A solution is a homogeneous mixture of two or more"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    {
+      "id": "ch07-q007",
+      "chapter": 7,
+      "type": "mcq",
+      "text": "Which of the following mixing will result in a solution?",
+      "options": [
+        "chalk and water",
+        "salt and water",
+        "oil and water",
+        "vegetables and fruits"
+      ],
+      "answer": "salt and water",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-19"
+      ],
+      "cognitive_level": "Application",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 115,
+      "answer_sources": [
+        {
+          "page": 103,
+          "excerpt": "For example when table salt is"
+        },
+        {
+          "page": 103,
+          "excerpt": "Fig. 7.1 Formation of solution. Labels: Table salt"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    {
+      "id": "ch07-q008",
+      "chapter": 7,
+      "type": "mcq",
+      "text": "When we increase the temperature, the solubility of gas:",
+      "options": [
+        "increases",
+        "decreases",
+        "becomes zero",
+        "show no effect"
+      ],
+      "answer": "decreases",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-23"
+      ],
+      "cognitive_level": "Knowledge",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 115,
+      "answer_sources": [
+        {
+          "page": 108,
+          "excerpt": "Howerver, the solubility of gases decreases with"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    {
+      "id": "ch07-q009",
+      "chapter": 7,
+      "type": "mcq",
+      "text": "A saturated solution can be made unsaturated by:",
+      "options": [
+        "adding more solute",
+        "adding another solute",
+        "by stirring",
+        "decreasing temperature"
+      ],
+      "answer": "adding another solute",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-20"
+      ],
+      "cognitive_level": "Application",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 115,
+      "answer_sources": [
+        {
+          "page": 106,
+          "excerpt": "Now, NaCl would be capable get dissolved in the additional solvent."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Answer b kept by Izan's decision (2026-12-09), checked online"
+    },
+    {
+      "id": "ch07-q010",
+      "chapter": 7,
+      "type": "mcq",
+      "text": "The ability of a substance to get dissolved into another substance, is called:",
+      "options": [
+        "solubility",
+        "dissolution",
+        "mixing",
+        "binding"
+      ],
+      "answer": "solubility",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-21"
+      ],
+      "cognitive_level": "Knowledge",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 115,
+      "answer_sources": [
+        {
+          "page": 107,
+          "excerpt": "The ability of a solute to make a saturated solution is called its solubility."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    {
+      "id": "ch07-q101",
+      "chapter": 7,
+      "type": "short",
+      "text": "In which class will you classify a finely grounded powder of sugar and floor. Mixture or compound? Give reason.",
+      "options": [],
+      "answer": "Mixture. Sugar and flour are only mixed together; they do not join by chemical bonding, so each keeps its own properties and they can be mixed in any amount.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-B-19"
+      ],
+      "cognitive_level": "Application",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 115,
+      "answer_sources": [
+        {
+          "page": 103,
+          "excerpt": "A solution is a homogeneous mixture of two or more"
+        }
+      ],
+      "not_in_book": {
+        "note": "The chapter does not explain the difference between a mixture and a compound and does not name flour. A mixture is a physical combination in which each substance keeps its own properties and the amounts can vary; a compound is formed by chemical bonding in a fixed ratio. Powdered sugar and flour are only mixed, so they make a mixture.",
+        "sources": [
+          {
+            "title": "Wikipedia: Mixture",
+            "url": "https://en.wikipedia.org/wiki/Mixture"
+          },
+          {
+            "title": "LibreTexts: Classification of Matter",
+            "url": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Fundamentals_of_General_Organic_and_Biological_Chemistry_(LibreTexts)/01%3A_Matter_and_Measurements/1.03%3A_Classification_of_Matter"
+          }
+        ]
+      },
+      "review_status": "approved",
+      "review_note": "Answer not stated in the chapter; checked online by Claude (ADR 0008); cut word at the right edge completed by Claude from the line"
+    },
+    {
+      "id": "ch07-q102",
+      "chapter": 7,
+      "type": "short",
+      "text": "Suppose there is a dust storm due to the wind blowing. Would a sample of the dusty atmosphere be a mixture? Would it be a solution? Give reason.",
+      "options": [],
+      "answer": "Yes, it is a mixture of dust and air. It is not a solution, because dust does not dissolve in air: the mixture is not the same throughout (not homogeneous) and the dust particles settle down.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-B-19"
+      ],
+      "cognitive_level": "Application",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 115,
+      "answer_sources": [
+        {
+          "page": 103,
+          "excerpt": "By homogeneous we mean that the composition is"
+        }
+      ],
+      "not_in_book": {
+        "note": "The chapter defines a solution as a homogeneous mixture whose composition is the same throughout (page 103) but never discusses dust in air. Dust in air is a heterogeneous mixture (a suspension, or for very fine dust a colloid): the dust does not dissolve and its particles settle, so it is not a solution.",
+        "sources": [
+          {
+            "title": "Wikipedia: Suspension (chemistry)",
+            "url": "https://en.wikipedia.org/wiki/Suspension_(chemistry)"
+          },
+          {
+            "title": "Science Notes: Suspension in Chemistry",
+            "url": "https://sciencenotes.org/suspension-in-chemistry-definition-examples-properties/"
+          }
+        ]
+      },
+      "review_status": "approved",
+      "review_note": "Answer not stated in the chapter; checked online by Claude (ADR 0008); cut word at the right edge completed by Claude from the line"
+    },
+    {
+      "id": "ch07-q103",
+      "chapter": 7,
+      "type": "short",
+      "text": "There are some juices in which you add water in order to drink them. What term is used to describe this type of solution, dilute or concentrated? Explain your answer.",
+      "options": [],
+      "answer": "Concentrated. Such a juice contains a relatively large amount of solute in the same volume of solvent, so we add water (solvent) to make it dilute before we drink it. A concentrated solution can be diluted by adding more solvent.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-B-24"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 115,
+      "answer_sources": [
+        {
+          "page": 111,
+          "excerpt": "It is a solution that contains a relatively large amount of the solute in the same volume of a solvent."
+        },
+        {
+          "page": 111,
+          "excerpt": "While a concentrated solution can be diluted by adding"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-09; cut word at the right edge completed by Claude from the line"
+    },
+    {
+      "id": "ch07-q104",
+      "chapter": 7,
+      "type": "short",
+      "text": "Define a dilute solution.",
+      "options": [],
+      "answer": "A dilute solution is a solution that contains a relatively small amount of solute in the given volume of a solvent. Tap water is an example of a dilute solution.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-B-24"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 116,
+      "answer_sources": [
+        {
+          "page": 111,
+          "excerpt": "It is a solution that contains a relatively small amount of solute in the given volume of a solvent."
+        },
+        {
+          "page": 114,
+          "excerpt": "The solution that contains a relatively small amount of solute in a given volume of a solvent is called dilute solution."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Question line typed by Izan; answer checked by Claude against pp. 111, 114"
+    },
+    {
+      "id": "ch07-q105",
+      "chapter": 7,
+      "type": "short",
+      "text": "Describe a concentrated solution.",
+      "options": [],
+      "answer": "A concentrated solution is a solution that contains a relatively large amount of the solute in the same volume of a solvent. For example, ocean water is a concentrated solution of the mineral salts in water.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-B-24"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 116,
+      "answer_sources": [
+        {
+          "page": 114,
+          "excerpt": "Solution that contains a relatively large amount of the solute in the same volume of a solvent is called concentrated solution."
+        },
+        {
+          "page": 111,
+          "excerpt": "Ocean water is a concentrated solution of the mineral salts in water."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    {
+      "id": "ch07-q106",
+      "chapter": 7,
+      "type": "short",
+      "text": "What is a saturated solution?",
+      "options": [],
+      "answer": "The solution in which no more solute could be dissolved at a specific temperature is called saturated solution. It contains the maximum amount of solute that is capable of being dissolved.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-B-20",
+        "S-07-B-22"
+      ],
+      "cognitive_level": "Application",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 116,
+      "answer_sources": [
+        {
+          "page": 114,
+          "excerpt": "The solution in which no more solute could be dissolved at a specific temperature is called saturated solution."
+        },
+        {
+          "page": 105,
+          "excerpt": "It is a solution that contains the maximum amount of solute that is capable of being dissolved."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    {
+      "id": "ch07-q107",
+      "chapter": 7,
+      "type": "short",
+      "text": "How can you make a concentrated solution dilute?",
+      "options": [],
+      "answer": "By adding more solvent (water) to it. A concentrated solution can be diluted by adding more solvent.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-B-24"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 116,
+      "answer_sources": [
+        {
+          "page": 111,
+          "excerpt": "While a concentrated solution can be diluted by adding"
+        },
+        {
+          "page": 111,
+          "excerpt": "A dilute solution contains more solvent than an equal volume of concentrated solution does have."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    {
+      "id": "ch07-q108",
+      "chapter": 7,
+      "type": "short",
+      "text": "When potassium permanganate is stirred in water, it turns to purple. How would you describe whether this mixture is a suspension or a solution?",
+      "options": [],
+      "answer": "It is a solution. Potassium permanganate dissolves in water, and the purple colour is the same throughout the water (homogeneous); no particles settle down. In a suspension the particles do not dissolve and settle down.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-B-19"
+      ],
+      "cognitive_level": "Application",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 116,
+      "answer_sources": [
+        {
+          "page": 103,
+          "excerpt": "By homogeneous we mean that the composition is"
+        }
+      ],
+      "not_in_book": {
+        "note": "The chapter never mentions potassium permanganate or suspensions. It says a solution is a homogeneous mixture whose composition is the same throughout (page 103). Potassium permanganate dissolves in water as ions and gives an evenly purple solution, so the mixture is a solution, not a suspension (whose particles settle).",
+        "sources": [
+          {
+            "title": "Wikipedia: Potassium permanganate",
+            "url": "https://en.wikipedia.org/wiki/Potassium_permanganate"
+          },
+          {
+            "title": "Wikipedia: Suspension (chemistry)",
+            "url": "https://en.wikipedia.org/wiki/Suspension_(chemistry)"
+          }
+        ]
+      },
+      "review_status": "approved",
+      "review_note": "Answer not stated in the chapter; checked online by Claude (ADR 0008)"
+    },
+    {
+      "id": "ch07-q109",
+      "chapter": 7,
+      "type": "short",
+      "text": "How can you enhance the solubility of a solute?",
+      "options": [],
+      "answer": "By increasing the temperature (heating), by stirring and by breaking the solute into smaller pieces. The smaller the particles, the greater the solubility.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-B-25",
+        "S-07-B-23"
+      ],
+      "cognitive_level": "P-M Set",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 116,
+      "answer_sources": [
+        {
+          "page": 114,
+          "excerpt": "Dissolution of materials in a given amount of water can be increased by increasing temperature, stirring and breaking of solid into smaller pieces."
+        },
+        {
+          "page": 109,
+          "excerpt": "the smaller the particles,"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    {
+      "id": "ch07-q110",
+      "chapter": 7,
+      "type": "short",
+      "text": "What are the effects of temperature on the solubility of gasses in water?",
+      "options": [],
+      "answer": "The solubility of gases decreases with the increase in temperature. With an increase in temperature the kinetic energy of the gas molecules increases; the higher kinetic energy causes more motion, which breaks the bonds and lets them escape out from the solution. So gases dissolve at lower temperatures.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-B-23"
+      ],
+      "cognitive_level": "Knowledge",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 116,
+      "answer_sources": [
+        {
+          "page": 108,
+          "excerpt": "Howerver, the solubility of gases decreases with"
+        },
+        {
+          "page": 108,
+          "excerpt": "the kinetic energy of the gaseous molecules increases."
+        },
+        {
+          "page": 108,
+          "excerpt": "energy causes more motion in the molecules which breaks the intermolecular bonds and let them escape out from the solution. Therefore, gases dissolve at lower temperatures."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    {
+      "id": "ch07-q111",
+      "chapter": 7,
+      "type": "short",
+      "text": "You are given water at two different temperatures, one kept at 50°C and the other at 80°C. In which water would it be possible to dissolve more sugar in less time?",
+      "options": [],
+      "answer": "In the water at 80°C. Sugar dissolves quickly in hot water, because upon heating sugar and water particles move faster and mix with each other easily. Solubility of solid solutes increases with the increase in temperature.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-B-25",
+        "S-07-B-23"
+      ],
+      "cognitive_level": "P-M Set",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 116,
+      "answer_sources": [
+        {
+          "page": 112,
+          "excerpt": "You might have observed that sugar dissolves quickly in hot"
+        },
+        {
+          "page": 112,
+          "excerpt": "heating, sugar and water particles move faster and"
+        },
+        {
+          "page": 107,
+          "excerpt": "In general, solubilities of solid solutes increases with the increase"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    {
+      "id": "ch07-q112",
+      "chapter": 7,
+      "type": "short",
+      "text": "How can you prepare a saturated solution?",
+      "options": [],
+      "answer": "Measure a half cup of water into a container. Add a teaspoon of sugar and stir until all the sugar gets dissolved. Keep adding teaspoons of sugar and stirring until no more sugar can dissolve. Filter the solution if some sugar remains undissolved. The solution is now saturated.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-B-20",
+        "S-07-B-22"
+      ],
+      "cognitive_level": "Application",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 116,
+      "answer_sources": [
+        {
+          "page": 106,
+          "excerpt": "Measure a half cup of water into the container."
+        },
+        {
+          "page": 106,
+          "excerpt": "Keep adding teaspoons of sugar until no more sugar can dissolve."
+        },
+        {
+          "page": 106,
+          "excerpt": "Filter the solution, if there is some undissolved sugar."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    {
+      "id": "ch07-q113",
+      "chapter": 7,
+      "type": "short",
+      "text": "Define upper limit of solute.",
+      "options": [],
+      "answer": "The amount of solute that can be dissolved in given amount of solvent at equilibrium is called upper limit of solute.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-B-22"
+      ],
+      "cognitive_level": "Knowledge",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 116,
+      "answer_sources": [
+        {
+          "page": 107,
+          "excerpt": "in given amount of solvent at equilibrium is called upper limit of solute."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    {
+      "id": "ch07-q201",
+      "chapter": 7,
+      "type": "long",
+      "text": "How does a solution form? Explain with the help of the particle model of solution.",
+      "options": [],
+      "answer": "A solution forms when a solute dissolves in a solvent. For example, when table salt is added to water and stirred, salt is the solute (lesser amount) and water is the solvent (greater amount). Particle model: the solute particles get distributed throughout the water; the solute and water particles move and mix with each other. So every tiny volume of the solution contains the same proportions of water and salt: the solution is a homogeneous mixture. Heating makes the particles move faster, stirring distributes the solute particles, and smaller pieces of solute expose more surface to water, so the solution forms faster.",
+      "marks": 5,
+      "slo_ids": [
+        "S-07-B-19"
+      ],
+      "cognitive_level": "Application",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 116,
+      "answer_sources": [
+        {
+          "page": 103,
+          "excerpt": "A solution is a homogeneous mixture of two or more"
+        },
+        {
+          "page": 103,
+          "excerpt": "Fig. 7.1 Formation of solution. Labels: Table salt; Solute: substance present in lesser amount; Stirrer; Solvent: substance present in greater amount; Water"
+        },
+        {
+          "page": 112,
+          "excerpt": "helps the solid (solute) particles get distributed throughout the water,"
+        },
+        {
+          "page": 112,
+          "excerpt": "heating, sugar and water particles move faster and"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    {
+      "id": "ch07-q202",
+      "chapter": 7,
+      "type": "long",
+      "text": "How would you prepare a concentrated solution of copper sulphate?",
+      "options": [],
+      "answer": "Take 100 g of water in a beaker. Add copper sulphate and stir until it dissolves. Keep adding a large amount of copper sulphate: at 25°C, 22 g of copper sulphate can be dissolved in 100 g of water. If we increase the temperature up to 60°C, this extra copper sulphate also gets dissolved. The solution now contains a relatively large amount of solute in the same volume of solvent, so it is a concentrated solution.",
+      "marks": 5,
+      "slo_ids": [
+        "S-07-B-24",
+        "S-07-B-23"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 116,
+      "answer_sources": [
+        {
+          "page": 107,
+          "excerpt": "dissolved in 100g of water at 25°C. Thus, the solubility of copper sulphate"
+        },
+        {
+          "page": 107,
+          "excerpt": "if we increase the temperature upto 60°C, this extra amount of"
+        },
+        {
+          "page": 111,
+          "excerpt": "A dilute solution can be made a concentrated solution by adding"
+        },
+        {
+          "page": 111,
+          "excerpt": "It is a solution that contains a relatively large amount of the solute in the same volume of a solvent."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    {
+      "id": "ch07-q203",
+      "chapter": 7,
+      "type": "long",
+      "text": "Describe the factors that affect the solubility of a solute.",
+      "options": [],
+      "answer": "The factors that affect solubility are:\na. Temperature: solubilities of solid solutes increase with the increase in temperature, but the solubility of gases decreases with the increase in temperature (gases dissolve at lower temperatures). In the pharmaceutical industry little changes in temperature change the drug; at home, making of jelly depends on temperature.\nb. Pressure: pressure does not affect solid and liquid solutions a lot, but solubility of a gas increases as the pressure of the gas increases (when a soda drink opens, its pressure reduces and the gas bubbles out of it). In industry, higher pressure increases the concentration of dissolved particles.\nc. Particle size: the smaller the particles, the greater the solubility. At home we use crushed spices and sugar.\nd. Like dissolves like: the solvent and the solute must be similar in nature to get maximum solubility; nail polish has no affinity with water, so at home we use acetone for it.",
+      "marks": 5,
+      "slo_ids": [
+        "S-07-B-23"
+      ],
+      "cognitive_level": "Knowledge",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 116,
+      "answer_sources": [
+        {
+          "page": 107,
+          "excerpt": "In general, solubilities of solid solutes increases with the increase"
+        },
+        {
+          "page": 108,
+          "excerpt": "Howerver, the solubility of gases decreases with"
+        },
+        {
+          "page": 109,
+          "excerpt": "solubility of the gas increases as the pressure"
+        },
+        {
+          "page": 109,
+          "excerpt": "the smaller the particles,"
+        },
+        {
+          "page": 109,
+          "excerpt": "The solvent and the solute must be similar in nature to get"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    {
+      "id": "ch07-q204",
+      "chapter": 7,
+      "type": "long",
+      "text": "How can dissolution/ solvation of a solute be increased.",
+      "options": [],
+      "answer": "Dissolution of a solute can be increased by:\n1. Heating: upon heating, the solute and water particles move faster and mix with each other easily, so the solute dissolves quickly.\n2. Stirring: stirring helps the solid (solute) particles get distributed throughout the water, thus making it easy to get dissolved.\n3. Breaking the solute: breaking the solute into smaller pieces increases the surface area to be exposed to water, thus making dissolution easy.",
+      "marks": 5,
+      "slo_ids": [
+        "S-07-B-25"
+      ],
+      "cognitive_level": "P-M Set",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 116,
+      "answer_sources": [
+        {
+          "page": 112,
+          "excerpt": "heating, sugar and water particles move faster and"
+        },
+        {
+          "page": 112,
+          "excerpt": "helps the solid (solute) particles get distributed throughout the water,"
+        },
+        {
+          "page": 112,
+          "excerpt": "Similarly, breaking the solute into smaller pieces increases"
+        },
+        {
+          "page": 113,
+          "excerpt": "be exposed to water thus making dissolution easily."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    {
+      "id": "ch07-q901",
+      "chapter": 7,
+      "type": "mcq",
+      "text": "In Experiment 5, which chemicals are used to clean tarnished and oxidized coins?",
+      "options": [
+        "salt and water",
+        "sugar and water",
+        "white vinegar and baking soda",
+        "copper sulphate and water"
+      ],
+      "answer": "white vinegar and baking soda",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-26"
+      ],
+      "cognitive_level": "P-M Mechanism",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-26, not covered in exercise)",
+      "question_page": 116,
+      "answer_sources": [
+        {
+          "page": 116,
+          "excerpt": "Chemical required: white vinegar, baking soda, hot water."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Written by Claude from Experiment 5 / Project 1 (pp. 116-117), checked against the page images, 2026-12-09"
+    },
+    {
+      "id": "ch07-q902",
+      "chapter": 7,
+      "type": "short",
+      "text": "Write the steps to clean tarnished and oxidized coins with white vinegar and baking soda.",
+      "options": [],
+      "answer": "Add 200ml of white vinegar in a plastic container. Soak 4-5 tarnished coins into it and leave them for overnight. The next day, take out the coins and sprinkle some baking soda over them. Clean the coins with soft-bristled tooth brush. Rinse with hot water. Air-dry the coins on a clean, soft cotton towel.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-B-26"
+      ],
+      "cognitive_level": "P-M Mechanism",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-26, not covered in exercise)",
+      "question_page": 116,
+      "answer_sources": [
+        {
+          "page": 116,
+          "excerpt": "Add 200ml of white vinegar in a plastic container. Soak 4-5 tarnished coins into it. Leave them for overnight."
+        },
+        {
+          "page": 117,
+          "excerpt": "Take out the coins the next day and sprinkle some baking soda over them. Clean the coins with soft-bristled tooth brush. Rinse with hot water."
+        },
+        {
+          "page": 117,
+          "excerpt": "Air-dry the coin by placing them on clean, soft cotton towel."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Written by Claude from Experiment 5 / Project 1 (pp. 116-117), checked against the page images, 2026-12-09"
+    },
+    {
+      "id": "ch07-q903",
+      "chapter": 7,
+      "type": "mcq",
+      "text": "Rock candy is prepared with sugar using:",
+      "options": [
+        "stirring",
+        "heating",
+        "dissolution",
+        "crystal seeding technique"
+      ],
+      "answer": "crystal seeding technique",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-27"
+      ],
+      "cognitive_level": "P-M Guided Response",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-27, not covered in exercise)",
+      "question_page": 117,
+      "answer_sources": [
+        {
+          "page": 117,
+          "excerpt": "prepare your own rock candy with sugar using crystal seeding technique."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Written by Claude from Experiment 5 / Project 1 (pp. 116-117), checked against the page images, 2026-12-09"
+    },
+    {
+      "id": "ch07-q904",
+      "chapter": 7,
+      "type": "short",
+      "text": "Which material and which technique are used to prepare your own rock candy?",
+      "options": [],
+      "answer": "Rock candy is prepared with sugar using crystal seeding technique.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-B-27"
+      ],
+      "cognitive_level": "P-M Guided Response",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-27, not covered in exercise)",
+      "question_page": 117,
+      "answer_sources": [
+        {
+          "page": 117,
+          "excerpt": "prepare your own rock candy with sugar using crystal seeding technique."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Written by Claude from Experiment 5 / Project 1 (pp. 116-117), checked against the page images, 2026-12-09"
+    }
+  ]
+}

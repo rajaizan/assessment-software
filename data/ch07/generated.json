@@ -1,0 +1,112 @@
+{
+  "chapter": 7,
+  "note": "Questions for the SLO codes the exercise does not cover (S-07-B-26, S-07-B-27): 1 MCQ + 1 short question each, written by Claude only from the book's Experiment 5 and Project 1 (printed after the exercise, pp. 116-117) and checked against the page images, 2026-12-09.",
+  "questions": [
+    {
+      "id": "ch07-q901",
+      "chapter": 7,
+      "type": "mcq",
+      "text": "In Experiment 5, which chemicals are used to clean tarnished and oxidized coins?",
+      "options": [
+        "salt and water",
+        "sugar and water",
+        "white vinegar and baking soda",
+        "copper sulphate and water"
+      ],
+      "answer": "white vinegar and baking soda",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-26"
+      ],
+      "cognitive_level": "P-M Mechanism",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-26, not covered in exercise)",
+      "question_page": 116,
+      "answer_sources": [
+        {
+          "page": 116,
+          "excerpt": "Chemical required: white vinegar, baking soda, hot water."
+        }
+      ]
+    },
+    {
+      "id": "ch07-q902",
+      "chapter": 7,
+      "type": "short",
+      "text": "Write the steps to clean tarnished and oxidized coins with white vinegar and baking soda.",
+      "options": [],
+      "answer": "Add 200ml of white vinegar in a plastic container. Soak 4-5 tarnished coins into it and leave them for overnight. The next day, take out the coins and sprinkle some baking soda over them. Clean the coins with soft-bristled tooth brush. Rinse with hot water. Air-dry the coins on a clean, soft cotton towel.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-B-26"
+      ],
+      "cognitive_level": "P-M Mechanism",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-26, not covered in exercise)",
+      "question_page": 116,
+      "answer_sources": [
+        {
+          "page": 116,
+          "excerpt": "Add 200ml of white vinegar in a plastic container. Soak 4-5 tarnished coins into it. Leave them for overnight."
+        },
+        {
+          "page": 117,
+          "excerpt": "Take out the coins the next day and sprinkle some baking soda over them. Clean the coins with soft-bristled tooth brush. Rinse with hot water."
+        },
+        {
+          "page": 117,
+          "excerpt": "Air-dry the coin by placing them on clean, soft cotton towel."
+        }
+      ]
+    },
+    {
+      "id": "ch07-q903",
+      "chapter": 7,
+      "type": "mcq",
+      "text": "Rock candy is prepared with sugar using:",
+      "options": [
+        "stirring",
+        "heating",
+        "dissolution",
+        "crystal seeding technique"
+      ],
+      "answer": "crystal seeding technique",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-27"
+      ],
+      "cognitive_level": "P-M Guided Response",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-27, not covered in exercise)",
+      "question_page": 117,
+      "answer_sources": [
+        {
+          "page": 117,
+          "excerpt": "prepare your own rock candy with sugar using crystal seeding technique."
+        }
+      ]
+    },
+    {
+      "id": "ch07-q904",
+      "chapter": 7,
+      "type": "short",
+      "text": "Which material and which technique are used to prepare your own rock candy?",
+      "options": [],
+      "answer": "Rock candy is prepared with sugar using crystal seeding technique.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-B-27"
+      ],
+      "cognitive_level": "P-M Guided Response",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-27, not covered in exercise)",
+      "question_page": 117,
+      "answer_sources": [
+        {
+          "page": 117,
+          "excerpt": "prepare your own rock candy with sugar using crystal seeding technique."
+        }
+      ]
+    }
+  ]
+}

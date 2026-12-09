@@ -1,0 +1,8 @@
+[BOX Experiment - 2 (continued)] Food for thought 1. How many spoons did you add until no more sugar dissolved? 2. How did you know that no more sugar could dissolve? Complete the following sentences by writing saturated or unsaturated in the open spaces. 3. When no more solute can dissolve in a solution, we say it is a ______ solution. 4. When more solute can be dissolved in a solution, we say the solution is ______.
+## 7.3 Solubility
+The ability of a solute to make a saturated solution is called its solubility. It is defined as: The maximum amount of a solute which can be dissolved in 100g of a solvent at a particular temperature.
+In the previous example, 36g sodium chloride makes its [saturate?] solution at 20°C. So, the solubility of NaCl is 36g at this temperature. If [w?] change the temperature, the solubility also changes. Solubility also [change?] if we add more solvent.
+We know from the experiments that 22g of copper sulphate can [b?] dissolved in 100g of water at 25°C. Thus, the solubility of copper sulphate [?] 22 g per 100g of water at 25°C. If 40g of copper sulphate is added in [100?] of water at this temperature, 18g copper sulphate will not dissolve. [Howeve?] if we increase the temperature upto 60°C, this extra amount of [coppe?] sulphate will easily get dissolved. The amount of solute that can be [dissolve?] in given amount of solvent at equilibrium is called upper limit of solute.
+## 7.3.1 Factors affecting solubility
+## a. Temperature
+In general, solubilities of solid solutes increases with the increase [i?]

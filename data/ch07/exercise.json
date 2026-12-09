@@ -1,0 +1,326 @@
+{
+  "chapter": 7,
+  "source": "Copied from the chapter exercise in text.json",
+  "items": [
+    {
+      "id": "ch07-ex-a01",
+      "section": "A",
+      "number": 1,
+      "type": "mcq",
+      "text": "The substance in which a solute is dissolved is called:",
+      "options": [
+        "solute",
+        "solvent",
+        "mixture",
+        "compound"
+      ],
+      "question_page": 114,
+      "figure": null
+    },
+    {
+      "id": "ch07-ex-a02",
+      "section": "A",
+      "number": 2,
+      "type": "mcq",
+      "text": "The combination that does not make a solution is:",
+      "options": [
+        "oil and water",
+        "milk and water",
+        "juice and water",
+        "oxygen and water"
+      ],
+      "question_page": 115,
+      "figure": null
+    },
+    {
+      "id": "ch07-ex-a03",
+      "section": "A",
+      "number": 3,
+      "type": "mcq",
+      "text": "Concentration of a dilute solution is:",
+      "options": [
+        "high",
+        "low",
+        "moderate",
+        "very high"
+      ],
+      "question_page": 115,
+      "figure": null
+    },
+    {
+      "id": "ch07-ex-a04",
+      "section": "A",
+      "number": 4,
+      "type": "mcq",
+      "text": "The universal solvent is:",
+      "options": [
+        "milk",
+        "water",
+        "alcohol",
+        "air"
+      ],
+      "question_page": 115,
+      "figure": null
+    },
+    {
+      "id": "ch07-ex-a05",
+      "section": "A",
+      "number": 5,
+      "type": "mcq",
+      "text": "Paints dissolved in kerosene oil form:",
+      "options": [
+        "solution",
+        "suspension",
+        "compound",
+        "heterogeneous mixture"
+      ],
+      "question_page": 115,
+      "figure": null
+    },
+    {
+      "id": "ch07-ex-a06",
+      "section": "A",
+      "number": 6,
+      "type": "mcq",
+      "text": "Solutions are:",
+      "options": [
+        "homogeneous mixture",
+        "heterogenous mixture",
+        "formed by chemical bonding",
+        "formed by mechanical bonding"
+      ],
+      "question_page": 115,
+      "figure": null
+    },
+    {
+      "id": "ch07-ex-a07",
+      "section": "A",
+      "number": 7,
+      "type": "mcq",
+      "text": "Which of the following mixing will result in a solution?",
+      "options": [
+        "chalk and water",
+        "salt and water",
+        "oil and water",
+        "vegetables and fruits"
+      ],
+      "question_page": 115,
+      "figure": null
+    },
+    {
+      "id": "ch07-ex-a08",
+      "section": "A",
+      "number": 8,
+      "type": "mcq",
+      "text": "When we increase the temperature, the solubility of gas:",
+      "options": [
+        "increases",
+        "decreases",
+        "becomes zero",
+        "show no effect"
+      ],
+      "question_page": 115,
+      "figure": null
+    },
+    {
+      "id": "ch07-ex-a09",
+      "section": "A",
+      "number": 9,
+      "type": "mcq",
+      "text": "A saturated solution can be made unsaturated by:",
+      "options": [
+        "adding more solute",
+        "adding another solute",
+        "by stirring",
+        "decreasing temperature"
+      ],
+      "question_page": 115,
+      "figure": null
+    },
+    {
+      "id": "ch07-ex-a10",
+      "section": "A",
+      "number": 10,
+      "type": "mcq",
+      "text": "The ability of a substance to get dissolved into another substance, is called:",
+      "options": [
+        "solubility",
+        "dissolution",
+        "mixing",
+        "binding"
+      ],
+      "question_page": 115,
+      "figure": null
+    },
+    {
+      "id": "ch07-ex-b01",
+      "section": "B",
+      "number": 1,
+      "type": "short",
+      "text": "In which class will you classify a finely grounded powder of sugar and floor. Mixture or compound? Give reason.",
+      "options": [],
+      "question_page": 115,
+      "figure": null
+    },
+    {
+      "id": "ch07-ex-b02",
+      "section": "B",
+      "number": 2,
+      "type": "short",
+      "text": "Suppose there is a dust storm due to the wind blowing. Would a sample of the dusty atmosphere be a mixture? Would it be a solution? Give reason.",
+      "options": [],
+      "question_page": 115,
+      "figure": null
+    },
+    {
+      "id": "ch07-ex-b03",
+      "section": "B",
+      "number": 3,
+      "type": "short",
+      "text": "There are some juices in which you add water in order to drink them. What term is used to describe this type of solution, dilute or concentrated? Explain your answer.",
+      "options": [],
+      "question_page": 115,
+      "figure": null
+    },
+    {
+      "id": "ch07-ex-b04",
+      "section": "B",
+      "number": 4,
+      "type": "short",
+      "text": "Define a dilute solution.",
+      "options": [],
+      "question_page": 116,
+      "figure": null
+    },
+    {
+      "id": "ch07-ex-b05",
+      "section": "B",
+      "number": 5,
+      "type": "short",
+      "text": "Describe a concentrated solution.",
+      "options": [],
+      "question_page": 116,
+      "figure": null
+    },
+    {
+      "id": "ch07-ex-b06",
+      "section": "B",
+      "number": 6,
+      "type": "short",
+      "text": "What is a saturated solution?",
+      "options": [],
+      "question_page": 116,
+      "figure": null
+    },
+    {
+      "id": "ch07-ex-b07",
+      "section": "B",
+      "number": 7,
+      "type": "short",
+      "text": "How can you make a concentrated solution dilute?",
+      "options": [],
+      "question_page": 116,
+      "figure": null
+    },
+    {
+      "id": "ch07-ex-b08",
+      "section": "B",
+      "number": 8,
+      "type": "short",
+      "text": "When potassium permanganate is stirred in water, it turns to purple. How would you describe whether this mixture is a suspension or a solution?",
+      "options": [],
+      "question_page": 116,
+      "figure": null
+    },
+    {
+      "id": "ch07-ex-b09",
+      "section": "B",
+      "number": 9,
+      "type": "short",
+      "text": "How can you enhance the solubility of a solute?",
+      "options": [],
+      "question_page": 116,
+      "figure": null
+    },
+    {
+      "id": "ch07-ex-b10",
+      "section": "B",
+      "number": 10,
+      "type": "short",
+      "text": "What are the effects of temperature on the solubility of gasses in water?",
+      "options": [],
+      "question_page": 116,
+      "figure": null
+    },
+    {
+      "id": "ch07-ex-b11",
+      "section": "B",
+      "number": 11,
+      "type": "short",
+      "text": "You are given water at two different temperatures, one kept at 50°C and the other at 80°C. In which water would it be possible to dissolve more sugar in less time?",
+      "options": [],
+      "question_page": 116,
+      "figure": null
+    },
+    {
+      "id": "ch07-ex-b12",
+      "section": "B",
+      "number": 12,
+      "type": "short",
+      "text": "How can you prepare a saturated solution?",
+      "options": [],
+      "question_page": 116,
+      "figure": null
+    },
+    {
+      "id": "ch07-ex-b13",
+      "section": "B",
+      "number": 13,
+      "type": "short",
+      "text": "Define upper limit of solute.",
+      "options": [],
+      "question_page": 116,
+      "figure": null
+    },
+    {
+      "id": "ch07-ex-c01",
+      "section": "C",
+      "number": 1,
+      "type": "long",
+      "text": "How does a solution form? Explain with the help of the particle model of solution.",
+      "options": [],
+      "question_page": 116,
+      "figure": null
+    },
+    {
+      "id": "ch07-ex-c02",
+      "section": "C",
+      "number": 2,
+      "type": "long",
+      "text": "How would you prepare a concentrated solution of copper sulphate?",
+      "options": [],
+      "question_page": 116,
+      "figure": null
+    },
+    {
+      "id": "ch07-ex-c03",
+      "section": "C",
+      "number": 3,
+      "type": "long",
+      "text": "Describe the factors that affect the solubility of a solute.",
+      "options": [],
+      "question_page": 116,
+      "figure": null
+    },
+    {
+      "id": "ch07-ex-c04",
+      "section": "C",
+      "number": 4,
+      "type": "long",
+      "text": "How can dissolution/ solvation of a solute be increased.",
+      "options": [],
+      "question_page": 116,
+      "figure": null
+    }
+  ]
+}

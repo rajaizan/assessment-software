@@ -1,0 +1,9 @@
+[?temperature. The reason is that high temperature weakens the attractiv?]
+forces of the solute and the solvent makes more room for their [settleme?] easily. (Graph 7.1). Howerver, the solubility of gases decreases with [th?] increase in temperature. The reason is that with an increase in [temperatur?] the kinetic energy of the gaseous molecules increases. The higher [kinet?] energy causes more motion in the molecules which breaks the intermolecular bonds and let them escape out from the solution. Therefore, gases dissolve at lower temperatures.
+[BOX Interesting information] Boiled water tastes “flat” [becaus?] all of the oxygen gas has [bee?] removed by heating.
+[FIG] Graph 7.1 Affect of temperature on solubility of solids and liquids. Labels: y-axis; Solubility; x-axis; Temperature (°C); Solid and liquid solutes (curve rising with temperature)
+[FIG] Graph 7.2 Affect of temperature on solubility of gases. Labels: y-axis; Solubility; [x-axi?]; Temperature (°C) (curve falling with temperature)
+In pharmaceutical industry, little fluctuations in temperatures change the composition and efficacy of the drug. At home, making of jelly and other sweet dishes are temperature-dependent.
+## b. Pressure
+Pressure does not affect a lot the solid and liquid solutions. In
+[FIG] Fig. 7.3 Effect of pressure on solubility of gases. Labels: P₁; P₂; (a) Low pressure decreases solubility; (b) High pressure decreases [solubilit?]

@@ -1,0 +1,136 @@
+{
+  "chapter": 7,
+  "title": "Solutions",
+  "printed_page": 102,
+  "source": "Statements from the book's SLO list (chapter's first page); codes and levels from the client's coded SLO list, docs/client-slo-list.md",
+  "pages_status": "confirmed",
+  "slos": [
+    {
+      "id": "ch07-slo01",
+      "number": 1,
+      "text": "Demonstrate the process of solution formation (using water as universal solvent).",
+      "code": "S-07-B-19",
+      "level": "Application",
+      "client_level": "Application",
+      "pages": [
+        103,
+        104,
+        105,
+        109,
+        112,
+        113,
+        114
+      ]
+    },
+    {
+      "id": "ch07-slo02",
+      "number": 2,
+      "text": "Distinguish among solute, solvent and solution; saturated and unsaturated solution.",
+      "code": "S-07-B-20",
+      "level": "Application",
+      "client_level": "Analyze",
+      "pages": [
+        103,
+        104,
+        105,
+        106,
+        107,
+        114
+      ]
+    },
+    {
+      "id": "ch07-slo03",
+      "number": 3,
+      "text": "Define solubility.",
+      "code": "S-07-B-21",
+      "level": "Knowledge",
+      "client_level": "Knowledge",
+      "pages": [
+        107,
+        108,
+        114
+      ]
+    },
+    {
+      "id": "ch07-slo04",
+      "number": 4,
+      "text": "Recognize that amount of solute which dissolves in a given solvent has an upper limit.",
+      "code": "S-07-B-22",
+      "level": "Knowledge",
+      "client_level": "Knowledge",
+      "pages": [
+        105,
+        106,
+        107,
+        114
+      ]
+    },
+    {
+      "id": "ch07-slo05",
+      "number": 5,
+      "text": "Identify the factors which affect the solubility of a solute in a solvent and recognize the importance of these factors at homes and in industries.",
+      "code": "S-07-B-23",
+      "level": "Knowledge",
+      "client_level": "Knowledge",
+      "pages": [
+        107,
+        108,
+        109,
+        110,
+        114
+      ]
+    },
+    {
+      "id": "ch07-slo06",
+      "number": 6,
+      "text": "Explain what is meant by a dilute and concentrated solution.",
+      "code": "S-07-B-24",
+      "level": "Understanding",
+      "client_level": "Understanding",
+      "pages": [
+        110,
+        111,
+        112,
+        114
+      ]
+    },
+    {
+      "id": "ch07-slo07",
+      "number": 7,
+      "text": "Identify the ways of accelerating the process of dissolving materials in a given amount of water and provide reasoning (i.e. increasing the temperature, stirring and breaking the solid into smaller pieces increases the process of dissolving).",
+      "code": "S-07-B-25",
+      "level": "P-M Set",
+      "client_level": "P-M Set",
+      "pages": [
+        108,
+        110,
+        112,
+        113,
+        114
+      ]
+    },
+    {
+      "id": "ch07-slo08",
+      "number": 8,
+      "text": "Explore the effectiveness of various cleaning solutions in cleaning tarnished and oxidized coins.",
+      "code": "S-07-B-26",
+      "level": "P-M Mechanism",
+      "client_level": "P-M Mechanism",
+      "pages": [
+        116,
+        117
+      ]
+    },
+    {
+      "id": "ch07-slo09",
+      "number": 9,
+      "text": "Make a rock candy with sugar using crystal seeding technique.",
+      "code": "S-07-B-27",
+      "level": "P-M Guided Response",
+      "client_level": "P-M Guided Response",
+      "pages": [
+        117
+      ]
+    }
+  ]
+}

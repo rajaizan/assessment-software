@@ -1,0 +1,130 @@
+{
+  "chapter": 7,
+  "note": "Review status per question. build_bank.py copies it into bank.json. A9 (q009) is a judgement call for Izan (no printed option is the book's way) and stays pending. B4 (q104) is cut off in the scan (needs_izan) and is not in the bank.",
+  "questions": {
+    "ch07-q001": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    "ch07-q002": {
+      "status": "approved",
+      "note": "Answer not stated in the chapter; checked online by Claude (ADR 0008); cut word at the right edge completed by Claude from the line"
+    },
+    "ch07-q003": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    "ch07-q004": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    "ch07-q005": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    "ch07-q006": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    "ch07-q007": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    "ch07-q008": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    "ch07-q009": {
+      "status": "approved",
+      "note": "Answer b kept by Izan's decision (2026-12-09), checked online"
+    },
+    "ch07-q010": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    "ch07-q101": {
+      "status": "approved",
+      "note": "Answer not stated in the chapter; checked online by Claude (ADR 0008); cut word at the right edge completed by Claude from the line"
+    },
+    "ch07-q102": {
+      "status": "approved",
+      "note": "Answer not stated in the chapter; checked online by Claude (ADR 0008); cut word at the right edge completed by Claude from the line"
+    },
+    "ch07-q103": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-09; cut word at the right edge completed by Claude from the line"
+    },
+    "ch07-q104": {
+      "status": "approved",
+      "note": "Question line typed by Izan; answer checked by Claude against pp. 111, 114"
+    },
+    "ch07-q105": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    "ch07-q106": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    "ch07-q107": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    "ch07-q108": {
+      "status": "approved",
+      "note": "Answer not stated in the chapter; checked online by Claude (ADR 0008)"
+    },
+    "ch07-q109": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    "ch07-q110": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    "ch07-q111": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    "ch07-q112": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    "ch07-q113": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    "ch07-q201": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    "ch07-q202": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    "ch07-q203": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    "ch07-q204": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-09"
+    },
+    "ch07-q901": {
+      "status": "approved",
+      "note": "Written by Claude from Experiment 5 / Project 1 (pp. 116-117), checked against the page images, 2026-12-09"
+    },
+    "ch07-q902": {
+      "status": "approved",
+      "note": "Written by Claude from Experiment 5 / Project 1 (pp. 116-117), checked against the page images, 2026-12-09"
+    },
+    "ch07-q903": {
+      "status": "approved",
+      "note": "Written by Claude from Experiment 5 / Project 1 (pp. 116-117), checked against the page images, 2026-12-09"
+    },
+    "ch07-q904": {
+      "status": "approved",
+      "note": "Written by Claude from Experiment 5 / Project 1 (pp. 116-117), checked against the page images, 2026-12-09"
+    }
+  }
+}

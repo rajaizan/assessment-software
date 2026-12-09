@@ -7,6 +7,7 @@ Transcribed by Claude from the page images; Izan spot-checks against the physica
 | Mark | Meaning |
 |---|---|
 | `## text` | heading |
+| `## After Exercise` | activities printed after the exercise (experiments, projects): chapter content again, not exercise questions |
 | `[FIG] text` | figure caption or figure labels |
 | `[BOX title] text` | coloured box (Do you know?, Interesting information, activities...) |
 | `[?ue]` | scan cuts off this word; only `ue` is visible. Never guess the rest. |

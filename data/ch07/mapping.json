@@ -1,0 +1,288 @@
+{
+  "chapter": 7,
+  "status": "approved",
+  "note": "Made by Claude from the chapter text; checked by Claude against the page images, 2026-12-09. First code = main code (sets the level). pages = book pages that teach it. Short question 4 (ch07-ex-b04) is not mapped: its line is cut off in the scan (see answers.json needs_izan).",
+  "items": {
+    "ch07-ex-a01": {
+      "slo_ids": [
+        "S-07-B-20",
+        "S-07-B-19"
+      ],
+      "pages": [
+        103,
+        114
+      ],
+      "reason": "The solvent is the substance in which the solute is dissolved: a solution is solutes dissolved in a solvent."
+    },
+    "ch07-ex-a02": {
+      "slo_ids": [
+        "S-07-B-19",
+        "S-07-B-23"
+      ],
+      "pages": [
+        103,
+        104,
+        109
+      ],
+      "reason": "Which mixtures form a solution; like dissolves like (water soluble substances dissolve in water).",
+      "answer_risk": "The chapter never says that oil does not dissolve in water."
+    },
+    "ch07-ex-a03": {
+      "slo_ids": [
+        "S-07-B-24"
+      ],
+      "pages": [
+        111,
+        114
+      ],
+      "reason": "A dilute solution contains a relatively small amount of solute."
+    },
+    "ch07-ex-a04": {
+      "slo_ids": [
+        "S-07-B-19"
+      ],
+      "pages": [
+        114
+      ],
+      "reason": "Key point: water is called universal solvent."
+    },
+    "ch07-ex-a05": {
+      "slo_ids": [
+        "S-07-B-19",
+        "S-07-B-23"
+      ],
+      "pages": [
+        103,
+        109,
+        110
+      ],
+      "reason": "Something dissolved in a solvent makes a solution; like dissolves like (non-aqueous substances in non-aqueous solvents).",
+      "answer_risk": "Kerosene is not named; the line about paints/dyes at the top of p. 110 is cut off in the scan."
+    },
+    "ch07-ex-a06": {
+      "slo_ids": [
+        "S-07-B-19"
+      ],
+      "pages": [
+        103
+      ],
+      "reason": "A solution is a homogeneous mixture."
+    },
+    "ch07-ex-a07": {
+      "slo_ids": [
+        "S-07-B-19"
+      ],
+      "pages": [
+        103
+      ],
+      "reason": "Table salt dissolved in water forms a solution (Fig. 7.1)."
+    },
+    "ch07-ex-a08": {
+      "slo_ids": [
+        "S-07-B-23"
+      ],
+      "pages": [
+        108
+      ],
+      "reason": "The solubility of gases decreases with the increase in temperature."
+    },
+    "ch07-ex-a09": {
+      "slo_ids": [
+        "S-07-B-20"
+      ],
+      "pages": [
+        105,
+        106
+      ],
+      "reason": "Saturated and unsaturated solution: adding more solvent makes a saturated NaCl solution unsaturated.",
+      "answer_risk": "None of the printed options is the book's way (adding more solvent); see answers.json."
+    },
+    "ch07-ex-a10": {
+      "slo_ids": [
+        "S-07-B-21"
+      ],
+      "pages": [
+        107,
+        114
+      ],
+      "reason": "The ability of a solute to make a saturated solution is called its solubility."
+    },
+    "ch07-ex-b01": {
+      "slo_ids": [
+        "S-07-B-19"
+      ],
+      "pages": [
+        103
+      ],
+      "reason": "Mixture vs compound; a solution is a homogeneous mixture.",
+      "answer_risk": "The chapter does not explain mixture vs compound or name flour."
+    },
+    "ch07-ex-b02": {
+      "slo_ids": [
+        "S-07-B-19"
+      ],
+      "pages": [
+        103
+      ],
+      "reason": "A solution is a homogeneous mixture whose composition is the same throughout.",
+      "answer_risk": "The chapter never says dust in air is not a solution."
+    },
+    "ch07-ex-b03": {
+      "slo_ids": [
+        "S-07-B-24"
+      ],
+      "pages": [
+        111,
+        114
+      ],
+      "reason": "Concentrated solution; a concentrated solution is diluted by adding more solvent."
+    },
+    "ch07-ex-b04": {
+      "slo_ids": [
+        "S-07-B-24"
+      ],
+      "pages": [
+        111,
+        114
+      ],
+      "reason": "Definition of a dilute solution."
+    },
+    "ch07-ex-b05": {
+      "slo_ids": [
+        "S-07-B-24"
+      ],
+      "pages": [
+        111,
+        114
+      ],
+      "reason": "Definition of a concentrated solution."
+    },
+    "ch07-ex-b06": {
+      "slo_ids": [
+        "S-07-B-20",
+        "S-07-B-22"
+      ],
+      "pages": [
+        105,
+        114
+      ],
+      "reason": "Definition of a saturated solution: no more solute can be dissolved; maximum amount of solute."
+    },
+    "ch07-ex-b07": {
+      "slo_ids": [
+        "S-07-B-24"
+      ],
+      "pages": [
+        111
+      ],
+      "reason": "A concentrated solution can be diluted by adding more solvent."
+    },
+    "ch07-ex-b08": {
+      "slo_ids": [
+        "S-07-B-19"
+      ],
+      "pages": [
+        103
+      ],
+      "reason": "A solution is a homogeneous mixture: composition the same throughout.",
+      "answer_risk": "Potassium permanganate and suspension are not in the chapter."
+    },
+    "ch07-ex-b09": {
+      "slo_ids": [
+        "S-07-B-25",
+        "S-07-B-23"
+      ],
+      "pages": [
+        109,
+        112,
+        114
+      ],
+      "reason": "Ways to increase solubility: heating, stirring, breaking the solute; smaller particles."
+    },
+    "ch07-ex-b10": {
+      "slo_ids": [
+        "S-07-B-23"
+      ],
+      "pages": [
+        108
+      ],
+      "reason": "Solubility of gases decreases with increase in temperature; kinetic energy; gases escape."
+    },
+    "ch07-ex-b11": {
+      "slo_ids": [
+        "S-07-B-25",
+        "S-07-B-23"
+      ],
+      "pages": [
+        107,
+        112
+      ],
+      "reason": "Sugar dissolves quickly in hot water; particles move faster upon heating."
+    },
+    "ch07-ex-b12": {
+      "slo_ids": [
+        "S-07-B-20",
+        "S-07-B-22"
+      ],
+      "pages": [
+        106
+      ],
+      "reason": "Experiment 2: preparation of a saturated solution (keep adding sugar until no more can dissolve)."
+    },
+    "ch07-ex-b13": {
+      "slo_ids": [
+        "S-07-B-22"
+      ],
+      "pages": [
+        107
+      ],
+      "reason": "Definition of upper limit of solute."
+    },
+    "ch07-ex-c01": {
+      "slo_ids": [
+        "S-07-B-19"
+      ],
+      "pages": [
+        103,
+        112,
+        113
+      ],
+      "reason": "Solution formation: solute dissolved in solvent (Fig. 7.1); particles move, adjust and get distributed throughout the water."
+    },
+    "ch07-ex-c02": {
+      "slo_ids": [
+        "S-07-B-24",
+        "S-07-B-23"
+      ],
+      "pages": [
+        107,
+        111
+      ],
+      "reason": "Concentrated solution = large amount of solute; copper sulphate solubility 22 g per 100 g water at 25°C, more dissolves at 60°C.",
+      "answer_risk": "The chapter has no step-by-step method for a concentrated copper sulphate solution; answer is put together from p. 107 and p. 111."
+    },
+    "ch07-ex-c03": {
+      "slo_ids": [
+        "S-07-B-23"
+      ],
+      "pages": [
+        107,
+        108,
+        109,
+        110
+      ],
+      "reason": "7.3.1 factors affecting solubility: temperature, pressure, particle size, like dissolves like."
+    },
+    "ch07-ex-c04": {
+      "slo_ids": [
+        "S-07-B-25"
+      ],
+      "pages": [
+        112,
+        113,
+        114
+      ],
+      "reason": "7.5 ways to increase solubility: heating, stirring, breaking the solute."
+    }
+  }
+}
