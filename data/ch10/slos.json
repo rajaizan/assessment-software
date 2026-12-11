@@ -1,0 +1,126 @@
+{
+  "chapter": 10,
+  "title": "Heat and Temperature",
+  "printed_page": 146,
+  "source": "Statements from the book's SLO list (chapter's first page); codes and levels from the client's coded SLO list, docs/client-slo-list.md",
+  "pages_status": "confirmed",
+  "slos": [
+    {
+      "id": "ch10-slo01",
+      "number": 1,
+      "text": "Describe the expansion of the three states of matter on heating and contraction on cooling in terms of particles.",
+      "code": "S-07-B-28",
+      "level": "Knowledge",
+      "client_level": "Knowledge",
+      "pages": [
+        147,
+        148,
+        152,
+        154,
+        165
+      ]
+    },
+    {
+      "id": "ch10-slo02",
+      "number": 2,
+      "text": "Predict the effect of heat gain and heat loss.",
+      "code": "S-07-B-29",
+      "level": "Understanding",
+      "client_level": "Understanding",
+      "pages": [
+        147,
+        148,
+        155
+      ]
+    },
+    {
+      "id": "ch10-slo03",
+      "number": 3,
+      "text": "Compare all three scales of temperature (including inter-conversion of temperature scales).",
+      "code": "S-07-B-30",
+      "level": "Understanding",
+      "client_level": "Understanding",
+      "pages": [
+        156,
+        157,
+        165
+      ]
+    },
+    {
+      "id": "ch10-slo04",
+      "number": 4,
+      "text": "Define the terms heat and temperature on the basis of kinetic molecular theory.",
+      "code": "S-07-B-31",
+      "level": "Knowledge",
+      "client_level": "Knowledge",
+      "pages": [
+        147,
+        154,
+        155,
+        156,
+        157,
+        165
+      ]
+    },
+    {
+      "id": "ch10-slo05",
+      "number": 5,
+      "text": "Explain why metals are good thermal conductors and fluids are poor conductors of heat using particle model.",
+      "code": "S-07-B-32",
+      "level": "Understanding",
+      "client_level": "Understanding",
+      "pages": [
+        149,
+        158,
+        159
+      ]
+    },
+    {
+      "id": "ch10-slo06",
+      "number": 6,
+      "text": "Construct the concept of heat conduction, convection and radiation by applying particle theory including daily life examples.",
+      "code": "S-07-B-33",
+      "level": "Application",
+      "client_level": "Application",
+      "pages": [
+        157,
+        158,
+        159,
+        160,
+        161,
+        162
+      ]
+    },
+    {
+      "id": "ch10-slo07",
+      "number": 7,
+      "text": "Identify the effects of thermal expansion and contraction with their application in daily life.",
+      "code": "S-07-B-34",
+      "level": "Application",
+      "client_level": "Application",
+      "pages": [
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        165
+      ]
+    },
+    {
+      "id": "ch10-slo08",
+      "number": 8,
+      "text": "State and explain practical methods of thermal insulation used for construction of buildings.",
+      "code": "S-07-B-35",
+      "level": "Understanding",
+      "client_level": "Understanding",
+      "pages": [
+        163,
+        164,
+        165
+      ]
+    }
+  ]
+}

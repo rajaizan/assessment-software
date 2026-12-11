@@ -1,0 +1,9 @@
+The temperature differences are the same in unit of Kelvin and degree Celsius.
+Conversion of Celsius to Kelvin scale: K = °C + 273.15
+Conversion of Kelvin to Celsius Scale: °C = K – 273.15.
+Conversion of Fahrenheit to Kelvin: K = 5/9 (F° – 32) + 273.15
+Conversion of Kelvin to Fahrenheit: F° = 9/5 (K – 273.15) + 32
+[BOX Independent Activity # 5] Convert the following. 1. Convert the following centigrade temperatures into Fahrenheit. a. 21°C b. -10°C c. 300°C d. -78.5°C 2. Convert the following centigrade temperatures into kelvin. a. 21°C b. -10°C c. 300°C d. -78.5°C 3. Convert the following Fahrenheit temperatures into Celsius. a. 75°F b. -10°F c. 100°F d. 212°F 4. Convert the following kelvin temperatures into Celsius. a. 77 K b. 198.5 K c. 373 K d. 500 K
+[BOX Homework] Solve the following problems using the temperature conversion formula. Give each step involved. 1. Frost damage to most plants occurs at temperatures of 28.0°F or lower. What is this temperature on the Kelvin scale? 2. A tungsten light bulb filament may operate at 2900 K. What is its Fahrenheit temperature? What is this on the Celsius scale? 3. The surface temperature of the Sun is about 5750 K. What is this temperature on the Fahrenheit scale?
+## 10.5 Modes of Heat Flow
+In the previous section, we came to know that heat is transferred from hot to cold bodies due to the difference in their thermal energies or temperature. Now the question

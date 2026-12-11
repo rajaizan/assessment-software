@@ -1,0 +1,8 @@
+damaged due to thermal expansion. Similarly, iron used in the girders of large bridge also expands due to heating during summer. This expansion [?] very dangerous as it can break the bridge at any moment. To avoid [thi?] rollers are placed under the girder at one end. It makes the girder movable [?] that end, and allows for thermal expansion.
+[FIG] Fig. 10.5 Rollers under a bridge. Labels: Movable end, Fixed end, Rollers
+## Overhead Power and Telephone Lines
+The same is the case with overhead telephone lines and main electric power lines between the poles. They expand during summer and contract during winter. So they would snap if tied between two poles completely tight. That is why, poles are connected by these lines after giving them a sag.
+[FIG] Fig. 10.6 Power lines with a sag
+[BOX Interesting information] When boiling water is poured into a glass, it cracks. This is also an effect of thermal expansion. Glass is a poor conductor of heat. It does not allow heat to pass through it easily. When boiling water is poured into a glass, the inner surface of the glass expands more rapidly than the outer surface. Due to this uneven expansion, the glass cracks.
+[BOX Homework] Assemble any two objects of equal weights as shown in the picture. Heat one side of the wire for 10-15 minutes. Conclude and discuss it in class the next day.
+[FIG] Photo of two objects hanging from a wire with a lit candle under one side (no caption)

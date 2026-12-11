@@ -1,0 +1,8 @@
+## 10.5.3 Radiation
+The absence of any medium (solid, liquid or gas) is called vacuum. We have studied the ways in which flow of heat takes place in solids, liquids and gases. But there is empty space between the Earth's atmosphere and the Sun. Then how does the heat of the Sun reach the Earth? In other words, can heat flow through vacuum? If it does, what is the mode of transfer? The answer to the above questions is yes. Heat does flow through vacuum and the mode of transfer is radiation. The name "Radiation" is referred to the waves which can carry energy (in the form of light and heat) through vacuum. These waves are called electromagnetic radiation. So, we can define radiation as,"The mode of flow of heat through vacuum with the help of electromagnetic waves is called radiation."
+[FIG] Fig. 10.23 Radiation
+[BOX Do you know?] Electromagnetic Radiations are [th?] only waves in nature that can [pas?] through vacuum. They contain [visibl?] light, x-rays, ultraviolet rays etc.
+[BOX Interesting information] A blackbody radiator would be [?] perfect radiator. That is, it [coul?] emit and absorb radiation [wit?] 100% efficiency.
+[FIG] Labels: All incident radiations are absorbed, Blackbody Radiator
+## Emission and Absorption
+During the process of flow of heat by radiation, a hot body gives out heat in the form of radiation. This process is called emission. These [radiatio?] (electromagnetic waves) carry heat energy to the cold body. The cold [bo?] receives this heat by a process called absorption.

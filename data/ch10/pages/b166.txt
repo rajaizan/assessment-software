@@ -1,0 +1,19 @@
+- 6. Thermal expansion of liquids is used in a. riveting b. thermometers c. barometers d. fixing axle on wheel
+- 7. In biometalic strip, upon heating the metal which expands less: a. bends outwards b. bends inwards c. increases in volume d. increases in mass
+- 8. The degree of hotness in a temperature is measured by the: a. contraction of mercury b. expansion of mercury c. contraction of water d. expansion of water
+- 9. Heat travels: a. from cold to hot objects b. from hot to cold objects c. from hot to hot objects d. from clod to cold objects
+## B Answer the following questions briefly.
+- 1. Why are metals good thermal conductors?
+- 2. Why are fluids poor conductors of heat?
+- 3. Why are over head power lines tied with sag?
+- 4. Why do we use liquid mercury in thermometer?
+- 5. How do we avoid destruction of bridges due to thermal expansion?
+- 6. Why are gaps left between segments of railway tracks?
+- 7. How do fish survive under frozen lakes?
+- 8. How does a solid conduct heat?
+- 9. What causes a convection current?
+- 10. Why is radiation responsible for heat transfer through?
+## C Answer the following questions in detail.
+- 1. Write a note on dangers and inconveniences of thermal expansion and their preventions.
+- 2. Describe the working of a thermometer in detail.
+- 3. Write a detailed note on the differences between conduction, convection and radiation.

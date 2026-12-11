@@ -1,0 +1,227 @@
+{
+  "chapter": 10,
+  "status": "approved",
+  "note": "Made by Claude from the chapter text; checked by Claude against the page images, 2026-12-11. First code = main code (sets the level). pages = book pages that teach it.",
+  "items": {
+    "ch10-ex-a01": {
+      "slo_ids": [
+        "S-07-B-33"
+      ],
+      "pages": [
+        161
+      ],
+      "reason": "10.5.3 Radiation: waves that carry heat through vacuum are called electromagnetic radiation.",
+      "answer_risk": "Option b (transverse waves) is also true in science, but this chapter never says radiation is transverse; the chapter's own answer is d."
+    },
+    "ch10-ex-a02": {
+      "slo_ids": [
+        "S-07-B-34"
+      ],
+      "pages": [
+        148,
+        149
+      ],
+      "reason": "10.1.1 Effects of thermal expansion: bending of pipelines, deformed railway tracks, destruction of roads and bridges.",
+      "answer_risk": "The chapter never mentions burning of wood; it is the only option that is not one of the chapter's effects of thermal expansion. Option b says 'leveling of pipes' (the chapter: bending of pipelines)."
+    },
+    "ch10-ex-a03": {
+      "slo_ids": [
+        "S-07-B-28"
+      ],
+      "pages": [
+        152,
+        154
+      ],
+      "reason": "Liquids expand upon heating; volume between B and C is the real expansion of the liquid (p. 152); mercury in the thermometer expands (p. 154).",
+      "answer_risk": "The chapter shows the expansion of a liquid as a volume (p. 152) but never uses the word 'volumetrically'."
+    },
+    "ch10-ex-a04": {
+      "slo_ids": [
+        "S-07-B-34",
+        "S-07-B-28"
+      ],
+      "pages": [
+        153
+      ],
+      "reason": "Survival of aquatic life under frozen lakes: the density of surface ice is less than that of the water below, so it floats."
+    },
+    "ch10-ex-a05": {
+      "slo_ids": [
+        "S-07-B-30"
+      ],
+      "pages": [
+        156
+      ],
+      "reason": "Fahrenheit scale: 32°F for the freezing point of water; Celsius scale: 0°C for the freezing point; °F = 9/5 °C + 32."
+    },
+    "ch10-ex-a06": {
+      "slo_ids": [
+        "S-07-B-34"
+      ],
+      "pages": [
+        153,
+        154
+      ],
+      "reason": "Application of thermal expansion of liquids: the thermometer (p. 153-154)."
+    },
+    "ch10-ex-a07": {
+      "slo_ids": [
+        "S-07-B-34"
+      ],
+      "pages": [
+        151,
+        152
+      ],
+      "reason": "Bimetallic strip in the electric iron (p. 151) and fire alarm (p. 152) bends due to thermal expansion.",
+      "answer_risk": "The chapter never says which way each metal of the strip bends; answer checked online (ADR 0008)."
+    },
+    "ch10-ex-a08": {
+      "slo_ids": [
+        "S-07-B-34",
+        "S-07-B-31"
+      ],
+      "pages": [
+        154
+      ],
+      "reason": "Thermometer: temperature is the degree of hotness or coldness of a body; expansion of mercury is directly related to the temperature."
+    },
+    "ch10-ex-a09": {
+      "slo_ids": [
+        "S-07-B-31"
+      ],
+      "pages": [
+        147,
+        157
+      ],
+      "reason": "Thermal energy in transit is called heat; the flow of heat takes place from a hot body to cold body (p. 147); heat is transferred from hot to cold bodies (p. 157)."
+    },
+    "ch10-ex-b01": {
+      "slo_ids": [
+        "S-07-B-32"
+      ],
+      "pages": [
+        158,
+        159
+      ],
+      "reason": "Conduction in solids: particles share thermal energy with nearby particles (p. 158); some solids conduct heat very quickly, metals such as iron and steel get hot very quickly (p. 159) (the question repeats book SLO 5).",
+      "answer_risk": "The chapter explains conduction in solids by particles sharing energy; it gives no other reason why metals in particular conduct well."
+    },
+    "ch10-ex-b02": {
+      "slo_ids": [
+        "S-07-B-32"
+      ],
+      "pages": [
+        159
+      ],
+      "reason": "In liquids and gases particles move with more freedom and have large spaces between them, so conduction is no longer an efficient mode of flow of heat (the question repeats book SLO 5)."
+    },
+    "ch10-ex-b03": {
+      "slo_ids": [
+        "S-07-B-34"
+      ],
+      "pages": [
+        149
+      ],
+      "reason": "Overhead power and telephone lines expand in summer and contract in winter, so poles are connected after giving them a sag."
+    },
+    "ch10-ex-b04": {
+      "slo_ids": [
+        "S-07-B-34",
+        "S-07-B-28"
+      ],
+      "pages": [
+        154
+      ],
+      "reason": "Thermometer: liquid mercury expands according to the principle of thermal expansion; expansion of mercury is directly related to the temperature.",
+      "answer_risk": "The chapter gives the working of the mercury thermometer but no other reason for choosing mercury."
+    },
+    "ch10-ex-b05": {
+      "slo_ids": [
+        "S-07-B-34"
+      ],
+      "pages": [
+        149
+      ],
+      "reason": "Rollers are placed under the girder at one end, which makes the girder movable and allows for thermal expansion (Fig. 10.5)."
+    },
+    "ch10-ex-b06": {
+      "slo_ids": [
+        "S-07-B-34"
+      ],
+      "pages": [
+        148
+      ],
+      "reason": "Gaps are left between segments of railway tracks to allow for expansion; tracks with no gaps deform in summer."
+    },
+    "ch10-ex-b07": {
+      "slo_ids": [
+        "S-07-B-34"
+      ],
+      "pages": [
+        153
+      ],
+      "reason": "Survival of aquatic life under frozen lakes: surface ice is less dense and floats on the water beneath."
+    },
+    "ch10-ex-b08": {
+      "slo_ids": [
+        "S-07-B-33",
+        "S-07-B-32"
+      ],
+      "pages": [
+        158
+      ],
+      "reason": "10.5.1 Conduction: particles of a solid vibrate about fixed positions and share thermal energy with nearby particles; they do not move from hot to cold region."
+    },
+    "ch10-ex-b09": {
+      "slo_ids": [
+        "S-07-B-33"
+      ],
+      "pages": [
+        160
+      ],
+      "reason": "Convection current: hotter particles become lighter and rise while the heavier, colder particles sink."
+    },
+    "ch10-ex-b10": {
+      "slo_ids": [
+        "S-07-B-33"
+      ],
+      "pages": [
+        161
+      ],
+      "reason": "Heat flows through vacuum and the mode of transfer is radiation.",
+      "answer_risk": "The question is printed without the word after 'through' (book misprint); it is taken as 'through vacuum', as in the chapter's text."
+    },
+    "ch10-ex-c01": {
+      "slo_ids": [
+        "S-07-B-34"
+      ],
+      "pages": [
+        148,
+        149
+      ],
+      "reason": "Dangers and inconveniences of thermal expansion and how we prevent them: pipelines, railway tracks, roads and bridges, power lines; glass cracks."
+    },
+    "ch10-ex-c02": {
+      "slo_ids": [
+        "S-07-B-34",
+        "S-07-B-28"
+      ],
+      "pages": [
+        153,
+        154
+      ],
+      "reason": "10.2.3 Thermometer: liquid in glass thermometer, mercury expands, graduated scale."
+    },
+    "ch10-ex-c03": {
+      "slo_ids": [
+        "S-07-B-33"
+      ],
+      "pages": [
+        158,
+        160,
+        161
+      ],
+      "reason": "Conduction (p. 158), convection (p. 160) and radiation (p. 161) with their definitions."
+    }
+  }
+}

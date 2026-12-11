@@ -1,0 +1,110 @@
+{
+  "chapter": 10,
+  "note": "Review status per question. build_bank.py copies it into bank.json.",
+  "questions": {
+    "ch10-q001": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11; judgement call: option b (transverse) is also true in science but the chapter only says radiation is electromagnetic waves"
+    },
+    "ch10-q002": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch10-q003": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11; judgement call: the chapter shows liquid expansion as volume but never says \"volumetrically\""
+    },
+    "ch10-q004": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch10-q005": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch10-q006": {
+      "status": "approved",
+      "note": "Question line typed by Izan; answer checked by Claude against pp. 150, 153-154"
+    },
+    "ch10-q007": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11; answer not stated in the chapter, checked online (ADR 0008)"
+    },
+    "ch10-q008": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch10-q009": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch10-q101": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11; judgement call: the chapter gives no reason specific to metals beyond particles sharing energy"
+    },
+    "ch10-q102": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch10-q103": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch10-q104": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch10-q105": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch10-q106": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch10-q107": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch10-q108": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch10-q109": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch10-q110": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11; question misprint: last word missing, taken as \"through vacuum\""
+    },
+    "ch10-q201": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch10-q202": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch10-q203": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch10-q901": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch10-q902": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch10-q903": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch10-q904": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    }
+  }
+}

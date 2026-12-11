@@ -1,0 +1,1010 @@
+{
+  "chapter": 10,
+  "questions": [
+    {
+      "id": "ch10-q001",
+      "chapter": 10,
+      "type": "mcq",
+      "text": "Radiations are:",
+      "options": [
+        "mechanical waves",
+        "transverse waves",
+        "longitudinal waves",
+        "electromagnetic waves"
+      ],
+      "answer": "electromagnetic waves",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-33"
+      ],
+      "cognitive_level": "Application",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 165,
+      "answer_sources": [
+        {
+          "page": 161,
+          "excerpt": "These waves are called electromagnetic radiation."
+        },
+        {
+          "page": 161,
+          "excerpt": "The mode of flow of heat through vacuum with the help of electromagnetic waves is called radiation."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-11; judgement call: option b (transverse) is also true in science but the chapter only says radiation is electromagnetic waves"
+    },
+    {
+      "id": "ch10-q002",
+      "chapter": 10,
+      "type": "mcq",
+      "text": "Thermal expansion is not responsible for:",
+      "options": [
+        "burning of wood",
+        "leveling of pipes",
+        "destruction of bridges and roads",
+        "deformation of railway tracks"
+      ],
+      "answer": "burning of wood",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-34"
+      ],
+      "cognitive_level": "Application",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 165,
+      "answer_sources": [
+        {
+          "page": 148,
+          "excerpt": "Thermal expansion and contraction of solids bring inconvenience in"
+        },
+        {
+          "page": 148,
+          "excerpt": "Fig. 10.2 Bending of a pipe"
+        },
+        {
+          "page": 148,
+          "excerpt": "Fig. 10.3 Deformed railway track"
+        },
+        {
+          "page": 148,
+          "excerpt": "Fig. 10.4 Damaged road"
+        },
+        {
+          "page": 149,
+          "excerpt": "very dangerous as it can break the bridge at any moment."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    {
+      "id": "ch10-q003",
+      "chapter": 10,
+      "type": "mcq",
+      "text": "When heated, mercury in a thermometer expands;",
+      "options": [
+        "linearly",
+        "volumetrically",
+        "along the area",
+        "not at all"
+      ],
+      "answer": "volumetrically",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-28"
+      ],
+      "cognitive_level": "Knowledge",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 165,
+      "answer_sources": [
+        {
+          "page": 152,
+          "excerpt": "Volume between B and C is the actual or real expansion of the liquid."
+        },
+        {
+          "page": 152,
+          "excerpt": "Liquids expand upon heating."
+        },
+        {
+          "page": 154,
+          "excerpt": "of thermal expansion of mercury"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-11; judgement call: the chapter shows liquid expansion as volume but never says \"volumetrically\""
+    },
+    {
+      "id": "ch10-q004",
+      "chapter": 10,
+      "type": "mcq",
+      "text": "Ice floats an water surface because:",
+      "options": [
+        "ice is denser than water.",
+        "water is denser than ice.",
+        "ice is in less quantity.",
+        "ice is pure white, water has impurities."
+      ],
+      "answer": "water is denser than ice.",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-34",
+        "S-07-B-28"
+      ],
+      "cognitive_level": "Application",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 165,
+      "answer_sources": [
+        {
+          "page": 153,
+          "excerpt": "As the density of surface ice is less than that of the water below the surface, it, floats on water beneath."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    {
+      "id": "ch10-q005",
+      "chapter": 10,
+      "type": "mcq",
+      "text": "0°C is equals to:",
+      "options": [
+        "212°F",
+        "0°F",
+        "32°F",
+        "272°F"
+      ],
+      "answer": "32°F",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-30"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 165,
+      "answer_sources": [
+        {
+          "page": 156,
+          "excerpt": "Fahrenheit scale of temperature is based on 32°F for the freezing point of water and 212°F for the boiling point of water."
+        },
+        {
+          "page": 156,
+          "excerpt": "0°C for the freezing point and 100°C for the boiling point of water."
+        },
+        {
+          "page": 156,
+          "excerpt": "Conversion of Celsius scale into Fahrenheit scale: °F = 9/5 °C + 32"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    {
+      "id": "ch10-q006",
+      "chapter": 10,
+      "type": "mcq",
+      "text": "Thermal expansion of liquids is used in",
+      "options": [
+        "riveting",
+        "thermometers",
+        "barometers",
+        "fixing axle on wheel"
+      ],
+      "answer": "thermometers",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-34"
+      ],
+      "cognitive_level": "Application",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 166,
+      "answer_sources": [
+        {
+          "page": 153,
+          "excerpt": "Let us now discuss how thermal expansion of liquids is applied"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Question line typed by Izan; answer checked by Claude against pp. 150, 153-154"
+    },
+    {
+      "id": "ch10-q007",
+      "chapter": 10,
+      "type": "mcq",
+      "text": "In biometalic strip, upon heating the metal which expands less:",
+      "options": [
+        "bends outwards",
+        "bends inwards",
+        "increases in volume",
+        "increases in mass"
+      ],
+      "answer": "bends inwards",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-34"
+      ],
+      "cognitive_level": "Application",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 166,
+      "answer_sources": [
+        {
+          "page": 151,
+          "excerpt": "strip bends due to thermal expansion and disconnects with"
+        }
+      ],
+      "not_in_book": {
+        "note": "The chapter says only that the bimetallic strip bends due to thermal expansion (electric iron p. 151, fire alarm p. 152); it never says which metal goes on which side. Checked online: on heating the strip bends towards the metal that expands less, so that metal is on the inner side of the curve (it bends inwards).",
+        "sources": [
+          {
+            "title": "Bimetallic strip - Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bimetallic_strip"
+          },
+          {
+            "title": "Bimetallic strips - The Engineering ToolBox",
+            "url": "https://www.engineeringtoolbox.com/bimetallic-strips-d_1755.html"
+          },
+          {
+            "title": "Bimetallic strip - UC Santa Barbara Physics lecture demonstrations",
+            "url": "https://web.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/48.09.html"
+          }
+        ]
+      },
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-11; answer not stated in the chapter, checked online (ADR 0008)"
+    },
+    {
+      "id": "ch10-q008",
+      "chapter": 10,
+      "type": "mcq",
+      "text": "The degree of hotness in a temperature is measured by the:",
+      "options": [
+        "contraction of mercury",
+        "expansion of mercury",
+        "contraction of water",
+        "expansion of water"
+      ],
+      "answer": "expansion of mercury",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-34",
+        "S-07-B-31"
+      ],
+      "cognitive_level": "Application",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 166,
+      "answer_sources": [
+        {
+          "page": 154,
+          "excerpt": "of hotness or coldness of a body. Temperature tells us in"
+        },
+        {
+          "page": 154,
+          "excerpt": "Expansion of mercury is"
+        },
+        {
+          "page": 154,
+          "excerpt": "interpreted as the number or measure"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    {
+      "id": "ch10-q009",
+      "chapter": 10,
+      "type": "mcq",
+      "text": "Heat travels:",
+      "options": [
+        "from cold to hot objects",
+        "from hot to cold objects",
+        "from hot to hot objects",
+        "from clod to cold objects"
+      ],
+      "answer": "from hot to cold objects",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-31"
+      ],
+      "cognitive_level": "Knowledge",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 166,
+      "answer_sources": [
+        {
+          "page": 147,
+          "excerpt": "from a hot body to a cold body when they are in contact."
+        },
+        {
+          "page": 157,
+          "excerpt": "heat is transferred from hot to cold bodies due to the difference in their thermal energies or temperature."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    {
+      "id": "ch10-q101",
+      "chapter": 10,
+      "type": "short",
+      "text": "Why are metals good thermal conductors?",
+      "options": [],
+      "answer": "Metals are solids. In solids, the particles are fixed in their places due to strong attractive forces and can only vibrate about their fixed positions. During conduction, the particles having more thermal energy (hotter region) share energy with the nearby particles of low thermal energy (colder region). So metals such as iron and steel conduct heat very quickly and get hot very quickly. They are good conductors.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-B-32"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 166,
+      "answer_sources": [
+        {
+          "page": 158,
+          "excerpt": "Particles of a solid can only vibrate about their fixed positions. So,"
+        },
+        {
+          "page": 158,
+          "excerpt": "conduction of heat in a solid, the particles having more thermal"
+        },
+        {
+          "page": 158,
+          "excerpt": "(particles of hotter region) share energy with the nearby particles of"
+        },
+        {
+          "page": 159,
+          "excerpt": "Among solids, some conduct heat very quickly. They are called"
+        },
+        {
+          "page": 159,
+          "excerpt": "For example, metals such as iron and steel get hot very quickly"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-11; judgement call: the chapter gives no reason specific to metals beyond particles sharing energy"
+    },
+    {
+      "id": "ch10-q102",
+      "chapter": 10,
+      "type": "short",
+      "text": "Why are fluids poor conductors of heat?",
+      "options": [],
+      "answer": "Fluids are liquids and gases. In liquids, atoms can move with more freedom than in solids. Particles of a gas are totally free and have large spaces between one another. They move randomly. As a result, conduction is no longer an efficient mode of flow of heat in liquids and gases. So fluids are poor conductors of heat.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-B-32"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 166,
+      "answer_sources": [
+        {
+          "page": 159,
+          "excerpt": "In liquids, atoms are still close to each other but they can move with more freedom than in solids."
+        },
+        {
+          "page": 159,
+          "excerpt": "Particles of a gas are totally free and have large spaces between one another. They move randomly."
+        },
+        {
+          "page": 159,
+          "excerpt": "As a result, conduction is no longer an efficient mode of flow of heat in liquids and gases."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    {
+      "id": "ch10-q103",
+      "chapter": 10,
+      "type": "short",
+      "text": "Why are over head power lines tied with sag?",
+      "options": [],
+      "answer": "Overhead power and telephone lines expand during summer and contract during winter. So they would snap if tied between two poles completely tight. That is why poles are connected by these lines after giving them a sag.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-B-34"
+      ],
+      "cognitive_level": "Application",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 166,
+      "answer_sources": [
+        {
+          "page": 149,
+          "excerpt": "They expand during summer and contract during winter. So they would snap if tied between two poles completely tight."
+        },
+        {
+          "page": 149,
+          "excerpt": "That is why, poles are connected by these lines after giving them a sag."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    {
+      "id": "ch10-q104",
+      "chapter": 10,
+      "type": "short",
+      "text": "Why do we use liquid mercury in thermometer?",
+      "options": [],
+      "answer": "When the thermometer is pressed against a hot body, the liquid mercury in the glass expands due to thermal expansion. The expansion of mercury is directly related to the temperature. The amount of expansion of mercury is read as the number or measure of hotness on the graduated scale of the thermometer.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-B-34",
+        "S-07-B-28"
+      ],
+      "cognitive_level": "Application",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 166,
+      "answer_sources": [
+        {
+          "page": 154,
+          "excerpt": "use liquid mercury in a glass"
+        },
+        {
+          "page": 154,
+          "excerpt": "the liquid in the thermometer"
+        },
+        {
+          "page": 154,
+          "excerpt": "expands according to the"
+        },
+        {
+          "page": 154,
+          "excerpt": "Expansion of mercury is"
+        },
+        {
+          "page": 154,
+          "excerpt": "related to the temperature. For"
+        },
+        {
+          "page": 154,
+          "excerpt": "interpreted as the number or measure"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    {
+      "id": "ch10-q105",
+      "chapter": 10,
+      "type": "short",
+      "text": "How do we avoid destruction of bridges due to thermal expansion?",
+      "options": [],
+      "answer": "Iron used in the girders of a large bridge expands due to heating during summer, which can break the bridge. To avoid this, rollers are placed under the girder at one end. It makes the girder movable at that end and allows for thermal expansion.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-B-34"
+      ],
+      "cognitive_level": "Application",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 166,
+      "answer_sources": [
+        {
+          "page": 149,
+          "excerpt": "Similarly, iron used in the girders of large bridge also expands due to heating during summer."
+        },
+        {
+          "page": 149,
+          "excerpt": "rollers are placed under the girder at one end. It makes the girder movable"
+        },
+        {
+          "page": 149,
+          "excerpt": "that end, and allows for thermal expansion."
+        },
+        {
+          "page": 149,
+          "excerpt": "Fig. 10.5 Rollers under a bridge. Labels: Movable end, Fixed end, Rollers"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    {
+      "id": "ch10-q106",
+      "chapter": 10,
+      "type": "short",
+      "text": "Why are gaps left between segments of railway tracks?",
+      "options": [],
+      "answer": "Gaps are left between segments of metal railway tracks to allow for expansion. Tracks with no gaps become deform due to thermal expansion in summer.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-B-34"
+      ],
+      "cognitive_level": "Application",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 166,
+      "answer_sources": [
+        {
+          "page": 148,
+          "excerpt": "Gaps are left between segments of"
+        },
+        {
+          "page": 148,
+          "excerpt": "railway tracks to allow for"
+        },
+        {
+          "page": 148,
+          "excerpt": "become deform due to thermal"
+        },
+        {
+          "page": 148,
+          "excerpt": "Fig. 10.3 Deformed railway track"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    {
+      "id": "ch10-q107",
+      "chapter": 10,
+      "type": "short",
+      "text": "How do fish survive under frozen lakes?",
+      "options": [],
+      "answer": "In cold areas, surface water of lakes freezes during winter. The density of surface ice is less than that of the water below the surface, so the ice floats on the water beneath. This makes the survival of aquatic life (fish) possible in frozen lakes.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-B-34"
+      ],
+      "cognitive_level": "Application",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 166,
+      "answer_sources": [
+        {
+          "page": 153,
+          "excerpt": "In cold areas, surface water of lakes freezes during winter."
+        },
+        {
+          "page": 153,
+          "excerpt": "As the density of surface ice is less than that of the water below the surface, it, floats on water beneath. This makes the survival of aquatic life possible in frozen lakes."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    {
+      "id": "ch10-q108",
+      "chapter": 10,
+      "type": "short",
+      "text": "How does a solid conduct heat?",
+      "options": [],
+      "answer": "A solid conducts heat by conduction. The particles of a solid are fixed and can only vibrate about their fixed positions. The particles having more thermal energy (hotter region) share energy with the nearby particles of low thermal energy (colder region). The particles only share their thermal energy; they do not move from hot to cold region themselves.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-B-33",
+        "S-07-B-32"
+      ],
+      "cognitive_level": "Application",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 166,
+      "answer_sources": [
+        {
+          "page": 158,
+          "excerpt": "The first type of mode of flow of heat is conduction. It takes place in"
+        },
+        {
+          "page": 158,
+          "excerpt": "Particles of a solid can only vibrate about their fixed positions. So,"
+        },
+        {
+          "page": 158,
+          "excerpt": "conduction of heat in a solid, the particles having more thermal"
+        },
+        {
+          "page": 158,
+          "excerpt": "(particles of hotter region) share energy with the nearby particles of"
+        },
+        {
+          "page": 158,
+          "excerpt": "share their thermal energy."
+        },
+        {
+          "page": 158,
+          "excerpt": "do not move from hot to cold"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    {
+      "id": "ch10-q109",
+      "chapter": 10,
+      "type": "short",
+      "text": "What causes a convection current?",
+      "options": [],
+      "answer": "In convection, the particles of the medium (liquid or gas) move from the hotter region to the colder region. Hot liquid or gas is lighter than cold one because of its less density. The hotter particles become lighter and rise while the heavier, colder particles sink. This flow of particles is called a convection current; it usually flows in a circle in the upward direction.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-B-33"
+      ],
+      "cognitive_level": "Application",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 166,
+      "answer_sources": [
+        {
+          "page": 160,
+          "excerpt": "Hot liquid or gas is lighter than cold one because of its less density (mass per unit volume)."
+        },
+        {
+          "page": 160,
+          "excerpt": "The convection current usually flows in a circle in the upward direction."
+        },
+        {
+          "page": 160,
+          "excerpt": "is because the hotter particles of the medium (liquid or gas) become"
+        },
+        {
+          "page": 160,
+          "excerpt": "and rise while the heavier, colder particles sink."
+        },
+        {
+          "page": 160,
+          "excerpt": "during convection is called a"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    {
+      "id": "ch10-q110",
+      "chapter": 10,
+      "type": "short",
+      "text": "Why is radiation responsible for heat transfer through?",
+      "options": [],
+      "answer": "There is empty space (vacuum) between the Earth's atmosphere and the Sun. Heat does flow through vacuum and the mode of transfer is radiation. Radiation carries heat through vacuum with the help of electromagnetic waves, so it does not need any medium.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-B-33"
+      ],
+      "cognitive_level": "Application",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 166,
+      "answer_sources": [
+        {
+          "page": 161,
+          "excerpt": "But there is empty space between the Earth's atmosphere and the Sun."
+        },
+        {
+          "page": 161,
+          "excerpt": "Heat does flow through vacuum and the mode of transfer is radiation."
+        },
+        {
+          "page": 161,
+          "excerpt": "The mode of flow of heat through vacuum with the help of electromagnetic waves is called radiation."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-11; question misprint: last word missing, taken as \"through vacuum\""
+    },
+    {
+      "id": "ch10-q201",
+      "chapter": 10,
+      "type": "long",
+      "text": "Write a note on dangers and inconveniences of thermal expansion and their preventions.",
+      "options": [],
+      "answer": "Thermal expansion and contraction of solids bring inconvenience; it can be dangerous. 1. Pipelines: water and gas pipelines could crack upon expansion or contraction, so pipes are given a bending shape (Fig. 10.2). 2. Railway tracks: tracks with no gaps become deform in summer, so gaps are left between segments of the tracks. 3. Roads: concrete and asphalt expand upon heating, so gaps are left between the concrete slabs. 4. Bridges: iron girders expand in summer and can break the bridge, so rollers are placed under the girder at one end. 5. Power and telephone lines: they expand in summer and contract in winter and would snap if tied tight, so they are given a sag. 6. Glass: boiling water poured into a glass cracks it because of uneven expansion.",
+      "marks": 5,
+      "slo_ids": [
+        "S-07-B-34"
+      ],
+      "cognitive_level": "Application",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 166,
+      "answer_sources": [
+        {
+          "page": 148,
+          "excerpt": "Thermal expansion and contraction of solids bring inconvenience in"
+        },
+        {
+          "page": 148,
+          "excerpt": "so that they do not crack upon"
+        },
+        {
+          "page": 148,
+          "excerpt": "Gaps are left between segments of"
+        },
+        {
+          "page": 148,
+          "excerpt": "become deform due to thermal"
+        },
+        {
+          "page": 148,
+          "excerpt": "Just like metals, other solids such as"
+        },
+        {
+          "page": 148,
+          "excerpt": "and asphalt also expand upon"
+        },
+        {
+          "page": 148,
+          "excerpt": "If gaps are not left between the"
+        },
+        {
+          "page": 149,
+          "excerpt": "rollers are placed under the girder at one end. It makes the girder movable"
+        },
+        {
+          "page": 149,
+          "excerpt": "They expand during summer and contract during winter. So they would snap if tied between two poles completely tight."
+        },
+        {
+          "page": 149,
+          "excerpt": "That is why, poles are connected by these lines after giving them a sag."
+        },
+        {
+          "page": 149,
+          "excerpt": "Due to this uneven expansion, the glass cracks."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    {
+      "id": "ch10-q202",
+      "chapter": 10,
+      "type": "long",
+      "text": "Describe the working of a thermometer in detail.",
+      "options": [],
+      "answer": "A thermometer is the device by which we measure temperature. A liquid in glass thermometer is the most commonly used kind. It has liquid mercury in a glass. When pressed against a hot body, the mercury expands due to thermal expansion. The amount of thermal expansion of mercury is interpreted as the number or measure of hotness. Expansion of mercury is directly related to the temperature. For this purpose graduated numbers are mentioned on the thermometer's scale, which can be easily read.",
+      "marks": 5,
+      "slo_ids": [
+        "S-07-B-34",
+        "S-07-B-28"
+      ],
+      "cognitive_level": "Application",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 166,
+      "answer_sources": [
+        {
+          "page": 154,
+          "excerpt": "device by which we measure temperature is called a thermometer."
+        },
+        {
+          "page": 154,
+          "excerpt": "in glass thermometer is the most commonly used kind."
+        },
+        {
+          "page": 154,
+          "excerpt": "use liquid mercury in a glass"
+        },
+        {
+          "page": 154,
+          "excerpt": "When pressed against a hot"
+        },
+        {
+          "page": 154,
+          "excerpt": "expands according to the"
+        },
+        {
+          "page": 154,
+          "excerpt": "of thermal expansion of mercury"
+        },
+        {
+          "page": 154,
+          "excerpt": "interpreted as the number or measure"
+        },
+        {
+          "page": 154,
+          "excerpt": "Expansion of mercury is"
+        },
+        {
+          "page": 154,
+          "excerpt": "purpose the graduated numbers are"
+        },
+        {
+          "page": 154,
+          "excerpt": "can be easily read."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    {
+      "id": "ch10-q203",
+      "chapter": 10,
+      "type": "long",
+      "text": "Write a detailed note on the differences between conduction, convection and radiation.",
+      "options": [],
+      "answer": "1. Conduction: it takes place in solids. The particles are fixed and only vibrate; they share thermal energy with nearby particles and do not move from hot to cold region themselves. It is the flow of heat without the flow of the particles of the medium. 2. Convection: it takes place in liquids and gases. The particles themselves move from the hotter region to the colder region (convection current); hotter particles rise and colder particles sink. 3. Radiation: it needs no medium. Heat flows through vacuum with the help of electromagnetic waves, as the heat of the Sun reaches the Earth.",
+      "marks": 5,
+      "slo_ids": [
+        "S-07-B-33"
+      ],
+      "cognitive_level": "Application",
+      "source": "exercise",
+      "generated_note": "",
+      "question_page": 166,
+      "answer_sources": [
+        {
+          "page": 158,
+          "excerpt": "The first type of mode of flow of heat is conduction. It takes place in"
+        },
+        {
+          "page": 158,
+          "excerpt": "share their thermal energy."
+        },
+        {
+          "page": 158,
+          "excerpt": "do not move from hot to cold"
+        },
+        {
+          "page": 159,
+          "excerpt": "As a result, conduction is no longer an efficient mode of flow of heat in liquids and gases."
+        },
+        {
+          "page": 160,
+          "excerpt": "move from the hotter region"
+        },
+        {
+          "page": 160,
+          "excerpt": "and rise while the heavier, colder particles sink."
+        },
+        {
+          "page": 161,
+          "excerpt": "Heat does flow through vacuum and the mode of transfer is radiation."
+        },
+        {
+          "page": 161,
+          "excerpt": "The mode of flow of heat through vacuum with the help of electromagnetic waves is called radiation."
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    {
+      "id": "ch10-q901",
+      "chapter": 10,
+      "type": "mcq",
+      "text": "A solid gains heat and changes into a liquid. What is this change called?",
+      "options": [
+        "freezing",
+        "melting",
+        "condensation",
+        "sublimation"
+      ],
+      "answer": "melting",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-29"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-29, not covered in exercise)",
+      "question_page": 155,
+      "answer_sources": [
+        {
+          "page": 155,
+          "excerpt": "Heat gain and heat loss from a substance lead to a change in the state"
+        },
+        {
+          "page": 155,
+          "excerpt": "Fig.10.17 Changes in states of matter. Labels: Gain heat, solid, liquid, gas, melting, freezing"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    {
+      "id": "ch10-q902",
+      "chapter": 10,
+      "type": "short",
+      "text": "What happens to a solid when it loses heat?",
+      "options": [],
+      "answer": "When heat is extracted from a solid, the kinetic energy of its particles decreases. The distance between the atoms decreases and the solid contracts. With more heat loss a substance can change its state: a gas changes into a liquid (condensation) and a liquid changes into a solid (freezing).",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-B-29"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-29, not covered in exercise)",
+      "question_page": 148,
+      "answer_sources": [
+        {
+          "page": 148,
+          "excerpt": "energy is extracted from a solid as flow of heat from the solid. This"
+        },
+        {
+          "page": 148,
+          "excerpt": "kinetic energy. Thus, distance between atoms decreases and the"
+        },
+        {
+          "page": 155,
+          "excerpt": "evaporation, condensation, sublimation, Lose heat (cooling)"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    {
+      "id": "ch10-q903",
+      "chapter": 10,
+      "type": "mcq",
+      "text": "Slabs are used for thermal insulation of buildings. Which material is used to make them?",
+      "options": [
+        "mercury",
+        "iron",
+        "asphalt",
+        "mineral wool"
+      ],
+      "answer": "mineral wool",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-35"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-35, not covered in exercise)",
+      "question_page": 163,
+      "answer_sources": [
+        {
+          "page": 163,
+          "excerpt": "Slabs are made up of fibrous materials such as mineral wool, cork board"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    {
+      "id": "ch10-q904",
+      "chapter": 10,
+      "type": "short",
+      "text": "Name three methods of thermal insulation of buildings. Explain blanket insulation.",
+      "options": [],
+      "answer": "Slab insulation, blanket insulation and insulating boards. Blanket insulation materials are available in blanket shape. They are directly spread over the wall or ceiling. They are made up of materials such as cotton and wood fibers.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-B-35"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-35, not covered in exercise)",
+      "question_page": 164,
+      "answer_sources": [
+        {
+          "page": 164,
+          "excerpt": "Blanket insulation materials are available in"
+        },
+        {
+          "page": 164,
+          "excerpt": "shape which are directly spread over the"
+        },
+        {
+          "page": 164,
+          "excerpt": "or ceiling. These are made up of animal"
+        },
+        {
+          "page": 164,
+          "excerpt": "cotton, wood fibers, etc."
+        },
+        {
+          "page": 164,
+          "excerpt": "Insulating boards are made from pulp wood,"
+        },
+        {
+          "page": 163,
+          "excerpt": "Thermal insulation is available in many forms"
+        }
+      ],
+      "review_status": "approved",
+      "review_note": "Checked by Claude against the page images, 2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,1762 @@
+{
+  "chapter": 10,
+  "title": "Heat and Temperature",
+  "source": "Transcribed by Claude from page images; spot-checked by Izan",
+  "blocks": [
+    {
+      "id": "ch10-p146-b01",
+      "printed_page": 146,
+      "pdf_page": 149,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "Chapter 10",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p146-b02",
+      "printed_page": 146,
+      "pdf_page": 149,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "Heat and Temperature",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p146-b03",
+      "printed_page": 146,
+      "pdf_page": 149,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "After studying this chapter, students will be able to:",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p146-b04",
+      "printed_page": 146,
+      "pdf_page": 149,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Describe the expansion of the three states of matter on heating and contraction [o?] cooling in terms of particles.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p146-b05",
+      "printed_page": 146,
+      "pdf_page": 149,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Predict the effect of heat gain and heat loss.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p146-b06",
+      "printed_page": 146,
+      "pdf_page": 149,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Compare all three scales of temperature (including inter-conversion of [temperatur?] scales).",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p146-b07",
+      "printed_page": 146,
+      "pdf_page": 149,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Define the terms heat and temperature on the basis of kinetic molecular theory.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p146-b08",
+      "printed_page": 146,
+      "pdf_page": 149,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Explain why metals are good thermal conductors and fluids are poor conductors [o?] heat using particle model.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p146-b09",
+      "printed_page": 146,
+      "pdf_page": 149,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Construct the concept of heat conduction, convection and radiation by [applyin?] particle theory including daily life examples.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p146-b10",
+      "printed_page": 146,
+      "pdf_page": 149,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Identify the effects of thermal expansion and contraction with their application [i?] daily life.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p146-b11",
+      "printed_page": 146,
+      "pdf_page": 149,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "State and explain practical methods of thermal insulation used for construction [o?] buildings.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p146-b12",
+      "printed_page": 146,
+      "pdf_page": 149,
+      "part": "slo_list",
+      "kind": "figure",
+      "text": "Photo of a thermometer with two scales (no caption)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p147-b01",
+      "printed_page": 147,
+      "pdf_page": 150,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?] previous classes, we discussed concepts of heat, hot body, cold body, [?tness], coldness etc. We know from prior knowledge that a hot body gives [?ense] of hotness because of its high thermal energy and high temperature. [?ermal] energy is a stored or potential energy. A cold body, on the other [?nd], has low thermal energy and temperature. Thermal energy is [?ansferred] from a hot body to a cold body when they are in contact. [?ermal] energy in transit is called heat. The flow of heat takes place from a [?t] body to cold body. This rule plays a central role in natural processes [?king] place in the universe. By applying this rule, man has made his life [?sier].",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p147-b02",
+      "printed_page": 147,
+      "pdf_page": 150,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?] this chapter, we will broaden our knowledge about the above-mentioned [?ncepts]. We shall study heat and its effects on three states of matter using [?rticle] model. Moreover, we shall also explore the movement strategies of [?at].",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p147-b03",
+      "printed_page": 147,
+      "pdf_page": 150,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?0.1] Thermal Expansion and Contraction of Solids",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p147-b04",
+      "printed_page": 147,
+      "pdf_page": 150,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "As mentioned earlier, thermal expansion means the [?crease] in length or volume of matter due to heating. In solid [?jects], atoms or molecules are tightly fixed in definite [?sitions]. The forces of attraction between these particles are [?] strong that they can only [?brate] about their fixed positions. [?hen] heat is supplied to a solid [?om] some source, its atoms gain [?ermal] energy. This thermal [?ergy] increases their vibrational / [?netic] energy (energy due to motion). So they start vibrating vigorously. [?is] highly energetic vibration results in increase of distance between the [?rticles]. This is how a solid expands upon heating.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p147-b05",
+      "printed_page": 147,
+      "pdf_page": 150,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 10.1 Thermal expansion of solids. Labels: Before heating, After heating",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p148-b01",
+      "printed_page": 148,
+      "pdf_page": 151,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?ermal] energy is extracted from a solid as flow of heat from the solid. This [?ecreases] the kinetic energy of the particles and results in the decrease in [?ibrational] kinetic energy. Thus, distance between atoms decreases and the [?olid] contracts.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p148-b02",
+      "printed_page": 148,
+      "pdf_page": 151,
+      "part": "content",
+      "kind": "heading",
+      "text": "10.1.1 Effects of Thermal Expansion and Contraction on Solids",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p148-b03",
+      "printed_page": 148,
+      "pdf_page": 151,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Thermal expansion and contraction of solids bring inconvenience in [?ifferent] ways. It can be dangerous and frustrating. But we have overcome [?ese] challenges by applying our intellect. Following are the ways in which [?ermal] expansion affects our constructions and how can we prevent them.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p148-b04",
+      "printed_page": 148,
+      "pdf_page": 151,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?ending] of Pipelines",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p148-b05",
+      "printed_page": 148,
+      "pdf_page": 151,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Water and gas pipelines are made [?ent] so that they do not crack upon [?xpansion] due to heating or upon [?ontraction] due to cooling.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p148-b06",
+      "printed_page": 148,
+      "pdf_page": 151,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 10.2 Bending of a pipe",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p148-b07",
+      "printed_page": 148,
+      "pdf_page": 151,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?amage] in Railway Tracks",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p148-b08",
+      "printed_page": 148,
+      "pdf_page": 151,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Gaps are left between segments of [?etal] railway tracks to allow for [?xpansion]. This is because tracks with no [?aps] become deform due to thermal [?xpansion] in summer.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p148-b09",
+      "printed_page": 148,
+      "pdf_page": 151,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 10.3 Deformed railway track",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p148-b10",
+      "printed_page": 148,
+      "pdf_page": 151,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?estruction] of Roads and Bridges",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p148-b11",
+      "printed_page": 148,
+      "pdf_page": 151,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Just like metals, other solids such as [?oncrete] and asphalt also expand upon [?eating]. If gaps are not left between the [?oncrete] slabs of a road, they are",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p148-b12",
+      "printed_page": 148,
+      "pdf_page": 151,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 10.4 Damaged road",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p149-b01",
+      "printed_page": 149,
+      "pdf_page": 152,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "damaged due to thermal expansion. Similarly, iron used in the girders of large bridge also expands due to heating during summer. This expansion [?] very dangerous as it can break the bridge at any moment. To avoid [thi?] rollers are placed under the girder at one end. It makes the girder movable [?] that end, and allows for thermal expansion.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p149-b02",
+      "printed_page": 149,
+      "pdf_page": 152,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 10.5 Rollers under a bridge. Labels: Movable end, Fixed end, Rollers",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p149-b03",
+      "printed_page": 149,
+      "pdf_page": 152,
+      "part": "content",
+      "kind": "heading",
+      "text": "Overhead Power and Telephone Lines",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p149-b04",
+      "printed_page": 149,
+      "pdf_page": 152,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The same is the case with overhead telephone lines and main electric power lines between the poles. They expand during summer and contract during winter. So they would snap if tied between two poles completely tight. That is why, poles are connected by these lines after giving them a sag.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p149-b05",
+      "printed_page": 149,
+      "pdf_page": 152,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 10.6 Power lines with a sag",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p149-b06",
+      "printed_page": 149,
+      "pdf_page": 152,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Interesting information] When boiling water is poured into a glass, it cracks. This is also an effect of thermal expansion. Glass is a poor conductor of heat. It does not allow heat to pass through it easily. When boiling water is poured into a glass, the inner surface of the glass expands more rapidly than the outer surface. Due to this uneven expansion, the glass cracks.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p149-b07",
+      "printed_page": 149,
+      "pdf_page": 152,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Homework] Assemble any two objects of equal weights as shown in the picture. Heat one side of the wire for 10-15 minutes. Conclude and discuss it in class the next day.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p149-b08",
+      "printed_page": 149,
+      "pdf_page": 152,
+      "part": "content",
+      "kind": "figure",
+      "text": "Photo of two objects hanging from a wire with a lit candle under one side (no caption)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p150-b01",
+      "printed_page": 150,
+      "pdf_page": 153,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?] Contraction of Solids",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p150-b02",
+      "printed_page": 150,
+      "pdf_page": 153,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Following are some applications of thermal expansion of solids.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p150-b03",
+      "printed_page": 150,
+      "pdf_page": 153,
+      "part": "content",
+      "kind": "heading",
+      "text": "Riveting",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p150-b04",
+      "printed_page": 150,
+      "pdf_page": 153,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Joining of metal plates by small, smooth, and cylindrical shafts is called riveting. These shafts are called rivets. Rivets are fasteners with heads thicker than their flat tails. Riveting is done by placing metal plates one on top of the other. Holes are drilled in them. Then red hot rivet is hammered in [thos?] holes and both its ends are hammered flat. When the rivet cools, [i?] contracts. Due to this contraction it holds and grips the plates and they [ar?] fastened together.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p150-b05",
+      "printed_page": 150,
+      "pdf_page": 153,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 10.7 Riveting. Labels: Ball-peen hammer (relative size reduced), Rivet, Start of rolled edge, Rivet set",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p150-b06",
+      "printed_page": 150,
+      "pdf_page": 153,
+      "part": "content",
+      "kind": "heading",
+      "text": "Fixing a Metal Wheel on an Axle",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p150-b07",
+      "printed_page": 150,
+      "pdf_page": 153,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "To fit a metal wheel on an axle, the axle is cooled in liquid [nitroge?] [?temperature] -196 degree centigrade). The axle contracts and is [the?] [?nserted] into the hole of the wheel. As the axle heats up, it expands and [i?] [?irmly] grasped by the hole of the wheel as it is smaller in diameter than [th?] [?xle].",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p150-b08",
+      "printed_page": 150,
+      "pdf_page": 153,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 10.8 Fixing a metal wheel on an axle. Labels: Before contraction, After contraction into liquid nitrogen, Axle, Wheel",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p151-b01",
+      "printed_page": 151,
+      "pdf_page": 154,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?ixing] a Metal Tyre onto Wheel",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p151-b02",
+      "printed_page": 151,
+      "pdf_page": 154,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Thermal expansion of solids is also used in fixing a metal tyre (ring) onto [?] wooden wheel. First, the tyre (ring) is heated and expanded. Then it is fitted [?round] the wooden wheel which is slightly larger in diameter than the [?nheated] metal tyre (layer). After fitting, the metal tyre (ring) cools and [?ontracts]. This is how it is fixed firmly around the wheel.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p151-b03",
+      "printed_page": 151,
+      "pdf_page": 154,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 10.9 Fixing a metal ring on a wheel. Labels: (a) Cold metal ring, (b) Wooden wheel, (c) Hot metal tyre is fixed over the wheel, (d) On cooling metal tyre contracts and fits over the wheel tightly",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p151-b04",
+      "printed_page": 151,
+      "pdf_page": 154,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?lectric] Iron",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p151-b05",
+      "printed_page": 151,
+      "pdf_page": 154,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "In an electric iron, the bimetallic [?trip] is used in automatic switching of [?he] iron. When we turn on the iron by [?lugging] it in, electric current flows [?hrough] its heating element. The [?eating] element heats up the spring that [?onnects] it with the bimetal strip. The [?imetal] strip bends due to thermal expansion and disconnects with [th?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p151-b06",
+      "printed_page": 151,
+      "pdf_page": 154,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 10.10 Inside an electric iron. Labels: Temperature [Contro?], Bimetallic Strip, Fixed Contact",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p151-b07",
+      "printed_page": 151,
+      "pdf_page": 154,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Do you know?] The pendulum of a clock made of ordinary metal expands and contracts due to change in the temperature. In summer, the length of the pendulum increases, and in winter, it decreases. As a result of it, an error occurs in the time shown by the clock. To show the correct time, the pendulum is made of invar-steel, which has negligible expansion and contraction due to variations in temperature.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p152-b01",
+      "printed_page": 152,
+      "pdf_page": 155,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Interesting information] [?hen] the lid or the cork on a bottle is too tight and [?annot] be opened, put the mouth of the bottle in hot [?ater]. The lid undergoes thermal expansion and [?ecomes] slightly loose, and then opens easily.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p152-b02",
+      "printed_page": 152,
+      "pdf_page": 155,
+      "part": "content",
+      "kind": "figure",
+      "text": "Photo of a hand holding the mouth of a bottle in hot water (no caption)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p152-b03",
+      "printed_page": 152,
+      "pdf_page": 155,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?re] Alarm",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p152-b04",
+      "printed_page": 152,
+      "pdf_page": 155,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The circuit of a fire alarm [?nsists] of a battery, an electric [?ll] and a bimetal strip. The [?metal] strip acts as an automatic [?itch]. When a fire breaks out in a [?ilding], the bimetal strip of a fire [?arm] bends due to thermal [?pansion] because of heat from the fire. This bending connects the circuit [?d] current starts flowing through the bell which rings.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p152-b05",
+      "printed_page": 152,
+      "pdf_page": 155,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 10.11 Fire alarm. Labels: Bimetallic strip, Brass, iron, Contact, Bell, Battery",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p152-b06",
+      "printed_page": 152,
+      "pdf_page": 155,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?.2] Thermal Expansion and Contraction of Liquids",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p152-b07",
+      "printed_page": 152,
+      "pdf_page": 155,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Liquids expand upon heating. The increase in size of a liquid due to [?ating] is greater than that of solid. This is [?cause] the molecules of a liquid are less tightly [?und] to each other than in solids. In this section, [?] will discuss the effects and applications of [?rmal] expansion and contraction of liquids.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p152-b08",
+      "printed_page": 152,
+      "pdf_page": 155,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 10.12 Transfer of heat. Labels: Thermal expansion of liquids, C, A, B, Hot water bath",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p152-b09",
+      "printed_page": 152,
+      "pdf_page": 155,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Volume between A and B is equal to the cubical expansion of the glass container. Volume between B and C is the actual or real expansion of the liquid.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p153-b01",
+      "printed_page": 153,
+      "pdf_page": 156,
+      "part": "content",
+      "kind": "heading",
+      "text": "10.2.2 Effects of Thermal Expansion and Contraction of Liquids",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p153-b02",
+      "printed_page": 153,
+      "pdf_page": 156,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Thermal expansion and contraction of liquids leads to [interesti?] natural phenomena.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p153-b03",
+      "printed_page": 153,
+      "pdf_page": 156,
+      "part": "content",
+      "kind": "heading",
+      "text": "Survival of Aquatic Life under Frozen Lakes",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p153-b04",
+      "printed_page": 153,
+      "pdf_page": 156,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "In cold areas, surface water of lakes freezes during winter. As the density of surface ice is less than that of the water below the surface, it, floats on water beneath. This makes the survival of aquatic life possible in frozen lakes.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p153-b05",
+      "printed_page": 153,
+      "pdf_page": 156,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 10.13 Survival under a frozen [lak?]. Labels: -1°C, 0°C, 1°C, 2°C, 3°C, 4°C, The Anomalous Expansion of Water",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p153-b06",
+      "printed_page": 153,
+      "pdf_page": 156,
+      "part": "content",
+      "kind": "heading",
+      "text": "Petrol Overflow",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p153-b07",
+      "printed_page": 153,
+      "pdf_page": 156,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Fuel spillage or overflow of petrol from fuel tanks and pipes during a hot day occurs if the tank or pipe is fully filled with petrol. Liquid petrol expands more than the solid body of the metal tank or pipe. Due to this, high pressure is built up inside and the tank or pipe leaks. To avoid this, tanks and pipes are not filled beyond [95?] of their capacity.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p153-b08",
+      "printed_page": 153,
+      "pdf_page": 156,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 10.14 Oil spillage",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p153-b09",
+      "printed_page": 153,
+      "pdf_page": 156,
+      "part": "content",
+      "kind": "heading",
+      "text": "10.2.3 Applications of Thermal Expansion of Liquids",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p153-b10",
+      "printed_page": 153,
+      "pdf_page": 156,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Let us now discuss how thermal expansion of liquids is applied [in?] thermometer.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p153-b11",
+      "printed_page": 153,
+      "pdf_page": 156,
+      "part": "content",
+      "kind": "heading",
+      "text": "Thermometer",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p153-b12",
+      "printed_page": 153,
+      "pdf_page": 156,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "During the course of our study, we have defined temperature as [t?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p154-b01",
+      "printed_page": 154,
+      "pdf_page": 157,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?egree] of hotness or coldness of a body. Temperature tells us in [numbers?] [?ow] hot or how cold a body is. But, how do we come to know this number? [?he] device by which we measure temperature is called a thermometer. [A?] [?quid] in glass thermometer is the most commonly used kind.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p154-b02",
+      "printed_page": 154,
+      "pdf_page": 157,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "In this kind of thermometers [?e] use liquid mercury in a glass [?ube]. When pressed against a hot [?ody], the liquid in the thermometer [?ercury]) expands according to the [?rinciple] of thermal expansion. The [?mount] of thermal expansion of mercury [?] interpreted as the number or measure [?f] hotness. Expansion of mercury is [?irectly] related to the temperature. For [?is] purpose the graduated numbers are [?entioned] on a thermometer's scale [?hich] can be easily read.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p154-b03",
+      "printed_page": 154,
+      "pdf_page": 157,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 10.15 Thermometer",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p154-b04",
+      "printed_page": 154,
+      "pdf_page": 157,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Independent Activity # 2] Dip a mercury thermometer in the cold and hot water one by one and note the displacement of mercury in the thermometer.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p154-b05",
+      "printed_page": 154,
+      "pdf_page": 157,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?0.3] Thermal Expansion and Contraction of Gases",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p154-b06",
+      "printed_page": 154,
+      "pdf_page": 157,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "If a balloon is filled with a little (not much) gas and then it [?] heated, it bursts. It is because of thermal expansion of [?ases]. Unlike solids and liquids, gas atoms are already at [?rther] distances from each other and [?ave] less attractive forces between [?em]. When heat is supplied to them, [?eir] tendency to move away from [?ch] other increases due to an increase [?] their kinetic energy Fig 10.16.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p154-b07",
+      "printed_page": 154,
+      "pdf_page": 157,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig.10.16 Thermal expansion of a gas. Labels: Cold, Hot",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p155-b01",
+      "printed_page": 155,
+      "pdf_page": 158,
+      "part": "content",
+      "kind": "heading",
+      "text": "Heat Gain and Heat Loss",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p155-b02",
+      "printed_page": 155,
+      "pdf_page": 158,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Heat gain and heat loss from a substance lead to a change in the state [?] matter. Read the following chart carefully to understand heat gain and [he?] loss effects.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p155-b03",
+      "printed_page": 155,
+      "pdf_page": 158,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig.10.17 Changes in states of matter. Labels: Gain heat, solid, liquid, gas, melting, freezing, evaporation, condensation, sublimation, Lose heat (cooling)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p155-b04",
+      "printed_page": 155,
+      "pdf_page": 158,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Independent Activity # 3] Investigation of thermal expansion in gases (air). Materials required: An empty bottle, a balloon, boiling water in a wide bowl. Procedure: 1. Take an empty bottle, and attach a rubber balloon to its neck. The balloon is deflated. 2. Place the bottle in a container filled with boiling water. Observation: What did you observe? Conclusion: 1. Interpret your observation. 2. What did you learn from the activity?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p155-b05",
+      "printed_page": 155,
+      "pdf_page": 158,
+      "part": "content",
+      "kind": "figure",
+      "text": "Labels: Deflated Ballon, Inflated Ballon, Bottle, Air, Water bath, Boiling [wate?], (a) Before heating, (b) After heating",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p155-b06",
+      "printed_page": 155,
+      "pdf_page": 158,
+      "part": "content",
+      "kind": "heading",
+      "text": "10.4 Common Scales of Temperature",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p155-b07",
+      "printed_page": 155,
+      "pdf_page": 158,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The kinetic theory of matter says that all matter consists of many, very small particles which are continuously in state of motion. According to Kinetic Molecular Theory, heat is the",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p156-b01",
+      "printed_page": 156,
+      "pdf_page": 159,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "total internal kinetic energy of a system and temperature is the [averag?] kinetic energy of a system. We have learnt earlier that, the degree [o?] hotness or coldness is called temperature. We can measure temperature [b?] using a thermometer.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p156-b02",
+      "printed_page": 156,
+      "pdf_page": 159,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "You will find two scales on a thermometer to measure temperature.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p156-b03",
+      "printed_page": 156,
+      "pdf_page": 159,
+      "part": "content",
+      "kind": "list_item",
+      "text": "a. Fahrenheit scale (x) b. Celsius scale (°C)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p156-b04",
+      "printed_page": 156,
+      "pdf_page": 159,
+      "part": "content",
+      "kind": "heading",
+      "text": "a. Fahrenheit scale",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p156-b05",
+      "printed_page": 156,
+      "pdf_page": 159,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Fahrenheit scale of temperature is based on 32°F for the freezing point of water and 212°F for the boiling point of water. The interval between the two points is divided into 180 parts (Fig. 10.18).",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p156-b06",
+      "printed_page": 156,
+      "pdf_page": 159,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Conversion of Celsius scale into Fahrenheit scale: °F = 9/5 °C + 32",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p156-b07",
+      "printed_page": 156,
+      "pdf_page": 159,
+      "part": "content",
+      "kind": "heading",
+      "text": "b. Celsius scale",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p156-b08",
+      "printed_page": 156,
+      "pdf_page": 159,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Celsius temperature scale is based [?on] 0°C for the freezing point and 100°C for the boiling point of water. [?t] is sometimes called the centigrade [?cale] because the interval between the [?wo] divided points is divided into 100 parts.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p156-b09",
+      "printed_page": 156,
+      "pdf_page": 159,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Conversion of Fahrenheit scale into Celsius scale: °C = 5/9 (F – 32)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p156-b10",
+      "printed_page": 156,
+      "pdf_page": 159,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. [10.1?] UNREADABLE [?enheit] [an?] UNREADABLE [?us] scales [hav?] UNREADABLE [?rent] [readi?] UNREADABLE a single thermometer. Labels: K, °C, °F, °C, The boiling point of water, The freezing point of water; K scale 373,15 363,15 353,15 343,15 333,15 323,15 313,15 303,15 293,15 283,15 273,15 263,15 253,15 243,15 233,15 223,15 213,15 203,15 193,15 183,15; °C scale 100 90 80 70 60 50 40 30 20 10 0 -10 -20 -30 -40 -50 -60 -70 -80 -90; °F scale 212 194 176 158 140 122 104 86 68 50 32 14 -4 -22 -40 -58 -76 -94 -112 -130",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p156-b11",
+      "printed_page": 156,
+      "pdf_page": 159,
+      "part": "content",
+      "kind": "heading",
+      "text": "c. Kelvin Scale",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p156-b12",
+      "printed_page": 156,
+      "pdf_page": 159,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The scale is the absolute temperature scale that is commonly used [i?] [?cience]. The SI temperature unit is Kelvin, which is abbreviated as K. Thus [th?] [?] (zero) K is absolute zero, which is equivalent to 273K. The [temperatur?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p157-b01",
+      "printed_page": 157,
+      "pdf_page": 160,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The temperature differences are the same in unit of Kelvin and degree Celsius.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p157-b02",
+      "printed_page": 157,
+      "pdf_page": 160,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Conversion of Celsius to Kelvin scale: K = °C + 273.15",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p157-b03",
+      "printed_page": 157,
+      "pdf_page": 160,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Conversion of Kelvin to Celsius Scale: °C = K – 273.15.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p157-b04",
+      "printed_page": 157,
+      "pdf_page": 160,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Conversion of Fahrenheit to Kelvin: K = 5/9 (F° – 32) + 273.15",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p157-b05",
+      "printed_page": 157,
+      "pdf_page": 160,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Conversion of Kelvin to Fahrenheit: F° = 9/5 (K – 273.15) + 32",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p157-b06",
+      "printed_page": 157,
+      "pdf_page": 160,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Independent Activity # 5] Convert the following. 1. Convert the following centigrade temperatures into Fahrenheit. a. 21°C b. -10°C c. 300°C d. -78.5°C 2. Convert the following centigrade temperatures into kelvin. a. 21°C b. -10°C c. 300°C d. -78.5°C 3. Convert the following Fahrenheit temperatures into Celsius. a. 75°F b. -10°F c. 100°F d. 212°F 4. Convert the following kelvin temperatures into Celsius. a. 77 K b. 198.5 K c. 373 K d. 500 K",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p157-b07",
+      "printed_page": 157,
+      "pdf_page": 160,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Homework] Solve the following problems using the temperature conversion formula. Give each step involved. 1. Frost damage to most plants occurs at temperatures of 28.0°F or lower. What is this temperature on the Kelvin scale? 2. A tungsten light bulb filament may operate at 2900 K. What is its Fahrenheit temperature? What is this on the Celsius scale? 3. The surface temperature of the Sun is about 5750 K. What is this temperature on the Fahrenheit scale?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p157-b08",
+      "printed_page": 157,
+      "pdf_page": 160,
+      "part": "content",
+      "kind": "heading",
+      "text": "10.5 Modes of Heat Flow",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p157-b09",
+      "printed_page": 157,
+      "pdf_page": 160,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "In the previous section, we came to know that heat is transferred from hot to cold bodies due to the difference in their thermal energies or temperature. Now the question",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p158-b01",
+      "printed_page": 158,
+      "pdf_page": 161,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?rises] that how does this flow of [?eat] take place?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p158-b02",
+      "printed_page": 158,
+      "pdf_page": 161,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "We are familiar with the three [?tates] of matter: solid, liquid and [?as]. The way in which flow of heat [?kes] place also depends on which [?ates] of matter the hot body and cold body are made of. As a result, there [?re] three modes of flow of heat:",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p158-b03",
+      "printed_page": 158,
+      "pdf_page": 161,
+      "part": "content",
+      "kind": "list_item",
+      "text": "1. Conduction 2. Convection 3. Radiation",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p158-b04",
+      "printed_page": 158,
+      "pdf_page": 161,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "In this section, we will study these three modes of flow of heat with the [?elp] of experimental activities.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p158-b05",
+      "printed_page": 158,
+      "pdf_page": 161,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 10.19 Modes of heat transfer. Labels: Heat flows due to: Conduction, Convection, Radiation",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p158-b06",
+      "printed_page": 158,
+      "pdf_page": 161,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?0.5.1] Conduction",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p158-b07",
+      "printed_page": 158,
+      "pdf_page": 161,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The first type of mode of flow of heat is conduction. It takes place in [?lids]. In solids, the particles are fixed in their places due to strong attractive [?rces]. Particles of a solid can only vibrate about their fixed positions. So, [?uring] conduction of heat in a solid, the particles having more thermal [?ergy] (particles of hotter region) share energy with the nearby particles of [?w] thermal energy (particles of colder region). The point to remember here [?] that the particles of the [?nductor] i.e. solid (or medium) [?ly] share their thermal energy. [?ey] do not move from hot to cold [?gion] themselves. Hence, [?nduction] can be defined as, \"The [?ocess] of flow of heat without the [?w] of the particles of the medium [?] called conduction.\"",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p158-b08",
+      "printed_page": 158,
+      "pdf_page": 161,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 10.20 Conduction in solids. Labels: Molecules in solid objects donot \"move\" - they vibrate or \"jiggle\", Metal rod, Heat conducts from warm to cold region.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p159-b01",
+      "printed_page": 159,
+      "pdf_page": 162,
+      "part": "content",
+      "kind": "heading",
+      "text": "Good and Bad Conductors",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p159-b02",
+      "printed_page": 159,
+      "pdf_page": 162,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Among solids, some conduct heat very quickly. They are called [goo?] conductors. For example, metals such as iron and steel get hot very quickly [?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p159-b03",
+      "printed_page": 159,
+      "pdf_page": 162,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Experiment 1] Investigation of conduction. You will need: Metal rod, wax, candle, balancing surface such as wooden block [wit?] a groove. Procedure: 1. Fix the metal rod in the groove of the wooden block. 2. Apply wax on one end (B) of the rod. 3. Let the wax cool and solidify. 4. Light up a candle and place it under the other end (A) which is without wax. Point to Ponder: Does the heat of the candle move to end B? Does the wax melt after some time? If it does, why does it take time?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p159-b04",
+      "printed_page": 159,
+      "pdf_page": 162,
+      "part": "content",
+      "kind": "figure",
+      "text": "Labels: Iron rod, A, B, Wax, Candle, Wooden block, Glass [ja?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p159-b05",
+      "printed_page": 159,
+      "pdf_page": 162,
+      "part": "content",
+      "kind": "heading",
+      "text": "10.5.2 Convection",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p159-b06",
+      "printed_page": 159,
+      "pdf_page": 162,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The states of matter other than solids are liquids and gases. In liquids, atoms are still close to each other but they can move with more freedom than in solids. Particles of a gas are totally free and have large spaces between one another. They move randomly. As a result, conduction is no longer an efficient mode of flow of heat in liquids and gases.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p159-b07",
+      "printed_page": 159,
+      "pdf_page": 162,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig.10.21 Convection. Labels: [Warm?] [dense?] [risi?], Cold, dense air sinking, Area of high pressure, Area of low pressure",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p159-b08",
+      "printed_page": 159,
+      "pdf_page": 162,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Therefore, heat flows in liquids",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p160-b01",
+      "printed_page": 160,
+      "pdf_page": 163,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?nd] gases by convection. During [?onvection], not only the thermal energy [?f] the particles but also the particles [?hemselves] move from the hotter region [?o] the colder region. This flow of [?articles] during convection is called a [?onvection] current. Hence, we can [?efine] convection as, \"Flow of heat by the [?ow] of the particles of the medium from [?otter] to colder region is called [?onvection].\"",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p160-b02",
+      "printed_page": 160,
+      "pdf_page": 163,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 10.22 Convection current",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p160-b03",
+      "printed_page": 160,
+      "pdf_page": 163,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Interesting information] Hot liquid or gas is lighter than cold one because of its less density (mass per unit volume).",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p160-b04",
+      "printed_page": 160,
+      "pdf_page": 163,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?low] of Convection Current",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p160-b05",
+      "printed_page": 160,
+      "pdf_page": 163,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The convection current usually flows in a circle in the upward direction. [?hat] is because the hotter particles of the medium (liquid or gas) become [?ghter] and rise while the heavier, colder particles sink.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p160-b06",
+      "printed_page": 160,
+      "pdf_page": 163,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Experiment 2] Investigation of Convection. You will need: Round-bottom flask, Potassium permanganate crystals, Bunsen burner, tripod stand, mesh. Procedure: 1. Fill the round-bottom flask with water. 2. Pour Potassium permanganate crystals in water, but do not mix them. Let the crystals settle at the bottom. 3. Put the flask on the mesh and place it on the tripod stand. 4. Put the burner under the tripod and turn the flame on. Questions: What is the manner of the movement of the Potassium permanganate crystals? What is the mode of flow of heat?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p160-b07",
+      "printed_page": 160,
+      "pdf_page": 163,
+      "part": "content",
+      "kind": "figure",
+      "text": "Picture of a flask of blue water on a tripod stand over a burner (no caption)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p161-b01",
+      "printed_page": 161,
+      "pdf_page": 164,
+      "part": "content",
+      "kind": "heading",
+      "text": "10.5.3 Radiation",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p161-b02",
+      "printed_page": 161,
+      "pdf_page": 164,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The absence of any medium (solid, liquid or gas) is called vacuum. We have studied the ways in which flow of heat takes place in solids, liquids and gases. But there is empty space between the Earth's atmosphere and the Sun. Then how does the heat of the Sun reach the Earth? In other words, can heat flow through vacuum? If it does, what is the mode of transfer? The answer to the above questions is yes. Heat does flow through vacuum and the mode of transfer is radiation. The name \"Radiation\" is referred to the waves which can carry energy (in the form of light and heat) through vacuum. These waves are called electromagnetic radiation. So, we can define radiation as,\"The mode of flow of heat through vacuum with the help of electromagnetic waves is called radiation.\"",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p161-b03",
+      "printed_page": 161,
+      "pdf_page": 164,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 10.23 Radiation",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p161-b04",
+      "printed_page": 161,
+      "pdf_page": 164,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Do you know?] Electromagnetic Radiations are [th?] only waves in nature that can [pas?] through vacuum. They contain [visibl?] light, x-rays, ultraviolet rays etc.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p161-b05",
+      "printed_page": 161,
+      "pdf_page": 164,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Interesting information] A blackbody radiator would be [?] perfect radiator. That is, it [coul?] emit and absorb radiation [wit?] 100% efficiency.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p161-b06",
+      "printed_page": 161,
+      "pdf_page": 164,
+      "part": "content",
+      "kind": "figure",
+      "text": "Labels: All incident radiations are absorbed, Blackbody Radiator",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p161-b07",
+      "printed_page": 161,
+      "pdf_page": 164,
+      "part": "content",
+      "kind": "heading",
+      "text": "Emission and Absorption",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p161-b08",
+      "printed_page": 161,
+      "pdf_page": 164,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "During the process of flow of heat by radiation, a hot body gives out heat in the form of radiation. This process is called emission. These [radiatio?] (electromagnetic waves) carry heat energy to the cold body. The cold [bo?] receives this heat by a process called absorption.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p162-b01",
+      "printed_page": 162,
+      "pdf_page": 165,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "insulators, there are good radiators and bad radiators. Good radiators emit as well as absorb heat better than bad radiators.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p162-b02",
+      "printed_page": 162,
+      "pdf_page": 165,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The amount of heat that is transferred by radiation depends on the properties of the surface of the radiating body. If the surface of the body is made up of a good radiator then it will be able to emit and absorb more heat.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p162-b03",
+      "printed_page": 162,
+      "pdf_page": 165,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 10.24 Rough black [surfac?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p162-b04",
+      "printed_page": 162,
+      "pdf_page": 165,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 10.25 Smooth shiny [surfa?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p162-b05",
+      "printed_page": 162,
+      "pdf_page": 165,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Experiment 3] Investigation of radiations. You will need: Two tin cans with holed lids (I) one smooth, bright and shiny marked as A (ii) other dark and dull marked as B. two thermometers of suitable range (-10°C to 100°C). Procedure (Part - 1): 1. Fill the cans with water and close the lids. 2. Fix the thermometers in the holes of the lids. Thermometers must be dipped in the water. 3. Place both cans in bright sunlight. 4. Keep recording the temperature on both thermometers at regular intervals. Question: What is the mode of transfer of heat? Which surface absorbs heat from the Sun more quickly and why? Procedure (Part 2): 1. Empty the cans, fill them with boiling water and close the lids. 2. Fix the thermometers in the holes of the lids.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p162-b06",
+      "printed_page": 162,
+      "pdf_page": 165,
+      "part": "content",
+      "kind": "figure",
+      "text": "Figure 1 and Figure 2: cans A and B with thermometers. Labels: A, B, Figure 1, Figure 2",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p163-b01",
+      "printed_page": 163,
+      "pdf_page": 166,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Experiment 3 (continued)] 3. Keep recording the temperature on both thermometers at regular intervals. Question: What is the mode of transfer of heat? Mercury level of which thermometer falls more quickly and why?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p163-b02",
+      "printed_page": 163,
+      "pdf_page": 166,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?0.6] Methods of Thermal Insulation",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p163-b03",
+      "printed_page": 163,
+      "pdf_page": 166,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Climate in Pakistan is becoming intense every year. It [?osts] a huge amount to maintain moderate temperature at [?ouses] during winter and summer. The insulation of buildings [?] a workable and cost effective solution. In this approach, [?uildings] are fabricated with some materials or designed in such a [wa?] [?hich] help to minimise the heat loss in winters and reflect or escape [hea?] [?fficiently] in summers. Thermal insulation is available in many forms [fo?] [?onstruction] purposes depending upon the cause, cost and structure. [Som?] [?f] them are as follows.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p163-b04",
+      "printed_page": 163,
+      "pdf_page": 166,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?lab] Insulation",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p163-b05",
+      "printed_page": 163,
+      "pdf_page": 166,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Slabs are made up of fibrous materials such as mineral wool, cork board [?] [?oam] glass and cellular rubber. These are fixed to the walls and roofs [t?] [?revent] heat loss and maintain the required temperature.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p163-b06",
+      "printed_page": 163,
+      "pdf_page": 166,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 10.26 (a) Slab insulation model. Labels: With insulation installed, Finished floor, [?eating] cable embedded in thinset, Insulation, concrete slab, Thermal mass, Without insulation",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p164-b01",
+      "printed_page": 164,
+      "pdf_page": 167,
+      "part": "content",
+      "kind": "figure",
+      "text": "[?ig.] 10.26 (b) Foam rubber insulation",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p164-b02",
+      "printed_page": 164,
+      "pdf_page": 167,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 10.26 (c) Cellular glass insulation",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p164-b03",
+      "printed_page": 164,
+      "pdf_page": 167,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 10.26 (d) Mineral [wo?] insulation",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p164-b04",
+      "printed_page": 164,
+      "pdf_page": 167,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?lanket] Insulation",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p164-b05",
+      "printed_page": 164,
+      "pdf_page": 167,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Blanket insulation materials are available in [?lanket] shape which are directly spread over the [?all] or ceiling. These are made up of animal [?air], cotton, wood fibers, etc.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p164-b06",
+      "printed_page": 164,
+      "pdf_page": 167,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig 10.27 Blanket [insulatio?] in process",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p164-b07",
+      "printed_page": 164,
+      "pdf_page": 167,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?nsulating] Boards",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p164-b08",
+      "printed_page": 164,
+      "pdf_page": 167,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Insulating boards are made from pulp wood, [?ane] or some other similar materials. These are [?enerally] provided for interior lining of walls as [?ell] as for partition walls.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p164-b09",
+      "printed_page": 164,
+      "pdf_page": 167,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig 10.28 Setting of [Insulatin?] board",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p164-b10",
+      "printed_page": 164,
+      "pdf_page": 167,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig 10.29 Insulation scheme in a house. Labels: [?oof] and walls painted [?hite] or a light colour [?o] reflect the Sun's rays, Fiberglass insulation in the roof space, Wall cavity filled with insulating material, Trees planted to shade walls and windows, Air trapped between two panes of glass in a double-glazed window, Awnings shade the closed window, Close curtains trap air and prevent unwanted heat entering through the glass",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p165-b01",
+      "printed_page": 165,
+      "pdf_page": 168,
+      "part": "key_points",
+      "kind": "heading",
+      "text": "Key Points",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p165-b02",
+      "printed_page": 165,
+      "pdf_page": 168,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Thermal expansion means the increase in length or volume of an object due [t?] heating. Contraction of a solid is the opposite to thermal expansion.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p165-b03",
+      "printed_page": 165,
+      "pdf_page": 168,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Temperature has three main scales of measurement that are Fahrenheit, [Celsiu?] and Kelvin.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p165-b04",
+      "printed_page": 165,
+      "pdf_page": 168,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Temperature can be converted from one scale to another using [temperatur?] conversion equations.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p165-b05",
+      "printed_page": 165,
+      "pdf_page": 168,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Kinetic molecular theory says that all matter consists of many very small [particle?] which are constantly moving.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p165-b06",
+      "printed_page": 165,
+      "pdf_page": 168,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Heat is defined as the total internal kinetic energy of a system.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p165-b07",
+      "printed_page": 165,
+      "pdf_page": 168,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Temperature is the average kinetic energy of a gaseous system.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p165-b08",
+      "printed_page": 165,
+      "pdf_page": 168,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "There are many forms of thermal insulation materials that are used in [constructio?] of buildings.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch10-p165-b09",
+      "printed_page": 165,
+      "pdf_page": 168,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "Exercise",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p165-b10",
+      "printed_page": 165,
+      "pdf_page": 168,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "A Choose the correct option against each statement.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p165-b11",
+      "printed_page": 165,
+      "pdf_page": 168,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "1. Radiations are: a. mechanical waves b. transverse waves c. longitudinal waves d. electromagnetic waves",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p165-b12",
+      "printed_page": 165,
+      "pdf_page": 168,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "2. Thermal expansion is not responsible for: a. burning of wood b. leveling of pipes c. destruction of bridges and roads d. deformation of railway tracks",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p165-b13",
+      "printed_page": 165,
+      "pdf_page": 168,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "3. When heated, mercury in a thermometer expands; a. linearly b. volumetrically c. along the area d. not at all",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p165-b14",
+      "printed_page": 165,
+      "pdf_page": 168,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "4. Ice floats an water surface because: a. ice is denser than water. b. water is denser than ice. c. ice is in less quantity. d. ice is pure white, water has impurities.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p165-b15",
+      "printed_page": 165,
+      "pdf_page": 168,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "5. 0°C is equals to: a. 212°F b. 0°F c. 32°F d. 272°F",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p166-b01",
+      "printed_page": 166,
+      "pdf_page": 169,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "6. Thermal expansion of liquids is used in a. riveting b. thermometers c. barometers d. fixing axle on wheel",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p166-b02",
+      "printed_page": 166,
+      "pdf_page": 169,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "7. In biometalic strip, upon heating the metal which expands less: a. bends outwards b. bends inwards c. increases in volume d. increases in mass",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p166-b03",
+      "printed_page": 166,
+      "pdf_page": 169,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "8. The degree of hotness in a temperature is measured by the: a. contraction of mercury b. expansion of mercury c. contraction of water d. expansion of water",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p166-b04",
+      "printed_page": 166,
+      "pdf_page": 169,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "9. Heat travels: a. from cold to hot objects b. from hot to cold objects c. from hot to hot objects d. from clod to cold objects",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p166-b05",
+      "printed_page": 166,
+      "pdf_page": 169,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "B Answer the following questions briefly.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p166-b06",
+      "printed_page": 166,
+      "pdf_page": 169,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "1. Why are metals good thermal conductors?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p166-b07",
+      "printed_page": 166,
+      "pdf_page": 169,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "2. Why are fluids poor conductors of heat?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p166-b08",
+      "printed_page": 166,
+      "pdf_page": 169,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "3. Why are over head power lines tied with sag?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p166-b09",
+      "printed_page": 166,
+      "pdf_page": 169,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "4. Why do we use liquid mercury in thermometer?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p166-b10",
+      "printed_page": 166,
+      "pdf_page": 169,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "5. How do we avoid destruction of bridges due to thermal expansion?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p166-b11",
+      "printed_page": 166,
+      "pdf_page": 169,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "6. Why are gaps left between segments of railway tracks?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p166-b12",
+      "printed_page": 166,
+      "pdf_page": 169,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "7. How do fish survive under frozen lakes?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p166-b13",
+      "printed_page": 166,
+      "pdf_page": 169,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "8. How does a solid conduct heat?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p166-b14",
+      "printed_page": 166,
+      "pdf_page": 169,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "9. What causes a convection current?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p166-b15",
+      "printed_page": 166,
+      "pdf_page": 169,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "10. Why is radiation responsible for heat transfer through?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p166-b16",
+      "printed_page": 166,
+      "pdf_page": 169,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "C Answer the following questions in detail.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p166-b17",
+      "printed_page": 166,
+      "pdf_page": 169,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "1. Write a note on dangers and inconveniences of thermal expansion and their preventions.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p166-b18",
+      "printed_page": 166,
+      "pdf_page": 169,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "2. Describe the working of a thermometer in detail.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch10-p166-b19",
+      "printed_page": 166,
+      "pdf_page": 169,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "3. Write a detailed note on the differences between conduction, convection and radiation.",
+      "has_gaps": false
+    }
+  ]
+}

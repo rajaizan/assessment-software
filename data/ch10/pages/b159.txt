@@ -1,0 +1,8 @@
+## Good and Bad Conductors
+Among solids, some conduct heat very quickly. They are called [goo?] conductors. For example, metals such as iron and steel get hot very quickly [?]
+[BOX Experiment 1] Investigation of conduction. You will need: Metal rod, wax, candle, balancing surface such as wooden block [wit?] a groove. Procedure: 1. Fix the metal rod in the groove of the wooden block. 2. Apply wax on one end (B) of the rod. 3. Let the wax cool and solidify. 4. Light up a candle and place it under the other end (A) which is without wax. Point to Ponder: Does the heat of the candle move to end B? Does the wax melt after some time? If it does, why does it take time?
+[FIG] Labels: Iron rod, A, B, Wax, Candle, Wooden block, Glass [ja?]
+## 10.5.2 Convection
+The states of matter other than solids are liquids and gases. In liquids, atoms are still close to each other but they can move with more freedom than in solids. Particles of a gas are totally free and have large spaces between one another. They move randomly. As a result, conduction is no longer an efficient mode of flow of heat in liquids and gases.
+[FIG] Fig.10.21 Convection. Labels: [Warm?] [dense?] [risi?], Cold, dense air sinking, Area of high pressure, Area of low pressure
+Therefore, heat flows in liquids

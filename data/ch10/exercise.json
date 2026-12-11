@@ -1,0 +1,293 @@
+{
+  "chapter": 10,
+  "source": "Copied from the chapter exercise in text.json",
+  "items": [
+    {
+      "id": "ch10-ex-a01",
+      "section": "A",
+      "number": 1,
+      "type": "mcq",
+      "text": "Radiations are:",
+      "lead": "",
+      "options": [
+        "mechanical waves",
+        "transverse waves",
+        "longitudinal waves",
+        "electromagnetic waves"
+      ],
+      "question_page": 165,
+      "figure": null
+    },
+    {
+      "id": "ch10-ex-a02",
+      "section": "A",
+      "number": 2,
+      "type": "mcq",
+      "text": "Thermal expansion is not responsible for:",
+      "lead": "",
+      "options": [
+        "burning of wood",
+        "leveling of pipes",
+        "destruction of bridges and roads",
+        "deformation of railway tracks"
+      ],
+      "question_page": 165,
+      "figure": null
+    },
+    {
+      "id": "ch10-ex-a03",
+      "section": "A",
+      "number": 3,
+      "type": "mcq",
+      "text": "When heated, mercury in a thermometer expands;",
+      "lead": "",
+      "options": [
+        "linearly",
+        "volumetrically",
+        "along the area",
+        "not at all"
+      ],
+      "question_page": 165,
+      "figure": null
+    },
+    {
+      "id": "ch10-ex-a04",
+      "section": "A",
+      "number": 4,
+      "type": "mcq",
+      "text": "Ice floats an water surface because:",
+      "lead": "",
+      "options": [
+        "ice is denser than water.",
+        "water is denser than ice.",
+        "ice is in less quantity.",
+        "ice is pure white, water has impurities."
+      ],
+      "question_page": 165,
+      "figure": null
+    },
+    {
+      "id": "ch10-ex-a05",
+      "section": "A",
+      "number": 5,
+      "type": "mcq",
+      "text": "0°C is equals to:",
+      "lead": "",
+      "options": [
+        "212°F",
+        "0°F",
+        "32°F",
+        "272°F"
+      ],
+      "question_page": 165,
+      "figure": null
+    },
+    {
+      "id": "ch10-ex-a06",
+      "section": "A",
+      "number": 6,
+      "type": "mcq",
+      "text": "Thermal expansion of liquids is used in",
+      "lead": "",
+      "options": [
+        "riveting",
+        "thermometers",
+        "barometers",
+        "fixing axle on wheel"
+      ],
+      "question_page": 166,
+      "figure": null
+    },
+    {
+      "id": "ch10-ex-a07",
+      "section": "A",
+      "number": 7,
+      "type": "mcq",
+      "text": "In biometalic strip, upon heating the metal which expands less:",
+      "lead": "",
+      "options": [
+        "bends outwards",
+        "bends inwards",
+        "increases in volume",
+        "increases in mass"
+      ],
+      "question_page": 166,
+      "figure": null
+    },
+    {
+      "id": "ch10-ex-a08",
+      "section": "A",
+      "number": 8,
+      "type": "mcq",
+      "text": "The degree of hotness in a temperature is measured by the:",
+      "lead": "",
+      "options": [
+        "contraction of mercury",
+        "expansion of mercury",
+        "contraction of water",
+        "expansion of water"
+      ],
+      "question_page": 166,
+      "figure": null
+    },
+    {
+      "id": "ch10-ex-a09",
+      "section": "A",
+      "number": 9,
+      "type": "mcq",
+      "text": "Heat travels:",
+      "lead": "",
+      "options": [
+        "from cold to hot objects",
+        "from hot to cold objects",
+        "from hot to hot objects",
+        "from clod to cold objects"
+      ],
+      "question_page": 166,
+      "figure": null
+    },
+    {
+      "id": "ch10-ex-b01",
+      "section": "B",
+      "number": 1,
+      "type": "short",
+      "text": "Why are metals good thermal conductors?",
+      "lead": "",
+      "options": [],
+      "question_page": 166,
+      "figure": null
+    },
+    {
+      "id": "ch10-ex-b02",
+      "section": "B",
+      "number": 2,
+      "type": "short",
+      "text": "Why are fluids poor conductors of heat?",
+      "lead": "",
+      "options": [],
+      "question_page": 166,
+      "figure": null
+    },
+    {
+      "id": "ch10-ex-b03",
+      "section": "B",
+      "number": 3,
+      "type": "short",
+      "text": "Why are over head power lines tied with sag?",
+      "lead": "",
+      "options": [],
+      "question_page": 166,
+      "figure": null
+    },
+    {
+      "id": "ch10-ex-b04",
+      "section": "B",
+      "number": 4,
+      "type": "short",
+      "text": "Why do we use liquid mercury in thermometer?",
+      "lead": "",
+      "options": [],
+      "question_page": 166,
+      "figure": null
+    },
+    {
+      "id": "ch10-ex-b05",
+      "section": "B",
+      "number": 5,
+      "type": "short",
+      "text": "How do we avoid destruction of bridges due to thermal expansion?",
+      "lead": "",
+      "options": [],
+      "question_page": 166,
+      "figure": null
+    },
+    {
+      "id": "ch10-ex-b06",
+      "section": "B",
+      "number": 6,
+      "type": "short",
+      "text": "Why are gaps left between segments of railway tracks?",
+      "lead": "",
+      "options": [],
+      "question_page": 166,
+      "figure": null
+    },
+    {
+      "id": "ch10-ex-b07",
+      "section": "B",
+      "number": 7,
+      "type": "short",
+      "text": "How do fish survive under frozen lakes?",
+      "lead": "",
+      "options": [],
+      "question_page": 166,
+      "figure": null
+    },
+    {
+      "id": "ch10-ex-b08",
+      "section": "B",
+      "number": 8,
+      "type": "short",
+      "text": "How does a solid conduct heat?",
+      "lead": "",
+      "options": [],
+      "question_page": 166,
+      "figure": null
+    },
+    {
+      "id": "ch10-ex-b09",
+      "section": "B",
+      "number": 9,
+      "type": "short",
+      "text": "What causes a convection current?",
+      "lead": "",
+      "options": [],
+      "question_page": 166,
+      "figure": null
+    },
+    {
+      "id": "ch10-ex-b10",
+      "section": "B",
+      "number": 10,
+      "type": "short",
+      "text": "Why is radiation responsible for heat transfer through?",
+      "lead": "",
+      "options": [],
+      "question_page": 166,
+      "figure": null
+    },
+    {
+      "id": "ch10-ex-c01",
+      "section": "C",
+      "number": 1,
+      "type": "long",
+      "text": "Write a note on dangers and inconveniences of thermal expansion and their preventions.",
+      "lead": "",
+      "options": [],
+      "question_page": 166,
+      "figure": null
+    },
+    {
+      "id": "ch10-ex-c02",
+      "section": "C",
+      "number": 2,
+      "type": "long",
+      "text": "Describe the working of a thermometer in detail.",
+      "lead": "",
+      "options": [],
+      "question_page": 166,
+      "figure": null
+    },
+    {
+      "id": "ch10-ex-c03",
+      "section": "C",
+      "number": 3,
+      "type": "long",
+      "text": "Write a detailed note on the differences between conduction, convection and radiation.",
+      "lead": "",
+      "options": [],
+      "question_page": 166,
+      "figure": null
+    }
+  ]
+}

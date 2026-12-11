@@ -1,0 +1,20 @@
+{
+  "chapter": 10,
+  "status": "confirmed",
+  "notes": [
+    "Printed book pages that teach each SLO. Made by Claude from the transcripts and checked against the page images (2026-12-11).",
+    "A question's source page must be in its SLO's list. Pages may appear under more than one SLO.",
+    "Key Points are on page 165; exercise pages 165-166 are never a question source.",
+    "Many lines in this scan are cut at the left or right page edge; those words are marked [?..] in the transcripts and are never quoted."
+  ],
+  "pages": {
+    "ch10-slo01": {"pages": [147, 148, 152, 154, 165], "why": "10.1 solids expand on heating: particles gain thermal energy, vibrate vigorously, distance increases (p. 147); heat extracted, distance between atoms decreases, solid contracts (p. 148); liquids expand more than solids, molecules less tightly bound, real expansion of a liquid (p. 152); mercury expands, 10.3 gases expand, particles move away from each other (p. 154); key point thermal expansion and contraction (p. 165)"},
+    "ch10-slo02": {"pages": [147, 148, 155], "why": "hot body gives heat to cold body; solid gains thermal energy and expands (p. 147); heat extracted, solid contracts (p. 148); Heat Gain and Heat Loss: change in state, Fig. 10.17 gain heat / lose heat (cooling) (p. 155)"},
+    "ch10-slo03": {"pages": [156, 157, 165], "why": "Fahrenheit and Celsius scales, 32°F / 212°F, 0°C / 100°C, conversion formulas, Kelvin scale (p. 156); Kelvin conversions (p. 157); key points three scales and conversion equations (p. 165)"},
+    "ch10-slo04": {"pages": [147, 154, 155, 156, 157, 165], "why": "thermal energy in transit is called heat, flow hot to cold (p. 147); temperature as degree of hotness or coldness, measured by a thermometer (p. 154); kinetic theory of matter (p. 155); heat = total internal kinetic energy, temperature = average kinetic energy (p. 156); heat transferred from hot to cold bodies (p. 157); key points (p. 165)"},
+    "ch10-slo05": {"pages": [149, 158, 159], "why": "glass is a poor conductor of heat (p. 149); conduction in solids, particles share thermal energy (p. 158); good conductors, metals get hot very quickly; conduction no longer efficient in liquids and gases (p. 159)"},
+    "ch10-slo06": {"pages": [157, 158, 159, 160, 161, 162], "why": "10.5 modes of heat flow (p. 157); three modes, 10.5.1 conduction (p. 158); good conductors, 10.5.2 convection (p. 159); convection current (p. 160); 10.5.3 radiation, emission and absorption (p. 161); good and bad radiators (p. 162)"},
+    "ch10-slo07": {"pages": [148, 149, 150, 151, 152, 153, 154, 165], "why": "10.1.1 effects: pipelines, railway tracks, roads (p. 148); bridges, power lines with a sag, glass cracks (p. 149); riveting, metal wheel on an axle (p. 150); metal tyre, electric iron, pendulum (p. 151); bottle lid, fire alarm, expansion of liquids (p. 152); frozen lakes, petrol overflow, thermometer (p. 153); thermometer (p. 154); key point (p. 165)"},
+    "ch10-slo08": {"pages": [163, 164, 165], "why": "10.6 methods of thermal insulation, slab insulation (p. 163); blanket insulation, insulating boards, Fig. 10.29 insulation scheme in a house (p. 164); key point thermal insulation materials (p. 165)"}
+  }
+}

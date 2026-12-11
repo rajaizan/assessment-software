@@ -1,0 +1,6 @@
+insulators, there are good radiators and bad radiators. Good radiators emit as well as absorb heat better than bad radiators.
+The amount of heat that is transferred by radiation depends on the properties of the surface of the radiating body. If the surface of the body is made up of a good radiator then it will be able to emit and absorb more heat.
+[FIG] Fig. 10.24 Rough black [surfac?]
+[FIG] Fig. 10.25 Smooth shiny [surfa?]
+[BOX Experiment 3] Investigation of radiations. You will need: Two tin cans with holed lids (I) one smooth, bright and shiny marked as A (ii) other dark and dull marked as B. two thermometers of suitable range (-10°C to 100°C). Procedure (Part - 1): 1. Fill the cans with water and close the lids. 2. Fix the thermometers in the holes of the lids. Thermometers must be dipped in the water. 3. Place both cans in bright sunlight. 4. Keep recording the temperature on both thermometers at regular intervals. Question: What is the mode of transfer of heat? Which surface absorbs heat from the Sun more quickly and why? Procedure (Part 2): 1. Empty the cans, fill them with boiling water and close the lids. 2. Fix the thermometers in the holes of the lids.
+[FIG] Figure 1 and Figure 2: cans A and B with thermometers. Labels: A, B, Figure 1, Figure 2

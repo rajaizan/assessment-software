@@ -1,0 +1,136 @@
+{
+  "chapter": 10,
+  "note": "The exercise does not cover S-07-B-29 and S-07-B-35, so 1 MCQ + 1 short question for each of these codes, written by Claude only from the chapter and checked against the page images, 2026-12-11.",
+  "questions": [
+    {
+      "id": "ch10-q901",
+      "chapter": 10,
+      "type": "mcq",
+      "text": "A solid gains heat and changes into a liquid. What is this change called?",
+      "options": [
+        "freezing",
+        "melting",
+        "condensation",
+        "sublimation"
+      ],
+      "answer": "melting",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-29"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-29, not covered in exercise)",
+      "question_page": 155,
+      "answer_sources": [
+        {
+          "page": 155,
+          "excerpt": "Heat gain and heat loss from a substance lead to a change in the state"
+        },
+        {
+          "page": 155,
+          "excerpt": "Fig.10.17 Changes in states of matter. Labels: Gain heat, solid, liquid, gas, melting, freezing"
+        }
+      ]
+    },
+    {
+      "id": "ch10-q902",
+      "chapter": 10,
+      "type": "short",
+      "text": "What happens to a solid when it loses heat?",
+      "options": [],
+      "answer": "When heat is extracted from a solid, the kinetic energy of its particles decreases. The distance between the atoms decreases and the solid contracts. With more heat loss a substance can change its state: a gas changes into a liquid (condensation) and a liquid changes into a solid (freezing).",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-B-29"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-29, not covered in exercise)",
+      "question_page": 148,
+      "answer_sources": [
+        {
+          "page": 148,
+          "excerpt": "energy is extracted from a solid as flow of heat from the solid. This"
+        },
+        {
+          "page": 148,
+          "excerpt": "kinetic energy. Thus, distance between atoms decreases and the"
+        },
+        {
+          "page": 155,
+          "excerpt": "evaporation, condensation, sublimation, Lose heat (cooling)"
+        }
+      ]
+    },
+    {
+      "id": "ch10-q903",
+      "chapter": 10,
+      "type": "mcq",
+      "text": "Slabs are used for thermal insulation of buildings. Which material is used to make them?",
+      "options": [
+        "mercury",
+        "iron",
+        "asphalt",
+        "mineral wool"
+      ],
+      "answer": "mineral wool",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-35"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-35, not covered in exercise)",
+      "question_page": 163,
+      "answer_sources": [
+        {
+          "page": 163,
+          "excerpt": "Slabs are made up of fibrous materials such as mineral wool, cork board"
+        }
+      ]
+    },
+    {
+      "id": "ch10-q904",
+      "chapter": 10,
+      "type": "short",
+      "text": "Name three methods of thermal insulation of buildings. Explain blanket insulation.",
+      "options": [],
+      "answer": "Slab insulation, blanket insulation and insulating boards. Blanket insulation materials are available in blanket shape. They are directly spread over the wall or ceiling. They are made up of materials such as cotton and wood fibers.",
+      "marks": 2,
+      "slo_ids": [
+        "S-07-B-35"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-35, not covered in exercise)",
+      "question_page": 164,
+      "answer_sources": [
+        {
+          "page": 164,
+          "excerpt": "Blanket insulation materials are available in"
+        },
+        {
+          "page": 164,
+          "excerpt": "shape which are directly spread over the"
+        },
+        {
+          "page": 164,
+          "excerpt": "or ceiling. These are made up of animal"
+        },
+        {
+          "page": 164,
+          "excerpt": "cotton, wood fibers, etc."
+        },
+        {
+          "page": 164,
+          "excerpt": "Insulating boards are made from pulp wood,"
+        },
+        {
+          "page": 163,
+          "excerpt": "Thermal insulation is available in many forms"
+        }
+      ]
+    }
+  ]
+}

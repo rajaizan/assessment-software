@@ -1,0 +1,20 @@
+# Chapter 10 – Heat and Temperature – SLOs (book page 146)
+# Typed by Claude from the book page image (data/pages/p149.png), exactly as printed, one per line,
+# and from the client's coded SLO list (docs/client-slo-list.md) for the code and level.
+# Each line: number and a full stop, then the statement, then | client code | cognitive level.
+# Codes and levels come from the client's coded SLO list (the book prints none).
+# Here each book SLO has its own code (S-07-B-28 ... S-07-B-35), in the same order; matched by meaning.
+# The scan cuts the right edge of six lines on page 146 ("o" (on), "temperatur", "o" (of), "applyin",
+# "i" (in), "o" (of)); the full words are certain from the line and match the client's list.
+# The book's wording is kept (book: "Predict the effect", "with their application in daily life",
+# "construction of buildings"; client: "effects", "applications", "constructing buildings").
+# Lines starting with # are ignored.
+
+1. Describe the expansion of the three states of matter on heating and contraction on cooling in terms of particles. | S-07-B-28 | Knowledge
+2. Predict the effect of heat gain and heat loss. | S-07-B-29 | Understanding
+3. Compare all three scales of temperature (including inter-conversion of temperature scales). | S-07-B-30 | Understanding
+4. Define the terms heat and temperature on the basis of kinetic molecular theory. | S-07-B-31 | Knowledge
+5. Explain why metals are good thermal conductors and fluids are poor conductors of heat using particle model. | S-07-B-32 | Understanding
+6. Construct the concept of heat conduction, convection and radiation by applying particle theory including daily life examples. | S-07-B-33 | Application
+7. Identify the effects of thermal expansion and contraction with their application in daily life. | S-07-B-34 | Application
+8. State and explain practical methods of thermal insulation used for construction of buildings. | S-07-B-35 | Understanding

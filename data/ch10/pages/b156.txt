@@ -1,0 +1,12 @@
+total internal kinetic energy of a system and temperature is the [averag?] kinetic energy of a system. We have learnt earlier that, the degree [o?] hotness or coldness is called temperature. We can measure temperature [b?] using a thermometer.
+You will find two scales on a thermometer to measure temperature.
+- a. Fahrenheit scale (x) b. Celsius scale (°C)
+## a. Fahrenheit scale
+Fahrenheit scale of temperature is based on 32°F for the freezing point of water and 212°F for the boiling point of water. The interval between the two points is divided into 180 parts (Fig. 10.18).
+Conversion of Celsius scale into Fahrenheit scale: °F = 9/5 °C + 32
+## b. Celsius scale
+Celsius temperature scale is based [?on] 0°C for the freezing point and 100°C for the boiling point of water. [?t] is sometimes called the centigrade [?cale] because the interval between the [?wo] divided points is divided into 100 parts.
+Conversion of Fahrenheit scale into Celsius scale: °C = 5/9 (F – 32)
+[FIG] Fig. [10.1?] UNREADABLE [?enheit] [an?] UNREADABLE [?us] scales [hav?] UNREADABLE [?rent] [readi?] UNREADABLE a single thermometer. Labels: K, °C, °F, °C, The boiling point of water, The freezing point of water; K scale 373,15 363,15 353,15 343,15 333,15 323,15 313,15 303,15 293,15 283,15 273,15 263,15 253,15 243,15 233,15 223,15 213,15 203,15 193,15 183,15; °C scale 100 90 80 70 60 50 40 30 20 10 0 -10 -20 -30 -40 -50 -60 -70 -80 -90; °F scale 212 194 176 158 140 122 104 86 68 50 32 14 -4 -22 -40 -58 -76 -94 -112 -130
+## c. Kelvin Scale
+The scale is the absolute temperature scale that is commonly used [i?] [?cience]. The SI temperature unit is Kelvin, which is abbreviated as K. Thus [th?] [?] (zero) K is absolute zero, which is equivalent to 273K. The [temperatur?]

@@ -1,0 +1,7 @@
+## [?ixing] a Metal Tyre onto Wheel
+Thermal expansion of solids is also used in fixing a metal tyre (ring) onto [?] wooden wheel. First, the tyre (ring) is heated and expanded. Then it is fitted [?round] the wooden wheel which is slightly larger in diameter than the [?nheated] metal tyre (layer). After fitting, the metal tyre (ring) cools and [?ontracts]. This is how it is fixed firmly around the wheel.
+[FIG] Fig. 10.9 Fixing a metal ring on a wheel. Labels: (a) Cold metal ring, (b) Wooden wheel, (c) Hot metal tyre is fixed over the wheel, (d) On cooling metal tyre contracts and fits over the wheel tightly
+## [?lectric] Iron
+In an electric iron, the bimetallic [?trip] is used in automatic switching of [?he] iron. When we turn on the iron by [?lugging] it in, electric current flows [?hrough] its heating element. The [?eating] element heats up the spring that [?onnects] it with the bimetal strip. The [?imetal] strip bends due to thermal expansion and disconnects with [th?]
+[FIG] Fig. 10.10 Inside an electric iron. Labels: Temperature [Contro?], Bimetallic Strip, Fixed Contact
+[BOX Do you know?] The pendulum of a clock made of ordinary metal expands and contracts due to change in the temperature. In summer, the length of the pendulum increases, and in winter, it decreases. As a result of it, an error occurs in the time shown by the clock. To show the correct time, the pendulum is made of invar-steel, which has negligible expansion and contraction due to variations in temperature.

@@ -1,0 +1,8 @@
+[?rises] that how does this flow of [?eat] take place?
+We are familiar with the three [?tates] of matter: solid, liquid and [?as]. The way in which flow of heat [?kes] place also depends on which [?ates] of matter the hot body and cold body are made of. As a result, there [?re] three modes of flow of heat:
+- 1. Conduction 2. Convection 3. Radiation
+In this section, we will study these three modes of flow of heat with the [?elp] of experimental activities.
+[FIG] Fig. 10.19 Modes of heat transfer. Labels: Heat flows due to: Conduction, Convection, Radiation
+## [?0.5.1] Conduction
+The first type of mode of flow of heat is conduction. It takes place in [?lids]. In solids, the particles are fixed in their places due to strong attractive [?rces]. Particles of a solid can only vibrate about their fixed positions. So, [?uring] conduction of heat in a solid, the particles having more thermal [?ergy] (particles of hotter region) share energy with the nearby particles of [?w] thermal energy (particles of colder region). The point to remember here [?] that the particles of the [?nductor] i.e. solid (or medium) [?ly] share their thermal energy. [?ey] do not move from hot to cold [?gion] themselves. Hence, [?nduction] can be defined as, "The [?ocess] of flow of heat without the [?w] of the particles of the medium [?] called conduction."
+[FIG] Fig. 10.20 Conduction in solids. Labels: Molecules in solid objects donot "move" - they vibrate or "jiggle", Metal rod, Heat conducts from warm to cold region.

@@ -1,0 +1,9 @@
+[BOX Interesting information] [?hen] the lid or the cork on a bottle is too tight and [?annot] be opened, put the mouth of the bottle in hot [?ater]. The lid undergoes thermal expansion and [?ecomes] slightly loose, and then opens easily.
+[FIG] Photo of a hand holding the mouth of a bottle in hot water (no caption)
+## [?re] Alarm
+The circuit of a fire alarm [?nsists] of a battery, an electric [?ll] and a bimetal strip. The [?metal] strip acts as an automatic [?itch]. When a fire breaks out in a [?ilding], the bimetal strip of a fire [?arm] bends due to thermal [?pansion] because of heat from the fire. This bending connects the circuit [?d] current starts flowing through the bell which rings.
+[FIG] Fig. 10.11 Fire alarm. Labels: Bimetallic strip, Brass, iron, Contact, Bell, Battery
+## [?.2] Thermal Expansion and Contraction of Liquids
+Liquids expand upon heating. The increase in size of a liquid due to [?ating] is greater than that of solid. This is [?cause] the molecules of a liquid are less tightly [?und] to each other than in solids. In this section, [?] will discuss the effects and applications of [?rmal] expansion and contraction of liquids.
+[FIG] Fig. 10.12 Transfer of heat. Labels: Thermal expansion of liquids, C, A, B, Hot water bath
+Volume between A and B is equal to the cubical expansion of the glass container. Volume between B and C is the actual or real expansion of the liquid.
