@@ -19,10 +19,13 @@ const answerSource = z.strictObject({
 
 export const questionSchema = z
   .strictObject({
-    id: z.string().regex(/^ch\d{2}-q\d{3}$/),
+    // a letter marks part ii, iii… of a printed question (e.g. ch08-q004b)
+    id: z.string().regex(/^ch\d{2}-q\d{3}[b-f]?$/),
     chapter: z.number().int().min(1),
     type: z.enum(QUESTION_TYPES),
     text: z.string().min(1),
+    // a part's shared opening words; text already starts with them
+    lead: z.string().optional(),
     options: z.array(z.string().min(1)),
     answer: z.string().min(1),
     marks: z.number().int(),

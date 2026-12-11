@@ -324,3 +324,13 @@ named
 48
 84
 85
+# numbers a calculation answer needs (Ch8 B6: 80 x 5.2 = 416 km; B8: 220 x 2 = 440 km; B11: 15 km + 15.6 km = 30.6 km)
+15
+30
+416
+440
+# Ch8 B7: 54 km in 10 minutes = 5.4 km in each minute = 54000 m / 600 s = 90 m/s
+5.4
+54000
+600
+90

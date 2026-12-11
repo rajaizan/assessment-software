@@ -1,0 +1,12 @@
+[?ow] far away from his home is he after 8 hour.
+To find the answer, we will follow the [?ollowing] points.
+- [?1.] Locate any relevant points from the distance-time graph. Locate 6 hour on the horizontal axis and Approach the line on the graph.
+- [?2.] Check the information required. For example, distance traveled at a selected time and speed at a selected point in the journey. We require the distance - traveled in current scenario.
+- [?3.] Use the appropriate process. To find the distance traveled at a selected time, read from the vertical axis at the given time. Reading from the vertical axis gives a distance of 10 km.
+- [?4.] Calculate speed of body by formula, speed = distance / time
+[FIG] Graphs (a), (b), (c): Distance (km) on the y-axis, 0 to 14; Time (s) on the x-axis, 0 to 11. The line rises from 0 to 8 at 2, stays at 8 until 4, rises to 12 at 8, stays at 12 until 10, then falls. In (b) a red line goes up from 6 on the time axis; in (c) red lines join 8 on the time axis and 12 on the distance axis.
+[BOX Independent Activity # 4] The given distance-time graph shows results from an investigation of a running. Use the graph to answer the following questions and give the correction units:
+- a. How far did the person run?
+- b. How long did he run for?
+- c. How fast did he run for?
+[FIG] Graph for Independent Activity # 4: Distance (m) on the y-axis, 0 to 14; Time (s) on the x-axis, 0 to [1?]; a straight line from 0

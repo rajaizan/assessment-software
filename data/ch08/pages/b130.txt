@@ -1,0 +1,15 @@
+- ii. The balloon moved because: a. The magnitude of the two forces was same. b. The direction of the two forces was same. c. The direction of the two forces was opposite. d. The two forces were acting on different objects.
+- 5. In a situation, action-reaction forces are acting on a body. However, the body does not move. The possible reason is: a. both forces are weak. b. one force prevents the body to move c. both forces have equal momentum. d. both forces cancel each other.
+- 7. SI unit of force is: a. meter b. kilomete c. newton d. meter/second
+- 8. SI unit of speed is: a. meter b. kilometer c. newton d. meter/second
+- 9. If an object moves along a straight line, the distance travelled can be represented by: a. velocity-time graph b. distance-time graph c. distance-velocity graph d. speed-time graph
+## B Answer the following questions briefly.
+- 1. What is a force? Give its units.
+- 2. What functions a force can perform?
+- 3. A. What is motion. B. What are the components of motion?
+- 4. What is distance?
+- 5. Ahmad walks up to 0.725 km in 0.6 hours. What is his speed in km/h?
+- 6. An aircraft covers a distance at a speed of 80 km/h in 5.2 hours. How much distance it covered?
+- 7. Two busses cover the distance of 54km with a time difference of 10 minutes. Calculate the speed of the busses.
+- 8. A train moves at a speed of 220 km/h. How much distance will it cover in 2 hours?
+- 9. What does a distance time graph tell us?

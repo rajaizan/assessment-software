@@ -33,7 +33,8 @@ def read_json(path: Path) -> dict:
 
 def question_id(chapter: int, item: ExerciseItem) -> str:
     section = ord(item.section) - ord("A")
-    return f"ch{chapter:02d}-q{section * 100 + item.number:03d}"
+    part = item.id[-1] if item.id[-1].isalpha() else ""
+    return f"ch{chapter:02d}-q{section * 100 + item.number:03d}{part}"
 
 
 def exercise_questions(chapter: int, exercise: ChapterExercise, mapping: ChapterMapping,
@@ -54,7 +55,7 @@ def exercise_questions(chapter: int, exercise: ChapterExercise, mapping: Chapter
             "id": question_id(chapter, item),
             "chapter": chapter,
             "type": item.type,
-            "text": item.text,
+            "text": f"{item.lead} {item.text}" if item.lead else item.text,
             "options": item.options,
             "answer": answer.answer,
             "marks": MARKS[item.type],
@@ -65,6 +66,8 @@ def exercise_questions(chapter: int, exercise: ChapterExercise, mapping: Chapter
             "question_page": item.question_page,
             "answer_sources": [s.model_dump() for s in answer.answer_sources],
         }
+        if item.lead:
+            question["lead"] = item.lead
         if answer.not_in_book:
             question["not_in_book"] = answer.not_in_book.model_dump()
         if item.figure:

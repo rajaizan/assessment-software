@@ -1,0 +1,9 @@
+What causes the motion of an object? The answer is a force. What stops [a?] object under motion? The answer is force. Thus, in general, Force [an?] Motion are like two sides of a coin. The interdependence of force and [motio?] is seen in throwing and catching a ball. In this chapter, we will study [th?] meanings of force and motion individually and then the relation [betwee?] them.
+## 8.1 Force
+Force is a push or pull acting on an object. We use force to move or stop objects in our everyday life. Force is the cause of motion. Suppose something is moving, we can say that some force must have acted on it which produced this motion. If a person is walking, and hence is in motion, there must be some force acting on it which is making him to move. What is this force? This force is the muscular force of his body. Sir Isaac Newton was the first person to describe the relation between motion and force.
+[FIG] Force object (a man pushing a big box; arrow; label "Force")
+## 8.1.1 SI unit of force
+Force is a measureable quantity. It is measured in newton in SI [Uni?] (system international). One newton is the force that moves an object with mass of 1 kilogram through a distance of 1 meter in 1 second square. It is written as:
+1 N = 1kg m/s^2 => F = ma (N, kg, m/s^2)
+[FIG] Fig. 8.1 A Newton [me?] Spring balance (a spring balance holding an apple)
+[FIG] Fig. 8.2 Force causes change in position (a car at Initial Position and at Final Position)

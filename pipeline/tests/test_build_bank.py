@@ -75,3 +75,9 @@ def test_unreviewed_question_stays_pending(tmp_path):
 def test_every_question_has_a_level_and_quotes(chapter_1):
     for q in chapter_1[0]:
         assert q["cognitive_level"] and q["answer_sources"], q["id"]
+
+
+def test_part_ii_of_a_question_gets_a_letter():
+    part = ExerciseItem(id="ch08-ex-a04b", section="A", number=4, type="short", text="ii. Why?",
+                        lead="Observe the balloon.", question_page=130)
+    assert question_id(8, part) == "ch08-q004b"

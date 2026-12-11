@@ -12,6 +12,7 @@ book quotes, so Izan can check against the physical book.
 from __future__ import annotations
 
 import json
+import re
 import random
 import sys
 from pathlib import Path
@@ -51,9 +52,10 @@ def build(chapter: int, random_count: int, seed: int) -> str:
     questions = read_json(folder / "bank.json")["questions"]
     answers = read_json(folder / "answers.json")["answers"]
     note_by_qid = {}
-    for item_id, a in answers.items():  # ch01-ex-b05 -> ch01-q105
-        section, number = item_id[-3], int(item_id[-2:])
-        note_by_qid[f"ch{chapter:02d}-q{(ord(section) - ord('a')) * 100 + number:03d}"] = a.get("check_note", "")
+    for item_id, a in answers.items():  # ch01-ex-b05 -> ch01-q105; ch08-ex-a04b (part ii) -> ch08-q004b
+        match = re.search(r"-ex-([a-z])(\d{2})([b-f]?)$", item_id)
+        section, number, part = match.group(1), int(match.group(2)), match.group(3)
+        note_by_qid[f"ch{chapter:02d}-q{(ord(section) - ord('a')) * 100 + number:03d}{part}"] = a.get("check_note", "")
 
     generated = [q for q in questions if q["source"] == "generated"]
     settled = {qid for qid, note in note_by_qid.items() if "by Izan" in note}  # Izan already decided these

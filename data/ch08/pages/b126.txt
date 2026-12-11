@@ -1,0 +1,10 @@
+## UNREADABLE (a heading at the top of the page is cut off in the scan; only the bottoms of its letters show)
+In a journey, the speed of a car varies. The distance [?ravelled] can be represented in a distance-time graph. It is a [?wo] dimensional drawing that shows how distance and speed [?hange] over time. In distance-time [?raph], distance is shown on y-axis and [?he] time on the horizontal, x-axis. We [?an] calculate the speed at any time [?rom] the slope of graph. Here is an [?xample] of distance-time graphs fig 8.8.
+The graph in fig 8.8 is a straight [?ne.] It shows that motion of the object is [?niform.] The speed at any point 'C' is:
+Speed = Distance / Time = Value of Point A / Value of Point B = 3m / 4sec
+[FIG] Fig. 8.8 A distance time graph showing uniform speed (Distance (m) on the y-axis, 1 to 7; Time (s) on the x-axis, 1 to 10; a straight line from the origin labelled Uniform speed; A at 3 on the distance axis, B at 4 on the time axis, C on the line where the lines from A and B meet)
+[?ot] all distance time graphs show straight lines. They may show following [?ituations] as well.
+[FIG] Fig. 8.9 Distance-time graphs showing different situations: For stationary body (a flat line); (For uniform motion) (a straight sloping line); (For non-uniform motion when speed increases) (a curve that gets steeper); (For non-uniform motion when speed decreases) (a curve that gets flatter). Axes: Distance, Time
+## [?ow] to read distance-time graph?
+[?et's] study the given example
+The distance-time graph shows the journey of a person from his home.

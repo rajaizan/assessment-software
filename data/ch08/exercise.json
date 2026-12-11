@@ -1,0 +1,326 @@
+{
+  "chapter": 8,
+  "source": "Copied from the chapter exercise in text.json",
+  "items": [
+    {
+      "id": "ch08-ex-a01",
+      "section": "A",
+      "number": 1,
+      "type": "mcq",
+      "text": "Which of the following graph shows that the traveler is coming back?",
+      "lead": "",
+      "options": [
+        "graph a",
+        "graph b",
+        "graph c",
+        "graph d"
+      ],
+      "question_page": 128,
+      "figure": "figures/ch08-mcq01.png"
+    },
+    {
+      "id": "ch08-ex-a02",
+      "section": "A",
+      "number": 2,
+      "type": "mcq",
+      "text": "Here are four sets of distance-time graphs. Pick out the graph showing the fastest speed to slowest.",
+      "lead": "",
+      "options": [
+        "graph a",
+        "graph b",
+        "graph c",
+        "graph d"
+      ],
+      "question_page": 129,
+      "figure": "figures/ch08-mcq02.png"
+    },
+    {
+      "id": "ch08-ex-a03",
+      "section": "A",
+      "number": 3,
+      "type": "mcq",
+      "text": "A family was driving in a car on a motorway from Lahore to Islamabad. The car stopped at a service point for refreshment from half of their journey. Pick out the most appropriate representation of the distance-time graph.",
+      "lead": "",
+      "options": [
+        "graph a",
+        "graph b",
+        "graph c",
+        "graph d"
+      ],
+      "question_page": 129,
+      "figure": "figures/ch08-mcq03.png"
+    },
+    {
+      "id": "ch08-ex-a04",
+      "section": "A",
+      "number": 4,
+      "type": "mcq",
+      "text": "Observe the picture of the balloon. The two forces are acting on the balloon. As a result the balloon moves. i. Label the two forces:",
+      "lead": "",
+      "options": [
+        "1 Reaction, 2 Action",
+        "1 Reaction, 2 Reaction",
+        "1 Action, 2 Action",
+        "1 Action, 2 Reaction"
+      ],
+      "question_page": 129,
+      "figure": "figures/ch08-mcq04.png"
+    },
+    {
+      "id": "ch08-ex-a04b",
+      "section": "A",
+      "number": 4,
+      "type": "mcq",
+      "text": "ii. The balloon moved because:",
+      "lead": "Observe the picture of the balloon. The two forces are acting on the balloon. As a result the balloon moves.",
+      "options": [
+        "The magnitude of the two forces was same.",
+        "The direction of the two forces was same.",
+        "The direction of the two forces was opposite.",
+        "The two forces were acting on different objects."
+      ],
+      "question_page": 130,
+      "figure": "figures/ch08-mcq04.png"
+    },
+    {
+      "id": "ch08-ex-a05",
+      "section": "A",
+      "number": 5,
+      "type": "mcq",
+      "text": "In a situation, action-reaction forces are acting on a body. However, the body does not move. The possible reason is:",
+      "lead": "",
+      "options": [
+        "both forces are weak.",
+        "one force prevents the body to move",
+        "both forces have equal momentum.",
+        "both forces cancel each other."
+      ],
+      "question_page": 130,
+      "figure": null
+    },
+    {
+      "id": "ch08-ex-a07",
+      "section": "A",
+      "number": 7,
+      "type": "mcq",
+      "text": "SI unit of force is:",
+      "lead": "",
+      "options": [
+        "meter",
+        "kilomete",
+        "newton",
+        "meter/second"
+      ],
+      "question_page": 130,
+      "figure": null
+    },
+    {
+      "id": "ch08-ex-a08",
+      "section": "A",
+      "number": 8,
+      "type": "mcq",
+      "text": "SI unit of speed is:",
+      "lead": "",
+      "options": [
+        "meter",
+        "kilometer",
+        "newton",
+        "meter/second"
+      ],
+      "question_page": 130,
+      "figure": null
+    },
+    {
+      "id": "ch08-ex-a09",
+      "section": "A",
+      "number": 9,
+      "type": "mcq",
+      "text": "If an object moves along a straight line, the distance travelled can be represented by:",
+      "lead": "",
+      "options": [
+        "velocity-time graph",
+        "distance-time graph",
+        "distance-velocity graph",
+        "speed-time graph"
+      ],
+      "question_page": 130,
+      "figure": null
+    },
+    {
+      "id": "ch08-ex-b01",
+      "section": "B",
+      "number": 1,
+      "type": "short",
+      "text": "What is a force? Give its units.",
+      "lead": "",
+      "options": [],
+      "question_page": 130,
+      "figure": null
+    },
+    {
+      "id": "ch08-ex-b02",
+      "section": "B",
+      "number": 2,
+      "type": "short",
+      "text": "What functions a force can perform?",
+      "lead": "",
+      "options": [],
+      "question_page": 130,
+      "figure": null
+    },
+    {
+      "id": "ch08-ex-b03",
+      "section": "B",
+      "number": 3,
+      "type": "short",
+      "text": "A. What is motion. B. What are the components of motion?",
+      "lead": "",
+      "options": [],
+      "question_page": 130,
+      "figure": null
+    },
+    {
+      "id": "ch08-ex-b04",
+      "section": "B",
+      "number": 4,
+      "type": "short",
+      "text": "What is distance?",
+      "lead": "",
+      "options": [],
+      "question_page": 130,
+      "figure": null
+    },
+    {
+      "id": "ch08-ex-b05",
+      "section": "B",
+      "number": 5,
+      "type": "short",
+      "text": "Ahmad walks up to 0.725 km in 0.6 hours. What is his speed in km/h?",
+      "lead": "",
+      "options": [],
+      "question_page": 130,
+      "figure": null
+    },
+    {
+      "id": "ch08-ex-b06",
+      "section": "B",
+      "number": 6,
+      "type": "short",
+      "text": "An aircraft covers a distance at a speed of 80 km/h in 5.2 hours. How much distance it covered?",
+      "lead": "",
+      "options": [],
+      "question_page": 130,
+      "figure": null
+    },
+    {
+      "id": "ch08-ex-b07",
+      "section": "B",
+      "number": 7,
+      "type": "short",
+      "text": "Two busses cover the distance of 54km with a time difference of 10 minutes. Calculate the speed of the busses.",
+      "lead": "",
+      "options": [],
+      "question_page": 130,
+      "figure": null
+    },
+    {
+      "id": "ch08-ex-b08",
+      "section": "B",
+      "number": 8,
+      "type": "short",
+      "text": "A train moves at a speed of 220 km/h. How much distance will it cover in 2 hours?",
+      "lead": "",
+      "options": [],
+      "question_page": 130,
+      "figure": null
+    },
+    {
+      "id": "ch08-ex-b09",
+      "section": "B",
+      "number": 9,
+      "type": "short",
+      "text": "What does a distance time graph tell us?",
+      "lead": "",
+      "options": [],
+      "question_page": 130,
+      "figure": null
+    },
+    {
+      "id": "ch08-ex-b10",
+      "section": "B",
+      "number": 10,
+      "type": "short",
+      "text": "Define average speed.",
+      "lead": "",
+      "options": [],
+      "question_page": 131,
+      "figure": null
+    },
+    {
+      "id": "ch08-ex-b11",
+      "section": "B",
+      "number": 11,
+      "type": "short",
+      "text": "A cyclist travels at 10 km/hr for 1.5 hours and then at 12 km/hr for 1.3 hours. Calculates his average speed.",
+      "lead": "",
+      "options": [],
+      "question_page": 131,
+      "figure": null
+    },
+    {
+      "id": "ch08-ex-b12",
+      "section": "B",
+      "number": 12,
+      "type": "short",
+      "text": "Differentiate between the contact and non-contact forces.",
+      "lead": "",
+      "options": [],
+      "question_page": 131,
+      "figure": null
+    },
+    {
+      "id": "ch08-ex-c01",
+      "section": "C",
+      "number": 1,
+      "type": "long",
+      "text": "Describe the effects of force on changing the speed and direction of motion with time.",
+      "lead": "",
+      "options": [],
+      "question_page": 131,
+      "figure": null
+    },
+    {
+      "id": "ch08-ex-c02",
+      "section": "C",
+      "number": 2,
+      "type": "long",
+      "text": "Formulate the relationship between speed, distance and time.",
+      "lead": "",
+      "options": [],
+      "question_page": 131,
+      "figure": null
+    },
+    {
+      "id": "ch08-ex-c03",
+      "section": "C",
+      "number": 3,
+      "type": "long",
+      "text": "Describe that forces always work in action and reaction pairs.",
+      "lead": "",
+      "options": [],
+      "question_page": 131,
+      "figure": null
+    },
+    {
+      "id": "ch08-ex-c04",
+      "section": "C",
+      "number": 4,
+      "type": "long",
+      "text": "Explain action and reaction pair of force using an example.",
+      "lead": "",
+      "options": [],
+      "question_page": 131,
+      "figure": null
+    }
+  ]
+}

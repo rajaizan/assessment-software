@@ -1,0 +1,8 @@
+{
+  "figures": [
+    {"file": "figures/ch08-mcq01.png", "pdf_page": 131, "box": [40, 1300, 1100, 1515], "item": "ch08-ex-a01"},
+    {"file": "figures/ch08-mcq02.png", "pdf_page": 132, "box": [70, 110, 1100, 700], "item": "ch08-ex-a02"},
+    {"file": "figures/ch08-mcq03.png", "pdf_page": 132, "box": [70, 865, 1100, 1085], "item": "ch08-ex-a03"},
+    {"file": "figures/ch08-mcq04.png", "pdf_page": 132, "box": [60, 1165, 1100, 1550], "item": "ch08-ex-a04"}
+  ]
+}

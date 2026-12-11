@@ -1,0 +1,18 @@
+# Chapter 8 – Force and Motion – SLOs (book page 118)
+# Typed by Claude from the book page image (data/pages/p121.png), exactly as printed, one per line,
+# and from the client's coded SLO list (docs/client-slo-list.md) for the code and level.
+# Each line: number and a full stop, then the statement, then | client code | cognitive level.
+# Codes and levels come from the client's coded SLO list (the book prints none).
+# Here each book SLO has its own code (S-07-B-46 ... S-07-B-53), in the same order; matched by meaning.
+# The book's wording is kept (book: "speed, distance and time" and "(equal in magnitude and opposite
+# in direction)"; client: "speed, distance, & time" and "(equal in magnitude, opposite in direction)").
+# Lines starting with # are ignored.
+
+1. Describe the effect of force on changing the speed and direction of motion with time. | S-07-B-46 | Knowledge
+2. Define and state the SI unit of force. | S-07-B-47 | Knowledge
+3. Formulate the relationship between speed, distance and time. | S-07-B-48 | Understanding
+4. State the SI (System International) unit of speed. | S-07-B-49 | Knowledge
+5. Calculate average speed. | S-07-B-50 | Application
+6. Interpret a distance-time graph. | S-07-B-51 | Understanding
+7. Give examples of contact forces and non-contact forces. | S-07-B-52 | Understanding
+8. Demonstrate that forces always work in action and reaction pairs (equal in magnitude and opposite in direction). | S-07-B-53 | Analyze

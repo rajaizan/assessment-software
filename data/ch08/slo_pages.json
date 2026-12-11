@@ -1,0 +1,20 @@
+{
+  "chapter": 8,
+  "status": "confirmed",
+  "notes": [
+    "Printed book pages that teach each SLO. Made by Claude from the transcripts and checked against the page images (2026-12-10).",
+    "A question's source page must be in its SLO's list. Pages may appear under more than one SLO.",
+    "Page 128 holds the Key Points; exercise pages 128-131 are never a question source.",
+    "The SI unit of speed is cut off at the right edge of page 124 ('is m…'); the Key Points on page 128 state it in full (m/s)."
+  ],
+  "pages": {
+    "ch08-slo01": {"pages": [119, 120, 121, 122, 128], "why": "force is the cause of motion, push or pull (p. 119); 8.1.2 effects of force: change in speed or direction, Table 8.1 (moving, stopping, p. 120; speeding up, slowing down, changing direction, shape and size, Independent Activity 1, pp. 121-122); key point force = push or pull"},
+    "ch08-slo02": {"pages": [119, 120, 128], "why": "force is a push or pull; 8.1.1 SI unit newton, one newton definition, F = ma (p. 119); newton meter / spring balance (p. 120); key point SI unit newton (N)"},
+    "ch08-slo03": {"pages": [124, 125, 126, 127, 128], "why": "8.2 distance, time interval, speed = ratio of distance over time, Fig. 8.7 formulas (p. 124); Table 8.2 units, average speed formula, Activity 2 Distance = Speed x Time (p. 125); speed from a graph, speed = distance / time (pp. 126-127); key point"},
+    "ch08-slo04": {"pages": [124, 125, 128], "why": "The SI unit of speed is m… (cut, p. 124); Table 8.2 metre and second SI units (p. 125); key point: the SI unit of speed is m/s"},
+    "ch08-slo05": {"pages": [124, 125], "why": "speed formulas Fig. 8.7 (p. 124); average speed definition and formula, Independent Activity 2 (Akram, 66 km/h, p. 125)"},
+    "ch08-slo06": {"pages": [126, 127, 128], "why": "distance-time graph, slope gives speed, Fig. 8.8 uniform speed, Fig. 8.9 stationary / uniform / non-uniform (p. 126); how to read a distance-time graph, Independent Activity 4 (p. 127); key point"},
+    "ch08-slo07": {"pages": [122, 123, 128], "why": "8.1.3 types of force: contact forces (frictional, muscular, mechanical, Fig. 8.3), non-contact forces (gravitational, electrostatic, magnetic, p. 122); Fig. 8.4 (p. 123); key points"},
+    "ch08-slo08": {"pages": [123, 124, 128], "why": "8.1.4 action-reaction pair: two forces equal in magnitude, opposite in direction; book on a table, weight and normal force, Fig. 8.5 (p. 123); walking, Fig. 8.6 (p. 124); key point every reactive force has a reaction"}
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "chapter": 8,
+  "status": "approved",
+  "note": "Made by Claude from the chapter text; checked by Claude against the page images, 2026-12-10. First code = main code (sets the level). pages = book pages that teach it. MCQ 4 part ii ('The balloon moved because:', top of p. 130) is not in exercise.json: its question line is cut off in the scan and the item has two parts (see answers.json note).",
+  "items": {
+    "ch08-ex-a01": {
+      "slo_ids": [
+        "S-07-B-51"
+      ],
+      "pages": [
+        126,
+        127
+      ],
+      "reason": "Interpret a distance-time graph: which graph shows the traveller coming back.",
+      "answer_risk": "The chapter never says that a line going down shows coming back."
+    },
+    "ch08-ex-a02": {
+      "slo_ids": [
+        "S-07-B-51",
+        "S-07-B-48"
+      ],
+      "pages": [
+        126
+      ],
+      "reason": "Speed from a distance-time graph: speed = distance / time (Fig. 8.8)."
+    },
+    "ch08-ex-a03": {
+      "slo_ids": [
+        "S-07-B-51"
+      ],
+      "pages": [
+        126,
+        127
+      ],
+      "reason": "Distance-time graph of a journey with a stop: a stationary body gives a flat line (Fig. 8.9)."
+    },
+    "ch08-ex-a04": {
+      "slo_ids": [
+        "S-07-B-53"
+      ],
+      "pages": [
+        123,
+        124
+      ],
+      "reason": "Action and reaction forces (book on a table, walking); the balloon is not in the chapter.",
+      "answer_risk": "The chapter never labels the forces on a balloon."
+    },
+    "ch08-ex-a04b": {
+      "slo_ids": [
+        "S-07-B-53"
+      ],
+      "pages": [
+        123,
+        124
+      ],
+      "reason": "Action and reaction forces: why the balloon moves (part ii of MCQ 4).",
+      "answer_risk": "The chapter never says that action and reaction act on different objects."
+    },
+    "ch08-ex-a05": {
+      "slo_ids": [
+        "S-07-B-53"
+      ],
+      "pages": [
+        123
+      ],
+      "reason": "Action-reaction forces on a body at rest: equal and opposite, they cancel each other's effect."
+    },
+    "ch08-ex-a07": {
+      "slo_ids": [
+        "S-07-B-47"
+      ],
+      "pages": [
+        119,
+        128
+      ],
+      "reason": "SI unit of force: newton (N)."
+    },
+    "ch08-ex-a08": {
+      "slo_ids": [
+        "S-07-B-49"
+      ],
+      "pages": [
+        128
+      ],
+      "reason": "SI unit of speed: m/s (key point)."
+    },
+    "ch08-ex-a09": {
+      "slo_ids": [
+        "S-07-B-51"
+      ],
+      "pages": [
+        126,
+        128
+      ],
+      "reason": "The distance of a moving object can be represented by a distance-time graph."
+    },
+    "ch08-ex-b01": {
+      "slo_ids": [
+        "S-07-B-47"
+      ],
+      "pages": [
+        119,
+        128
+      ],
+      "reason": "Force is a push or pull; SI unit newton (N), 1 N = 1 kg m/s^2."
+    },
+    "ch08-ex-b02": {
+      "slo_ids": [
+        "S-07-B-46"
+      ],
+      "pages": [
+        119,
+        120,
+        121
+      ],
+      "reason": "Effects of force (Table 8.1): move, stop, change speed, change direction, change shape and size."
+    },
+    "ch08-ex-b03": {
+      "slo_ids": [
+        "S-07-B-48"
+      ],
+      "pages": [
+        124,
+        128
+      ],
+      "reason": "Motion is a change in position over time; measured in three aspects: distance, speed and time."
+    },
+    "ch08-ex-b04": {
+      "slo_ids": [
+        "S-07-B-48"
+      ],
+      "pages": [
+        124,
+        128
+      ],
+      "reason": "Distance is the length of path between initial and final position."
+    },
+    "ch08-ex-b05": {
+      "slo_ids": [
+        "S-07-B-48"
+      ],
+      "pages": [
+        124
+      ],
+      "reason": "Speed = Distance / Time (Fig. 8.7)."
+    },
+    "ch08-ex-b06": {
+      "slo_ids": [
+        "S-07-B-48"
+      ],
+      "pages": [
+        124,
+        125
+      ],
+      "reason": "Distance = Speed x Time (Fig. 8.7, Activity 2)."
+    },
+    "ch08-ex-b07": {
+      "slo_ids": [
+        "S-07-B-48"
+      ],
+      "pages": [
+        124,
+        128
+      ],
+      "reason": "Speed = Distance / Time (Fig. 8.7)."
+    },
+    "ch08-ex-b08": {
+      "slo_ids": [
+        "S-07-B-48"
+      ],
+      "pages": [
+        124,
+        125
+      ],
+      "reason": "Distance = Speed x Time (Fig. 8.7, Activity 2)."
+    },
+    "ch08-ex-b09": {
+      "slo_ids": [
+        "S-07-B-51"
+      ],
+      "pages": [
+        126,
+        128
+      ],
+      "reason": "A distance-time graph shows how distance changes over time; speed from its slope; stationary, uniform and non-uniform motion."
+    },
+    "ch08-ex-b10": {
+      "slo_ids": [
+        "S-07-B-50"
+      ],
+      "pages": [
+        125
+      ],
+      "reason": "Average speed = total distance / total time."
+    },
+    "ch08-ex-b11": {
+      "slo_ids": [
+        "S-07-B-50"
+      ],
+      "pages": [
+        125
+      ],
+      "reason": "Average speed by the book's method (Independent Activity 2)."
+    },
+    "ch08-ex-b12": {
+      "slo_ids": [
+        "S-07-B-52"
+      ],
+      "pages": [
+        122,
+        128
+      ],
+      "reason": "Contact forces (frictional, muscular, mechanical) and non-contact forces (gravitational, electrostatic, magnetic)."
+    },
+    "ch08-ex-c01": {
+      "slo_ids": [
+        "S-07-B-46"
+      ],
+      "pages": [
+        120,
+        121
+      ],
+      "reason": "8.1.2 Effects of force and Table 8.1 (the question repeats book SLO 1)."
+    },
+    "ch08-ex-c02": {
+      "slo_ids": [
+        "S-07-B-48"
+      ],
+      "pages": [
+        124,
+        125
+      ],
+      "reason": "Speed = Distance / Time, Distance = Speed x Time, Time = Distance / Speed (Fig. 8.7) (the question repeats book SLO 3)."
+    },
+    "ch08-ex-c03": {
+      "slo_ids": [
+        "S-07-B-53"
+      ],
+      "pages": [
+        123,
+        124
+      ],
+      "reason": "8.1.4 action-reaction pair: equal in magnitude, opposite in direction; book on a table; walking."
+    },
+    "ch08-ex-c04": {
+      "slo_ids": [
+        "S-07-B-53"
+      ],
+      "pages": [
+        123,
+        124
+      ],
+      "reason": "Example of an action-reaction pair: book on a table (weight and normal force) or walking."
+    }
+  }
+}

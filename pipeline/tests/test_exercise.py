@@ -83,3 +83,23 @@ def test_chapter_1_short_5_has_its_picture():
 def test_a_number_the_book_skips_is_kept():
     # Ch2 section B prints 4 then 6: item ids follow the printed numbers
     assert parse_item("6. How do they coordinate?", "short", 5) == (6, "How do they coordinate?", [])
+
+
+def test_question_in_parts_gives_one_item_per_part():
+    # Ch8 MCQ 4: "4. Observe the picture… i. Label the two forces: a…d" then "ii. The balloon moved because: a…d"
+    blocks = [block("A Choose the correct option.", "heading"),
+              block("4. Observe the balloon. i. Label the two forces: a. w b. x c. y d. z"),
+              block("ii. The balloon moved because: a. p b. q c. r d. s"),
+              block("5. Which? a. w b. x c. y d. z")]
+    items = extract(8, blocks).items
+    assert [i.id for i in items] == ["ch08-ex-a04", "ch08-ex-a04b", "ch08-ex-a05"]
+    part = items[1]
+    assert (part.number, part.text, part.lead, part.options) == (
+        4, "ii. The balloon moved because:", "Observe the balloon.", ["p", "q", "r", "s"])
+
+
+def test_part_without_a_part_i_above_stops():
+    blocks = [block("A Choose the correct option.", "heading"), block("1. Which? a. w b. x c. y d. z"),
+              block("ii. Why? a. p b. q c. r d. s")]
+    with pytest.raises(SystemExit):
+        extract(8, blocks)

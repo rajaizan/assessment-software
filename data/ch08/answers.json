@@ -1,0 +1,459 @@
+{
+  "chapter": 8,
+  "note": "Answers to the exercise, written by Claude only from the chapter text and checked by Claude against the page images, 2026-12-10. Each source = printed page + exact words. not_in_book = the chapter never states the answer; checked online (ADR 0008). needs_izan = the scan or the book does not settle it; Izan decides. MCQ 4 part ii ('The balloon moved because:', p. 130) is not an exercise item yet: its question line is cut off in the scan and question 4 has two parts with their own options (decision pending).",
+  "answers": {
+    "ch08-ex-a01": {
+      "answer": "graph d",
+      "answer_sources": [
+        {
+          "page": 126,
+          "excerpt": "The distance-time graph shows the journey of a person from his home."
+        },
+        {
+          "page": 128,
+          "excerpt": "The distance of a moving object can be represented by a distance-time graph."
+        }
+      ],
+      "not_in_book": {
+        "note": "The chapter never says what a distance-time graph looks like when the traveller comes back. Its own example graph (p. 127) falls at the end of the journey but the text does not explain it. A line that slopes downwards shows the distance from the start getting smaller, i.e. the traveller is coming back towards the start.",
+        "sources": [
+          {
+            "title": "Save My Exams: Distance-Time Graphs (AQA GCSE Physics)",
+            "url": "https://www.savemyexams.com/gcse/physics/aqa/18/revision-notes/5-forces/5-6-describing-motion/5-6-8-distance-time-graphs/"
+          },
+          {
+            "title": "Oak National Academy: Interpreting distance-time graphs",
+            "url": "https://www.thenational.academy/teachers/lessons/interpreting-distance-time-graphs"
+          }
+        ]
+      },
+      "check_note": "Answer not stated in the chapter; checked online (ADR 0008). Graph d is the only graph whose distance goes down with time. The options are pictures (graphs a-d) in the book; they are written 'graph a' ... 'graph d' and the picture is shown with the question (figures/ch08-mcq01.png)."
+    },
+    "ch08-ex-a02": {
+      "answer": "graph a",
+      "answer_sources": [
+        {
+          "page": 126,
+          "excerpt": "Speed = Distance / Time = Value of Point A / Value of Point B = 3m / 4sec"
+        },
+        {
+          "page": 124,
+          "excerpt": "Speed is how fast or slow an object is moving."
+        }
+      ],
+      "check_note": "Checked by Claude against the page image (p. 129), 2026-12-10. With the book's method speed = distance / time read from each graph: a. 20 m in about 4 s = about 5 m/s; c. 18 m in about 6.5 s = about 2.8 m/s; b. 17 m in about 8.2 s = about 2.1 m/s; d. 10 m in 9 s = about 1.1 m/s. Fastest to slowest: a, c, b, d. The question asks for an order but the options are single graphs; the fastest graph (a) is kept as the answer. The options are pictures; written 'graph a' ... 'graph d' (figures/ch08-mcq02.png)."
+    },
+    "ch08-ex-a03": {
+      "answer": "graph c",
+      "answer_sources": [
+        {
+          "page": 126,
+          "excerpt": "Fig. 8.9 Distance-time graphs showing different situations: For stationary body"
+        },
+        {
+          "page": 127,
+          "excerpt": "To find the distance traveled at a selected time, read from the vertical axis at the given time."
+        }
+      ],
+      "check_note": "Checked by Claude against the page image (p. 129), 2026-12-10. The car stops (flat line, Fig. 8.9 stationary body) at half of the journey: graph c has its flat part at half of the final distance; graph a stops at about three quarters; b and d come back. The options are pictures; written 'graph a' ... 'graph d' (figures/ch08-mcq03.png)."
+    },
+    "ch08-ex-a04": {
+      "answer": "1 Reaction, 2 Action",
+      "answer_sources": [
+        {
+          "page": 124,
+          "excerpt": "While walking, our feet press the ground backward. It is the action force that acts on the ground. As a result, the ground pushes you forward."
+        }
+      ],
+      "not_in_book": {
+        "note": "The chapter does not mention a balloon. Its walking example (p. 124) calls the push of the feet on the ground the action and the push of the ground on the feet the reaction. NASA's balloon activity calls the escaping air the action and the movement of the balloon the reaction.",
+        "sources": [
+          {
+            "title": "NASA Glenn Research Center: Balloon propulsion activity",
+            "url": "https://www.grc.nasa.gov/www/K-12/rocket/BottleRocket/Shari/propulsion_act.htm"
+          },
+          {
+            "title": "Purdue University: SMAP Balloon Rockets",
+            "url": "https://science.purdue.edu/K12/docs/SMAP-Balloon-Rockets.pdf"
+          }
+        ]
+      },
+      "check_note": "Answer not stated in the chapter; checked online (ADR 0008). (2) Air goes down = the push on the air = action; (1) Balloon goes up = reaction (like the book's walking example, p. 124). Only part i of question 4 is here; part ii is cut off in the scan."
+    },
+    "ch08-ex-a05": {
+      "answer": "both forces cancel each other.",
+      "answer_sources": [
+        {
+          "page": 123,
+          "excerpt": "The object at rest experiences two forces that are equal in amount (magnitude) but in opposite direction."
+        },
+        {
+          "page": 123,
+          "excerpt": "same magnitude, the two forces cancel each other's effect."
+        }
+      ],
+      "check_note": "Checked by Claude against the page image, 2026-12-10. This is the book's own explanation (p. 123)."
+    },
+    "ch08-ex-a07": {
+      "answer": "newton",
+      "answer_sources": [
+        {
+          "page": 119,
+          "excerpt": "It is measured in newton in SI"
+        },
+        {
+          "page": 128,
+          "excerpt": "The SI unit recognized for measurement of force is newton (N)."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-10."
+    },
+    "ch08-ex-a08": {
+      "answer": "meter/second",
+      "answer_sources": [
+        {
+          "page": 128,
+          "excerpt": "Speed is measured as the ratio between the distance and time and the SI unit of speed is m/s."
+        }
+      ],
+      "check_note": "Checked by Claude against the page image, 2026-12-10. On p. 124 the unit is cut at the right edge ('is m…'); the key point on p. 128 gives m/s."
+    },
+    "ch08-ex-a09": {
+      "answer": "distance-time graph",
+      "answer_sources": [
+        {
+          "page": 128,
+          "excerpt": "The distance of a moving object can be represented by a distance-time graph."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-10."
+    },
+    "ch08-ex-b01": {
+      "answer": "Force is a push or pull acting on an object. Its SI unit is newton (N). 1 N = 1 kg m/s^2: one newton is the force that moves an object with mass of 1 kilogram through a distance of 1 meter in 1 second square.",
+      "answer_sources": [
+        {
+          "page": 119,
+          "excerpt": "Force is a push or pull acting on an object."
+        },
+        {
+          "page": 128,
+          "excerpt": "The SI unit recognized for measurement of force is newton (N)."
+        },
+        {
+          "page": 119,
+          "excerpt": "One newton is the force that moves an object with mass of 1 kilogram through a distance of 1 meter in 1 second square."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-10."
+    },
+    "ch08-ex-b02": {
+      "answer": "A force can move a stationary object, stop a moving object, change the speed of an object that is in motion (speed it up or slow it down), change the direction of motion of an object, and change the shape and size of an object.",
+      "answer_sources": [
+        {
+          "page": 120,
+          "excerpt": "When a stationary object is pushed, the object moves."
+        },
+        {
+          "page": 120,
+          "excerpt": "When force is applied in the opposite direction, the object will stop moving."
+        },
+        {
+          "page": 121,
+          "excerpt": "Force from the opposite direction slows down an object. Force from the same direction speeds up an object."
+        },
+        {
+          "page": 121,
+          "excerpt": "Force from the side changes the direction of motion of an object."
+        },
+        {
+          "page": 121,
+          "excerpt": "Force can change the shape and size of an object."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-10."
+    },
+    "ch08-ex-b03": {
+      "answer": "A. Motion is a change in position of an object over time. B. Motion is measured in three aspects: distance, speed and time.",
+      "answer_sources": [
+        {
+          "page": 128,
+          "excerpt": "Motion is a change in position of an object over time."
+        },
+        {
+          "page": 124,
+          "excerpt": "It is measured in three aspects i.e. distance, speed and time."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-10."
+    },
+    "ch08-ex-b04": {
+      "answer": "Distance is the length of path between initial and final position. It is represented by 'd'.",
+      "answer_sources": [
+        {
+          "page": 124,
+          "excerpt": "Distance is the length of path between initial and final position. It is represented by 'd'."
+        },
+        {
+          "page": 128,
+          "excerpt": "Distance is defined as the path length between two positions."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-10."
+    },
+    "ch08-ex-b05": {
+      "answer": "Speed = Distance / Time = 0.725 km / 0.6 h = 1.2 km/h (about).",
+      "answer_sources": [
+        {
+          "page": 124,
+          "excerpt": "(a) Speed = Distance / Time"
+        }
+      ],
+      "check_note": "Checked by Claude, 2026-12-10: 0.725 / 0.6 = 1.2083 km/h, about 1.2 km/h."
+    },
+    "ch08-ex-b06": {
+      "answer": "Distance = Speed × Time = 80 km/h × 5.2 h = 416 km.",
+      "answer_sources": [
+        {
+          "page": 124,
+          "excerpt": "(b) Distance = Speed × Time"
+        },
+        {
+          "page": 125,
+          "excerpt": "So, in 2 hours, distance covered = 2 × 60km = 120 km"
+        }
+      ],
+      "check_note": "Checked by Claude, 2026-12-10: 80 × 5.2 = 416."
+    },
+    "ch08-ex-b07": {
+      "answer": "Speed = Distance / Time. Each of the busses covers 54 km in 10 minutes. Speed = 54 km / 10 minutes = 5.4 km in each minute. In m/s: 54 km = 54000 m and 10 minutes = 600 s, so speed = 54000 m / 600 s = 90 m/s. Both busses have a speed of 90 m/s.",
+      "answer_sources": [
+        {
+          "page": 124,
+          "excerpt": "(a) Speed = Distance / Time"
+        },
+        {
+          "page": 128,
+          "excerpt": "Speed is measured as the ratio between the distance and time and the SI unit of speed is m/s."
+        }
+      ],
+      "check_note": "Izan (2026-12-11): the 10 minutes is the time of each of the busses for the 54 km. Speed worked out with the book's formula (p. 124) and SI unit (p. 128)."
+    },
+    "ch08-ex-b08": {
+      "answer": "Distance = Speed × Time = 220 km/h × 2 h = 440 km.",
+      "answer_sources": [
+        {
+          "page": 124,
+          "excerpt": "(b) Distance = Speed × Time"
+        },
+        {
+          "page": 125,
+          "excerpt": "So, in 2 hours, distance covered = 2 × 60km = 120 km"
+        }
+      ],
+      "check_note": "Checked by Claude, 2026-12-10: 220 × 2 = 440."
+    },
+    "ch08-ex-b09": {
+      "answer": "A distance-time graph shows how the distance of a moving object changes over time. Distance is shown on the y-axis and time on the x-axis. The speed can be found from the slope of the graph. A flat line shows a stationary body, a straight sloping line shows uniform motion, and a curve shows non-uniform motion.",
+      "answer_sources": [
+        {
+          "page": 126,
+          "excerpt": "dimensional drawing that shows how distance and speed"
+        },
+        {
+          "page": 126,
+          "excerpt": "distance is shown on y-axis and"
+        },
+        {
+          "page": 126,
+          "excerpt": "the slope of graph."
+        },
+        {
+          "page": 128,
+          "excerpt": "The distance of a moving object can be represented by a distance-time graph."
+        },
+        {
+          "page": 126,
+          "excerpt": "Fig. 8.9 Distance-time graphs showing different situations: For stationary body"
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-10."
+    },
+    "ch08-ex-b10": {
+      "answer": "The average speed of a body is the ratio of total distance covered by a body in a specific time. Average speed = Total distance (d) / Total time (t).",
+      "answer_sources": [
+        {
+          "page": 125,
+          "excerpt": "The average speed of a body is the ratio of total distance covered by a"
+        },
+        {
+          "page": 125,
+          "excerpt": "Average speed = Total distance (d) / Total time (t)"
+        }
+      ],
+      "check_note": "Checked by Claude against the page image, 2026-12-10. The word 'body' at the start of the second line (p. 125) is cut at the left edge ('…dy'); it is certain from the line."
+    },
+    "ch08-ex-b11": {
+      "answer": "Distance = Speed × Time. In 1.5 hours, distance covered = 1.5 × 10 km = 15 km. In the next 1.3 hours, distance covered = 1.3 × 12 km = 15.6 km. Total distance covered = 15 km + 15.6 km = 30.6 km. Total time = 1.5 h + 1.3 h = 2.8 h. Avg. Speed = Total distance / Total time = 30.6 / 2.8 = 10.9 km/h (about).",
+      "answer_sources": [
+        {
+          "page": 125,
+          "excerpt": "Distance = Speed × Time"
+        },
+        {
+          "page": 125,
+          "excerpt": "Avg. Speed = Total distance (s) / Total time (t)"
+        },
+        {
+          "page": 125,
+          "excerpt": "So, the average speed of Akram was 66 km/h."
+        }
+      ],
+      "check_note": "Checked by Claude, 2026-12-10, with the method of Independent Activity 2 (p. 125): 15 + 15.6 = 30.6 km; 30.6 / 2.8 = 10.93 km/h, about 10.9 km/h."
+    },
+    "ch08-ex-b12": {
+      "answer": "Contact forces act between two objects that are physically touching each other, for example frictional force, muscular force and mechanical force. Non-contact forces act on objects without physical contact (from a distance), for example gravitational force, electrostatic force and magnetic force.",
+      "answer_sources": [
+        {
+          "page": 128,
+          "excerpt": "Contact forces are forces that act between two objects that are physically touching each other."
+        },
+        {
+          "page": 122,
+          "excerpt": "of contact forces are frictional force, muscular force"
+        },
+        {
+          "page": 128,
+          "excerpt": "Some forces can act on objects without physical contact. These are called non-contact forces."
+        },
+        {
+          "page": 122,
+          "excerpt": "forces include gravitational force, electrostatic force, and magnetic"
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-10."
+    },
+    "ch08-ex-c01": {
+      "answer": "Force affects the state of motion of an object; motion can be described as a change in speed or a change in direction. When a stationary object is pushed, the object moves. When force is applied in the opposite direction, a moving object will stop moving. Force from the opposite direction slows down an object, and force from the same direction speeds up an object. Force from the side changes the direction of motion of an object. Force can also change the shape and size of an object.",
+      "answer_sources": [
+        {
+          "page": 120,
+          "excerpt": "Typically, motion can either be described as change in speed, or change"
+        },
+        {
+          "page": 120,
+          "excerpt": "When a stationary object is pushed, the object moves."
+        },
+        {
+          "page": 120,
+          "excerpt": "When force is applied in the opposite direction, the object will stop moving."
+        },
+        {
+          "page": 121,
+          "excerpt": "Force from the opposite direction slows down an object. Force from the same direction speeds up an object."
+        },
+        {
+          "page": 121,
+          "excerpt": "Force from the side changes the direction of motion of an object."
+        },
+        {
+          "page": 121,
+          "excerpt": "Force can change the shape and size of an object."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-10."
+    },
+    "ch08-ex-c02": {
+      "answer": "Speed is the ratio of the distance travelled (d) to the time taken (t): Speed = Distance / Time. From this, Distance = Speed × Time and Time = Distance / Speed. For a journey, Average speed = Total distance / Total time. Example: Akram drove for 2 hours at 60 km/h and 3 hours at 70 km/h; total distance = 120 km + 210 km = 330 km, total time = 5 h, average speed = 330 / 5 = 66 km/h. The SI unit of speed is m/s.",
+      "answer_sources": [
+        {
+          "page": 124,
+          "excerpt": "The unit shows that speed is the ratio of the distance travelled (d)"
+        },
+        {
+          "page": 124,
+          "excerpt": "(a) Speed = Distance / Time (b) Distance = Speed × Time (c) Time = Distance / Speed"
+        },
+        {
+          "page": 125,
+          "excerpt": "Average speed = Total distance (d) / Total time (t)"
+        },
+        {
+          "page": 125,
+          "excerpt": "Total distance covered = 120km + 210km = 330 km"
+        },
+        {
+          "page": 125,
+          "excerpt": "Avg. Speed = 330 / 5 = 66 km/h"
+        },
+        {
+          "page": 128,
+          "excerpt": "the SI unit of speed is m/s."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-10."
+    },
+    "ch08-ex-c03": {
+      "answer": "An object at rest experiences two forces that are equal in amount (magnitude) but in opposite direction. These are called action-reaction forces. A book lying on a table experiences its weight, a gravitational force that pulls it downward (action force). It is countered by a reaction force called normal force, which holds the book and prevents it from falling down. While walking, our feet press the ground backward (action force) and the ground pushes us forward (reaction force). Every force has a reaction.",
+      "answer_sources": [
+        {
+          "page": 123,
+          "excerpt": "The object at rest experiences two forces that are equal in amount (magnitude) but in opposite direction."
+        },
+        {
+          "page": 123,
+          "excerpt": "It experiences gravitational force known as its weight that pulls it downward. It is action force in this case which is countered by a reaction force called normal force."
+        },
+        {
+          "page": 123,
+          "excerpt": "The normal force holds the book and prevents it from falling down."
+        },
+        {
+          "page": 124,
+          "excerpt": "While walking, our feet press the ground backward. It is the action force that acts on the ground. As a result, the ground pushes you forward."
+        },
+        {
+          "page": 128,
+          "excerpt": "Every reactive force has a reaction."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-10."
+    },
+    "ch08-ex-c04": {
+      "answer": "Action and reaction forces are two forces equal in magnitude but opposite in direction. Example (walking): while walking, our feet press the ground backward; this is the action force that acts on the ground. As a result, the ground pushes you forward; the push force of the ground is the reaction force on your feet that helps you to walk forward. Another example is a book on a table: its weight pulls it downward (action) and the normal force holds it up (reaction).",
+      "answer_sources": [
+        {
+          "page": 124,
+          "excerpt": "While walking, our feet press the ground backward. It is the action force that acts on the ground. As a result, the ground pushes you forward. The push force of the ground is the reaction force on your feet that helps you to walk forward."
+        },
+        {
+          "page": 123,
+          "excerpt": "It experiences gravitational force known as its weight that pulls it downward. It is action force in this case which is countered by a reaction force called normal force."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-10."
+    },
+    "ch08-ex-a04b": {
+      "answer": "The two forces were acting on different objects.",
+      "answer_sources": [
+        {
+          "page": 124,
+          "excerpt": "While walking, our feet press the ground backward. It is the action force that acts on the ground. As a result, the ground pushes you forward."
+        }
+      ],
+      "not_in_book": {
+        "note": "The chapter does not say why the balloon moves. Action and reaction forces act on different objects (the air pushed out, and the balloon), so they do not cancel and the balloon moves; the book's walking example (p. 124) shows the same: the action acts on the ground and the reaction pushes you forward.",
+        "sources": [
+          {
+            "title": "OpenStax University Physics: Newton's Third Law",
+            "url": "https://openstax.org/books/university-physics-volume-1/pages/5-5-newtons-third-law"
+          },
+          {
+            "title": "Wikipedia: Reaction (physics)",
+            "url": "https://en.wikipedia.org/wiki/Reaction_(physics)"
+          }
+        ]
+      },
+      "check_note": "Part ii of MCQ 4; its question line is cut at the top of p. 130 and was typed by Izan (2026-12-11). Answer checked online (ADR 0008); Izan agrees."
+    }
+  }
+}

@@ -170,7 +170,13 @@ def check_question(raw: dict, ctx: Context) -> list[str]:
         problems.append(f"question_page {q.question_page} is outside the chapter (pages {first}-{last})")
     elif q.source == "exercise":
         printed = [normalize(b.text) for b in ctx.blocks if b.page == q.question_page and b.part == "exercise"]
-        block = next((b for b in printed if normalize(q.text) in b), None)
+        own_text = q.text[len(q.lead):].strip() if q.lead and q.text.startswith(q.lead) else q.text
+        block = next((b for b in printed if normalize(own_text) in b), None)
+        if q.lead:
+            near = [normalize(b.text) for b in ctx.blocks
+                    if b.page in (q.question_page - 1, q.question_page) and b.part == "exercise"]
+            if not q.text.startswith(q.lead) or not any(normalize(q.lead) in b for b in near):
+                problems.append("lead is not the printed stem of its question")
         if block is None:
             problems.append(f"text not found word for word in the exercise on page {q.question_page}")
         else:

@@ -1,0 +1,9 @@
+[?] It is usually measured through a device called newton meter or [sprin?] (the top half of this line is cut off in the scan)
+balance which is also known as a force meter. An object is hanged in [th?] hook of the spring balance, the pointer displaces and gives the reading [o?] the force required to lift that object.
+[BOX Point to ponder] How can increasing the amount of force affect the movement of an object?
+## 8.1.2 Effects of force
+Force is defined as that force which affects the state of motion of [a?] object. But what exactly does state of motion mean? In physics motion refers to the movement of a body with respect to [observer?] Typically, motion can either be described as change in speed, or change [i?] direction.
+[TABLE] Table 8.1: Situations showing different effects of force
+| Effects of force | Description | Situation 1 (Table tennis ball) | Situation 2 (Football) |
+| Moving a stationary object | When a stationary object is pushed, the object moves. | [picture: finger pushes a table tennis ball] | [picture: boy kicks a football] |
+| Stopping a moving object | When force is applied in the opposite direction, the object will stop moving. | [picture: finger stops a rolling table tennis ball] | [picture: goalkeeper catches a football] |

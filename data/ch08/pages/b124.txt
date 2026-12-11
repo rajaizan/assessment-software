@@ -1,0 +1,10 @@
+[?] and does not fall down. (the top edge of this page is cut off in the scan; text above this line, if any, is not visible)
+Let's study another example of walking. While walking, our feet press the ground backward. It is the action force that acts on the ground. As a result, the ground pushes you forward. The push force of the ground is the reaction force on your feet that helps you to walk forward.
+[FIG] Fig. 8.6 Action and reaction forces during a walk ([Actio?] You pushing on ground; Reaction Ground pushing on you)
+## 8.2 Motion (Speed, Distance, Time)
+Force and motion are deeply related. Similar to force, motion is also measurable. It is measured in three aspects i.e. distance, speed and time. We define each term below:
+- Distance is the length of path between initial and final position. It is represented by 'd'.
+- Time interval is the time required to cover the certain distance. [It?] denoted by 't'.
+- Speed is how fast or slow an object is moving. The SI unit of speed is [m?] The unit shows that speed is the ratio of the distance travelled (d) [ov?] the time taken (t).
+We can calculate the speed of an object if we know the distance [a?] time
+[FIG] Fig. 8.7 Formula to calculate distance, time and speed: (a) Speed = Distance / Time (b) Distance = Speed × Time (c) Time = Distance / Speed

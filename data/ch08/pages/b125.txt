@@ -1,0 +1,21 @@
+[TABLE] [?ble] 8.2: Units, symbol and measuring of distance and time
+| [?uantity] | Unit | Symbol | Equipment used |
+| Distance | Kilometre | km | odometre |
+| Distance | Metre (SI) unit | m | Metre ruler |
+| Distance | Millimetre | mm | Hand ruler |
+| Time | Hour | hr | Clock |
+| Time | Minute | min | Watch |
+| Time | Second (SI) unit | s | Stop watch |
+## [?verage] Speed
+The average speed of a body is the ratio of total distance covered by a [?dy] in a specific time. So, if a particle covers a certain distance 'd' in time 't', [?en] the average speed of the body is:
+Average speed = Total distance (d) / Total time (t)
+[BOX [?ndependent] Activity # 2] Calculation of average speed. [?] travelling, Akram drove his bike for 2 hours at 60 km/h and 3 hours at 70 km/h. [?alculate] the average speed.
+[?s] we know
+- Distance = Speed × Time
+- So, in 2 hours, distance covered = 2 × 60km = 120 km
+- In the next 3 hours, distance covered = 3 × 70km = 210 km
+- Total distance covered = 120km + 210km = 330 km
+- Total time = 2h + 3h = 5 hrs
+- Avg. Speed = Total distance (s) / Total time (t)
+- Avg. Speed = 330 / 5 = 66 km/h
+- So, the average speed of Akram was 66 km/h.

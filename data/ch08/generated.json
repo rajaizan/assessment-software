@@ -1,0 +1,238 @@
+{
+  "chapter": 8,
+  "note": "The exercise covers every SLO code, so 1 extra MCQ per code (S-07-B-46 ... S-07-B-53), written by Claude only from the chapter and checked against the page images, 2026-12-10. Answers spread over a-d.",
+  "questions": [
+    {
+      "id": "ch08-q901",
+      "chapter": 8,
+      "type": "mcq",
+      "text": "Which force changes the direction of motion of an object?",
+      "options": [
+        "force from the side",
+        "force from the same direction",
+        "force from the opposite direction",
+        "no force"
+      ],
+      "answer": "force from the side",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-46"
+      ],
+      "cognitive_level": "Knowledge",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-46, extra MCQ)",
+      "question_page": 121,
+      "answer_sources": [
+        {
+          "page": 121,
+          "excerpt": "Force from the side changes the direction of motion of an object."
+        }
+      ]
+    },
+    {
+      "id": "ch08-q902",
+      "chapter": 8,
+      "type": "mcq",
+      "text": "Which device is used to measure force?",
+      "options": [
+        "stop watch",
+        "spring balance",
+        "metre ruler",
+        "odometre"
+      ],
+      "answer": "spring balance",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-47"
+      ],
+      "cognitive_level": "Knowledge",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-47, extra MCQ)",
+      "question_page": 120,
+      "answer_sources": [
+        {
+          "page": 120,
+          "excerpt": "balance which is also known as a force meter."
+        },
+        {
+          "page": 120,
+          "excerpt": "hook of the spring balance, the pointer displaces and gives the reading"
+        }
+      ]
+    },
+    {
+      "id": "ch08-q903",
+      "chapter": 8,
+      "type": "mcq",
+      "text": "The distance and the speed of an object are known. How can we find the time?",
+      "options": [
+        "Time = Speed × Distance",
+        "Time = Distance + Speed",
+        "Time = Distance / Speed",
+        "Time = Speed / Distance"
+      ],
+      "answer": "Time = Distance / Speed",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-48"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-48, extra MCQ)",
+      "question_page": 124,
+      "answer_sources": [
+        {
+          "page": 124,
+          "excerpt": "(c) Time = Distance / Speed"
+        }
+      ]
+    },
+    {
+      "id": "ch08-q904",
+      "chapter": 8,
+      "type": "mcq",
+      "text": "The SI unit of speed is m/s. Here, s is the SI unit of:",
+      "options": [
+        "distance",
+        "speed",
+        "force",
+        "time"
+      ],
+      "answer": "time",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-49"
+      ],
+      "cognitive_level": "Knowledge",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-49, extra MCQ)",
+      "question_page": 128,
+      "answer_sources": [
+        {
+          "page": 128,
+          "excerpt": "the SI unit of speed is m/s."
+        },
+        {
+          "page": 125,
+          "excerpt": "| Time | Second (SI) unit | s | Stop watch |"
+        }
+      ]
+    },
+    {
+      "id": "ch08-q905",
+      "chapter": 8,
+      "type": "mcq",
+      "text": "In Independent Activity 2, Akram covered a total distance of 330 km in a total time of 5 hours. What was his average speed?",
+      "options": [
+        "66 km/h",
+        "60 km/h",
+        "70 km/h",
+        "330 km/h"
+      ],
+      "answer": "66 km/h",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-50"
+      ],
+      "cognitive_level": "Application",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-50, extra MCQ)",
+      "question_page": 125,
+      "answer_sources": [
+        {
+          "page": 125,
+          "excerpt": "Avg. Speed = 330 / 5 = 66 km/h"
+        },
+        {
+          "page": 125,
+          "excerpt": "So, the average speed of Akram was 66 km/h."
+        }
+      ]
+    },
+    {
+      "id": "ch08-q906",
+      "chapter": 8,
+      "type": "mcq",
+      "text": "The distance-time graph of an object is a straight line going up from 0, as in Fig. 8.8. What does it show?",
+      "options": [
+        "the object is stationary",
+        "uniform speed",
+        "speed increases",
+        "speed decreases"
+      ],
+      "answer": "uniform speed",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-51"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-51, extra MCQ)",
+      "question_page": 126,
+      "answer_sources": [
+        {
+          "page": 126,
+          "excerpt": "Fig. 8.8 A distance time graph showing uniform speed"
+        },
+        {
+          "page": 126,
+          "excerpt": "The graph in fig 8.8 is a straight"
+        }
+      ]
+    },
+    {
+      "id": "ch08-q907",
+      "chapter": 8,
+      "type": "mcq",
+      "text": "Which of the following is a non-contact force?",
+      "options": [
+        "frictional force",
+        "muscular force",
+        "magnetic force",
+        "mechanical force"
+      ],
+      "answer": "magnetic force",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-52"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-52, extra MCQ)",
+      "question_page": 123,
+      "answer_sources": [
+        {
+          "page": 123,
+          "excerpt": "Fig. 8.4 Types of non contract force: (a) Magnetic force"
+        }
+      ]
+    },
+    {
+      "id": "ch08-q908",
+      "chapter": 8,
+      "type": "mcq",
+      "text": "A book is lying still on a table. Which force is the reaction force on the book?",
+      "options": [
+        "its weight",
+        "frictional force",
+        "magnetic force",
+        "normal force"
+      ],
+      "answer": "normal force",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-53"
+      ],
+      "cognitive_level": "Application",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-53, extra MCQ)",
+      "question_page": 123,
+      "answer_sources": [
+        {
+          "page": 123,
+          "excerpt": "It is action force in this case which is countered by a reaction force called normal force."
+        }
+      ]
+    }
+  ]
+}

@@ -155,11 +155,13 @@ class ExerciseItem(BaseModel):
 
     model_config = ConfigDict(extra="forbid")
 
-    id: str = Field(pattern=r"^ch\d{2}-ex-[a-z]\d{2}$")  # e.g. ch01-ex-b05 = section B, question 5
+    # e.g. ch01-ex-b05 = section B, question 5; ch08-ex-a04b = part ii of question A4
+    id: str = Field(pattern=r"^ch\d{2}-ex-[a-z]\d{2}[b-f]?$")
     section: str = Field(pattern=r"^[A-Z]$")
     number: int = Field(ge=1)
     type: QuestionType
     text: str = Field(min_length=5)
+    lead: str = ""  # part ii, iii…: the shared opening words printed before part i
     options: list[str] = Field(default_factory=list)
     question_page: int = Field(ge=1)
     figure: str | None = Field(default=None, pattern=FIGURE_PATTERN)
@@ -168,7 +170,7 @@ class ExerciseItem(BaseModel):
     def options_for_type(self) -> "ExerciseItem":
         if (self.type == "mcq") != bool(self.options) or (self.options and len(self.options) != 4):
             raise ValueError("an exercise MCQ has exactly 4 options; other types have none")
-        for value in (self.text, *self.options):
+        for value in (self.text, self.lead, *self.options):
             if "UNREADABLE" in value or re.search(r"\[[^\]]*\?", value):
                 raise ValueError(f"cut-off text must be read from the book first: {value!r}")
         return self
@@ -261,7 +263,7 @@ class FigureCrop(BaseModel):
     file: str = Field(pattern=FIGURE_PATTERN)
     pdf_page: int = Field(ge=1)
     box: tuple[int, int, int, int]  # left, top, right, bottom in the page image's pixels
-    item: str = Field(pattern=r"^ch\d{2}-ex-[a-z]\d{2}$")  # exercise item that shows it
+    item: str = Field(pattern=r"^ch\d{2}-ex-[a-z]\d{2}[b-f]?$")  # exercise item that shows it
 
 
 def generated_note(code: str, all_codes_covered: bool) -> str:
@@ -282,10 +284,11 @@ class AnswerSource(BaseModel):
 class Question(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
-    id: str = Field(pattern=r"^ch\d{2}-q\d{3}$")
+    id: str = Field(pattern=r"^ch\d{2}-q\d{3}[b-f]?$")  # a letter marks part ii, iii… of a question
     chapter: int = Field(ge=1, le=12)
     type: QuestionType
     text: str = Field(min_length=5)
+    lead: str = ""  # exercise part ii, iii…: shared opening words (printed before part i) that text starts with
     options: list[str] = Field(default_factory=list)
     answer: str = Field(min_length=1)
     marks: int

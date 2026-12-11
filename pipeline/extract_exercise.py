@@ -13,6 +13,9 @@ Section headings decide the type: "Choose the correct option" → mcq,
 Numbers come from the order inside each section; a readable printed number must match,
 except that the book may skip a number (Ch2 section B goes 4, 6): then the printed number
 is used from there on, so ids follow the book.
+A question printed in parts ("4. Stem… i. … a. b. c. d." then "ii. … a. b. c. d.") gives one item
+per part: the "ii." line becomes ch08-ex-a04b, keeps the stem (the words before " i. ") as its
+lead and shows the same figure.
 """
 
 from __future__ import annotations
@@ -28,6 +31,9 @@ ROOT = Path(__file__).resolve().parent.parent
 SECTION = re.compile(r"^([A-Z])\s+(.+)$")
 SECTION_TYPES = (("choose the correct option", "mcq"), ("briefly", "short"), ("in detail", "long"))
 NUMBER = re.compile(r"^(?:(\d+)\.|\[\?[^\]]*\])\s+")  # "5. " or a cut-off number like "[?2.] "
+PART = re.compile(r"^(ii|iii|iv|v|vi)\.\s+")  # "ii. " = part ii of the item above
+PART_LETTER = {"ii": "b", "iii": "c", "iv": "d", "v": "e", "vi": "f"}
+LEAD = re.compile(r"^(.*?)\s+i\.\s+")  # stem before part i
 MCQ = re.compile(r"^(.*?)\s+a\.\s+(.+?)\s+b\.\s+(.+?)\s+c\.\s+(.+?)\s+d\.\s+(.+)$")
 
 
@@ -41,6 +47,15 @@ def section_type(heading: str) -> str:
         if key in lower:
             return kind
     raise SystemExit(f"Unknown exercise section heading: {heading!r} (add it to SECTION_TYPES)")
+
+
+def split_options(text: str, kind: str) -> tuple[str, list[str]]:
+    if kind != "mcq":
+        return text, []
+    mcq = MCQ.match(text)
+    if not mcq:
+        raise SystemExit(f"MCQ does not have options a. b. c. d.: {text!r}")
+    return mcq.group(1).strip(), [o.strip() for o in mcq.groups()[1:]]
 
 
 def parse_item(text: str, kind: str, expected_number: int) -> tuple[int, str, list[str]]:
@@ -60,13 +75,18 @@ def parse_item(text: str, kind: str, expected_number: int) -> tuple[int, str, li
         if printed > expected_number:
             print(f"Note: the book skips number(s) {expected_number}-{printed - 1} before {printed!r}")
         number = printed
-    rest = text[match.end():].strip()
-    if kind != "mcq":
-        return number, rest, []
-    mcq = MCQ.match(rest)
-    if not mcq:
-        raise SystemExit(f"MCQ does not have options a. b. c. d.: {text!r}")
-    return number, mcq.group(1).strip(), [o.strip() for o in mcq.groups()[1:]]
+    return (number, *split_options(text[match.end():].strip(), kind))
+
+
+def parse_part(text: str, kind: str, parent: dict) -> dict:
+    """'ii. Question? a. … d. …' printed under item `parent` -> its own item, with the parent's stem as lead."""
+    part = PART.match(text)
+    lead = LEAD.match(parent["text"])
+    if lead is None or parent["id"][-1].isalpha():
+        raise SystemExit(f"Part {part.group(1)} needs an item above it whose text has 'i.': {text!r}")
+    body, options = split_options(text, kind)
+    return {**parent, "id": parent["id"] + PART_LETTER[part.group(1)], "text": body, "options": options,
+            "lead": lead.group(1).strip()}
 
 
 def extract(chapter: int, blocks: list[dict]) -> ChapterExercise:
@@ -83,6 +103,9 @@ def extract(chapter: int, blocks: list[dict]) -> ChapterExercise:
             continue
         if section is None:
             raise SystemExit(f"Exercise text before any section heading: {block['text']!r}")
+        if PART.match(block["text"]) and items:
+            items.append({**parse_part(block["text"], kind, items[-1]), "question_page": block["printed_page"]})
+            continue
         count, text, options = parse_item(block["text"], kind, count + 1)
         items.append({
             "id": f"ch{chapter:02d}-ex-{section.lower()}{count:02d}",
@@ -106,6 +129,9 @@ def add_figures(exercise: ChapterExercise, folder: Path) -> list[FigureCrop]:
         if crop.item not in by_id:
             raise SystemExit(f"figures.json: unknown exercise item {crop.item}")
         by_id[crop.item].figure = crop.file
+    for item in exercise.items:  # a part shows the figure of its question
+        if item.lead and item.figure is None:
+            item.figure = by_id[item.id[:-1]].figure
     return crops
 
 

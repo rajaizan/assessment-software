@@ -1,0 +1,116 @@
+{
+  "chapter": 8,
+  "title": "Force and Motion",
+  "printed_page": 118,
+  "source": "Statements from the book's SLO list (chapter's first page); codes and levels from the client's coded SLO list, docs/client-slo-list.md",
+  "pages_status": "confirmed",
+  "slos": [
+    {
+      "id": "ch08-slo01",
+      "number": 1,
+      "text": "Describe the effect of force on changing the speed and direction of motion with time.",
+      "code": "S-07-B-46",
+      "level": "Knowledge",
+      "client_level": "Knowledge",
+      "pages": [
+        119,
+        120,
+        121,
+        122,
+        128
+      ]
+    },
+    {
+      "id": "ch08-slo02",
+      "number": 2,
+      "text": "Define and state the SI unit of force.",
+      "code": "S-07-B-47",
+      "level": "Knowledge",
+      "client_level": "Knowledge",
+      "pages": [
+        119,
+        120,
+        128
+      ]
+    },
+    {
+      "id": "ch08-slo03",
+      "number": 3,
+      "text": "Formulate the relationship between speed, distance and time.",
+      "code": "S-07-B-48",
+      "level": "Understanding",
+      "client_level": "Understanding",
+      "pages": [
+        124,
+        125,
+        126,
+        127,
+        128
+      ]
+    },
+    {
+      "id": "ch08-slo04",
+      "number": 4,
+      "text": "State the SI (System International) unit of speed.",
+      "code": "S-07-B-49",
+      "level": "Knowledge",
+      "client_level": "Knowledge",
+      "pages": [
+        124,
+        125,
+        128
+      ]
+    },
+    {
+      "id": "ch08-slo05",
+      "number": 5,
+      "text": "Calculate average speed.",
+      "code": "S-07-B-50",
+      "level": "Application",
+      "client_level": "Application",
+      "pages": [
+        124,
+        125
+      ]
+    },
+    {
+      "id": "ch08-slo06",
+      "number": 6,
+      "text": "Interpret a distance-time graph.",
+      "code": "S-07-B-51",
+      "level": "Understanding",
+      "client_level": "Understanding",
+      "pages": [
+        126,
+        127,
+        128
+      ]
+    },
+    {
+      "id": "ch08-slo07",
+      "number": 7,
+      "text": "Give examples of contact forces and non-contact forces.",
+      "code": "S-07-B-52",
+      "level": "Understanding",
+      "client_level": "Understanding",
+      "pages": [
+        122,
+        123,
+        128
+      ]
+    },
+    {
+      "id": "ch08-slo08",
+      "number": 8,
+      "text": "Demonstrate that forces always work in action and reaction pairs (equal in magnitude and opposite in direction).",
+      "code": "S-07-B-53",
+      "level": "Application",
+      "client_level": "Analyze",
+      "pages": [
+        123,
+        124,
+        128
+      ]
+    }
+  ]
+}

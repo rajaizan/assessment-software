@@ -1,0 +1,1321 @@
+{
+  "chapter": 8,
+  "title": "Force and Motion",
+  "source": "Transcribed by Claude from page images; spot-checked by Izan",
+  "blocks": [
+    {
+      "id": "ch08-p118-b01",
+      "printed_page": 118,
+      "pdf_page": 121,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "Chapter 8",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p118-b02",
+      "printed_page": 118,
+      "pdf_page": 121,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "Force and Motion",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p118-b03",
+      "printed_page": 118,
+      "pdf_page": 121,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "After studying this chapter, students will be able to:",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p118-b04",
+      "printed_page": 118,
+      "pdf_page": 121,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Describe the effect of force on changing the speed and direction of motion with time.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p118-b05",
+      "printed_page": 118,
+      "pdf_page": 121,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Define and state the SI unit of force.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p118-b06",
+      "printed_page": 118,
+      "pdf_page": 121,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Formulate the relationship between speed, distance and time.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p118-b07",
+      "printed_page": 118,
+      "pdf_page": 121,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "State the SI (System International) unit of speed.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p118-b08",
+      "printed_page": 118,
+      "pdf_page": 121,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Calculate average speed.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p118-b09",
+      "printed_page": 118,
+      "pdf_page": 121,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Interpret a distance-time graph.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p118-b10",
+      "printed_page": 118,
+      "pdf_page": 121,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Give examples of contact forces and non-contact forces.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p118-b11",
+      "printed_page": 118,
+      "pdf_page": 121,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Demonstrate that forces always work in action and reaction pairs (equal in magnitude and opposite in direction).",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p118-b12",
+      "printed_page": 118,
+      "pdf_page": 121,
+      "part": "slo_list",
+      "kind": "figure",
+      "text": "Photo of a row of hanging steel balls (no labels)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p119-b01",
+      "printed_page": 119,
+      "pdf_page": 122,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "What causes the motion of an object? The answer is a force. What stops [a?] object under motion? The answer is force. Thus, in general, Force [an?] Motion are like two sides of a coin. The interdependence of force and [motio?] is seen in throwing and catching a ball. In this chapter, we will study [th?] meanings of force and motion individually and then the relation [betwee?] them.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p119-b02",
+      "printed_page": 119,
+      "pdf_page": 122,
+      "part": "content",
+      "kind": "heading",
+      "text": "8.1 Force",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p119-b03",
+      "printed_page": 119,
+      "pdf_page": 122,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Force is a push or pull acting on an object. We use force to move or stop objects in our everyday life. Force is the cause of motion. Suppose something is moving, we can say that some force must have acted on it which produced this motion. If a person is walking, and hence is in motion, there must be some force acting on it which is making him to move. What is this force? This force is the muscular force of his body. Sir Isaac Newton was the first person to describe the relation between motion and force.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p119-b04",
+      "printed_page": 119,
+      "pdf_page": 122,
+      "part": "content",
+      "kind": "figure",
+      "text": "Force object (a man pushing a big box; arrow; label \"Force\")",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p119-b05",
+      "printed_page": 119,
+      "pdf_page": 122,
+      "part": "content",
+      "kind": "heading",
+      "text": "8.1.1 SI unit of force",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p119-b06",
+      "printed_page": 119,
+      "pdf_page": 122,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Force is a measureable quantity. It is measured in newton in SI [Uni?] (system international). One newton is the force that moves an object with mass of 1 kilogram through a distance of 1 meter in 1 second square. It is written as:",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p119-b07",
+      "printed_page": 119,
+      "pdf_page": 122,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "1 N = 1kg m/s^2 => F = ma (N, kg, m/s^2)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p119-b08",
+      "printed_page": 119,
+      "pdf_page": 122,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 8.1 A Newton [me?] Spring balance (a spring balance holding an apple)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p119-b09",
+      "printed_page": 119,
+      "pdf_page": 122,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 8.2 Force causes change in position (a car at Initial Position and at Final Position)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p120-b01",
+      "printed_page": 120,
+      "pdf_page": 123,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?] It is usually measured through a device called newton meter or [sprin?] (the top half of this line is cut off in the scan)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p120-b02",
+      "printed_page": 120,
+      "pdf_page": 123,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "balance which is also known as a force meter. An object is hanged in [th?] hook of the spring balance, the pointer displaces and gives the reading [o?] the force required to lift that object.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p120-b03",
+      "printed_page": 120,
+      "pdf_page": 123,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Point to ponder] How can increasing the amount of force affect the movement of an object?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p120-b04",
+      "printed_page": 120,
+      "pdf_page": 123,
+      "part": "content",
+      "kind": "heading",
+      "text": "8.1.2 Effects of force",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p120-b05",
+      "printed_page": 120,
+      "pdf_page": 123,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Force is defined as that force which affects the state of motion of [a?] object. But what exactly does state of motion mean? In physics motion refers to the movement of a body with respect to [observer?] Typically, motion can either be described as change in speed, or change [i?] direction.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p120-b06",
+      "printed_page": 120,
+      "pdf_page": 123,
+      "part": "content",
+      "kind": "table",
+      "text": "Table 8.1: Situations showing different effects of force",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p120-b07",
+      "printed_page": 120,
+      "pdf_page": 123,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Effects of force | Description | Situation 1 (Table tennis ball) | Situation 2 (Football) |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p120-b08",
+      "printed_page": 120,
+      "pdf_page": 123,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Moving a stationary object | When a stationary object is pushed, the object moves. | [picture: finger pushes a table tennis ball] | [picture: boy kicks a football] |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p120-b09",
+      "printed_page": 120,
+      "pdf_page": 123,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Stopping a moving object | When force is applied in the opposite direction, the object will stop moving. | [picture: finger stops a rolling table tennis ball] | [picture: goalkeeper catches a football] |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p121-b01",
+      "printed_page": 121,
+      "pdf_page": 124,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Changing the speed of an object that is in motion | Force from the opposite direction slows down an object. Force from the same direction speeds up an object. | [picture: finger slows a rolling table tennis ball; a boy blows on a table tennis ball] | [picture: boys kicking footballs] |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p121-b02",
+      "printed_page": 121,
+      "pdf_page": 124,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Changing the direction of motion of an object | Force from the side changes the direction of motion of an object. | [picture: finger pushes a moving table tennis ball from the side] | [picture: boy kicks a football] |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p121-b03",
+      "printed_page": 121,
+      "pdf_page": 124,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Changing the shape and size of an object | Force can change the shape and size of an object. | [picture: a squeezed table tennis ball] | [picture: hands squeeze a football] |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p121-b04",
+      "printed_page": 121,
+      "pdf_page": 124,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Independent Activity # 1] To study the effects of force. Materials: toy car, table. Procedure",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p121-b05",
+      "printed_page": 121,
+      "pdf_page": 124,
+      "part": "content",
+      "kind": "list_item",
+      "text": "1. Clear the table of your group.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p121-b06",
+      "printed_page": 121,
+      "pdf_page": 124,
+      "part": "content",
+      "kind": "list_item",
+      "text": "2. (a) Place a toy car at one end of the table as shown in picture.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p121-b07",
+      "printed_page": 121,
+      "pdf_page": 124,
+      "part": "content",
+      "kind": "list_item",
+      "text": "(b) Push the toy car using a force of small magnitude. Observe what happens to the stationary toy car.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p121-b08",
+      "printed_page": 121,
+      "pdf_page": 124,
+      "part": "content",
+      "kind": "list_item",
+      "text": "(c) Increase the pushing force and observe the change in the speed of the toy car.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p121-b09",
+      "printed_page": 121,
+      "pdf_page": 124,
+      "part": "content",
+      "kind": "figure",
+      "text": "Assembly to study the effects of force (Toy car on a table)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p122-b01",
+      "printed_page": 122,
+      "pdf_page": 125,
+      "part": "content",
+      "kind": "list_item",
+      "text": "[?] Push the car again and ask another student to block the movement of the car using his hands. Observe what happens to the movement of the toy car. (the top half of the first line, item (d), is cut off in the scan)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p122-b02",
+      "printed_page": 122,
+      "pdf_page": 125,
+      "part": "content",
+      "kind": "list_item",
+      "text": "(e) Push the toy car again. Ask another student to push the toy car form the side. Observe what happen to the movement of the toy car.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p122-b03",
+      "printed_page": 122,
+      "pdf_page": 125,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Hold a piece of plasticine. Squeeze the plasticine and observe the shape and size of the plasticine.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p122-b04",
+      "printed_page": 122,
+      "pdf_page": 125,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Record all the observations obtained.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p122-b05",
+      "printed_page": 122,
+      "pdf_page": 125,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Make a conclusion about the effect of force observed.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p122-b06",
+      "printed_page": 122,
+      "pdf_page": 125,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?1.3] Types of force",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p122-b07",
+      "printed_page": 122,
+      "pdf_page": 125,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Based on its application, forces are broadly classified into [?] classes i.e. contact forces and non-contact forces. [?tact] forces occur when two objects are in contact. [?mples] of contact forces are frictional force, muscular force [?] mechanical force. Frictional force occurs when two surfaces are in [?tact] and one of them moves over the other. This force resists the [?vement]. Muscular force applies when animals and humans try to lift, rub, [?] or push something.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p122-b08",
+      "printed_page": 122,
+      "pdf_page": 125,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 8.3 Types of contract force: (a) Frictional force (b) Muscular force (c) Mechanical force",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p122-b09",
+      "printed_page": 122,
+      "pdf_page": 125,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Non-contact forces act without making direct contact with the body. [?h] forces include gravitational force, electrostatic force, and magnetic [?e.] The force exerted by a magnet on a magnetic object is called magnetic",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p123-b01",
+      "printed_page": 123,
+      "pdf_page": 126,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "force and is an example of forces between two charges non contact [fo?] Likewise, the forces and heavenly objects on the other objects are [cal?] electrostatic and gravitational forces, respectively. Such forces act [fro?] distance as shown in figure 8.4.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p123-b02",
+      "printed_page": 123,
+      "pdf_page": 126,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 8.4 Types of non contract force: (a) Magnetic force (b) Electrostatic force (c) Gravitational force",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p123-b03",
+      "printed_page": 123,
+      "pdf_page": 126,
+      "part": "content",
+      "kind": "heading",
+      "text": "8.1.4 Action-reaction pair of force",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p123-b04",
+      "printed_page": 123,
+      "pdf_page": 126,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "It is the common observation that an object lying on the table remains still until a force applies and makes it move or fall. Does the object experience no force in stationary state? The object at rest experiences two forces that are equal in amount (magnitude) but in opposite direction. Being opposite and [hav?] same magnitude, the two forces cancel each other's effect. Resultantly, [?] object remains stationary or does not change its direction. Such forces [?] called action-reaction forces. Let's explain it using an example.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p123-b05",
+      "printed_page": 123,
+      "pdf_page": 126,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Look at the book in given Fig. 8.5. It remains still on the table. It experiences gravitational force known as its weight that pulls it downward. It is action force in this case which is countered by a reaction force called normal force. The normal force holds the book and prevents it from falling down.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p123-b06",
+      "printed_page": 123,
+      "pdf_page": 126,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 8.5 Action-rection forces acting on a [bo?] (book on a table; Normal force (Reaction [forc?]) arrow up; Weight (Action force) arrow down)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p124-b01",
+      "printed_page": 124,
+      "pdf_page": 127,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?] and does not fall down. (the top edge of this page is cut off in the scan; text above this line, if any, is not visible)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p124-b02",
+      "printed_page": 124,
+      "pdf_page": 127,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Let's study another example of walking. While walking, our feet press the ground backward. It is the action force that acts on the ground. As a result, the ground pushes you forward. The push force of the ground is the reaction force on your feet that helps you to walk forward.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p124-b03",
+      "printed_page": 124,
+      "pdf_page": 127,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 8.6 Action and reaction forces during a walk ([Actio?] You pushing on ground; Reaction Ground pushing on you)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p124-b04",
+      "printed_page": 124,
+      "pdf_page": 127,
+      "part": "content",
+      "kind": "heading",
+      "text": "8.2 Motion (Speed, Distance, Time)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p124-b05",
+      "printed_page": 124,
+      "pdf_page": 127,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Force and motion are deeply related. Similar to force, motion is also measurable. It is measured in three aspects i.e. distance, speed and time. We define each term below:",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p124-b06",
+      "printed_page": 124,
+      "pdf_page": 127,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Distance is the length of path between initial and final position. It is represented by 'd'.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p124-b07",
+      "printed_page": 124,
+      "pdf_page": 127,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Time interval is the time required to cover the certain distance. [It?] denoted by 't'.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p124-b08",
+      "printed_page": 124,
+      "pdf_page": 127,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Speed is how fast or slow an object is moving. The SI unit of speed is [m?] The unit shows that speed is the ratio of the distance travelled (d) [ov?] the time taken (t).",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p124-b09",
+      "printed_page": 124,
+      "pdf_page": 127,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "We can calculate the speed of an object if we know the distance [a?] time",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p124-b10",
+      "printed_page": 124,
+      "pdf_page": 127,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 8.7 Formula to calculate distance, time and speed: (a) Speed = Distance / Time (b) Distance = Speed × Time (c) Time = Distance / Speed",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p125-b01",
+      "printed_page": 125,
+      "pdf_page": 128,
+      "part": "content",
+      "kind": "table",
+      "text": "[?ble] 8.2: Units, symbol and measuring of distance and time",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p125-b02",
+      "printed_page": 125,
+      "pdf_page": 128,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| [?uantity] | Unit | Symbol | Equipment used |",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p125-b03",
+      "printed_page": 125,
+      "pdf_page": 128,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Distance | Kilometre | km | odometre |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p125-b04",
+      "printed_page": 125,
+      "pdf_page": 128,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Distance | Metre (SI) unit | m | Metre ruler |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p125-b05",
+      "printed_page": 125,
+      "pdf_page": 128,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Distance | Millimetre | mm | Hand ruler |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p125-b06",
+      "printed_page": 125,
+      "pdf_page": 128,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Time | Hour | hr | Clock |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p125-b07",
+      "printed_page": 125,
+      "pdf_page": 128,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Time | Minute | min | Watch |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p125-b08",
+      "printed_page": 125,
+      "pdf_page": 128,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Time | Second (SI) unit | s | Stop watch |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p125-b09",
+      "printed_page": 125,
+      "pdf_page": 128,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?verage] Speed",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p125-b10",
+      "printed_page": 125,
+      "pdf_page": 128,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The average speed of a body is the ratio of total distance covered by a [?dy] in a specific time. So, if a particle covers a certain distance 'd' in time 't', [?en] the average speed of the body is:",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p125-b11",
+      "printed_page": 125,
+      "pdf_page": 128,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Average speed = Total distance (d) / Total time (t)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p125-b12",
+      "printed_page": 125,
+      "pdf_page": 128,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX [?ndependent] Activity # 2] Calculation of average speed. [?] travelling, Akram drove his bike for 2 hours at 60 km/h and 3 hours at 70 km/h. [?alculate] the average speed.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p125-b13",
+      "printed_page": 125,
+      "pdf_page": 128,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?s] we know",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p125-b14",
+      "printed_page": 125,
+      "pdf_page": 128,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Distance = Speed × Time",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p125-b15",
+      "printed_page": 125,
+      "pdf_page": 128,
+      "part": "content",
+      "kind": "list_item",
+      "text": "So, in 2 hours, distance covered = 2 × 60km = 120 km",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p125-b16",
+      "printed_page": 125,
+      "pdf_page": 128,
+      "part": "content",
+      "kind": "list_item",
+      "text": "In the next 3 hours, distance covered = 3 × 70km = 210 km",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p125-b17",
+      "printed_page": 125,
+      "pdf_page": 128,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Total distance covered = 120km + 210km = 330 km",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p125-b18",
+      "printed_page": 125,
+      "pdf_page": 128,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Total time = 2h + 3h = 5 hrs",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p125-b19",
+      "printed_page": 125,
+      "pdf_page": 128,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Avg. Speed = Total distance (s) / Total time (t)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p125-b20",
+      "printed_page": 125,
+      "pdf_page": 128,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Avg. Speed = 330 / 5 = 66 km/h",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p125-b21",
+      "printed_page": 125,
+      "pdf_page": 128,
+      "part": "content",
+      "kind": "list_item",
+      "text": "So, the average speed of Akram was 66 km/h.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p126-b01",
+      "printed_page": 126,
+      "pdf_page": 129,
+      "part": "content",
+      "kind": "heading",
+      "text": "UNREADABLE (a heading at the top of the page is cut off in the scan; only the bottoms of its letters show)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p126-b02",
+      "printed_page": 126,
+      "pdf_page": 129,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "In a journey, the speed of a car varies. The distance [?ravelled] can be represented in a distance-time graph. It is a [?wo] dimensional drawing that shows how distance and speed [?hange] over time. In distance-time [?raph], distance is shown on y-axis and [?he] time on the horizontal, x-axis. We [?an] calculate the speed at any time [?rom] the slope of graph. Here is an [?xample] of distance-time graphs fig 8.8.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p126-b03",
+      "printed_page": 126,
+      "pdf_page": 129,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The graph in fig 8.8 is a straight [?ne.] It shows that motion of the object is [?niform.] The speed at any point 'C' is:",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p126-b04",
+      "printed_page": 126,
+      "pdf_page": 129,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Speed = Distance / Time = Value of Point A / Value of Point B = 3m / 4sec",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p126-b05",
+      "printed_page": 126,
+      "pdf_page": 129,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 8.8 A distance time graph showing uniform speed (Distance (m) on the y-axis, 1 to 7; Time (s) on the x-axis, 1 to 10; a straight line from the origin labelled Uniform speed; A at 3 on the distance axis, B at 4 on the time axis, C on the line where the lines from A and B meet)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p126-b06",
+      "printed_page": 126,
+      "pdf_page": 129,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?ot] all distance time graphs show straight lines. They may show following [?ituations] as well.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p126-b07",
+      "printed_page": 126,
+      "pdf_page": 129,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 8.9 Distance-time graphs showing different situations: For stationary body (a flat line); (For uniform motion) (a straight sloping line); (For non-uniform motion when speed increases) (a curve that gets steeper); (For non-uniform motion when speed decreases) (a curve that gets flatter). Axes: Distance, Time",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p126-b08",
+      "printed_page": 126,
+      "pdf_page": 129,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?ow] to read distance-time graph?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p126-b09",
+      "printed_page": 126,
+      "pdf_page": 129,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?et's] study the given example",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p126-b10",
+      "printed_page": 126,
+      "pdf_page": 129,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The distance-time graph shows the journey of a person from his home.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p127-b01",
+      "printed_page": 127,
+      "pdf_page": 130,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?ow] far away from his home is he after 8 hour.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p127-b02",
+      "printed_page": 127,
+      "pdf_page": 130,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "To find the answer, we will follow the [?ollowing] points.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p127-b03",
+      "printed_page": 127,
+      "pdf_page": 130,
+      "part": "content",
+      "kind": "list_item",
+      "text": "[?1.] Locate any relevant points from the distance-time graph. Locate 6 hour on the horizontal axis and Approach the line on the graph.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p127-b04",
+      "printed_page": 127,
+      "pdf_page": 130,
+      "part": "content",
+      "kind": "list_item",
+      "text": "[?2.] Check the information required. For example, distance traveled at a selected time and speed at a selected point in the journey. We require the distance - traveled in current scenario.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p127-b05",
+      "printed_page": 127,
+      "pdf_page": 130,
+      "part": "content",
+      "kind": "list_item",
+      "text": "[?3.] Use the appropriate process. To find the distance traveled at a selected time, read from the vertical axis at the given time. Reading from the vertical axis gives a distance of 10 km.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p127-b06",
+      "printed_page": 127,
+      "pdf_page": 130,
+      "part": "content",
+      "kind": "list_item",
+      "text": "[?4.] Calculate speed of body by formula, speed = distance / time",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p127-b07",
+      "printed_page": 127,
+      "pdf_page": 130,
+      "part": "content",
+      "kind": "figure",
+      "text": "Graphs (a), (b), (c): Distance (km) on the y-axis, 0 to 14; Time (s) on the x-axis, 0 to 11. The line rises from 0 to 8 at 2, stays at 8 until 4, rises to 12 at 8, stays at 12 until 10, then falls. In (b) a red line goes up from 6 on the time axis; in (c) red lines join 8 on the time axis and 12 on the distance axis.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p127-b08",
+      "printed_page": 127,
+      "pdf_page": 130,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Independent Activity # 4] The given distance-time graph shows results from an investigation of a running. Use the graph to answer the following questions and give the correction units:",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p127-b09",
+      "printed_page": 127,
+      "pdf_page": 130,
+      "part": "content",
+      "kind": "list_item",
+      "text": "a. How far did the person run?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p127-b10",
+      "printed_page": 127,
+      "pdf_page": 130,
+      "part": "content",
+      "kind": "list_item",
+      "text": "b. How long did he run for?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p127-b11",
+      "printed_page": 127,
+      "pdf_page": 130,
+      "part": "content",
+      "kind": "list_item",
+      "text": "c. How fast did he run for?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p127-b12",
+      "printed_page": 127,
+      "pdf_page": 130,
+      "part": "content",
+      "kind": "figure",
+      "text": "Graph for Independent Activity # 4: Distance (m) on the y-axis, 0 to 14; Time (s) on the x-axis, 0 to [1?]; a straight line from 0",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p128-b01",
+      "printed_page": 128,
+      "pdf_page": 131,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX UNREADABLE] [?ike] objects, particles in an object also move. They have three types of motion i.e. [?ibrational], rotational and translational. Give two examples from your immediate [?nvironment] against each type of motion. In your science notebook, paste their pictures [?s] well. Share your examples with your class fellows and discuss with the teacher. (the box title at the top of the page is cut off in the scan)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch08-p128-b02",
+      "printed_page": 128,
+      "pdf_page": 131,
+      "part": "key_points",
+      "kind": "heading",
+      "text": "Key Points",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p128-b03",
+      "printed_page": 128,
+      "pdf_page": 131,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Force is a push or pull acting on an object. The SI unit recognized for measurement of force is newton (N).",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p128-b04",
+      "printed_page": 128,
+      "pdf_page": 131,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Contact forces are forces that act between two objects that are physically touching each other.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p128-b05",
+      "printed_page": 128,
+      "pdf_page": 131,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Some forces can act on objects without physical contact. These are called non-contact forces.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p128-b06",
+      "printed_page": 128,
+      "pdf_page": 131,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Motion is a change in position of an object over time. Motion is described in terms of displacement, distance, velocity, acceleration, time and speed.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p128-b07",
+      "printed_page": 128,
+      "pdf_page": 131,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Speed is measured as the ratio between the distance and time and the SI unit of speed is m/s.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p128-b08",
+      "printed_page": 128,
+      "pdf_page": 131,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Distance is defined as the path length between two positions.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p128-b09",
+      "printed_page": 128,
+      "pdf_page": 131,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "The distance of a moving object can be represented by a distance-time graph.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p128-b10",
+      "printed_page": 128,
+      "pdf_page": 131,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Every reactive force has a reaction.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p128-b11",
+      "printed_page": 128,
+      "pdf_page": 131,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "Exercise",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p128-b12",
+      "printed_page": 128,
+      "pdf_page": 131,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "A Choose the correct option against each statement.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p128-b13",
+      "printed_page": 128,
+      "pdf_page": 131,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "1. Which of the following graph shows that the traveler is coming back? a. graph a b. graph b c. graph c d. graph d",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p129-b01",
+      "printed_page": 129,
+      "pdf_page": 132,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "2. Here are four sets of distance-time graphs. Pick out the graph showing the fastest speed to slowest. a. graph a b. graph b c. graph c d. graph d",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p129-b02",
+      "printed_page": 129,
+      "pdf_page": 132,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "3. A family was driving in a car on a motorway from Lahore to Islamabad. The car stopped at a service point for refreshment from half of their journey. Pick out the most appropriate representation of the distance-time graph. a. graph a b. graph b c. graph c d. graph d",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p129-b03",
+      "printed_page": 129,
+      "pdf_page": 132,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "4. Observe the picture of the balloon. The two forces are acting on the balloon. As a result the balloon moves. i. Label the two forces: a. 1 Reaction, 2 Action b. 1 Reaction, 2 Reaction c. 1 Action, 2 Action d. 1 Action, 2 Reaction",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p130-b01",
+      "printed_page": 130,
+      "pdf_page": 133,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "ii. The balloon moved because: a. The magnitude of the two forces was same. b. The direction of the two forces was same. c. The direction of the two forces was opposite. d. The two forces were acting on different objects.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p130-b02",
+      "printed_page": 130,
+      "pdf_page": 133,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "5. In a situation, action-reaction forces are acting on a body. However, the body does not move. The possible reason is: a. both forces are weak. b. one force prevents the body to move c. both forces have equal momentum. d. both forces cancel each other.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p130-b03",
+      "printed_page": 130,
+      "pdf_page": 133,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "7. SI unit of force is: a. meter b. kilomete c. newton d. meter/second",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p130-b04",
+      "printed_page": 130,
+      "pdf_page": 133,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "8. SI unit of speed is: a. meter b. kilometer c. newton d. meter/second",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p130-b05",
+      "printed_page": 130,
+      "pdf_page": 133,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "9. If an object moves along a straight line, the distance travelled can be represented by: a. velocity-time graph b. distance-time graph c. distance-velocity graph d. speed-time graph",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p130-b06",
+      "printed_page": 130,
+      "pdf_page": 133,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "B Answer the following questions briefly.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p130-b07",
+      "printed_page": 130,
+      "pdf_page": 133,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "1. What is a force? Give its units.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p130-b08",
+      "printed_page": 130,
+      "pdf_page": 133,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "2. What functions a force can perform?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p130-b09",
+      "printed_page": 130,
+      "pdf_page": 133,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "3. A. What is motion. B. What are the components of motion?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p130-b10",
+      "printed_page": 130,
+      "pdf_page": 133,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "4. What is distance?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p130-b11",
+      "printed_page": 130,
+      "pdf_page": 133,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "5. Ahmad walks up to 0.725 km in 0.6 hours. What is his speed in km/h?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p130-b12",
+      "printed_page": 130,
+      "pdf_page": 133,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "6. An aircraft covers a distance at a speed of 80 km/h in 5.2 hours. How much distance it covered?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p130-b13",
+      "printed_page": 130,
+      "pdf_page": 133,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "7. Two busses cover the distance of 54km with a time difference of 10 minutes. Calculate the speed of the busses.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p130-b14",
+      "printed_page": 130,
+      "pdf_page": 133,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "8. A train moves at a speed of 220 km/h. How much distance will it cover in 2 hours?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p130-b15",
+      "printed_page": 130,
+      "pdf_page": 133,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "9. What does a distance time graph tell us?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p131-b01",
+      "printed_page": 131,
+      "pdf_page": 134,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "10. Define average speed.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p131-b02",
+      "printed_page": 131,
+      "pdf_page": 134,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "11. A cyclist travels at 10 km/hr for 1.5 hours and then at 12 km/hr for 1.3 hours. Calculates his average speed.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p131-b03",
+      "printed_page": 131,
+      "pdf_page": 134,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "12. Differentiate between the contact and non-contact forces.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p131-b04",
+      "printed_page": 131,
+      "pdf_page": 134,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "C Answer the following questions in detail.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p131-b05",
+      "printed_page": 131,
+      "pdf_page": 134,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "1. Describe the effects of force on changing the speed and direction of motion with time.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p131-b06",
+      "printed_page": 131,
+      "pdf_page": 134,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "2. Formulate the relationship between speed, distance and time.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p131-b07",
+      "printed_page": 131,
+      "pdf_page": 134,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "3. Describe that forces always work in action and reaction pairs.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch08-p131-b08",
+      "printed_page": 131,
+      "pdf_page": 134,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "4. Explain action and reaction pair of force using an example.",
+      "has_gaps": false
+    }
+  ]
+}
