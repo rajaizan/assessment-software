@@ -5,6 +5,6 @@
 ## A Choose the correct option against each statement.
 - 1. Microwave warms our food in an oven. Microwaves are: a. transverse in nature b. longitudinal in nature c. require medium to travel d. electromagnetic in nature
 - 2. Visible light rays and ultraviolet rays are both electromagnetic waves. Which row of the table is correct for both? a. same, same b. same, different c. different, same d. different, different
-- 3. Water waves are: a. transverse b. electromagnetic c. strong d. longitudinal [w?]
+- 3. Water waves are: a. transverse b. electromagnetic c. strong d. longitudinal waves
 - 4. How can the pitch of a vibrating object be made higher? a. reduce the distance between the source and the listener b. reduce its length c. change to a thick string of the same kind d. increase the vibrating area
 - 5. Particles of a longitudinal wave move: a. up and down b. back and forth c. in circle d. diagonally

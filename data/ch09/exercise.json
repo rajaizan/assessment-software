@@ -1,0 +1,267 @@
+{
+  "chapter": 9,
+  "source": "Copied from the chapter exercise in text.json",
+  "items": [
+    {
+      "id": "ch09-ex-a01",
+      "section": "A",
+      "number": 1,
+      "type": "mcq",
+      "text": "Microwave warms our food in an oven. Microwaves are:",
+      "lead": "",
+      "options": [
+        "transverse in nature",
+        "longitudinal in nature",
+        "require medium to travel",
+        "electromagnetic in nature"
+      ],
+      "question_page": 144,
+      "figure": null
+    },
+    {
+      "id": "ch09-ex-a02",
+      "section": "A",
+      "number": 2,
+      "type": "mcq",
+      "text": "Visible light rays and ultraviolet rays are both electromagnetic waves. Which row of the table is correct for both?",
+      "lead": "",
+      "options": [
+        "same, same",
+        "same, different",
+        "different, same",
+        "different, different"
+      ],
+      "question_page": 144,
+      "figure": "figures/ch09-mcq02.png"
+    },
+    {
+      "id": "ch09-ex-a03",
+      "section": "A",
+      "number": 3,
+      "type": "mcq",
+      "text": "Water waves are:",
+      "lead": "",
+      "options": [
+        "transverse",
+        "electromagnetic",
+        "strong",
+        "longitudinal waves"
+      ],
+      "question_page": 144,
+      "figure": null
+    },
+    {
+      "id": "ch09-ex-a04",
+      "section": "A",
+      "number": 4,
+      "type": "mcq",
+      "text": "How can the pitch of a vibrating object be made higher?",
+      "lead": "",
+      "options": [
+        "reduce the distance between the source and the listener",
+        "reduce its length",
+        "change to a thick string of the same kind",
+        "increase the vibrating area"
+      ],
+      "question_page": 144,
+      "figure": null
+    },
+    {
+      "id": "ch09-ex-a05",
+      "section": "A",
+      "number": 5,
+      "type": "mcq",
+      "text": "Particles of a longitudinal wave move:",
+      "lead": "",
+      "options": [
+        "up and down",
+        "back and forth",
+        "in circle",
+        "diagonally"
+      ],
+      "question_page": 144,
+      "figure": null
+    },
+    {
+      "id": "ch09-ex-a06",
+      "section": "A",
+      "number": 6,
+      "type": "mcq",
+      "text": "Pitch of the sound depends on:",
+      "lead": "",
+      "options": [
+        "wavelength",
+        "amplitude",
+        "frequency",
+        "loudness"
+      ],
+      "question_page": 145,
+      "figure": null
+    },
+    {
+      "id": "ch09-ex-b01",
+      "section": "B",
+      "number": 1,
+      "type": "short",
+      "text": "Define the wave and draw its structure.",
+      "lead": "",
+      "options": [],
+      "question_page": 145,
+      "figure": null
+    },
+    {
+      "id": "ch09-ex-b02",
+      "section": "B",
+      "number": 2,
+      "type": "short",
+      "text": "Label the following parts in the wave drawn in question-1: wavelength, amplitude, crest, trough",
+      "lead": "",
+      "options": [],
+      "question_page": 145,
+      "figure": null
+    },
+    {
+      "id": "ch09-ex-b03",
+      "section": "B",
+      "number": 3,
+      "type": "short",
+      "text": "Differentiate between mechanical and electromagnetic waves.",
+      "lead": "",
+      "options": [],
+      "question_page": 145,
+      "figure": null
+    },
+    {
+      "id": "ch09-ex-b04",
+      "section": "B",
+      "number": 4,
+      "type": "short",
+      "text": "Prove that light is an electromagnetic wave.",
+      "lead": "",
+      "options": [],
+      "question_page": 145,
+      "figure": null
+    },
+    {
+      "id": "ch09-ex-b05",
+      "section": "B",
+      "number": 5,
+      "type": "short",
+      "text": "Differentiate between transverse and longitudinal waves.",
+      "lead": "",
+      "options": [],
+      "question_page": 145,
+      "figure": null
+    },
+    {
+      "id": "ch09-ex-b06",
+      "section": "B",
+      "number": 6,
+      "type": "short",
+      "text": "Define the frequency of a wave.",
+      "lead": "",
+      "options": [],
+      "question_page": 145,
+      "figure": null
+    },
+    {
+      "id": "ch09-ex-b07",
+      "section": "B",
+      "number": 7,
+      "type": "short",
+      "text": "Does the amplitude of a wave depends upon its frequency? Give reason.",
+      "lead": "",
+      "options": [],
+      "question_page": 145,
+      "figure": null
+    },
+    {
+      "id": "ch09-ex-b08",
+      "section": "B",
+      "number": 8,
+      "type": "short",
+      "text": "How can the pitch of a vibrating string be made higher?",
+      "lead": "",
+      "options": [],
+      "question_page": 145,
+      "figure": null
+    },
+    {
+      "id": "ch09-ex-b09",
+      "section": "B",
+      "number": 9,
+      "type": "short",
+      "text": "Thunder is a fearful sound. What is its pitch and loudness?",
+      "lead": "",
+      "options": [],
+      "question_page": 145,
+      "figure": null
+    },
+    {
+      "id": "ch09-ex-b10",
+      "section": "B",
+      "number": 10,
+      "type": "short",
+      "text": "Time period of a wave is 35 seconds. What is its frequency?",
+      "lead": "",
+      "options": [],
+      "question_page": 145,
+      "figure": null
+    },
+    {
+      "id": "ch09-ex-b11",
+      "section": "B",
+      "number": 11,
+      "type": "short",
+      "text": "Differentiate between compression and rarefaction.",
+      "lead": "",
+      "options": [],
+      "question_page": 145,
+      "figure": null
+    },
+    {
+      "id": "ch09-ex-b12",
+      "section": "B",
+      "number": 12,
+      "type": "short",
+      "text": "How does the loudness of a sound wave depend on amplitude?",
+      "lead": "",
+      "options": [],
+      "question_page": 145,
+      "figure": null
+    },
+    {
+      "id": "ch09-ex-b13",
+      "section": "B",
+      "number": 13,
+      "type": "short",
+      "text": "How does the loudness of sound vary with the area of vibrating surface?",
+      "lead": "",
+      "options": [],
+      "question_page": 145,
+      "figure": null
+    },
+    {
+      "id": "ch09-ex-c01",
+      "section": "C",
+      "number": 1,
+      "type": "long",
+      "text": "Explain how do frequency and amplitude affect the characteristics of sound.",
+      "lead": "",
+      "options": [],
+      "question_page": 145,
+      "figure": null
+    },
+    {
+      "id": "ch09-ex-c02",
+      "section": "C",
+      "number": 2,
+      "type": "long",
+      "text": "Calculate the frequency of a wave whose time period is 50 hertz. Also, discuss the relationship between time period and frequency.",
+      "lead": "",
+      "options": [],
+      "question_page": 145,
+      "figure": null
+    }
+  ]
+}

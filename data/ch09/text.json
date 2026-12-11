@@ -1332,8 +1332,8 @@
       "pdf_page": 147,
       "part": "exercise",
       "kind": "list_item",
-      "text": "3. Water waves are: a. transverse b. electromagnetic c. strong d. longitudinal [w?]",
-      "has_gaps": true
+      "text": "3. Water waves are: a. transverse b. electromagnetic c. strong d. longitudinal waves",
+      "has_gaps": false
     },
     {
       "id": "ch09-p144-b09",
