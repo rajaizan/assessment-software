@@ -1,0 +1,213 @@
+{
+  "chapter": 9,
+  "status": "approved",
+  "note": "Made by Claude from the chapter text; checked by Claude against the page images, 2026-12-11. First code = main code (sets the level). pages = book pages that teach it.",
+  "items": {
+    "ch09-ex-a01": {
+      "slo_ids": [
+        "S-07-B-37"
+      ],
+      "pages": [
+        136
+      ],
+      "reason": "Electromagnetic waves and the spectrum (Microwave is a radiation type of the electromagnetic spectrum, Fig. 9.4).",
+      "answer_risk": "The chapter never says that electromagnetic waves are transverse, so option a cannot be checked from the book."
+    },
+    "ch09-ex-a02": {
+      "slo_ids": [
+        "S-07-B-37",
+        "S-07-B-40"
+      ],
+      "pages": [
+        136
+      ],
+      "reason": "Electromagnetic spectrum (Fig. 9.4): regions differ in frequency, wavelength and energy; Ultraviolet 10^-8 m, Visible 5X10^-6 m."
+    },
+    "ch09-ex-a03": {
+      "slo_ids": [
+        "S-07-B-39",
+        "S-07-B-38"
+      ],
+      "pages": [
+        135
+      ],
+      "reason": "Water waves are transverse waves (mechanical waves)."
+    },
+    "ch09-ex-a04": {
+      "slo_ids": [
+        "S-07-B-42"
+      ],
+      "pages": [
+        141
+      ],
+      "reason": "Factors affecting pitch: the shorter the length of the string, the higher the pitch."
+    },
+    "ch09-ex-a05": {
+      "slo_ids": [
+        "S-07-B-38"
+      ],
+      "pages": [
+        135
+      ],
+      "reason": "Longitudinal wave: particles of the medium vibrate back and forth."
+    },
+    "ch09-ex-a06": {
+      "slo_ids": [
+        "S-07-B-41"
+      ],
+      "pages": [
+        140
+      ],
+      "reason": "Pitch and frequency: high frequency sounds are high-pitched sounds."
+    },
+    "ch09-ex-b01": {
+      "slo_ids": [
+        "S-07-B-36"
+      ],
+      "pages": [
+        133,
+        143
+      ],
+      "reason": "Definition of a wave and Fig. 9.1 A wave and its component (the question repeats book SLO 1)."
+    },
+    "ch09-ex-b02": {
+      "slo_ids": [
+        "S-07-B-40",
+        "S-07-B-36"
+      ],
+      "pages": [
+        133,
+        144
+      ],
+      "reason": "Parts of a wave: crest, trough, wavelength (Fig. 9.1, p. 133) and amplitude (key point, p. 144)."
+    },
+    "ch09-ex-b03": {
+      "slo_ids": [
+        "S-07-B-37"
+      ],
+      "pages": [
+        134,
+        136
+      ],
+      "reason": "Mechanical waves need a medium (p. 134); electromagnetic waves do not need any medium and travel through a vacuum (p. 136)."
+    },
+    "ch09-ex-b04": {
+      "slo_ids": [
+        "S-07-B-39"
+      ],
+      "pages": [
+        134,
+        137
+      ],
+      "reason": "Light reaches the Earth through vacuum/space (p. 134); light is a form of electromagnetic energy (p. 137).",
+      "answer_risk": "The chapter gives no 'proof'; the answer uses its two facts: light travels through vacuum, and light is a form of electromagnetic energy."
+    },
+    "ch09-ex-b05": {
+      "slo_ids": [
+        "S-07-B-38"
+      ],
+      "pages": [
+        135,
+        143
+      ],
+      "reason": "Transverse waves (particles vibrate up and down, crests and troughs) and longitudinal waves (particles vibrate back and forth, compressions and rarefactions)."
+    },
+    "ch09-ex-b06": {
+      "slo_ids": [
+        "S-07-B-40"
+      ],
+      "pages": [
+        138,
+        144
+      ],
+      "reason": "Frequency: number of vibrations made by the particles of the medium in one second; symbol f, unit hertz (Hz)."
+    },
+    "ch09-ex-b07": {
+      "slo_ids": [
+        "S-07-B-41"
+      ],
+      "pages": [
+        138,
+        139
+      ],
+      "reason": "Relation between amplitude and frequency: amplitude depends upon energy, not frequency (p. 139, Fig. 9.6, Fig. 9.7)."
+    },
+    "ch09-ex-b08": {
+      "slo_ids": [
+        "S-07-B-42"
+      ],
+      "pages": [
+        141
+      ],
+      "reason": "Factors affecting pitch of a string: shorter length, thinner string."
+    },
+    "ch09-ex-b09": {
+      "slo_ids": [
+        "S-07-B-45",
+        "S-07-B-42"
+      ],
+      "pages": [
+        143
+      ],
+      "reason": "Thunder sounds: loud sound (120 dB) with a low pitch."
+    },
+    "ch09-ex-b10": {
+      "slo_ids": [
+        "S-07-B-44"
+      ],
+      "pages": [
+        138
+      ],
+      "reason": "f = 1/T (Worked Example-1)."
+    },
+    "ch09-ex-b11": {
+      "slo_ids": [
+        "S-07-B-38"
+      ],
+      "pages": [
+        135
+      ],
+      "reason": "Compressions (particles come close to each other) and rarefactions (particles move away from each other)."
+    },
+    "ch09-ex-b12": {
+      "slo_ids": [
+        "S-07-B-42"
+      ],
+      "pages": [
+        140
+      ],
+      "reason": "Loudness depends on the amplitude of the sound wave: larger amplitude, louder sound."
+    },
+    "ch09-ex-b13": {
+      "slo_ids": [
+        "S-07-B-42"
+      ],
+      "pages": [
+        141,
+        142
+      ],
+      "reason": "Loudness is increased by increasing the area of the vibrating surface (p. 141); surface area (p. 142)."
+    },
+    "ch09-ex-c01": {
+      "slo_ids": [
+        "S-07-B-43",
+        "S-07-B-41",
+        "S-07-B-42"
+      ],
+      "pages": [
+        140
+      ],
+      "reason": "Frequency determines pitch, amplitude determines loudness (volume); waveforms Fig. 9.8 and Fig. 9.9."
+    },
+    "ch09-ex-c02": {
+      "slo_ids": [
+        "S-07-B-44"
+      ],
+      "pages": [
+        138
+      ],
+      "reason": "f = 1/T and its inverse relation (the question repeats book SLO 9).",
+      "answer_risk": "The question prints the time period with the unit 'hertz' (the unit of frequency); the time period is taken as 50 s."
+    }
+  }
+}

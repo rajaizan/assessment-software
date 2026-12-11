@@ -1,0 +1,12 @@
+- [?Now give back and forth movement to your hand and produce waves.?] (top line of the page: only the lower half of the letters is in the scan)
+## Point to Ponder
+What type of waves are produced by up and down movement? Does back and [fort?] movement produce peaks and valleys in the spring?
+[BOX Interesting information] You learned earlier that electric and magnetic fields lie perpendicular each [othe?] However, they move in the same direction along with each other at the speed of light.
+## b. Electromagnetic waves
+The electric and magnetic fields move in the form of electromagnetic waves. These are also called radiations and do not need any medium to travel. That is the reason, electromagnetic waves travel through a vacuum. A complete spectrum of electromagnetic [radiatio?] has been given below:
+[FIG] Fig. 9.3 Formation of electromagnetic [wa?] Labels: Electric field oscillation, Magnetic field oscillation, Direction [propagat?] of EM [wa?]
+[TABLE] Fig. 9.4 A complete electromagnetic spectrum has various regions depending on frequency, wavelength, and energy.
+| Radiation type | Gamma ray | X-ray | Ultraviolet | Visible | Infrared | Microwave | Radio wave |
+| Wavelength (m) | 10^-12 | 10^-10 | 10^-8 | 5X10^-6 | 10^-5 | 10^-1 | 10^3 |
+| About the size of | Atomic Nuclei | Atoms | Molecules | Protozoans | Pinpoint | Honey bee | Humans | Buildings |
+[FIG] Arrow from left: Short wavelength, High energy, High frequency; to right: Long [wavelengt?], Low energy, Low frequency

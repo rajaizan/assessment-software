@@ -1,0 +1,18 @@
+- [?6.] Pitch of the sound depends on: a. wavelength b. amplitude c. frequency d. loudness
+## B Answer the following questions briefly.
+- [?1.] Define the wave and draw its structure.
+- [?2.] Label the following parts in the wave drawn in question-1: wavelength, amplitude, crest, trough
+- [?3.] Differentiate between mechanical and electromagnetic waves.
+- [?4.] Prove that light is an electromagnetic wave.
+- [?5.] Differentiate between transverse and longitudinal waves.
+- [?6.] Define the frequency of a wave.
+- [?7.] Does the amplitude of a wave depends upon its frequency? Give reason.
+- [?8.] How can the pitch of a vibrating string be made higher?
+- [?9.] Thunder is a fearful sound. What is its pitch and loudness?
+- [?10.] Time period of a wave is 35 seconds. What is its frequency?
+- [?11.] Differentiate between compression and rarefaction.
+- [?12.] How does the loudness of a sound wave depend on amplitude?
+- [?13.] How does the loudness of sound vary with the area of vibrating surface?
+## C Answer the following questions in detail.
+- 1. Explain how do frequency and amplitude affect the characteristics of sound.
+- 2. Calculate the frequency of a wave whose time period is 50 hertz. Also, discuss the relationship between time period and frequency.

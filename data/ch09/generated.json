@@ -1,0 +1,292 @@
+{
+  "chapter": 9,
+  "note": "The exercise covers every SLO code, so 1 extra MCQ per code (S-07-B-36 ... S-07-B-45), written by Claude only from the chapter and checked against the page images, 2026-12-11. Answers spread over a-d.",
+  "questions": [
+    {
+      "id": "ch09-q901",
+      "chapter": 9,
+      "type": "mcq",
+      "text": "A wave moves from one place to other. What does it transfer?",
+      "options": [
+        "energy",
+        "matter",
+        "mass",
+        "space"
+      ],
+      "answer": "energy",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-36"
+      ],
+      "cognitive_level": "Knowledge",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-36, extra MCQ)",
+      "question_page": 133,
+      "answer_sources": [
+        {
+          "page": 133,
+          "excerpt": "Light and sound are the forms of energies that travel from one place to other without transfer of matter."
+        },
+        {
+          "page": 133,
+          "excerpt": "Here, we can define waves as \"the disturbance in a medium to transfer energy is called a wave.\""
+        }
+      ]
+    },
+    {
+      "id": "ch09-q902",
+      "chapter": 9,
+      "type": "mcq",
+      "text": "People on the Earth receive light from the Sun but not its sound. Why?",
+      "options": [
+        "Sound waves can travel through vacuum.",
+        "Light waves can travel through vacuum.",
+        "Light waves need a medium.",
+        "The Sun makes no noise."
+      ],
+      "answer": "Light waves can travel through vacuum.",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-37"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-37, extra MCQ)",
+      "question_page": 134,
+      "answer_sources": [
+        {
+          "page": 134,
+          "excerpt": "However, people on the Earth receive heat and light and not sound."
+        },
+        {
+          "page": 134,
+          "excerpt": "It is because light and heat waves can travel through vacuum/space and reach the Earth"
+        }
+      ]
+    },
+    {
+      "id": "ch09-q903",
+      "chapter": 9,
+      "type": "mcq",
+      "text": "In a longitudinal wave, what are the parts called where particles move away from each other?",
+      "options": [
+        "crests",
+        "troughs",
+        "compressions",
+        "rarefactions"
+      ],
+      "answer": "rarefactions",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-38"
+      ],
+      "cognitive_level": "Application",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-38, extra MCQ)",
+      "question_page": 135,
+      "answer_sources": [
+        {
+          "page": 135,
+          "excerpt": "and rarefactions (particles move away from each other) denoted by 'R'."
+        }
+      ]
+    },
+    {
+      "id": "ch09-q904",
+      "chapter": 9,
+      "type": "mcq",
+      "text": "Which of these is an electromagnetic wave?",
+      "options": [
+        "sound wave",
+        "water wave",
+        "light wave",
+        "wave in a slinky spring"
+      ],
+      "answer": "light wave",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-39"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-39, extra MCQ)",
+      "question_page": 137,
+      "answer_sources": [
+        {
+          "page": 137,
+          "excerpt": "Light is a form of electromagnetic"
+        }
+      ]
+    },
+    {
+      "id": "ch09-q905",
+      "chapter": 9,
+      "type": "mcq",
+      "text": "What is the symbol of wavelength?",
+      "options": [
+        "lambda (λ)",
+        "f",
+        "T",
+        "A"
+      ],
+      "answer": "lambda (λ)",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-40"
+      ],
+      "cognitive_level": "Knowledge",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-40, extra MCQ)",
+      "question_page": 133,
+      "answer_sources": [
+        {
+          "page": 133,
+          "excerpt": "The distance between two successive crests or troughs is called a wavelength. Its symbol is lambda (λ)."
+        }
+      ]
+    },
+    {
+      "id": "ch09-q906",
+      "chapter": 9,
+      "type": "mcq",
+      "text": "The amplitude of a wave is made larger. What happens to its frequency?",
+      "options": [
+        "It increases.",
+        "It decreases.",
+        "It does not change.",
+        "It becomes equal to the amplitude."
+      ],
+      "answer": "It does not change.",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-41"
+      ],
+      "cognitive_level": "Application",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-41, extra MCQ)",
+      "question_page": 138,
+      "answer_sources": [
+        {
+          "page": 138,
+          "excerpt": "Fig. 9.6 Frequency does not change with the amplitude."
+        }
+      ]
+    },
+    {
+      "id": "ch09-q907",
+      "chapter": 9,
+      "type": "mcq",
+      "text": "How can a drum produce a loud sound?",
+      "options": [
+        "Beat it softly.",
+        "Beat it harder.",
+        "Move it away from the listener.",
+        "Cover its surface."
+      ],
+      "answer": "Beat it harder.",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-42"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-42, extra MCQ)",
+      "question_page": 142,
+      "answer_sources": [
+        {
+          "page": 142,
+          "excerpt": "For example, the beating of a drum harder produces a loud sound."
+        }
+      ]
+    },
+    {
+      "id": "ch09-q908",
+      "chapter": 9,
+      "type": "mcq",
+      "text": "Two sound waves have the same frequency. The first wave has a larger amplitude. What is true about the first wave?",
+      "options": [
+        "It has a higher pitch.",
+        "It has a lower pitch.",
+        "It is softer.",
+        "It is louder."
+      ],
+      "answer": "It is louder.",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-43"
+      ],
+      "cognitive_level": "Understanding",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-43, extra MCQ)",
+      "question_page": 140,
+      "answer_sources": [
+        {
+          "page": 140,
+          "excerpt": "The larger the amplitude of the sound wave, the louder is the sound."
+        },
+        {
+          "page": 140,
+          "excerpt": "Fig 9.9 (b) Wave representation of"
+        }
+      ]
+    },
+    {
+      "id": "ch09-q909",
+      "chapter": 9,
+      "type": "mcq",
+      "text": "The time period of a wave is 0.1 s. What is its frequency?",
+      "options": [
+        "0.1 Hz",
+        "10 Hz",
+        "1 Hz",
+        "20 Hz"
+      ],
+      "answer": "10 Hz",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-44"
+      ],
+      "cognitive_level": "Application",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-44, extra MCQ)",
+      "question_page": 138,
+      "answer_sources": [
+        {
+          "page": 138,
+          "excerpt": "The frequency of a wave is calculated using a formula: f = 1/T where T = Time period"
+        },
+        {
+          "page": 138,
+          "excerpt": "T = 1/10 = 0.1s (answer)"
+        }
+      ]
+    },
+    {
+      "id": "ch09-q910",
+      "chapter": 9,
+      "type": "mcq",
+      "text": "Why do we hear thunder after seeing lightning?",
+      "options": [
+        "The speed of sound is less than the speed of light.",
+        "Light needs a medium to travel.",
+        "Thunder has a high pitch.",
+        "Sound travels through vacuum."
+      ],
+      "answer": "The speed of sound is less than the speed of light.",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-45"
+      ],
+      "cognitive_level": "Application",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-45, extra MCQ)",
+      "question_page": 143,
+      "answer_sources": [
+        {
+          "page": 143,
+          "excerpt": "However, beside being so loud, the speed of sound waves is less than that of speed of light rays. This is the reason, we hear thunder sound after a short seeing while of lightening."
+        }
+      ]
+    }
+  ]
+}

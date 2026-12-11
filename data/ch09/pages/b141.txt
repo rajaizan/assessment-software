@@ -1,0 +1,9 @@
+[?oudness] is increased by increasing the area of the vibrating surface.
+[BOX Interesting information] How Does Pitch of a sound Differs from Volume of sound(Sound level/ loudness)? Sometimes people confuse pitch and volume. However, pitch and volume are not the same thing. Imagine plucking a guitar string or blowing into a flute. If you pluck or blow harder, what will happen? The sound will increase in volume, or get louder, but the pitch will not change. To change the pitch of a guitar string, you can increase or decrease the length that is vibrating by changing the position of your fingers on the neck. To change the pitch of a flute, you can change the vibrations of the air in the tube by changing which holes your fingers cover or tightening your lips as you blow. These changes shorten or lengthen wavelengths. Volume is also called loudness. The loudness of a sound depends on how much energy is in the sound. Sounds can have different volumes and different pitches. A loud volume does not necessarily mean the sound will have a high pitch. Imagine hearing your favourite song on the car radio. If you turn it up loud, the notes of the song do not change. The pitches of the notes you sing along with are the same, whether the radio is loud or soft.
+## 9.3.1 Factors that Affect Sound Properties (Pitch and Loudness)
+You have learned that loudness and pitch are the [?roperties] of sound waves. These properties are affected by [?ome] factors.
+## [?actors] Affecting Pitch
+- [?] Length of the string: The shorter the length of the string, the higher the magnitude of the pitch.
+- [?] Thickness of the string: Thinner strings produce a high-pitched sound.
+- [?] Toughness of the string: Loose strings produced small pitched sound.
+[BOX Do you know?] What helps us to know the source of the sound?

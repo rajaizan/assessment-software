@@ -1,0 +1,22 @@
+# Chapter 9 – Waves and Energy – SLOs (book page 132)
+# Typed by Claude from the book page image (data/pages/p135.png), exactly as printed, one per line,
+# and from the client's coded SLO list (docs/client-slo-list.md) for the code and level.
+# Each line: number and a full stop, then the statement, then | client code | cognitive level.
+# Codes and levels come from the client's coded SLO list (the book prints none).
+# Here each book SLO has its own code (S-07-B-36 ... S-07-B-45), in the same order; matched by meaning.
+# The book's wording is kept. The book prints SLOs 4 and 6 with sub-points i. and ii. on separate lines;
+# they are joined on one line here. Client wording differs slightly (e.g. "Longitudinal and Transverse",
+# "1) water wave and Sound wave as mechanical wave", "1. Pitch and frequency. 2. Amplitude and frequency.").
+# S-07-B-38 is "Analyze" in the client's list; the app shows it as Application (ADR 0007).
+# Lines starting with # are ignored.
+
+1. Define a wave. | S-07-B-36 | Knowledge
+2. Compare the types of waves (mechanical and electromagnetic) with daily life examples. | S-07-B-37 | Understanding
+3. Distinguish between longitudinal and transverse waves. | S-07-B-38 | Analyze
+4. Identify: i. water waves and sound waves as mechanical waves ii. light waves as electromagnetic waves | S-07-B-39 | Understanding
+5. Define the terms: wavelength, frequency and time period of wave. | S-07-B-40 | Knowledge
+6. Define and relate: i. pitch and frequency ii. amplitude and frequency | S-07-B-41 | Application
+7. Explain the factors affecting pitch and loudness of sound. | S-07-B-42 | Understanding
+8. Compare and interpret waveforms in terms of pitch and loudness. | S-07-B-43 | Understanding
+9. Construct the inverse relation between time period and frequency. | S-07-B-44 | Application
+10. Relate common phenomenon (e.g. echo, hearing thunder after seeing lightning) to the properties of sound. | S-07-B-45 | Application

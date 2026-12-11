@@ -1,0 +1,361 @@
+{
+  "chapter": 9,
+  "note": "Answers to the exercise, written by Claude only from the chapter text and checked by Claude against the page images, 2026-12-11. Each source = printed page + exact words. Many lines in this scan are cut at the page edge; quotes never include a cut word.",
+  "answers": {
+    "ch09-ex-a01": {
+      "answer": "electromagnetic in nature",
+      "answer_sources": [
+        {
+          "page": 136,
+          "excerpt": "Fig. 9.4 A complete electromagnetic spectrum has various regions depending on frequency, wavelength, and energy."
+        },
+        {
+          "page": 136,
+          "excerpt": "| Radiation type | Gamma ray | X-ray | Ultraviolet | Visible | Infrared | Microwave | Radio wave |"
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11. Microwave is one of the radiation types of the electromagnetic spectrum (Fig. 9.4, p. 136). Judgement call: option a (transverse in nature) is also true in science, but the chapter never says that electromagnetic waves are transverse; the chapter's own answer is d."
+    },
+    "ch09-ex-a02": {
+      "answer": "different, different",
+      "answer_sources": [
+        {
+          "page": 136,
+          "excerpt": "Fig. 9.4 A complete electromagnetic spectrum has various regions depending on frequency, wavelength, and energy."
+        },
+        {
+          "page": 136,
+          "excerpt": "| Wavelength (m) | 10^-12 | 10^-10 | 10^-8 | 5X10^-6 | 10^-5 | 10^-1 | 10^3 |"
+        },
+        {
+          "page": 136,
+          "excerpt": "Short wavelength, High energy, High frequency"
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11. In Fig. 9.4 Ultraviolet (10^-8 m) and Visible (5X10^-6 m) have different wavelengths, and the spectrum goes from high frequency to low frequency, so their frequencies are different too. The options are the rows of a table in the book; written 'same, same' ... 'different, different' (frequencies, wavelengths) and the table is shown with the question (figures/ch09-mcq02.png)."
+    },
+    "ch09-ex-a03": {
+      "answer": "transverse",
+      "answer_sources": [
+        {
+          "page": 135,
+          "excerpt": "These waves travel as crests (hills) and troughs (valleys)."
+        },
+        {
+          "page": 135,
+          "excerpt": "are transverse waves."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11. p. 135: 'Water [wave?] are transverse waves.' (the 's' of 'waves' is cut at the right edge; the quote avoids it)."
+    },
+    "ch09-ex-a04": {
+      "answer": "reduce its length",
+      "answer_sources": [
+        {
+          "page": 141,
+          "excerpt": "Length of the string: The shorter the length of the string, the higher the magnitude of the pitch."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11."
+    },
+    "ch09-ex-a05": {
+      "answer": "back and forth",
+      "answer_sources": [
+        {
+          "page": 135,
+          "excerpt": "\"A longitudinal wave moves forward and the particles of the medium also vibrate back and forth\"."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11."
+    },
+    "ch09-ex-a06": {
+      "answer": "frequency",
+      "answer_sources": [
+        {
+          "page": 140,
+          "excerpt": "High frequency sounds are called high-pitched sounds while low frequency sounds are low-pitched sounds."
+        },
+        {
+          "page": 140,
+          "excerpt": "Pitch of a sound cannot be directly calculated so we determine it from the sound's frequency."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11."
+    },
+    "ch09-ex-b01": {
+      "answer": "A wave is the disturbance in a medium to transfer energy. Its structure (Fig. 9.1): particles of the medium move up to make crests (peaks) and move down to make troughs (valleys). The distance between two successive crests or troughs is the wavelength (λ); the height of a crest or trough from the central line is the amplitude (A).",
+      "answer_sources": [
+        {
+          "page": 133,
+          "excerpt": "Here, we can define waves as \"the disturbance in a medium to transfer energy is called a wave.\""
+        },
+        {
+          "page": 133,
+          "excerpt": "Fig. 9.1 A wave and its component. Labels: Crest, Wavelength, Amplitude, Oscillation, Trough"
+        },
+        {
+          "page": 133,
+          "excerpt": "During the movement of a wave, some particles of a medium move up to produce peaks called crests. Other particles move down to produce valleys called troughs."
+        },
+        {
+          "page": 133,
+          "excerpt": "The distance between two successive crests or troughs is called a wavelength. Its symbol is lambda (λ)."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11. The drawing is Fig. 9.1 (p. 133)."
+    },
+    "ch09-ex-b02": {
+      "answer": "Crest: the peak of the wave. Trough: the valley of the wave. Wavelength (λ): the distance between two successive crests or troughs. Amplitude (A): the vertical distance between the mean position (central line) and a crest or trough.",
+      "answer_sources": [
+        {
+          "page": 133,
+          "excerpt": "Fig. 9.1 A wave and its component. Labels: Crest, Wavelength, Amplitude, Oscillation, Trough"
+        },
+        {
+          "page": 133,
+          "excerpt": "The distance between two successive crests or troughs is called a wavelength."
+        },
+        {
+          "page": 144,
+          "excerpt": "Amplitude of a wave is the vertical distance between the mean position and a"
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11. Labels as in Fig. 9.1 (p. 133). The amplitude sentence on p. 134 is cut at the top of the scan, so the key point (p. 144) is quoted."
+    },
+    "ch09-ex-b03": {
+      "answer": "Mechanical waves need a medium to travel; they are caused by the vibration of the particles of the medium (e.g. sound waves and water waves), and they cannot travel in vacuum. Electromagnetic waves are the electric and magnetic fields moving together; they do not need any medium and travel through a vacuum (e.g. light, microwave, X-ray).",
+      "answer_sources": [
+        {
+          "page": 134,
+          "excerpt": "Mechanical waves need a medium to propagate."
+        },
+        {
+          "page": 134,
+          "excerpt": "That disturbance is due to the vibration or to and fro movement of the particles of the medium."
+        },
+        {
+          "page": 134,
+          "excerpt": "Sound and water waves are mechanical waves."
+        },
+        {
+          "page": 136,
+          "excerpt": "The electric and magnetic fields move in the form of electromagnetic waves. These are also called radiations and do not need any medium to travel. That is the reason, electromagnetic waves travel through a vacuum."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11."
+    },
+    "ch09-ex-b04": {
+      "answer": "Light from the Sun reaches the Earth through vacuum (space), but sound from the Sun does not. Sound is a mechanical wave and needs a medium, while electromagnetic waves do not need any medium and travel through a vacuum. So light is an electromagnetic wave; light is a form of electromagnetic energy. Also, light travels at about 300,000 km per second, the same speed as all other electromagnetic waves, such as radio waves and X-rays.",
+      "answer_sources": [
+        {
+          "page": 134,
+          "excerpt": "It is because light and heat waves can travel through vacuum/space and reach the Earth"
+        },
+        {
+          "page": 136,
+          "excerpt": "These are also called radiations and do not need any medium to travel. That is the reason, electromagnetic waves travel through a vacuum."
+        },
+        {
+          "page": 137,
+          "excerpt": "Light is a form of electromagnetic"
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11. The chapter gives no formal proof; the answer joins its facts (p. 134, 136, 137). 'Light is a form of electromagnetic [?nergy]' (p. 137): 'energy' is cut at the left edge, so the quote stops before it. Izan (2026-12-11): add one easy fact from the internet; the speed-of-light point was added (not_in_book).",
+      "not_in_book": {
+        "note": "The chapter gives no proof that light is an electromagnetic wave; the answer joins its facts (pp. 134, 136, 137) and adds one simple fact from the internet (Izan, 2026-12-11): in a vacuum, light travels at the same speed as all electromagnetic waves, about 300,000 km per second.",
+        "sources": [
+          {
+            "title": "Wikipedia: Speed of light",
+            "url": "https://en.wikipedia.org/wiki/Speed_of_light"
+          },
+          {
+            "title": "Britannica: Light – the speed of light",
+            "url": "https://www.britannica.com/science/light/The-Michelson-Morley-experiment"
+          }
+        ]
+      }
+    },
+    "ch09-ex-b05": {
+      "answer": "Transverse waves: the wave moves forward but the particles of the medium vibrate up and down (perpendicular to the direction of the wave); they travel as crests and troughs; e.g. water waves. Longitudinal waves: the particles of the medium vibrate back and forth (parallel to the direction of the wave); they travel as compressions (C) and rarefactions (R); e.g. sound waves.",
+      "answer_sources": [
+        {
+          "page": 135,
+          "excerpt": "are those in which a wave moves forward but the particles of medium vibrate up and down\"."
+        },
+        {
+          "page": 135,
+          "excerpt": "These waves travel as crests (hills) and troughs (valleys)."
+        },
+        {
+          "page": 135,
+          "excerpt": "\"A longitudinal wave moves forward and the particles of the medium also vibrate back and forth\"."
+        },
+        {
+          "page": 135,
+          "excerpt": "Sound waves are longitudinal and their propagation depends on the presence of a medium."
+        },
+        {
+          "page": 143,
+          "excerpt": "A transverse wave moves in a direction that is perpendicular to the direction of vibration of particles."
+        },
+        {
+          "page": 143,
+          "excerpt": "A longitudinal wave moves in a direction that is parallel to the direction of vibration of particles."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11."
+    },
+    "ch09-ex-b06": {
+      "answer": "The frequency of a wave is the number of vibrations made by the particles of the medium in one second. Its symbol is f and its unit is hertz (Hz).",
+      "answer_sources": [
+        {
+          "page": 138,
+          "excerpt": "The frequency of a wave is the number of vibrations made by the particles of the medium in one second. Its symbol is 'f' and its unit is hertz (Hz)."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11."
+    },
+    "ch09-ex-b07": {
+      "answer": "No. The amplitude of a wave depends upon the energy (the compression made by the sounding instrument), not upon its frequency or wavelength. Higher compression means greater energy and a larger amplitude.",
+      "answer_sources": [
+        {
+          "page": 139,
+          "excerpt": "depends upon the energy and does"
+        },
+        {
+          "page": 139,
+          "excerpt": "depend upon frequency or wavelength."
+        },
+        {
+          "page": 138,
+          "excerpt": "Fig. 9.6 Frequency does not change with the amplitude."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11. p. 139 has words cut at the left edge ('[?ave] depends upon the energy and does [?ot] depend upon frequency or wavelength.'); the quotes avoid them."
+    },
+    "ch09-ex-b08": {
+      "answer": "By making the vibrating string shorter, or by using a thinner string. The shorter the length of the string, the higher the pitch; thinner strings produce a high-pitched sound.",
+      "answer_sources": [
+        {
+          "page": 141,
+          "excerpt": "Length of the string: The shorter the length of the string, the higher the magnitude of the pitch."
+        },
+        {
+          "page": 141,
+          "excerpt": "Thickness of the string: Thinner strings produce a high-pitched sound."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11."
+    },
+    "ch09-ex-b09": {
+      "answer": "Thunder is a loud sound (about 120 dB near the ground) but it has a low pitch.",
+      "answer_sources": [
+        {
+          "page": 143,
+          "excerpt": "A thunder sound is a loud sound having 120 dB near the ground."
+        },
+        {
+          "page": 143,
+          "excerpt": "has a low pitch. As the distance to the lightning strike increases, the pitch of the thunder lowers."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11."
+    },
+    "ch09-ex-b10": {
+      "answer": "f = 1/T = 1/35 = 0.029 Hz (about).",
+      "answer_sources": [
+        {
+          "page": 138,
+          "excerpt": "The frequency of a wave is calculated using a formula: f = 1/T where T = Time period"
+        }
+      ],
+      "check_note": "Checked by Claude, 2026-12-11: 1 / 35 = 0.02857, about 0.029 Hz (book's formula f = 1/T, Worked Example-1)."
+    },
+    "ch09-ex-b11": {
+      "answer": "A compression (C) is the part of a longitudinal wave where the particles come close to each other. A rarefaction (R) is the part where the particles move away from each other.",
+      "answer_sources": [
+        {
+          "page": 135,
+          "excerpt": "Longitudinal waves travel as compressions denoted by 'C'"
+        },
+        {
+          "page": 135,
+          "excerpt": "and rarefactions (particles move away from each other) denoted by 'R'."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11. p. 135: 'compressions denoted by 'C' [(particle?] come close to each other)': the word 'particles' is cut at the right edge; the quote avoids it."
+    },
+    "ch09-ex-b12": {
+      "answer": "The loudness of a sound depends on the amplitude of the sound wave. The larger the amplitude, the louder the sound; sounds with a small amplitude are faint sounds.",
+      "answer_sources": [
+        {
+          "page": 140,
+          "excerpt": "It depends on the amplitude of the sound wave. The larger the amplitude of the sound wave, the louder is the sound. Sounds with a small amplitude are characterized as faint sounds."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11."
+    },
+    "ch09-ex-b13": {
+      "answer": "The larger the area of the vibrating surface, the louder the sound. Loudness is increased by increasing the area of the vibrating surface.",
+      "answer_sources": [
+        {
+          "page": 141,
+          "excerpt": "is increased by increasing the area of the vibrating surface."
+        },
+        {
+          "page": 142,
+          "excerpt": "Surface area: Larger the surface are of vibrating body louder the sound produces."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11. p. 141 starts '[?oudness] is increased ...' (the 'L' is cut at the left edge); the quote starts after it."
+    },
+    "ch09-ex-c01": {
+      "answer": "Frequency determines the pitch of a sound: high frequency sounds are high-pitched (shrill), e.g. a mosquito's hum; low frequency sounds are low-pitched (grave), e.g. a truck's rumble (Fig. 9.8). To control the pitch we control the frequency of the vibrating source. Amplitude determines the loudness (volume): the larger the amplitude, the louder the sound; sounds with a small amplitude are faint (Fig. 9.9). Frequency and amplitude do not depend on each other: making a sound louder does not change its pitch.",
+      "answer_sources": [
+        {
+          "page": 140,
+          "excerpt": "| Frequency | Pitch |"
+        },
+        {
+          "page": 140,
+          "excerpt": "| Amplitude | Volume |"
+        },
+        {
+          "page": 140,
+          "excerpt": "High frequency sounds are called high-pitched sounds while low frequency sounds are low-pitched sounds. To control the pitch of a sound wave we control the frequency of the vibrating source."
+        },
+        {
+          "page": 140,
+          "excerpt": "A mosquito produces a high-pitched hum. A truck produces a low-pitched rumble."
+        },
+        {
+          "page": 140,
+          "excerpt": "It depends on the amplitude of the sound wave. The larger the amplitude of the sound wave, the louder is the sound. Sounds with a small amplitude are characterized as faint sounds."
+        },
+        {
+          "page": 141,
+          "excerpt": "The sound will increase in volume, or get louder, but the pitch will not change."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11."
+    },
+    "ch09-ex-c02": {
+      "answer": "Hertz is the unit of frequency; time period is in seconds, so the time period T = 50 s. Formula: f = 1/T. Putting in the values: f = 1/50 = 0.02 Hz. Relationship: frequency is the number of vibrations in one second and time period is the time for one vibration, so f = 1/T and T = 1/f. When the time period is larger, the frequency is less; when the time period is less, the frequency is larger (they are inversely related).",
+      "answer_sources": [
+        {
+          "page": 138,
+          "excerpt": "The frequency of a wave is calculated using a formula: f = 1/T where T = Time period"
+        },
+        {
+          "page": 138,
+          "excerpt": "Formula to be used, f = 1/T Putting in the values we get, 10 = 1/T"
+        },
+        {
+          "page": 138,
+          "excerpt": "The frequency of a wave is the number of vibrations made by the particles of the medium in one second."
+        }
+      ],
+      "check_note": "Checked by Claude, 2026-12-11: 1 / 50 = 0.02 Hz. Judgement call: the book prints 'time period is 50 hertz' (hertz is the unit of frequency); the value is taken as T = 50 s. (Read the other way, f = 50 Hz gives T = 1/50 = 0.02 s; the number is the same.) The inverse relation is the book's f = 1/T (p. 138). Izan asked whether it should be 'frequency is 50 Hz'; kept T = 50 s because the question asks to calculate the frequency (Claude, 2026-12-11)."
+    }
+  }
+}

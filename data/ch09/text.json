@@ -1,0 +1,1519 @@
+{
+  "chapter": 9,
+  "title": "Waves and Energy",
+  "source": "Transcribed by Claude from page images; spot-checked by Izan",
+  "blocks": [
+    {
+      "id": "ch09-p132-b01",
+      "printed_page": 132,
+      "pdf_page": 135,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "Chapter 9",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p132-b02",
+      "printed_page": 132,
+      "pdf_page": 135,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "Waves and Energy",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p132-b03",
+      "printed_page": 132,
+      "pdf_page": 135,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "After studying this chapter, students will be able to:",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p132-b04",
+      "printed_page": 132,
+      "pdf_page": 135,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Define a wave.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p132-b05",
+      "printed_page": 132,
+      "pdf_page": 135,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Compare the types of waves (mechanical and electromagnetic) with daily life examples.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p132-b06",
+      "printed_page": 132,
+      "pdf_page": 135,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Distinguish between longitudinal and transverse waves.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p132-b07",
+      "printed_page": 132,
+      "pdf_page": 135,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Identify: i. water waves and sound waves as mechanical waves ii. light waves as electromagnetic waves",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p132-b08",
+      "printed_page": 132,
+      "pdf_page": 135,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Define the terms: wavelength, frequency and time period of wave.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p132-b09",
+      "printed_page": 132,
+      "pdf_page": 135,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Define and relate: i. pitch and frequency ii. amplitude and frequency",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p132-b10",
+      "printed_page": 132,
+      "pdf_page": 135,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Explain the factors affecting pitch and loudness of sound.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p132-b11",
+      "printed_page": 132,
+      "pdf_page": 135,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Compare and interpret waveforms in terms of pitch and loudness.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p132-b12",
+      "printed_page": 132,
+      "pdf_page": 135,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Construct the inverse relation between time period and frequency.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p132-b13",
+      "printed_page": 132,
+      "pdf_page": 135,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Relate common phenomenon (e.g. echo, hearing thunder after seeing lightning) to the properties of sound.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p132-b14",
+      "printed_page": 132,
+      "pdf_page": 135,
+      "part": "slo_list",
+      "kind": "figure",
+      "text": "Photo of a person's face in profile with sound waves coming from the mouth (no labels)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p133-b01",
+      "printed_page": 133,
+      "pdf_page": 136,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "In previous grades, you have learned about energy, its various [form?] sources, and uses. Have you ever thought that how energy travel? It [travel?] the form of waves. You might have seen waves in the water. The other [tw?] examples of waves are sound waves and light waves categorized [in?] mechanical and electromagnetic types, respectively that we are going [?] study in the following chapter.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p133-b02",
+      "printed_page": 133,
+      "pdf_page": 136,
+      "part": "content",
+      "kind": "heading",
+      "text": "9.1 Waves and Energy",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p133-b03",
+      "printed_page": 133,
+      "pdf_page": 136,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Light and sound are the forms of energies that travel from one place to other without transfer of matter. Energies neither have mass nor take space, their (traveling) patterns are called waves. Here, we can define waves as \"the disturbance in a medium to transfer energy is called a wave.\" The [pictori?] representation of a wave may be as follows.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p133-b04",
+      "printed_page": 133,
+      "pdf_page": 136,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 9.1 A wave and its component. Labels: Crest, Wavelength, Amplitude, Oscillation, Trough",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p133-b05",
+      "printed_page": 133,
+      "pdf_page": 136,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "During the movement of a wave, some particles of a medium move up to produce peaks called crests. Other particles move down to produce valleys called troughs. The distance between two successive crests or troughs is called a wavelength. Its symbol is lambda (λ).",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p133-b06",
+      "printed_page": 133,
+      "pdf_page": 136,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Brain Storming] What causes waves? Do waves move matter when they travel?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p134-b01",
+      "printed_page": 134,
+      "pdf_page": 137,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?One crest and its adjscent trough make one oscillation. The height of a cres?] (top line of the page: only the lower half of the letters is in the scan)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p134-b02",
+      "printed_page": 134,
+      "pdf_page": 137,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "or trough from a central line is called amplitude. It is denoted by 'A'.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p134-b03",
+      "printed_page": 134,
+      "pdf_page": 137,
+      "part": "content",
+      "kind": "heading",
+      "text": "9.1.1 Types of Waves",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p134-b04",
+      "printed_page": 134,
+      "pdf_page": 137,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Nuclear blasts are taking place on the Sun all the time producing a huge amount of heat, light, and noise. However, people on the Earth receive heat and light and not sound. Can you guess why? It is because light and heat waves can travel through vacuum/space and reach the Earth, whereas sound waves need [?] medium to propagate. Based on the medium requirement, waves [ar?] broadly classified into two categories.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p134-b05",
+      "printed_page": 134,
+      "pdf_page": 137,
+      "part": "content",
+      "kind": "list_item",
+      "text": "a. Mechanical waves b. Electromagnetic waves",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p134-b06",
+      "printed_page": 134,
+      "pdf_page": 137,
+      "part": "content",
+      "kind": "heading",
+      "text": "a. Mechanical Waves",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p134-b07",
+      "printed_page": 134,
+      "pdf_page": 137,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Mechanical waves need a medium to propagate. As a result of wave a disturbance occurs in the medium. That disturbance is due to the vibration or to and fro movement of the particles of the medium. The kinetic energy of vibration is transfered (Shared) from the source to the particles of the medium. [Th?] sharing of energy travels to the particles that are next in line. Sharing [?] energy goes on and this is how a wave travels. On the basis of vibration of particles, mechanical waves can be classified into two types:",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p134-b08",
+      "printed_page": 134,
+      "pdf_page": 137,
+      "part": "content",
+      "kind": "list_item",
+      "text": "1. Transverse waves",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p134-b09",
+      "printed_page": 134,
+      "pdf_page": 137,
+      "part": "content",
+      "kind": "list_item",
+      "text": "2. Longitudinal waves",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p134-b10",
+      "printed_page": 134,
+      "pdf_page": 137,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Do you know?] Sound and water waves are mechanical waves. They [nee?] medium to travel. That is the reason water and sound do not travel in vacuum.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p134-b11",
+      "printed_page": 134,
+      "pdf_page": 137,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 9.2 (a) Transverse waves. Labels: The up-and-down motion of the rope is perpendicular to the direction of the wave., Crest, A, B, C, D, Trough, Direction of wave",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p134-b12",
+      "printed_page": 134,
+      "pdf_page": 137,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "In simple terms, \"transverse waves",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p135-b01",
+      "printed_page": 135,
+      "pdf_page": 138,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "are those in which a wave moves forward but the particles of medium vibrate up and down\".",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p135-b02",
+      "printed_page": 135,
+      "pdf_page": 138,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "These waves travel as crests (hills) and troughs (valleys). Water [wave?] are transverse waves.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p135-b03",
+      "printed_page": 135,
+      "pdf_page": 138,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "\"A longitudinal wave moves forward and the particles of the medium also vibrate back and forth\".",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p135-b04",
+      "printed_page": 135,
+      "pdf_page": 138,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 9.2 (b) Longitudinal wave. Labels: C R C R C R C",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p135-b05",
+      "printed_page": 135,
+      "pdf_page": 138,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Longitudinal waves travel as compressions denoted by 'C' [(particle?] come close to each other) and rarefactions (particles move away from each other) denoted by 'R'. Sound waves are longitudinal and their propagation depends on the presence of a medium. They cannot propagate in vacuum.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p135-b06",
+      "printed_page": 135,
+      "pdf_page": 138,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Web Lines] Click the following link to visualize the wave oscillation, longitudinal and transverse wave simulations: https://www.acs.psu.edu/drussell/demos/waves/wavemotion.html",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p135-b07",
+      "printed_page": 135,
+      "pdf_page": 138,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Supervised Activity] Transverse and longitudinal waves in a slinky spring",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p135-b08",
+      "printed_page": 135,
+      "pdf_page": 138,
+      "part": "content",
+      "kind": "heading",
+      "text": "You will need",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p135-b09",
+      "printed_page": 135,
+      "pdf_page": 138,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "A long slinky spring (a slinky spring is a very loose spring), a wall, a nail, a hammer",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p135-b10",
+      "printed_page": 135,
+      "pdf_page": 138,
+      "part": "content",
+      "kind": "heading",
+      "text": "Procedure",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p135-b11",
+      "printed_page": 135,
+      "pdf_page": 138,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Hammer a nail into a support such as wall.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p135-b12",
+      "printed_page": 135,
+      "pdf_page": 138,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Fix one end of the spring with the nail.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p135-b13",
+      "printed_page": 135,
+      "pdf_page": 138,
+      "part": "content",
+      "kind": "list_item",
+      "text": "Take the other end in your hand and move away from the nail until the spring gets straight.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p135-b14",
+      "printed_page": 135,
+      "pdf_page": 138,
+      "part": "content",
+      "kind": "list_item",
+      "text": "First, give up and down jerking movement to your hand holding the spring and produce waves.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p135-b15",
+      "printed_page": 135,
+      "pdf_page": 138,
+      "part": "content",
+      "kind": "figure",
+      "text": "Slinky spring fixed to a wall and held in a hand: A (moved up and down, wave shape), B (moved back and forth, coils close together and apart)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p136-b01",
+      "printed_page": 136,
+      "pdf_page": 139,
+      "part": "content",
+      "kind": "list_item",
+      "text": "[?Now give back and forth movement to your hand and produce waves.?] (top line of the page: only the lower half of the letters is in the scan)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p136-b02",
+      "printed_page": 136,
+      "pdf_page": 139,
+      "part": "content",
+      "kind": "heading",
+      "text": "Point to Ponder",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p136-b03",
+      "printed_page": 136,
+      "pdf_page": 139,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "What type of waves are produced by up and down movement? Does back and [fort?] movement produce peaks and valleys in the spring?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p136-b04",
+      "printed_page": 136,
+      "pdf_page": 139,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Interesting information] You learned earlier that electric and magnetic fields lie perpendicular each [othe?] However, they move in the same direction along with each other at the speed of light.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p136-b05",
+      "printed_page": 136,
+      "pdf_page": 139,
+      "part": "content",
+      "kind": "heading",
+      "text": "b. Electromagnetic waves",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p136-b06",
+      "printed_page": 136,
+      "pdf_page": 139,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The electric and magnetic fields move in the form of electromagnetic waves. These are also called radiations and do not need any medium to travel. That is the reason, electromagnetic waves travel through a vacuum. A complete spectrum of electromagnetic [radiatio?] has been given below:",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p136-b07",
+      "printed_page": 136,
+      "pdf_page": 139,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 9.3 Formation of electromagnetic [wa?] Labels: Electric field oscillation, Magnetic field oscillation, Direction [propagat?] of EM [wa?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p136-b08",
+      "printed_page": 136,
+      "pdf_page": 139,
+      "part": "content",
+      "kind": "table",
+      "text": "Fig. 9.4 A complete electromagnetic spectrum has various regions depending on frequency, wavelength, and energy.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p136-b09",
+      "printed_page": 136,
+      "pdf_page": 139,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Radiation type | Gamma ray | X-ray | Ultraviolet | Visible | Infrared | Microwave | Radio wave |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p136-b10",
+      "printed_page": 136,
+      "pdf_page": 139,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Wavelength (m) | 10^-12 | 10^-10 | 10^-8 | 5X10^-6 | 10^-5 | 10^-1 | 10^3 |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p136-b11",
+      "printed_page": 136,
+      "pdf_page": 139,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| About the size of | Atomic Nuclei | Atoms | Molecules | Protozoans | Pinpoint | Honey bee | Humans | Buildings |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p136-b12",
+      "printed_page": 136,
+      "pdf_page": 139,
+      "part": "content",
+      "kind": "figure",
+      "text": "Arrow from left: Short wavelength, High energy, High frequency; to right: Long [wavelengt?], Low energy, Low frequency",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p137-b01",
+      "printed_page": 137,
+      "pdf_page": 140,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Light is a form of electromagnetic [?nergy] in which electromagnetic waves [?avel] in the form of small packets called [?hotons]. Photons have momentum but not [?ass]. Therefore, they do not cause turbulence in their medium.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p137-b02",
+      "printed_page": 137,
+      "pdf_page": 140,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Brain Storming] Which wave property changes in between different regions of electromagnetic spectrum?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p137-b03",
+      "printed_page": 137,
+      "pdf_page": 140,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Independent Activity # 1] Make your own electromagnetic spectrum",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p137-b04",
+      "printed_page": 137,
+      "pdf_page": 140,
+      "part": "content",
+      "kind": "list_item",
+      "text": "1. Take a glass of water and set it by the edge of the paper.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p137-b05",
+      "printed_page": 137,
+      "pdf_page": 140,
+      "part": "content",
+      "kind": "list_item",
+      "text": "2. Turn on search light and shine it through the glass of water and onto the paper at an angle.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p137-b06",
+      "printed_page": 137,
+      "pdf_page": 140,
+      "part": "content",
+      "kind": "list_item",
+      "text": "3. Try different angles and distances until you see a rainbow. It will take some trials and errors!",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p137-b07",
+      "printed_page": 137,
+      "pdf_page": 140,
+      "part": "content",
+      "kind": "list_item",
+      "text": "4. Tip! Some glasses work better than others so do experiment to see what is best.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p137-b08",
+      "printed_page": 137,
+      "pdf_page": 140,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Homework] 1. How do we use electromagnetic waves in everyday life? For each section of the spectrum, explain a common use of that type of radiation. What is the source of electromagnetic waves?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p137-b09",
+      "printed_page": 137,
+      "pdf_page": 140,
+      "part": "content",
+      "kind": "heading",
+      "text": "9.2 Properties of waves and their inter-relation",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p137-b10",
+      "printed_page": 137,
+      "pdf_page": 140,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "All types of waves are interpreted using terms such as [?avelength], amplitude, time period, frequency, etc. All these [?erms] are interrelated. You have already been introduced to [?avelength] and amplitude in topic 9.1. The other terms are [?s] follows:",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p137-b11",
+      "printed_page": 137,
+      "pdf_page": 140,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 9.5 (a) High frequency wave. Labels: Time, Period",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p138-b01",
+      "printed_page": 138,
+      "pdf_page": 141,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The frequency of a wave is the number of vibrations made by the particles of the medium in one second. Its symbol is 'f' and its unit is hertz (Hz). It is equal to number of waves passing through a point in unit time.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p138-b02",
+      "printed_page": 138,
+      "pdf_page": 141,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 9.5 (b) Low frequency [wav?] Labels: [Ti?], Period",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p138-b03",
+      "printed_page": 138,
+      "pdf_page": 141,
+      "part": "content",
+      "kind": "heading",
+      "text": "Time period",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p138-b04",
+      "printed_page": 138,
+      "pdf_page": 141,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The time taken by particles of medium to complete on vibration is [calle?] time period. It is denoted by 'T'. It is calculated using the frequency [formul?] Its unit is second. During a time period, a wave covers a distance of [on?] wavelength.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p138-b05",
+      "printed_page": 138,
+      "pdf_page": 141,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 9.6 Frequency does not change with the amplitude. Labels: Wave traveling this way, Wavelength, λ, Displacement, x, Distance, One cycle (T=1)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p138-b06",
+      "printed_page": 138,
+      "pdf_page": 141,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The frequency of a wave is calculated using a formula: f = 1/T where T = Time period",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p138-b07",
+      "printed_page": 138,
+      "pdf_page": 141,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Worked Example-1] The frequency of a sound wave is 10 hertz. Calculate the time period in seconds.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p138-b08",
+      "printed_page": 138,
+      "pdf_page": 141,
+      "part": "content",
+      "kind": "heading",
+      "text": "Solution",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p138-b09",
+      "printed_page": 138,
+      "pdf_page": 141,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Given that, Frequency = f = 10 hertz",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p138-b10",
+      "printed_page": 138,
+      "pdf_page": 141,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Formula to be used, f = 1/T Putting in the values we get, 10 = 1/T",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p138-b11",
+      "printed_page": 138,
+      "pdf_page": 141,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "T = 1/10 = 0.1s (answer)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p139-b01",
+      "printed_page": 139,
+      "pdf_page": 142,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?he] relation between amplitude [?nd] frequency",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p139-b02",
+      "printed_page": 139,
+      "pdf_page": 142,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "As the amplitude of a sound wave [?epends] upon the compression that the [?ounding] instrument creates, Hence the [?igher] compression means greater energy [?] the waves. Therefore, the amplitude of a [?ave] depends upon the energy and does [?ot] depend upon frequency or wavelength.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p139-b03",
+      "printed_page": 139,
+      "pdf_page": 142,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 9.7 Frequency does not depends upon the amplitude. Labels: Amplitude, Time, High frequency wave, Low frequency wave",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p139-b04",
+      "printed_page": 139,
+      "pdf_page": 142,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Interesting information] [?he] word audible means \"can be heard\". Audible frequency range refers to those [?requencies] of sound waves which humans can hear. This range lies between 20 hertz [?o] 20,000 hertz. Other animals may have narrower or wider ranges of audible [?requencies].",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p139-b05",
+      "printed_page": 139,
+      "pdf_page": 142,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Chicken | 125 Hz - 2 kHz | Human | 31 Hz - 19 kHz |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p139-b06",
+      "printed_page": 139,
+      "pdf_page": 142,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Goldfish | 20 Hz - 3 kHz | Horse | 55 Hz - 33.5 kHz |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p139-b07",
+      "printed_page": 139,
+      "pdf_page": 142,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Tree frog | 50 Hz - 4 kHz | Cow | 23 Hz - 35 kHz |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p139-b08",
+      "printed_page": 139,
+      "pdf_page": 142,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Elephant | 17 Hz - 10.5 kHz | Sheep | 125 Hz - 42.5 kHz |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p139-b09",
+      "printed_page": 139,
+      "pdf_page": 142,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Owl | 200 Hz - 12 kHz | Dog | 64 Hz - 44 kHz |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p139-b10",
+      "printed_page": 139,
+      "pdf_page": 142,
+      "part": "content",
+      "kind": "heading",
+      "text": "9.3 Properties of Sound Waves",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p139-b11",
+      "printed_page": 139,
+      "pdf_page": 142,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Sound can be either pleasant or unpleasant. Pleasant [?ounds] are termed as music while unpleasant sounds are [?assified] as noise. Some characteristics of a sound determine [?s] quality as pleasant or unpleasant. Two of these properties, [?e.] pitch and loudness, are very important.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p139-b12",
+      "printed_page": 139,
+      "pdf_page": 142,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?itch]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p139-b13",
+      "printed_page": 139,
+      "pdf_page": 142,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The pitch of a sound determines how shrill (sharp) or grave (heavy) it is.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p140-b01",
+      "printed_page": 140,
+      "pdf_page": 143,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "UNREADABLE (top line of the page is cut off in the scan; only the tails of a few letters are visible)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p140-b02",
+      "printed_page": 140,
+      "pdf_page": 143,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "has to sound higher or lower to reach the different notes of the tune. In other words, the pitch of your voice has to change. It is the highness or lowness of the sound and it relates to how fast your vocal cords vibrate. A mosquito produces a high-pitched hum. A truck produces a low-pitched rumble.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p140-b03",
+      "printed_page": 140,
+      "pdf_page": 143,
+      "part": "content",
+      "kind": "table",
+      "text": "Sound waves have four main qualities",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p140-b04",
+      "printed_page": 140,
+      "pdf_page": 143,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Quality | Determines |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p140-b05",
+      "printed_page": 140,
+      "pdf_page": 143,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Frequency | Pitch |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p140-b06",
+      "printed_page": 140,
+      "pdf_page": 143,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Wave Shape | Timbre / Tone |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p140-b07",
+      "printed_page": 140,
+      "pdf_page": 143,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Amplitude | Volume |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p140-b08",
+      "printed_page": 140,
+      "pdf_page": 143,
+      "part": "content",
+      "kind": "table_row",
+      "text": "| Phase | How waves interact |",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p140-b09",
+      "printed_page": 140,
+      "pdf_page": 143,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 9.8 (a) Low Frequency = Low [pitc?] (loudspeaker with a wave with few, wide waves)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p140-b10",
+      "printed_page": 140,
+      "pdf_page": 143,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 9.8 (b) High Frequency = High [pit?] (loudspeaker with a wave with many, close waves)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p140-b11",
+      "printed_page": 140,
+      "pdf_page": 143,
+      "part": "content",
+      "kind": "heading",
+      "text": "Relationship between pitch and frequency",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p140-b12",
+      "printed_page": 140,
+      "pdf_page": 143,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Pitch of a sound cannot be directly calculated so we determine it from the sound's frequency. High frequency sounds are called high-pitched sounds while low frequency sounds are low-pitched sounds. To control the pitch of a sound wave we control the frequency of the vibrating source.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p140-b13",
+      "printed_page": 140,
+      "pdf_page": 143,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig 9.9 (a) Wave representation of soft sound. Labels: Wave disturbance (wave with small height)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p140-b14",
+      "printed_page": 140,
+      "pdf_page": 143,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Loudness: The loudness of a sound determines its sound level. It depends on the amplitude of the sound wave. The larger the amplitude of the sound wave, the louder is the sound. Sounds with a small amplitude are characterized as faint sounds.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p140-b15",
+      "printed_page": 140,
+      "pdf_page": 143,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig 9.9 (b) Wave representation of [lou?] sound. Labels: Wave disturbance (wave with large height)",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p141-b01",
+      "printed_page": 141,
+      "pdf_page": 144,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?oudness] is increased by increasing the area of the vibrating surface.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p141-b02",
+      "printed_page": 141,
+      "pdf_page": 144,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Interesting information] How Does Pitch of a sound Differs from Volume of sound(Sound level/ loudness)? Sometimes people confuse pitch and volume. However, pitch and volume are not the same thing. Imagine plucking a guitar string or blowing into a flute. If you pluck or blow harder, what will happen? The sound will increase in volume, or get louder, but the pitch will not change. To change the pitch of a guitar string, you can increase or decrease the length that is vibrating by changing the position of your fingers on the neck. To change the pitch of a flute, you can change the vibrations of the air in the tube by changing which holes your fingers cover or tightening your lips as you blow. These changes shorten or lengthen wavelengths. Volume is also called loudness. The loudness of a sound depends on how much energy is in the sound. Sounds can have different volumes and different pitches. A loud volume does not necessarily mean the sound will have a high pitch. Imagine hearing your favourite song on the car radio. If you turn it up loud, the notes of the song do not change. The pitches of the notes you sing along with are the same, whether the radio is loud or soft.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p141-b03",
+      "printed_page": 141,
+      "pdf_page": 144,
+      "part": "content",
+      "kind": "heading",
+      "text": "9.3.1 Factors that Affect Sound Properties (Pitch and Loudness)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p141-b04",
+      "printed_page": 141,
+      "pdf_page": 144,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "You have learned that loudness and pitch are the [?roperties] of sound waves. These properties are affected by [?ome] factors.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p141-b05",
+      "printed_page": 141,
+      "pdf_page": 144,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?actors] Affecting Pitch",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p141-b06",
+      "printed_page": 141,
+      "pdf_page": 144,
+      "part": "content",
+      "kind": "list_item",
+      "text": "[?] Length of the string: The shorter the length of the string, the higher the magnitude of the pitch.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p141-b07",
+      "printed_page": 141,
+      "pdf_page": 144,
+      "part": "content",
+      "kind": "list_item",
+      "text": "[?] Thickness of the string: Thinner strings produce a high-pitched sound.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p141-b08",
+      "printed_page": 141,
+      "pdf_page": 144,
+      "part": "content",
+      "kind": "list_item",
+      "text": "[?] Toughness of the string: Loose strings produced small pitched sound.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p141-b09",
+      "printed_page": 141,
+      "pdf_page": 144,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Do you know?] What helps us to know the source of the sound?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p142-b01",
+      "printed_page": 142,
+      "pdf_page": 145,
+      "part": "content",
+      "kind": "list_item",
+      "text": "4. Length of air column: Shorter air column, the greater pitch of [soun?] is, such as less water in a jar produces shrill sound.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p142-b02",
+      "printed_page": 142,
+      "pdf_page": 145,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?actors] Affecting Loudness",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p142-b03",
+      "printed_page": 142,
+      "pdf_page": 145,
+      "part": "content",
+      "kind": "list_item",
+      "text": "[?] Distance: Greater in the distance between a sound source and the sound of listener will be slower.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p142-b04",
+      "printed_page": 142,
+      "pdf_page": 145,
+      "part": "content",
+      "kind": "list_item",
+      "text": "[?] The intensity of sound: The energy carried out by sound per unit area of vibrating body is called interesting of sound. The greater the intensity to produce sound, the louder will be the sound. For example, the beating of a drum harder produces a loud sound.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p142-b05",
+      "printed_page": 142,
+      "pdf_page": 145,
+      "part": "content",
+      "kind": "list_item",
+      "text": "[?] Sensitivity of ear: Sensitive ears receive sound loud as compared to normal ears.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p142-b06",
+      "printed_page": 142,
+      "pdf_page": 145,
+      "part": "content",
+      "kind": "list_item",
+      "text": "[?] Surface area: Larger the surface are of vibrating body louder the sound produces.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p142-b07",
+      "printed_page": 142,
+      "pdf_page": 145,
+      "part": "content",
+      "kind": "heading",
+      "text": "9.3.2 Behaviour and Properties of Sound",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p142-b08",
+      "printed_page": 142,
+      "pdf_page": 145,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "When a sound wave strikes a surface at a minimum [?istance] of 17.2m, it bounces back as echo. It is the reflection [?f] sound wave. An echo is weaker than the original sound [?ecause] it loses energy during its journey. As a result, the loudness (volume) [?f] an echo becomes lower than the original sound.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p142-b09",
+      "printed_page": 142,
+      "pdf_page": 145,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Whereas, If the source of the sound and the object the sound is reflecting [?ff] are both stationary then the frequency would be the same but the [?mplitude] would be lower. However, if [?ther] the source or reflecting object is [?oving] towards or away from each other [?en] the frequency of the echo should either [?crease] or decrease. This means that sharp [?ounds] like fingers snapping, hands [?apping], thunder, and gunshots will soften with distance and their echoes [?ill] be softer.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p142-b10",
+      "printed_page": 142,
+      "pdf_page": 145,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig 9.10 Echo sound (a boy facing a wall; sound waves going to the wall and coming back)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p143-b01",
+      "printed_page": 143,
+      "pdf_page": 146,
+      "part": "content",
+      "kind": "heading",
+      "text": "Thunder sounds",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p143-b02",
+      "printed_page": 143,
+      "pdf_page": 146,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "A thunder sound is a loud sound having 120 dB near the ground. It [?] ten times louder than a garbage truck and a jackhammer drill. However, [?] has a low pitch. As the distance to the lightning strike increases, the pitch of the thunder lowers. However, beside being so loud, the speed of sound waves is less than that of speed of light rays. This is the reason, we hear thunder sound after a short seeing while of lightening.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p143-b03",
+      "printed_page": 143,
+      "pdf_page": 146,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig 9.11 Thunder sound (lightning in a dark sky, sound waves spreading out, a person standing on the ground)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p143-b04",
+      "printed_page": 143,
+      "pdf_page": 146,
+      "part": "key_points",
+      "kind": "heading",
+      "text": "Key Points",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p143-b05",
+      "printed_page": 143,
+      "pdf_page": 146,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Sound is a form of energy produced by vibrating objects.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p143-b06",
+      "printed_page": 143,
+      "pdf_page": 146,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Sound energy is transported by sound waves, which are longitudinal and require [?] medium for propagation (traveling). They cannot pass through vacuum.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p143-b07",
+      "printed_page": 143,
+      "pdf_page": 146,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "A wave is a disturbance (may or may not be in a medium) that transports [energ?] by its propagation.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p143-b08",
+      "printed_page": 143,
+      "pdf_page": 146,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "A transverse wave moves in a direction that is perpendicular to the direction of vibration of particles.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p143-b09",
+      "printed_page": 143,
+      "pdf_page": 146,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "A longitudinal wave moves in a direction that is parallel to the direction of vibration of particles.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p143-b10",
+      "printed_page": 143,
+      "pdf_page": 146,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "The distance between two successive crests (or troughs) is called wavelength of transverse wave.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p143-b11",
+      "printed_page": 143,
+      "pdf_page": 146,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "The distance between the midpoints of two successive compressions [(o?] rarefactions) is called the wavelength of a sound wave.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p143-b12",
+      "printed_page": 143,
+      "pdf_page": 146,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Time taken by a vibrating object to complete one back and forth vibration is [calle?] time period (T).",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p144-b01",
+      "printed_page": 144,
+      "pdf_page": 147,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Frequency (f) of a sound wave is the number of vibrations made by the particles of the medium in one second.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p144-b02",
+      "printed_page": 144,
+      "pdf_page": 147,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Humans can hear in the frequency range between 20 hertz to 20,000 hertz.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p144-b03",
+      "printed_page": 144,
+      "pdf_page": 147,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Amplitude of a wave is the vertical distance between the mean position and a [cres?] or trough.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p144-b04",
+      "printed_page": 144,
+      "pdf_page": 147,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "Exercise",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p144-b05",
+      "printed_page": 144,
+      "pdf_page": 147,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "A Choose the correct option against each statement.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p144-b06",
+      "printed_page": 144,
+      "pdf_page": 147,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "1. Microwave warms our food in an oven. Microwaves are: a. transverse in nature b. longitudinal in nature c. require medium to travel d. electromagnetic in nature",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p144-b07",
+      "printed_page": 144,
+      "pdf_page": 147,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "2. Visible light rays and ultraviolet rays are both electromagnetic waves. Which row of the table is correct for both? a. same, same b. same, different c. different, same d. different, different",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p144-b08",
+      "printed_page": 144,
+      "pdf_page": 147,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "3. Water waves are: a. transverse b. electromagnetic c. strong d. longitudinal [w?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p144-b09",
+      "printed_page": 144,
+      "pdf_page": 147,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "4. How can the pitch of a vibrating object be made higher? a. reduce the distance between the source and the listener b. reduce its length c. change to a thick string of the same kind d. increase the vibrating area",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p144-b10",
+      "printed_page": 144,
+      "pdf_page": 147,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "5. Particles of a longitudinal wave move: a. up and down b. back and forth c. in circle d. diagonally",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p145-b01",
+      "printed_page": 145,
+      "pdf_page": 148,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?6.] Pitch of the sound depends on: a. wavelength b. amplitude c. frequency d. loudness",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p145-b02",
+      "printed_page": 145,
+      "pdf_page": 148,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "B Answer the following questions briefly.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p145-b03",
+      "printed_page": 145,
+      "pdf_page": 148,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?1.] Define the wave and draw its structure.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p145-b04",
+      "printed_page": 145,
+      "pdf_page": 148,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?2.] Label the following parts in the wave drawn in question-1: wavelength, amplitude, crest, trough",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p145-b05",
+      "printed_page": 145,
+      "pdf_page": 148,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?3.] Differentiate between mechanical and electromagnetic waves.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p145-b06",
+      "printed_page": 145,
+      "pdf_page": 148,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?4.] Prove that light is an electromagnetic wave.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p145-b07",
+      "printed_page": 145,
+      "pdf_page": 148,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?5.] Differentiate between transverse and longitudinal waves.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p145-b08",
+      "printed_page": 145,
+      "pdf_page": 148,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?6.] Define the frequency of a wave.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p145-b09",
+      "printed_page": 145,
+      "pdf_page": 148,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?7.] Does the amplitude of a wave depends upon its frequency? Give reason.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p145-b10",
+      "printed_page": 145,
+      "pdf_page": 148,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?8.] How can the pitch of a vibrating string be made higher?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p145-b11",
+      "printed_page": 145,
+      "pdf_page": 148,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?9.] Thunder is a fearful sound. What is its pitch and loudness?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p145-b12",
+      "printed_page": 145,
+      "pdf_page": 148,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?10.] Time period of a wave is 35 seconds. What is its frequency?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p145-b13",
+      "printed_page": 145,
+      "pdf_page": 148,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?11.] Differentiate between compression and rarefaction.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p145-b14",
+      "printed_page": 145,
+      "pdf_page": 148,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?12.] How does the loudness of a sound wave depend on amplitude?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p145-b15",
+      "printed_page": 145,
+      "pdf_page": 148,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?13.] How does the loudness of sound vary with the area of vibrating surface?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch09-p145-b16",
+      "printed_page": 145,
+      "pdf_page": 148,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "C Answer the following questions in detail.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p145-b17",
+      "printed_page": 145,
+      "pdf_page": 148,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "1. Explain how do frequency and amplitude affect the characteristics of sound.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch09-p145-b18",
+      "printed_page": 145,
+      "pdf_page": 148,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "2. Calculate the frequency of a wave whose time period is 50 hertz. Also, discuss the relationship between time period and frequency.",
+      "has_gaps": false
+    }
+  ]
+}

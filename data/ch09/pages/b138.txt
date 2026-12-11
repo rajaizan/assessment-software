@@ -1,0 +1,11 @@
+The frequency of a wave is the number of vibrations made by the particles of the medium in one second. Its symbol is 'f' and its unit is hertz (Hz). It is equal to number of waves passing through a point in unit time.
+[FIG] Fig. 9.5 (b) Low frequency [wav?] Labels: [Ti?], Period
+## Time period
+The time taken by particles of medium to complete on vibration is [calle?] time period. It is denoted by 'T'. It is calculated using the frequency [formul?] Its unit is second. During a time period, a wave covers a distance of [on?] wavelength.
+[FIG] Fig. 9.6 Frequency does not change with the amplitude. Labels: Wave traveling this way, Wavelength, λ, Displacement, x, Distance, One cycle (T=1)
+The frequency of a wave is calculated using a formula: f = 1/T where T = Time period
+[BOX Worked Example-1] The frequency of a sound wave is 10 hertz. Calculate the time period in seconds.
+## Solution
+Given that, Frequency = f = 10 hertz
+Formula to be used, f = 1/T Putting in the values we get, 10 = 1/T
+T = 1/10 = 0.1s (answer)

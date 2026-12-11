@@ -1,0 +1,15 @@
+are those in which a wave moves forward but the particles of medium vibrate up and down".
+These waves travel as crests (hills) and troughs (valleys). Water [wave?] are transverse waves.
+"A longitudinal wave moves forward and the particles of the medium also vibrate back and forth".
+[FIG] Fig. 9.2 (b) Longitudinal wave. Labels: C R C R C R C
+Longitudinal waves travel as compressions denoted by 'C' [(particle?] come close to each other) and rarefactions (particles move away from each other) denoted by 'R'. Sound waves are longitudinal and their propagation depends on the presence of a medium. They cannot propagate in vacuum.
+[BOX Web Lines] Click the following link to visualize the wave oscillation, longitudinal and transverse wave simulations: https://www.acs.psu.edu/drussell/demos/waves/wavemotion.html
+[BOX Supervised Activity] Transverse and longitudinal waves in a slinky spring
+## You will need
+A long slinky spring (a slinky spring is a very loose spring), a wall, a nail, a hammer
+## Procedure
+- Hammer a nail into a support such as wall.
+- Fix one end of the spring with the nail.
+- Take the other end in your hand and move away from the nail until the spring gets straight.
+- First, give up and down jerking movement to your hand holding the spring and produce waves.
+[FIG] Slinky spring fixed to a wall and held in a hand: A (moved up and down, wave shape), B (moved back and forth, coils close together and apart)

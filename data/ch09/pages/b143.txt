@@ -1,0 +1,12 @@
+## Thunder sounds
+A thunder sound is a loud sound having 120 dB near the ground. It [?] ten times louder than a garbage truck and a jackhammer drill. However, [?] has a low pitch. As the distance to the lightning strike increases, the pitch of the thunder lowers. However, beside being so loud, the speed of sound waves is less than that of speed of light rays. This is the reason, we hear thunder sound after a short seeing while of lightening.
+[FIG] Fig 9.11 Thunder sound (lightning in a dark sky, sound waves spreading out, a person standing on the ground)
+## Key Points
+- Sound is a form of energy produced by vibrating objects.
+- Sound energy is transported by sound waves, which are longitudinal and require [?] medium for propagation (traveling). They cannot pass through vacuum.
+- A wave is a disturbance (may or may not be in a medium) that transports [energ?] by its propagation.
+- A transverse wave moves in a direction that is perpendicular to the direction of vibration of particles.
+- A longitudinal wave moves in a direction that is parallel to the direction of vibration of particles.
+- The distance between two successive crests (or troughs) is called wavelength of transverse wave.
+- The distance between the midpoints of two successive compressions [(o?] rarefactions) is called the wavelength of a sound wave.
+- Time taken by a vibrating object to complete one back and forth vibration is [calle?] time period (T).

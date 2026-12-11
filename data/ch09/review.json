@@ -1,0 +1,130 @@
+{
+  "chapter": 9,
+  "note": "Review status per question. build_bank.py copies it into bank.json.",
+  "questions": {
+    "ch09-q001": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11; judgement call: option a (transverse) is also true in science but the chapter only says microwaves are electromagnetic"
+    },
+    "ch09-q002": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11; options are table rows, table shown as figure"
+    },
+    "ch09-q003": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch09-q004": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch09-q005": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch09-q006": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch09-q101": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch09-q102": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch09-q103": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch09-q104": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11; the chapter gives no formal proof, answer joins its facts"
+    },
+    "ch09-q105": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch09-q106": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch09-q107": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch09-q108": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch09-q109": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch09-q110": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch09-q111": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch09-q112": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch09-q113": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch09-q201": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch09-q202": {
+      "status": "approved",
+      "note": "Checked by Claude, 2026-12-11; judgement call: book prints the time period as 50 hertz, taken as 50 s"
+    },
+    "ch09-q901": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch09-q902": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch09-q903": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch09-q904": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch09-q905": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch09-q906": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch09-q907": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch09-q908": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch09-q909": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch09-q910": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    }
+  }
+}

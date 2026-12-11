@@ -1,0 +1,6 @@
+In previous grades, you have learned about energy, its various [form?] sources, and uses. Have you ever thought that how energy travel? It [travel?] the form of waves. You might have seen waves in the water. The other [tw?] examples of waves are sound waves and light waves categorized [in?] mechanical and electromagnetic types, respectively that we are going [?] study in the following chapter.
+## 9.1 Waves and Energy
+Light and sound are the forms of energies that travel from one place to other without transfer of matter. Energies neither have mass nor take space, their (traveling) patterns are called waves. Here, we can define waves as "the disturbance in a medium to transfer energy is called a wave." The [pictori?] representation of a wave may be as follows.
+[FIG] Fig. 9.1 A wave and its component. Labels: Crest, Wavelength, Amplitude, Oscillation, Trough
+During the movement of a wave, some particles of a medium move up to produce peaks called crests. Other particles move down to produce valleys called troughs. The distance between two successive crests or troughs is called a wavelength. Its symbol is lambda (λ).
+[BOX Brain Storming] What causes waves? Do waves move matter when they travel?

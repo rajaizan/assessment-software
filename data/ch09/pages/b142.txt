@@ -1,0 +1,10 @@
+- 4. Length of air column: Shorter air column, the greater pitch of [soun?] is, such as less water in a jar produces shrill sound.
+## [?actors] Affecting Loudness
+- [?] Distance: Greater in the distance between a sound source and the sound of listener will be slower.
+- [?] The intensity of sound: The energy carried out by sound per unit area of vibrating body is called interesting of sound. The greater the intensity to produce sound, the louder will be the sound. For example, the beating of a drum harder produces a loud sound.
+- [?] Sensitivity of ear: Sensitive ears receive sound loud as compared to normal ears.
+- [?] Surface area: Larger the surface are of vibrating body louder the sound produces.
+## 9.3.2 Behaviour and Properties of Sound
+When a sound wave strikes a surface at a minimum [?istance] of 17.2m, it bounces back as echo. It is the reflection [?f] sound wave. An echo is weaker than the original sound [?ecause] it loses energy during its journey. As a result, the loudness (volume) [?f] an echo becomes lower than the original sound.
+Whereas, If the source of the sound and the object the sound is reflecting [?ff] are both stationary then the frequency would be the same but the [?mplitude] would be lower. However, if [?ther] the source or reflecting object is [?oving] towards or away from each other [?en] the frequency of the echo should either [?crease] or decrease. This means that sharp [?ounds] like fingers snapping, hands [?apping], thunder, and gunshots will soften with distance and their echoes [?ill] be softer.
+[FIG] Fig 9.10 Echo sound (a boy facing a wall; sound waves going to the wall and coming back)

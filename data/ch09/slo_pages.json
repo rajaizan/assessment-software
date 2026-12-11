@@ -1,0 +1,22 @@
+{
+  "chapter": 9,
+  "status": "confirmed",
+  "notes": [
+    "Printed book pages that teach each SLO. Made by Claude from the transcripts and checked against the page images (2026-12-11).",
+    "A question's source page must be in its SLO's list. Pages may appear under more than one SLO.",
+    "Key Points are on pages 143-144; exercise pages 144-145 are never a question source.",
+    "Many lines in this scan are cut at the left or right page edge; those words are marked [?..] in the transcripts and are never quoted."
+  ],
+  "pages": {
+    "ch09-slo01": {"pages": [133, 143], "why": "9.1 a wave is 'the disturbance in a medium to transfer energy' (p. 133); key point: a wave is a disturbance that transports energy (p. 143)"},
+    "ch09-slo02": {"pages": [133, 134, 135, 136, 137, 143], "why": "sound and light waves as mechanical and electromagnetic (p. 133); 9.1.1 types of waves: Sun's heat and light reach the Earth but not sound, mechanical waves need a medium (p. 134); sound needs a medium (p. 135); electromagnetic waves need no medium, spectrum with uses-size examples (p. 136); light, photons (p. 137); key point sound needs a medium (p. 143)"},
+    "ch09-slo03": {"pages": [134, 135, 136, 143], "why": "two types of mechanical waves, Fig. 9.2 (a) transverse (p. 134); transverse and longitudinal definitions, compressions and rarefactions, slinky activity (p. 135); Point to Ponder (p. 136); key points (p. 143)"},
+    "ch09-slo04": {"pages": [133, 134, 135, 136, 137, 143], "why": "sound and light waves as mechanical and electromagnetic types (p. 133); Do you know: sound and water waves are mechanical waves (p. 134); water waves transverse, sound waves longitudinal, need a medium (p. 135); electromagnetic waves and spectrum (Visible) (p. 136); light is a form of electromagnetic energy (p. 137); key point sound waves (p. 143)"},
+    "ch09-slo05": {"pages": [133, 138, 143, 144], "why": "wavelength (p. 133); frequency, hertz (Hz), time period (p. 138); key points wavelength, time period (p. 143); key point frequency (p. 144)"},
+    "ch09-slo06": {"pages": [138, 139, 140, 141], "why": "Fig. 9.6 frequency does not change with the amplitude (p. 138); relation between amplitude and frequency, Fig. 9.7 (p. 139); pitch and frequency, high frequency = high pitch (p. 140); pitch and volume (p. 141)"},
+    "ch09-slo07": {"pages": [140, 141, 142], "why": "pitch relates to how fast vocal cords vibrate; loudness depends on amplitude (p. 140); loudness and area of vibrating surface, factors affecting pitch (length, thickness, toughness of string) (p. 141); length of air column, factors affecting loudness (p. 142)"},
+    "ch09-slo08": {"pages": [139, 140, 141], "why": "Fig. 9.7 high and low frequency waves (p. 139); Fig. 9.8 low / high frequency = low / high pitch, Fig. 9.9 soft and loud sound (p. 140); pitch and volume are not the same (p. 141)"},
+    "ch09-slo09": {"pages": [138], "why": "time period calculated using the frequency formula, f = 1/T, Worked Example-1 (p. 138)"},
+    "ch09-slo10": {"pages": [142, 143], "why": "9.3.2 echo: reflection of sound, weaker than the original sound (p. 142); thunder: speed of sound less than speed of light, we hear thunder after seeing lightning (p. 143)"}
+  }
+}

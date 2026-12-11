@@ -1,0 +1,13 @@
+## [?he] relation between amplitude [?nd] frequency
+As the amplitude of a sound wave [?epends] upon the compression that the [?ounding] instrument creates, Hence the [?igher] compression means greater energy [?] the waves. Therefore, the amplitude of a [?ave] depends upon the energy and does [?ot] depend upon frequency or wavelength.
+[FIG] Fig. 9.7 Frequency does not depends upon the amplitude. Labels: Amplitude, Time, High frequency wave, Low frequency wave
+[BOX Interesting information] [?he] word audible means "can be heard". Audible frequency range refers to those [?requencies] of sound waves which humans can hear. This range lies between 20 hertz [?o] 20,000 hertz. Other animals may have narrower or wider ranges of audible [?requencies].
+| Chicken | 125 Hz - 2 kHz | Human | 31 Hz - 19 kHz |
+| Goldfish | 20 Hz - 3 kHz | Horse | 55 Hz - 33.5 kHz |
+| Tree frog | 50 Hz - 4 kHz | Cow | 23 Hz - 35 kHz |
+| Elephant | 17 Hz - 10.5 kHz | Sheep | 125 Hz - 42.5 kHz |
+| Owl | 200 Hz - 12 kHz | Dog | 64 Hz - 44 kHz |
+## 9.3 Properties of Sound Waves
+Sound can be either pleasant or unpleasant. Pleasant [?ounds] are termed as music while unpleasant sounds are [?assified] as noise. Some characteristics of a sound determine [?s] quality as pleasant or unpleasant. Two of these properties, [?e.] pitch and loudness, are very important.
+## [?itch]
+The pitch of a sound determines how shrill (sharp) or grave (heavy) it is.

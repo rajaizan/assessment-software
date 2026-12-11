@@ -1,0 +1,15 @@
+UNREADABLE (top line of the page is cut off in the scan; only the tails of a few letters are visible)
+has to sound higher or lower to reach the different notes of the tune. In other words, the pitch of your voice has to change. It is the highness or lowness of the sound and it relates to how fast your vocal cords vibrate. A mosquito produces a high-pitched hum. A truck produces a low-pitched rumble.
+[TABLE] Sound waves have four main qualities
+| Quality | Determines |
+| Frequency | Pitch |
+| Wave Shape | Timbre / Tone |
+| Amplitude | Volume |
+| Phase | How waves interact |
+[FIG] Fig. 9.8 (a) Low Frequency = Low [pitc?] (loudspeaker with a wave with few, wide waves)
+[FIG] Fig. 9.8 (b) High Frequency = High [pit?] (loudspeaker with a wave with many, close waves)
+## Relationship between pitch and frequency
+Pitch of a sound cannot be directly calculated so we determine it from the sound's frequency. High frequency sounds are called high-pitched sounds while low frequency sounds are low-pitched sounds. To control the pitch of a sound wave we control the frequency of the vibrating source.
+[FIG] Fig 9.9 (a) Wave representation of soft sound. Labels: Wave disturbance (wave with small height)
+Loudness: The loudness of a sound determines its sound level. It depends on the amplitude of the sound wave. The larger the amplitude of the sound wave, the louder is the sound. Sounds with a small amplitude are characterized as faint sounds.
+[FIG] Fig 9.9 (b) Wave representation of [lou?] sound. Labels: Wave disturbance (wave with large height)

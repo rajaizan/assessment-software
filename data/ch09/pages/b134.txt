@@ -1,0 +1,12 @@
+[?One crest and its adjscent trough make one oscillation. The height of a cres?] (top line of the page: only the lower half of the letters is in the scan)
+or trough from a central line is called amplitude. It is denoted by 'A'.
+## 9.1.1 Types of Waves
+Nuclear blasts are taking place on the Sun all the time producing a huge amount of heat, light, and noise. However, people on the Earth receive heat and light and not sound. Can you guess why? It is because light and heat waves can travel through vacuum/space and reach the Earth, whereas sound waves need [?] medium to propagate. Based on the medium requirement, waves [ar?] broadly classified into two categories.
+- a. Mechanical waves b. Electromagnetic waves
+## a. Mechanical Waves
+Mechanical waves need a medium to propagate. As a result of wave a disturbance occurs in the medium. That disturbance is due to the vibration or to and fro movement of the particles of the medium. The kinetic energy of vibration is transfered (Shared) from the source to the particles of the medium. [Th?] sharing of energy travels to the particles that are next in line. Sharing [?] energy goes on and this is how a wave travels. On the basis of vibration of particles, mechanical waves can be classified into two types:
+- 1. Transverse waves
+- 2. Longitudinal waves
+[BOX Do you know?] Sound and water waves are mechanical waves. They [nee?] medium to travel. That is the reason water and sound do not travel in vacuum.
+[FIG] Fig. 9.2 (a) Transverse waves. Labels: The up-and-down motion of the rope is perpendicular to the direction of the wave., Crest, A, B, C, D, Trough, Direction of wave
+In simple terms, "transverse waves

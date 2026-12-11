@@ -1,0 +1,144 @@
+{
+  "chapter": 9,
+  "title": "Waves and Energy",
+  "printed_page": 132,
+  "source": "Statements from the book's SLO list (chapter's first page); codes and levels from the client's coded SLO list, docs/client-slo-list.md",
+  "pages_status": "confirmed",
+  "slos": [
+    {
+      "id": "ch09-slo01",
+      "number": 1,
+      "text": "Define a wave.",
+      "code": "S-07-B-36",
+      "level": "Knowledge",
+      "client_level": "Knowledge",
+      "pages": [
+        133,
+        143
+      ]
+    },
+    {
+      "id": "ch09-slo02",
+      "number": 2,
+      "text": "Compare the types of waves (mechanical and electromagnetic) with daily life examples.",
+      "code": "S-07-B-37",
+      "level": "Understanding",
+      "client_level": "Understanding",
+      "pages": [
+        133,
+        134,
+        135,
+        136,
+        137,
+        143
+      ]
+    },
+    {
+      "id": "ch09-slo03",
+      "number": 3,
+      "text": "Distinguish between longitudinal and transverse waves.",
+      "code": "S-07-B-38",
+      "level": "Application",
+      "client_level": "Analyze",
+      "pages": [
+        134,
+        135,
+        136,
+        143
+      ]
+    },
+    {
+      "id": "ch09-slo04",
+      "number": 4,
+      "text": "Identify: i. water waves and sound waves as mechanical waves ii. light waves as electromagnetic waves",
+      "code": "S-07-B-39",
+      "level": "Understanding",
+      "client_level": "Understanding",
+      "pages": [
+        133,
+        134,
+        135,
+        136,
+        137,
+        143
+      ]
+    },
+    {
+      "id": "ch09-slo05",
+      "number": 5,
+      "text": "Define the terms: wavelength, frequency and time period of wave.",
+      "code": "S-07-B-40",
+      "level": "Knowledge",
+      "client_level": "Knowledge",
+      "pages": [
+        133,
+        138,
+        143,
+        144
+      ]
+    },
+    {
+      "id": "ch09-slo06",
+      "number": 6,
+      "text": "Define and relate: i. pitch and frequency ii. amplitude and frequency",
+      "code": "S-07-B-41",
+      "level": "Application",
+      "client_level": "Application",
+      "pages": [
+        138,
+        139,
+        140,
+        141
+      ]
+    },
+    {
+      "id": "ch09-slo07",
+      "number": 7,
+      "text": "Explain the factors affecting pitch and loudness of sound.",
+      "code": "S-07-B-42",
+      "level": "Understanding",
+      "client_level": "Understanding",
+      "pages": [
+        140,
+        141,
+        142
+      ]
+    },
+    {
+      "id": "ch09-slo08",
+      "number": 8,
+      "text": "Compare and interpret waveforms in terms of pitch and loudness.",
+      "code": "S-07-B-43",
+      "level": "Understanding",
+      "client_level": "Understanding",
+      "pages": [
+        139,
+        140,
+        141
+      ]
+    },
+    {
+      "id": "ch09-slo09",
+      "number": 9,
+      "text": "Construct the inverse relation between time period and frequency.",
+      "code": "S-07-B-44",
+      "level": "Application",
+      "client_level": "Application",
+      "pages": [
+        138
+      ]
+    },
+    {
+      "id": "ch09-slo10",
+      "number": 10,
+      "text": "Relate common phenomenon (e.g. echo, hearing thunder after seeing lightning) to the properties of sound.",
+      "code": "S-07-B-45",
+      "level": "Application",
+      "client_level": "Application",
+      "pages": [
+        142,
+        143
+      ]
+    }
+  ]
+}
