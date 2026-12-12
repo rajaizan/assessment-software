@@ -1,0 +1,5 @@
+[FIG] Fig. 12.6 Description of Earth’s dual movement. Labels: Rotation (Spin) 24 hrs, Revolution (Orbit) 365.25 days, Sun
+shape, there are two regions of the Earth’s orbit around the Sun: [Aphelio?] and Perihelion. When the Earth is in the Perihelion region, it is closer to [t?] Sun, and when it moves across the Aphelion region, the distance [betwee?] the Sun and the Earth increases.
+One interesting fact is that, in the Northern Hemisphere, we [experienc?] summer (i.e., July) when the Earth is farther from the Sun, and [w?] experience winter when the Earth is closer to the Sun (i.e., January).
+[FIG] Figure 12.7 This is how the orbit of the Earth looks like. Labels: 94.5 million miles, Earth Aphelion July 4,2011 10am CDT(19z), Sun, 91.4 million miles, Earth Perihelion January 3,2011 1pm CST(19z)
+[BOX Key] CDT: Central daylight time CST: Central Standard time

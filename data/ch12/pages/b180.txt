@@ -1,0 +1,5 @@
+[BOX Worked Example-1] Find the weight of grapes having mass of 635g on the Earth. As you can see: Mass of grapes = (m) = 0.635kg = 635g Gravity on earth = (g) = 10 N/kg The weight of grapes = (w) = ? Weight = mass x Earth’s pull OR W = m x g By putting values we have: W = 0.635 x 10 W = 6.35N (on Earth) Since gravity is different on other planets. One can calculate the weight on other planets using the above-mentioned formula. For this, you must know the mass and gravity of the planet.
+[FIG] Fig. 12.3 Weight of grapes (grapes on a digital scale showing 635)
+[BOX Worked Example-2] Find the weight of grapes on the Moon We know that: Mass of grapes = (m) = 635g = 0.635 kg Gravity on Moon = (gₘ) = 1.62 N/kg Weight on Moon = wₘ = ? Using formula Weight on Moon = mass × gₘ Wm = 0.635 × 1.62 Wm = 1.03N The gravity on the Moon is about 17 % of the gravity on the earth. Therefore, one feels 83% less weight than that of the Moon.
+## [?2.3] Gravitational Force of the Moon
+The Moon, although has a gravitational force of 17% to [?at] of the Earth, yet affects the Earth positively. The most [?portant] affect is the ‘lunar tides’. The tides in oceans

@@ -1,0 +1,141 @@
+{
+  "chapter": 12,
+  "note": "The exercise covers all five codes (S-07-C-01 ... S-07-C-05), so 1 extra MCQ per code, written by Claude only from the chapter text and checked against the page images, 2026-12-12.",
+  "questions": [
+    {
+      "id": "ch12-q901",
+      "chapter": 12,
+      "type": "mcq",
+      "text": "In Newton’s thought experiment, what did the cannonball fired with extremely great speed become?",
+      "options": [
+        "a satellite",
+        "a planet",
+        "a Moon",
+        "a tide"
+      ],
+      "answer": "a satellite",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-C-01"
+      ],
+      "cognitive_level": "Knowledge",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-C-01, extra MCQ)",
+      "question_page": 179,
+      "answer_sources": [
+        {
+          "page": 179,
+          "excerpt": "It has become a satellite."
+        }
+      ]
+    },
+    {
+      "id": "ch12-q902",
+      "chapter": 12,
+      "type": "mcq",
+      "text": "The gravity on the Moon is about how much of the gravity on the earth?",
+      "options": [
+        "83%",
+        "17%",
+        "90%",
+        "24%"
+      ],
+      "answer": "17%",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-C-02"
+      ],
+      "cognitive_level": "Application",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-C-02, extra MCQ)",
+      "question_page": 180,
+      "answer_sources": [
+        {
+          "page": 180,
+          "excerpt": "The gravity on the Moon is about 17 % of the gravity on the earth."
+        }
+      ]
+    },
+    {
+      "id": "ch12-q903",
+      "chapter": 12,
+      "type": "mcq",
+      "text": "Spring tides happen during which Moons?",
+      "options": [
+        "first and last quarter Moons",
+        "third quarter Moons",
+        "full and new Moons",
+        "half Moons"
+      ],
+      "answer": "full and new Moons",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-C-03"
+      ],
+      "cognitive_level": "Knowledge",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-C-03, extra MCQ)",
+      "question_page": 181,
+      "answer_sources": [
+        {
+          "page": 181,
+          "excerpt": "During the full and new Moons, the gravitational forces of the Sun and"
+        }
+      ]
+    },
+    {
+      "id": "ch12-q904",
+      "chapter": 12,
+      "type": "mcq",
+      "text": "When the Earth is in the Perihelion region, where is it?",
+      "options": [
+        "farther from the Sun",
+        "closer to the Moon",
+        "at right angles to the Sun",
+        "closer to the Sun"
+      ],
+      "answer": "closer to the Sun",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-C-04"
+      ],
+      "cognitive_level": "Knowledge",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-C-04, extra MCQ)",
+      "question_page": 183,
+      "answer_sources": [
+        {
+          "page": 183,
+          "excerpt": "When the Earth is in the Perihelion region, it is closer to"
+        }
+      ]
+    },
+    {
+      "id": "ch12-q905",
+      "chapter": 12,
+      "type": "mcq",
+      "text": "A hemisphere is receiving direct sunlight. Which season is it experiencing?",
+      "options": [
+        "summer season",
+        "winter season",
+        "autumn",
+        "spring"
+      ],
+      "answer": "summer season",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-C-05"
+      ],
+      "cognitive_level": "Application",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-C-05, extra MCQ)",
+      "question_page": 185,
+      "answer_sources": [
+        {
+          "page": 185,
+          "excerpt": "In Fig. 12.9, the Northern Hemisphere is receiving direct sunlight, so it is experiencing the summer season."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "chapter": 12,
+  "note": "Review status per question. build_bank.py copies it into bank.json.",
+  "questions": {
+    "ch12-q001": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-12; worked with the book's g = 10 N/kg"
+    },
+    "ch12-q002": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-12"
+    },
+    "ch12-q003": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-12"
+    },
+    "ch12-q004": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-12"
+    },
+    "ch12-q005": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-12"
+    },
+    "ch12-q006": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-12"
+    },
+    "ch12-q007": {
+      "status": "approved",
+      "note": "Question line typed by Izan; answer checked online by Claude (ADR 0008)"
+    },
+    "ch12-q008": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-12"
+    },
+    "ch12-q101": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-12; judgement call: no one-line definition in the chapter, uses Fig. 12.2 caption"
+    },
+    "ch12-q102": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-12"
+    },
+    "ch12-q103": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-12; worked with the book's formula W = m x g"
+    },
+    "ch12-q104": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-12"
+    },
+    "ch12-q105": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-12; 365.25 days from Fig. 12.6 (p. 183)"
+    },
+    "ch12-q106": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-12"
+    },
+    "ch12-q107": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-12"
+    },
+    "ch12-q108": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-12"
+    },
+    "ch12-q109": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-12"
+    },
+    "ch12-q110": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-12"
+    },
+    "ch12-q111": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-12"
+    },
+    "ch12-q112": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-12; book lines cut in the scan, directions checked online (ADR 0008)"
+    },
+    "ch12-q201": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-12; judgement call: first line of p. 178 cut at the top edge, not quoted"
+    },
+    "ch12-q202": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-12"
+    },
+    "ch12-q203": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-12"
+    },
+    "ch12-q204": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-12"
+    },
+    "ch12-q901": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-12"
+    },
+    "ch12-q902": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-12"
+    },
+    "ch12-q903": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-12"
+    },
+    "ch12-q904": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-12"
+    },
+    "ch12-q905": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-12"
+    }
+  }
+}

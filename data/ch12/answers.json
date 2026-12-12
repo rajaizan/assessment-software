@@ -1,0 +1,632 @@
+{
+  "chapter": 12,
+  "note": "Answers to the exercise, written by Claude only from the chapter text and checked by Claude against the page images, 2026-12-12. Each source = printed page + exact words. Many lines in this scan are cut at the page edge; quotes never include a cut word. Answers the chapter never states (or states only in cut lines) keep not_in_book (ADR 0008).",
+  "answers": {
+    "ch12-ex-a01": {
+      "answer": "10 N",
+      "answer_sources": [
+        {
+          "page": 180,
+          "excerpt": "Gravity on earth = (g) = 10 N/kg"
+        },
+        {
+          "page": 180,
+          "excerpt": "Weight = mass x Earth’s pull OR W = m x g"
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-12. Working with the book's formula and g: W = m x g = 1 kg x 10 N/kg = 10 N."
+    },
+    "ch12-ex-a02": {
+      "answer": "weight",
+      "answer_sources": [
+        {
+          "page": 179,
+          "excerpt": "Therefore, it changes with the change"
+        },
+        {
+          "page": 179,
+          "excerpt": "It does not change with a"
+        },
+        {
+          "page": 180,
+          "excerpt": "Since gravity is different on other planets."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-12. Mass does not change with gravity; weight changes with the change of gravitational force."
+    },
+    "ch12-ex-a03": {
+      "answer": "revolution",
+      "answer_sources": [
+        {
+          "page": 182,
+          "excerpt": "while the revolution of the Earth around the Sun"
+        },
+        {
+          "page": 183,
+          "excerpt": "Revolution (Orbit) 365.25 days"
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-12."
+    },
+    "ch12-ex-a04": {
+      "answer": "2",
+      "answer_sources": [
+        {
+          "page": 183,
+          "excerpt": "Fig. 12.6 Description of Earth’s dual movement"
+        },
+        {
+          "page": 187,
+          "excerpt": "As the Earth rotates on its axis and revolves around the Sun, several"
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-12. Two movements: rotation (spin, 24 hrs) and revolution (orbit, 365.25 days), Fig. 12.6."
+    },
+    "ch12-ex-a05": {
+      "answer": "rotation",
+      "answer_sources": [
+        {
+          "page": 182,
+          "excerpt": "The rotation of the Earth on its axis is like spinning the wheel of a bicycle."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-12."
+    },
+    "ch12-ex-a06": {
+      "answer": "revolution",
+      "answer_sources": [
+        {
+          "page": 182,
+          "excerpt": "The revolution of the Earth around the Sun takes approximately"
+        },
+        {
+          "page": 182,
+          "excerpt": "orbit around the Sun is not circular, but rather oval-shaped."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-12."
+    },
+    "ch12-ex-a07": {
+      "answer": "orbital plane",
+      "answer_sources": [
+        {
+          "page": 184,
+          "excerpt": "The Earth is tilted 23.5° on its axis"
+        }
+      ],
+      "not_in_book": {
+        "note": "The chapter never names the plane of the Earth's orbit. The plane in which the Earth moves around the Sun is its orbital plane (also called the ecliptic plane); the Earth's axis is tilted to it by about 23.5°.",
+        "sources": [
+          {
+            "title": "Wikipedia: Axial tilt",
+            "url": "https://en.wikipedia.org/wiki/Axial_tilt"
+          },
+          {
+            "title": "HyperPhysics: Ecliptic Plane",
+            "url": "https://hyperphysics.gsu.edu/hbase/eclip.html"
+          }
+        ]
+      },
+      "check_note": "Question line typed by Izan from the physical book (2026-12-12; missing from the scan). Answer checked online (ADR 0008)."
+    },
+    "ch12-ex-a08": {
+      "answer": "23.5 Degree",
+      "answer_sources": [
+        {
+          "page": 184,
+          "excerpt": "The Earth is tilted 23.5° on its axis"
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-12."
+    },
+    "ch12-ex-b01": {
+      "answer": "Gravity is the force that attracts any object to the planet and vice versa. This gravitational force keeps objects in orbit around larger bodies; the gravitational force of the Sun keeps the planets in orbits in space.",
+      "answer_sources": [
+        {
+          "page": 178,
+          "excerpt": "Gravity attracts any object to the planet and vice versa."
+        },
+        {
+          "page": 178,
+          "excerpt": "force keeps objects in orbit around larger bodies."
+        },
+        {
+          "page": 177,
+          "excerpt": "the gravitational force of the Sun keeps the planets in orbits in space."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-12. Judgement call: the chapter has no one-line definition of gravity; the answer uses the Fig. 12.2 caption (p. 178) and 12.1 (p. 177)."
+    },
+    "ch12-ex-b02": {
+      "answer": "The gravity of the Moon causes the tides in oceans on the Earth (lunar tides). At full and new Moons the gravitational forces of the Sun and the Moon add up and enhance the tidal effect (spring tides). The gravitational force of the Sun also keeps the planets in orbits.",
+      "answer_sources": [
+        {
+          "page": 180,
+          "excerpt": "affect is the ‘lunar tides’. The tides in oceans"
+        },
+        {
+          "page": 181,
+          "excerpt": "(on Earth) happen due to the gravity of the Moon."
+        },
+        {
+          "page": 181,
+          "excerpt": "Moon add up and enhance the tidal effect."
+        },
+        {
+          "page": 177,
+          "excerpt": "the gravitational force of the Sun keeps the planets in orbits in space."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-12."
+    },
+    "ch12-ex-b03": {
+      "answer": "Weight = mass x gravity (W = m x g). W = 75 kg x 3.7 N/kg = 277.5 N. The weight of the object on Mars is 277.5 N.",
+      "answer_sources": [
+        {
+          "page": 180,
+          "excerpt": "Weight = mass x Earth’s pull OR W = m x g"
+        },
+        {
+          "page": 180,
+          "excerpt": "One can calculate the weight on other planets using the above-mentioned formula."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-12. Worked with the book's formula (Worked Example-1 and -2): 75 x 3.7 = 277.5 N."
+    },
+    "ch12-ex-b04": {
+      "answer": "Mass is the amount of matter in a body. It is constant and does not change with a change in gravity. It is measured in kilograms (kg). Weight is the gravitational pull on a body. It changes with the change of gravitational force; astronauts feel no weight in space. Since weight is a force, it is measured in newton (N).",
+      "answer_sources": [
+        {
+          "page": 179,
+          "excerpt": "is the amount of matter in a body. It is constant,"
+        },
+        {
+          "page": 179,
+          "excerpt": "is measured in kilograms (kg). It does not change with a"
+        },
+        {
+          "page": 179,
+          "excerpt": "Therefore, it changes with the change"
+        },
+        {
+          "page": 179,
+          "excerpt": "Since weight is a force, it is measured in newton (N)."
+        },
+        {
+          "page": 179,
+          "excerpt": "feel no weight in space."
+        },
+        {
+          "page": 187,
+          "excerpt": "Weight is gravitational pull applied on the Earth."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-12."
+    },
+    "ch12-ex-b05": {
+      "answer": "One year on Earth is the time the Earth takes to complete one revolution around the Sun: approximately 365.25 days.",
+      "answer_sources": [
+        {
+          "page": 182,
+          "excerpt": "The revolution of the Earth around the Sun takes approximately"
+        },
+        {
+          "page": 182,
+          "excerpt": "days to complete, which creates one year"
+        },
+        {
+          "page": 183,
+          "excerpt": "Revolution (Orbit) 365.25 days"
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-12. On p. 182 the number is cut at the right edge ('365.2'); Fig. 12.6 on p. 183 prints 365.25 days in full."
+    },
+    "ch12-ex-b06": {
+      "answer": "Spring tides happen when the Sun, Earth and the Moon are lined up, during the full and new Moons. The gravitational forces of the Sun and the Moon add up and enhance the tidal effect, so we experience higher than normal tidal ranges (high tides).",
+      "answer_sources": [
+        {
+          "page": 181,
+          "excerpt": "Spring tides happen when the Sun, Earth, and the Moon are lined"
+        },
+        {
+          "page": 181,
+          "excerpt": "During the full and new Moons, the gravitational forces of the Sun and"
+        },
+        {
+          "page": 181,
+          "excerpt": "Moon add up and enhance the tidal effect."
+        },
+        {
+          "page": 187,
+          "excerpt": "we experience higher than normal tidal ranges, called spring tides."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-12."
+    },
+    "ch12-ex-b07": {
+      "answer": "Neap tides happen when the Sun and the Moon are at right angles to each other, during first and last quarter Moons. The solar tide and lunar tide interfere with each other and show lesser effect, producing lower than normal tidal ranges (low tides).",
+      "answer_sources": [
+        {
+          "page": 181,
+          "excerpt": "Neap tides generate when the Sun and the Moon are at right angles to each other, during quarter Moons."
+        },
+        {
+          "page": 182,
+          "excerpt": "partially and show lesser effect. It causes neap or low tides."
+        },
+        {
+          "page": 187,
+          "excerpt": "At first and last quarter Moons, the solar tide and lunar tide interfere with"
+        },
+        {
+          "page": 187,
+          "excerpt": "other, producing lower than normal tidal ranges called neap tides."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-12."
+    },
+    "ch12-ex-b08": {
+      "answer": "The Earth is tilted 23.5° on its axis, so the Northern and Southern Hemispheres do not receive the same sunlight at the same time. Only one hemisphere directly faces the Sun and has summer, while the other receives slanting rays and has winter. In June the Northern Hemisphere directly faces the sunlight and has summer, while the Southern Hemisphere has winter.",
+      "answer_sources": [
+        {
+          "page": 184,
+          "excerpt": "The Earth is tilted 23.5° on its axis"
+        },
+        {
+          "page": 185,
+          "excerpt": "Due to the tilt, only one hemisphere of the Earth directly faces the Sun at a time, bringing summer to the hemisphere that faces the Sun relatively directly."
+        },
+        {
+          "page": 185,
+          "excerpt": "the Northern Hemisphere is receiving slanting rays while the sunlight is falling directly on the Southern Hemisphere."
+        },
+        {
+          "page": 186,
+          "excerpt": "Hemisphere directly faces the sunlight."
+        },
+        {
+          "page": 186,
+          "excerpt": "experiences summer and the Southern Hemisphere experiences"
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-12."
+    },
+    "ch12-ex-b09": {
+      "answer": "Rotation is the spinning movement of the Earth on its axis from west to east. It completes in approximately 24 hours and creates day and night. Revolution is the movement of the Earth around the Sun in its oval-shaped orbit. It takes approximately 365.25 days (one year) and creates seasons.",
+      "answer_sources": [
+        {
+          "page": 182,
+          "excerpt": "The rotation of the Earth on its axis is like spinning the wheel of a bicycle."
+        },
+        {
+          "page": 182,
+          "excerpt": "The Earth rotates from west to east"
+        },
+        {
+          "page": 182,
+          "excerpt": "The spinning movement creates day"
+        },
+        {
+          "page": 182,
+          "excerpt": "approximately 24 hours."
+        },
+        {
+          "page": 182,
+          "excerpt": "while the revolution of the Earth around the Sun"
+        },
+        {
+          "page": 182,
+          "excerpt": "orbit around the Sun is not circular, but rather oval-shaped."
+        },
+        {
+          "page": 183,
+          "excerpt": "Revolution (Orbit) 365.25 days"
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-12."
+    },
+    "ch12-ex-b10": {
+      "answer": "The rotation of the Earth creates day and night. The side of the Earth facing the Sun experiences daytime, while the side away from the Sun experiences night time. The Earth rotates from west to east, due to which the Sun appears to rise from the east.",
+      "answer_sources": [
+        {
+          "page": 182,
+          "excerpt": "The spinning movement creates day"
+        },
+        {
+          "page": 182,
+          "excerpt": "The side of the Earth facing the Sun experiences daytime, while the side away"
+        },
+        {
+          "page": 182,
+          "excerpt": "The Earth rotates from west to east, due to which the Sun appears to rise from the east."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-12."
+    },
+    "ch12-ex-b11": {
+      "answer": "Two factors change the seasons: the tilt of the Earth's axis and the revolution of the Earth around the Sun. As the Earth revolves, the tilt angle changes its inclination towards the Sun throughout the year, so each hemisphere receives direct sunlight (summer) or slanting rays (winter) at different times of the year.",
+      "answer_sources": [
+        {
+          "page": 185,
+          "excerpt": "Two factors are responsible for the change of seasons on the Earth."
+        },
+        {
+          "page": 185,
+          "excerpt": "The tilt of the Earth’s axis"
+        },
+        {
+          "page": 185,
+          "excerpt": "Revolution of the Earth around the Sun"
+        },
+        {
+          "page": 185,
+          "excerpt": "revolution of the Earth. The tilt angle changes its inclination towards the"
+        },
+        {
+          "page": 182,
+          "excerpt": "while the revolution of the Earth around the Sun"
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-12."
+    },
+    "ch12-ex-b12": {
+      "answer": "Centripetal force is the force that keeps an object in a circular motion; it pulls the object inward. In our solar system, gravitational force acts as centripetal force and keeps planets in their orbits. Centrifugal force pushes the object out (away from the centre). The balance of the two keeps the object in a circular orbit.",
+      "answer_sources": [
+        {
+          "page": 178,
+          "excerpt": "but is pulled inward by gravity."
+        },
+        {
+          "page": 178,
+          "excerpt": "pushing the object out and"
+        },
+        {
+          "page": 178,
+          "excerpt": "it in making a circular orbit."
+        },
+        {
+          "page": 179,
+          "excerpt": "In our solar system, this gravitational force acts as"
+        },
+        {
+          "page": 179,
+          "excerpt": "force and keeps planets in their orbits."
+        }
+      ],
+      "not_in_book": {
+        "note": "The chapter defines centripetal force in a box on p. 178 and names centrifugal force only in the Fig. 12.2 caption (p. 178); in this scan both are cut at the right page edge ('A force that keeps a b... in a circular motio... called centripetal forc...'; 'a balance of f... (centripetal and centrifu... pushing the object out and p... it in'). Checked online: centripetal force acts inward, towards the centre of the circular path; centrifugal force is the apparent outward force on the object.",
+        "sources": [
+          {
+            "title": "What are centrifugal and centripetal forces? - Live Science",
+            "url": "https://www.livescience.com/52488-centrifugal-centripetal-forces.html"
+          },
+          {
+            "title": "Centripetal force vs. centrifugal force - Dictionary.com",
+            "url": "https://www.dictionary.com/compare-words/centripetal-force-vs-centrifugal-force"
+          }
+        ]
+      },
+      "check_note": "Checked by Claude against the page images, 2026-12-12. The book's own lines are cut in the scan, so the inward/outward directions were confirmed online (ADR 0008)."
+    },
+    "ch12-ex-c01": {
+      "answer": "The gravitational force of the Sun keeps the planets in orbits in space. Three factors keep the planets in revolution: a. gravitational forces between the planets and the Sun, b. revolution speed of planets, c. distance between the planets and the Sun. The gravitational force weakens as the distance between them increases, but the planet will still follow its orbit. The angular speed of a planet's revolution is determined by its distance from the Sun and the gravitational force acting on it. The planet continues to try to move forward, but is pulled inward by gravity; the result is a circular orbit. Newton's thought experiment shows this: a cannonball fired with extremely great speed orbits the Earth and never falls. Likewise, the Moon moves around the Earth and the planets revolve around the Sun: the gravitational force acts as centripetal force and keeps planets in their orbits.",
+      "answer_sources": [
+        {
+          "page": 177,
+          "excerpt": "the gravitational force of the Sun keeps the planets in orbits in space."
+        },
+        {
+          "page": 177,
+          "excerpt": "Gravitational forces between the planets and the Sun."
+        },
+        {
+          "page": 177,
+          "excerpt": "Revolution speed of planets."
+        },
+        {
+          "page": 177,
+          "excerpt": "Distance between the planets and the Sun."
+        },
+        {
+          "page": 178,
+          "excerpt": "weakens as the distance between them increases, but the planet will still follow its orbit."
+        },
+        {
+          "page": 178,
+          "excerpt": "The angular speed of a planet’s revolution is determined by its distance from the Sun and the gravitational force acting on it."
+        },
+        {
+          "page": 178,
+          "excerpt": "Object continues to try to move forward, but is pulled inward by gravity."
+        },
+        {
+          "page": 178,
+          "excerpt": "with extremely great speed and force which is so fast that the ball orbit"
+        },
+        {
+          "page": 179,
+          "excerpt": "the Earth and never falls."
+        },
+        {
+          "page": 179,
+          "excerpt": "Moon and the cannonball both move around the Earth by the same force likewise,"
+        },
+        {
+          "page": 179,
+          "excerpt": "force and keeps planets in their orbits."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-12. The first line of p. 178 ('The gravitational force of the Sun on a planet') is cut at the top edge; the answer quotes only the rest of the sentence."
+    },
+    "ch12-ex-c02": {
+      "answer": "The Earth revolves around the Sun while it also spins on its axis (Fig. 12.6). One revolution takes approximately 365.25 days; it creates one year and the different seasons such as winter, summer, spring and autumn. The Earth's orbit around the Sun is not circular, but rather oval-shaped, so it has two regions: Perihelion, where the Earth is closer to the Sun (January, 91.4 million miles), and Aphelion, where the distance between the Sun and the Earth increases (July, 94.5 million miles). In the Northern Hemisphere we experience summer in July when the Earth is farther from the Sun, and winter in January when the Earth is closer to the Sun. Seasons come from the tilt of the Earth's axis together with its revolution.",
+      "answer_sources": [
+        {
+          "page": 183,
+          "excerpt": "Revolution (Orbit) 365.25 days"
+        },
+        {
+          "page": 182,
+          "excerpt": "The revolution of the Earth around the Sun takes approximately"
+        },
+        {
+          "page": 182,
+          "excerpt": "days to complete, which creates one year and the different seasons such"
+        },
+        {
+          "page": 182,
+          "excerpt": "winter, summer, spring, and autumn."
+        },
+        {
+          "page": 182,
+          "excerpt": "orbit around the Sun is not circular, but rather oval-shaped."
+        },
+        {
+          "page": 183,
+          "excerpt": "When the Earth is in the Perihelion region, it is closer to"
+        },
+        {
+          "page": 183,
+          "excerpt": "Sun, and when it moves across the Aphelion region, the distance"
+        },
+        {
+          "page": 183,
+          "excerpt": "the Sun and the Earth increases."
+        },
+        {
+          "page": 183,
+          "excerpt": "summer (i.e., July) when the Earth is farther from the Sun, and"
+        },
+        {
+          "page": 183,
+          "excerpt": "experience winter when the Earth is closer to the Sun (i.e., January)."
+        },
+        {
+          "page": 183,
+          "excerpt": "94.5 million miles, Earth Aphelion July 4,2011"
+        },
+        {
+          "page": 183,
+          "excerpt": "91.4 million miles, Earth Perihelion January 3,2011"
+        },
+        {
+          "page": 185,
+          "excerpt": "Two factors are responsible for the change of seasons on the Earth."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-12."
+    },
+    "ch12-ex-c03": {
+      "answer": "Tides in oceans on the Earth happen due to the gravity of the Moon (lunar tides). The Moon is smaller than the Earth, and different locations on the Earth have different distances from the Moon. The Sun produces a smaller solar tide. Spring tides (see Fig. 12.4 (a): the Sun, the Earth and the Moon in one line, with the Moon at New Moon or Full Moon): the gravitational forces of the Sun and the Moon add up and enhance the tidal effect, so water has high tides. Neap tides (see Fig. 12.5 (a): the Moon at First Quarter or Third Quarter, at right angles to the Sun): the solar tide and lunar tide interfere with each other and show lesser effect, producing low tides.",
+      "answer_sources": [
+        {
+          "page": 180,
+          "excerpt": "affect is the ‘lunar tides’. The tides in oceans"
+        },
+        {
+          "page": 181,
+          "excerpt": "(on Earth) happen due to the gravity of the Moon."
+        },
+        {
+          "page": 181,
+          "excerpt": "smaller than the Earth, therefore, different locations on the Earth may"
+        },
+        {
+          "page": 187,
+          "excerpt": "The Sun produces a smaller solar tide."
+        },
+        {
+          "page": 181,
+          "excerpt": "Spring tides happen when the Sun, Earth, and the Moon are lined"
+        },
+        {
+          "page": 181,
+          "excerpt": "Moon add up and enhance the tidal effect."
+        },
+        {
+          "page": 181,
+          "excerpt": "Fig. 12.4 (a) Spring tides. Labels: Lunar Tide, Solar Tide, New Moon, Full Moon"
+        },
+        {
+          "page": 181,
+          "excerpt": "Neap tides generate when the Sun and the Moon are at right angles to each other, during quarter Moons."
+        },
+        {
+          "page": 182,
+          "excerpt": "Fig. 12.5 (a) Neap tides. Labels: Third Quarter Moon, First Quarter Moon"
+        },
+        {
+          "page": 182,
+          "excerpt": "partially and show lesser effect. It causes neap or low tides."
+        },
+        {
+          "page": 187,
+          "excerpt": "other, producing lower than normal tidal ranges called neap tides."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-12. A drawing question; the answer describes the diagrams of Fig. 12.4 (a) and 12.5 (a)."
+    },
+    "ch12-ex-c04": {
+      "answer": "Seasons are formed by two factors: the tilt of the Earth's axis and the revolution of the Earth around the Sun. 1. Effect of the tilt: the Earth is tilted 23.5° on its axis, so only one hemisphere directly faces the Sun at a time. The hemisphere that receives the vertical rays has summer: the rays do not go through extra layers of air and water particles, so they stay hot and the temperature increases. The other hemisphere receives slanting rays and has winter due to the lack of hot Sun rays. 2. Effect of revolution: as the Earth revolves, the tilt angle changes its inclination towards the Sun throughout the year. After the Earth has revolved half of its path (June), the Northern Hemisphere directly faces the sunlight and has summer, while the Southern Hemisphere has winter. Spring and autumn occur during the transition from cold to hot and hot to cold. Fig. 12.11: June 22 Summer Solstice (days are longer), September 23 Autumnal Equinox (length of day and night is same), December 22 Winter Solstice (days are shorter), March 21 Vernal Equinox.",
+      "answer_sources": [
+        {
+          "page": 185,
+          "excerpt": "Two factors are responsible for the change of seasons on the Earth."
+        },
+        {
+          "page": 184,
+          "excerpt": "The Earth is tilted 23.5° on its axis"
+        },
+        {
+          "page": 185,
+          "excerpt": "Due to the tilt, only one hemisphere of the Earth directly faces the Sun at a time, bringing summer to the hemisphere that faces the Sun relatively directly."
+        },
+        {
+          "page": 184,
+          "excerpt": "to go through extra layers of air and water particles in the"
+        },
+        {
+          "page": 184,
+          "excerpt": "As a result, the rays stay hot and reach the Earth quickly."
+        },
+        {
+          "page": 184,
+          "excerpt": "the vertical rays reach the Earth, the temperature increases."
+        },
+        {
+          "page": 185,
+          "excerpt": "the Northern Hemisphere experiences winter due to the lack of hot Sun rays"
+        },
+        {
+          "page": 185,
+          "excerpt": "revolution of the Earth. The tilt angle changes its inclination towards the"
+        },
+        {
+          "page": 186,
+          "excerpt": "After the Earth has revolved half of its path around the Sun (i.e., in the"
+        },
+        {
+          "page": 186,
+          "excerpt": "Hemisphere directly faces the sunlight."
+        },
+        {
+          "page": 186,
+          "excerpt": "Spring and autumn occur during the transition from cold to hot and"
+        },
+        {
+          "page": 186,
+          "excerpt": "June 22 Summer Solstice (Days are longer)"
+        },
+        {
+          "page": 186,
+          "excerpt": "September 23 Autumnal Equinox (Length of day and night is same)"
+        },
+        {
+          "page": 186,
+          "excerpt": "December 22 Winter Solstice (Days are shorter)"
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-12."
+    }
+  }
+}

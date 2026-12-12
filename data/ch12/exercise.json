@@ -1,0 +1,310 @@
+{
+  "chapter": 12,
+  "source": "Copied from the chapter exercise in text.json",
+  "items": [
+    {
+      "id": "ch12-ex-a01",
+      "section": "A",
+      "number": 1,
+      "type": "mcq",
+      "text": "The gravitational force of Earth on a body of 1kg mass is:",
+      "lead": "",
+      "options": [
+        "10 N",
+        "5 N",
+        "10.8 N",
+        "12 N"
+      ],
+      "question_page": 187,
+      "figure": null
+    },
+    {
+      "id": "ch12-ex-a02",
+      "section": "A",
+      "number": 2,
+      "type": "mcq",
+      "text": "Gravity of Jupiter is more than that of Earth. The feature that will change with the change in gravity as compared to Earth is:",
+      "lead": "",
+      "options": [
+        "mass",
+        "height",
+        "colour",
+        "weight"
+      ],
+      "question_page": 187,
+      "figure": null
+    },
+    {
+      "id": "ch12-ex-a03",
+      "section": "A",
+      "number": 3,
+      "type": "mcq",
+      "text": "Earth’s movement around the Sun is called:",
+      "lead": "",
+      "options": [
+        "spinning",
+        "rotation",
+        "circulation",
+        "revolution"
+      ],
+      "question_page": 187,
+      "figure": null
+    },
+    {
+      "id": "ch12-ex-a04",
+      "section": "A",
+      "number": 4,
+      "type": "mcq",
+      "text": "How many types of movement the Earth has?",
+      "lead": "",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "question_page": 187,
+      "figure": null
+    },
+    {
+      "id": "ch12-ex-a05",
+      "section": "A",
+      "number": 5,
+      "type": "mcq",
+      "text": "Movement of the Earth around its axis is called as:",
+      "lead": "",
+      "options": [
+        "revolution",
+        "cycle",
+        "vibration",
+        "rotation"
+      ],
+      "question_page": 187,
+      "figure": null
+    },
+    {
+      "id": "ch12-ex-a06",
+      "section": "A",
+      "number": 6,
+      "type": "mcq",
+      "text": "The movement of the Earth around the Sun in a fixed path or orbit is called:",
+      "lead": "",
+      "options": [
+        "revolution",
+        "circular cycle",
+        "vibration",
+        "rotation"
+      ],
+      "question_page": 187,
+      "figure": null
+    },
+    {
+      "id": "ch12-ex-a07",
+      "section": "A",
+      "number": 7,
+      "type": "mcq",
+      "text": "The plane formed by the axis of earth and orbit is known as the",
+      "lead": "",
+      "options": [
+        "symmetric plane",
+        "spherical plane",
+        "orbital plane",
+        "none of these"
+      ],
+      "question_page": 188,
+      "figure": null
+    },
+    {
+      "id": "ch12-ex-a08",
+      "section": "A",
+      "number": 8,
+      "type": "mcq",
+      "text": "The angle of axis of the Earth is:",
+      "lead": "",
+      "options": [
+        "23 Degree",
+        "20 Degree",
+        "23.5 Degree",
+        "24 Degree"
+      ],
+      "question_page": 188,
+      "figure": null
+    },
+    {
+      "id": "ch12-ex-b01",
+      "section": "B",
+      "number": 1,
+      "type": "short",
+      "text": "Define gravity.",
+      "lead": "",
+      "options": [],
+      "question_page": 188,
+      "figure": null
+    },
+    {
+      "id": "ch12-ex-b02",
+      "section": "B",
+      "number": 2,
+      "type": "short",
+      "text": "Give one effect of the gravity of the Moon and Sun.",
+      "lead": "",
+      "options": [],
+      "question_page": 188,
+      "figure": null
+    },
+    {
+      "id": "ch12-ex-b03",
+      "section": "B",
+      "number": 3,
+      "type": "short",
+      "text": "Calculate the weight of an object having 75kg Mass on Mars. The gravitational force of Mars is 3.7 N/kg.",
+      "lead": "",
+      "options": [],
+      "question_page": 188,
+      "figure": null
+    },
+    {
+      "id": "ch12-ex-b04",
+      "section": "B",
+      "number": 4,
+      "type": "short",
+      "text": "Differentiate between mass and weight. Give their units.",
+      "lead": "",
+      "options": [],
+      "question_page": 188,
+      "figure": null
+    },
+    {
+      "id": "ch12-ex-b05",
+      "section": "B",
+      "number": 5,
+      "type": "short",
+      "text": "Define one year on Earth.",
+      "lead": "",
+      "options": [],
+      "question_page": 188,
+      "figure": null
+    },
+    {
+      "id": "ch12-ex-b06",
+      "section": "B",
+      "number": 6,
+      "type": "short",
+      "text": "What are spring tides?",
+      "lead": "",
+      "options": [],
+      "question_page": 188,
+      "figure": null
+    },
+    {
+      "id": "ch12-ex-b07",
+      "section": "B",
+      "number": 7,
+      "type": "short",
+      "text": "What are Neap tides?",
+      "lead": "",
+      "options": [],
+      "question_page": 188,
+      "figure": null
+    },
+    {
+      "id": "ch12-ex-b08",
+      "section": "B",
+      "number": 8,
+      "type": "short",
+      "text": "Why do southern and northern hemispheres have different seasons at the same time?",
+      "lead": "",
+      "options": [],
+      "question_page": 188,
+      "figure": null
+    },
+    {
+      "id": "ch12-ex-b09",
+      "section": "B",
+      "number": 9,
+      "type": "short",
+      "text": "Differentiate between revolution and rotation.",
+      "lead": "",
+      "options": [],
+      "question_page": 188,
+      "figure": null
+    },
+    {
+      "id": "ch12-ex-b10",
+      "section": "B",
+      "number": 10,
+      "type": "short",
+      "text": "What is the effect of rotation of the Earth?",
+      "lead": "",
+      "options": [],
+      "question_page": 188,
+      "figure": null
+    },
+    {
+      "id": "ch12-ex-b11",
+      "section": "B",
+      "number": 11,
+      "type": "short",
+      "text": "Why do the seasons change?",
+      "lead": "",
+      "options": [],
+      "question_page": 188,
+      "figure": null
+    },
+    {
+      "id": "ch12-ex-b12",
+      "section": "B",
+      "number": 12,
+      "type": "short",
+      "text": "Differentiate between centrifugal and centripetal force.",
+      "lead": "",
+      "options": [],
+      "question_page": 188,
+      "figure": null
+    },
+    {
+      "id": "ch12-ex-c01",
+      "section": "C",
+      "number": 1,
+      "type": "long",
+      "text": "How does the gravity of the Sun keep the planets in orbit?",
+      "lead": "",
+      "options": [],
+      "question_page": 188,
+      "figure": null
+    },
+    {
+      "id": "ch12-ex-c02",
+      "section": "C",
+      "number": 2,
+      "type": "long",
+      "text": "Describe the revolutionary movement of the Earth.",
+      "lead": "",
+      "options": [],
+      "question_page": 188,
+      "figure": null
+    },
+    {
+      "id": "ch12-ex-c03",
+      "section": "C",
+      "number": 3,
+      "type": "long",
+      "text": "Explain the formation of tides by drawing diagrams.",
+      "lead": "",
+      "options": [],
+      "question_page": 188,
+      "figure": null
+    },
+    {
+      "id": "ch12-ex-c04",
+      "section": "C",
+      "number": 4,
+      "type": "long",
+      "text": "How are season formed?",
+      "lead": "",
+      "options": [],
+      "question_page": 188,
+      "figure": null
+    }
+  ]
+}

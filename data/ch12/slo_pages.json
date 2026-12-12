@@ -1,0 +1,18 @@
+{
+  "chapter": 12,
+  "status": "confirmed",
+  "notes": [
+    "Printed book pages that teach each SLO. Made by Claude from the transcripts and checked against the page images (2026-12-12).",
+    "A question's source page must be in its SLO's list. Pages may appear under more than one SLO.",
+    "Key Points are on page 187; exercise pages 187-188 are never a question source.",
+    "The chapter never mentions constellations (book SLO 4 example); S-07-C-04 is taught by 12.4-12.6 (rotation, revolution, tilt, seasons).",
+    "Many lines in this scan are cut at the left or right page edge; those words are marked [?..] in the transcripts and are never quoted."
+  ],
+  "pages": {
+    "ch12-slo01": {"pages": [177, 178, 179], "why": "12.1 what keeps planets revolving: the gravitational force of the Sun keeps the planets in orbits, factors, Interesting information on gravity (p. 177); force keeps objects in orbit around larger bodies, centripetal force box, Fig. 12.2 the action of gravity, Newton's thought experiment (p. 178); conclusion: the gravitational force acts as centripetal force and keeps planets in their orbits (p. 179)"},
+    "ch12-slo02": {"pages": [179, 180, 187], "why": "12.2 gravity, mass and weight: mass in kilograms (kg), weight in newton (N), astronauts feel no weight in space, weightlessness (p. 179); Worked Example-1 weight of grapes on the Earth W = m x g, Worked Example-2 weight on the Moon, gravity on the Moon about 17% (p. 180); key points mass and weight (p. 187)"},
+    "ch12-slo03": {"pages": [180, 181, 182, 187], "why": "12.3 gravitational force of the Moon, lunar tides (p. 180); tides happen due to the gravity of the Moon, full, new and quarter Moons, spring tides, Fig. 12.4, neap tides (p. 181); neap or low tides, Fig. 12.5 (p. 182); key points tides, spring tides, neap tides (p. 187)"},
+    "ch12-slo04": {"pages": [182, 183, 184, 185, 186, 187], "why": "12.4 Earth's movement and its effects: spins on its axis, revolves around the Sun, day and night, 24 hours, revolution takes approximately 365.25 days, one year, seasons, oval orbit (p. 182); Fig. 12.6 dual movement 365.25 days, Aphelion and Perihelion, Fig. 12.7 (p. 183); 12.5 Earth tilted 23.5 degrees on its axis, Fig. 12.8 (p. 184); 12.6 two factors: tilt and revolution (p. 185); Fig. 12.11 formation of seasons (p. 186); key point rotates and revolves, several effects (p. 187)"},
+    "ch12-slo05": {"pages": [184, 185, 186], "why": "Northern and Southern Hemispheres do not receive equal sunlight because of the tilt (p. 184); 12.6 formation of seasons, effect of the Earth's tilt: Northern Hemisphere summer / winter, Southern Hemisphere, effect of revolution (p. 185); after half of its path (June) the Northern Hemisphere experiences summer and the Southern Hemisphere winter, spring and autumn, Fig. 12.11 (p. 186)"}
+  }
+}

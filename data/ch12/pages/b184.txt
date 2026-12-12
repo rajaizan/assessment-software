@@ -1,0 +1,8 @@
+[BOX ?] Our Moon is 384,400 km away from the Earth. First man in space was a Soviet Astronaut Yuri Gogerin who was sent to space in 1958. The first man to land on Moon was Armstrong of U.S.A on July 1969.
+[FIG] Picture of the Earth with the Moon on its orbit (no caption)
+## [?2.5] The Effect of the Earth’s Rotation on the Length [o?] Days and Nights
+The Earth move in space without any support, much like a [?alloon] in the air. The Earth is tilted 23.5° on its axis, as [?hown] by the bent arrow in Fig. 12.8, which is slightly tilted [?owards] the Sun.
+Because of this tilt, the [?orthern] and Southern [?emispheres] do not receive [?qual] sunlight at the same time. [?ather], only one hemisphere [?eceives] direct sunlight while the [?ther] hemisphere receives [?lanting] rays. The vertical rays [?] Fig. 12.8 reach relatively directly to the Northern Hemisphere without [?aving] to go through extra layers of air and water particles in the [?tmosphere]. As a result, the rays stay hot and reach the Earth quickly. [?herever] the vertical rays reach the Earth, the temperature increases.
+[FIG] Figure 12.8 The tilt angle. Labels: Earth’s spin axis tilted 23.5°, Sun
+## [?2.6] Formation of Seasons
+Temperature on the Earth does not remain the same throughout the

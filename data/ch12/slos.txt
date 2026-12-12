@@ -1,0 +1,18 @@
+# Chapter 12 – Earth and Space – SLOs (book page 176)
+# Typed by Claude from the book page image (data/pages/p179.png), exactly as printed, one per line,
+# and from the client's coded SLO list (docs/client-slo-list.md) for the code and level.
+# Each line: number and a full stop, then the statement, then | client code | cognitive level.
+# Codes and levels come from the client's coded SLO list (the book prints none).
+# Here each book SLO has its own code (S-07-C-01 ... S-07-C-05), in the same order; matched by meaning.
+# The scan cuts the first letter of every line on page 176 ("ecognize", "ifferentiate", "xperienced",
+# "ecognize", "escribe", "f" (of), "f" (of), "escribe", "o" (to)); the full words are certain from the
+# line and match the client's list.
+# The book's wording is kept (book: "Moons", "to Earth annual movement"; client: "moons",
+# "to Earth's annual movement").
+# Lines starting with # are ignored.
+
+1. Recognize that the force of gravity keeps planets and Moons in their orbits. | S-07-C-01 | Knowledge
+2. Differentiate between mass and weight, using examples of weightlessness experienced by astronauts on the surface of the Moon. | S-07-C-02 | Analyze
+3. Recognize that tides are caused by the gravitational pull of the Moon. | S-07-C-03 | Knowledge
+4. Describe the effects of the Earth’s annual revolution around the Sun, given the tilt of its axis (e.g., different seasons, different constellations visible at different times of the year). | S-07-C-04 | Knowledge
+5. Describe how seasons in Earth’s Northern and Southern Hemispheres are related to Earth annual movement around the Sun. | S-07-C-05 | Application

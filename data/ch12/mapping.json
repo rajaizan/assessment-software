@@ -1,0 +1,257 @@
+{
+  "chapter": 12,
+  "status": "approved",
+  "note": "Made by Claude from the chapter text; checked by Claude against the page images, 2026-12-12. First code = main code (sets the level). pages = book pages that teach it.",
+  "items": {
+    "ch12-ex-a01": {
+      "slo_ids": [
+        "S-07-C-02"
+      ],
+      "pages": [
+        180
+      ],
+      "reason": "Worked Example-1: gravity on earth (g) = 10 N/kg; weight W = m x g, so a 1kg mass weighs 10 N."
+    },
+    "ch12-ex-a02": {
+      "slo_ids": [
+        "S-07-C-02"
+      ],
+      "pages": [
+        179,
+        180
+      ],
+      "reason": "12.2: mass does not change with a change in gravity; weight changes with the change of gravitational force (p. 179); gravity is different on other planets, weight on other planets (p. 180)."
+    },
+    "ch12-ex-a03": {
+      "slo_ids": [
+        "S-07-C-04"
+      ],
+      "pages": [
+        182,
+        183
+      ],
+      "reason": "12.4: the Earth revolves around the Sun; the revolution of the Earth around the Sun (p. 182); Fig. 12.6 Revolution (Orbit) (p. 183)."
+    },
+    "ch12-ex-a04": {
+      "slo_ids": [
+        "S-07-C-04"
+      ],
+      "pages": [
+        182,
+        183
+      ],
+      "reason": "12.4: it spins on its axis and revolves around the Sun (p. 182); Fig. 12.6 Description of Earth's dual movement: rotation and revolution (p. 183)."
+    },
+    "ch12-ex-a05": {
+      "slo_ids": [
+        "S-07-C-04"
+      ],
+      "pages": [
+        182,
+        183
+      ],
+      "reason": "12.4: the rotation of the Earth on its axis is like spinning the wheel of a bicycle (p. 182); Fig. 12.6 Rotation (Spin) 24 hrs (p. 183).",
+      "answer_risk": "Rotation (day and night) is taught in 12.4 'Earth's Movement and its Effects', which is the chapter's section for book SLO 4 (S-07-C-04)."
+    },
+    "ch12-ex-a06": {
+      "slo_ids": [
+        "S-07-C-04"
+      ],
+      "pages": [
+        182,
+        183
+      ],
+      "reason": "12.4: the revolution of the Earth around the Sun; the Earth's orbit around the Sun is oval-shaped (p. 182); Fig. 12.6 Revolution (Orbit), Fig. 12.7 the orbit of the Earth (p. 183)."
+    },
+    "ch12-ex-a07": {
+      "slo_ids": [
+        "S-07-C-04"
+      ],
+      "pages": [
+        184
+      ],
+      "reason": "The Earth's axis is tilted to the plane of its orbit around the Sun (tilt 23.5°, p. 184)."
+    },
+    "ch12-ex-a08": {
+      "slo_ids": [
+        "S-07-C-04"
+      ],
+      "pages": [
+        184,
+        186
+      ],
+      "reason": "12.5: the Earth is tilted 23.5 degrees on its axis (p. 184); Fig. 12.11 tilt 23.5 (p. 186)."
+    },
+    "ch12-ex-b01": {
+      "slo_ids": [
+        "S-07-C-01"
+      ],
+      "pages": [
+        177,
+        178
+      ],
+      "reason": "12.1 the gravitational force of the Sun keeps the planets in orbits (p. 177); Fig. 12.2 gravity attracts any object to the planet and vice versa; force keeps objects in orbit around larger bodies (p. 178)."
+    },
+    "ch12-ex-b02": {
+      "slo_ids": [
+        "S-07-C-03",
+        "S-07-C-01"
+      ],
+      "pages": [
+        177,
+        180,
+        181
+      ],
+      "reason": "The Moon affects the Earth: lunar tides (p. 180); tides happen due to the gravity of the Moon; gravitational forces of the Sun and Moon add up in spring tides (p. 181); the gravitational force of the Sun keeps the planets in orbits (p. 177)."
+    },
+    "ch12-ex-b03": {
+      "slo_ids": [
+        "S-07-C-02"
+      ],
+      "pages": [
+        180
+      ],
+      "reason": "Worked Example-1 and -2: weight = mass x gravity (W = m x g); one can calculate the weight on other planets using the formula."
+    },
+    "ch12-ex-b04": {
+      "slo_ids": [
+        "S-07-C-02"
+      ],
+      "pages": [
+        179,
+        187
+      ],
+      "reason": "12.2: mass is the amount of matter, measured in kilograms (kg); weight is a force, measured in newton (N) (p. 179); key points mass and weight (p. 187)."
+    },
+    "ch12-ex-b05": {
+      "slo_ids": [
+        "S-07-C-04"
+      ],
+      "pages": [
+        182,
+        183
+      ],
+      "reason": "12.4: the revolution of the Earth around the Sun takes approximately 365.25 days, which creates one year (p. 182); Fig. 12.6 Revolution (Orbit) 365.25 days (p. 183)."
+    },
+    "ch12-ex-b06": {
+      "slo_ids": [
+        "S-07-C-03"
+      ],
+      "pages": [
+        181,
+        187
+      ],
+      "reason": "Spring Tides: Sun, Earth and Moon lined up, full and new Moons, gravitational forces add up (p. 181); key point spring tides (p. 187)."
+    },
+    "ch12-ex-b07": {
+      "slo_ids": [
+        "S-07-C-03"
+      ],
+      "pages": [
+        181,
+        182,
+        187
+      ],
+      "reason": "Neap Tides: Sun and Moon at right angles, quarter Moons (p. 181); neap or low tides (p. 182); key point neap tides (p. 187)."
+    },
+    "ch12-ex-b08": {
+      "slo_ids": [
+        "S-07-C-05"
+      ],
+      "pages": [
+        184,
+        185,
+        186
+      ],
+      "reason": "Because of the tilt the Northern and Southern Hemispheres do not receive equal sunlight (p. 184); effect of the Earth's tilt (p. 185); June: Northern Hemisphere summer, Southern Hemisphere winter (p. 186)."
+    },
+    "ch12-ex-b09": {
+      "slo_ids": [
+        "S-07-C-04"
+      ],
+      "pages": [
+        182,
+        183
+      ],
+      "reason": "12.4: spinning movement creates day and night in approximately 24 hours; revolution around the Sun creates seasons, approximately 365.25 days (p. 182); Fig. 12.6 (p. 183)."
+    },
+    "ch12-ex-b10": {
+      "slo_ids": [
+        "S-07-C-04"
+      ],
+      "pages": [
+        182
+      ],
+      "reason": "12.4: the spinning movement creates day and night; the side facing the Sun experiences daytime, the side away night time; the Sun appears to rise from the east."
+    },
+    "ch12-ex-b11": {
+      "slo_ids": [
+        "S-07-C-05",
+        "S-07-C-04"
+      ],
+      "pages": [
+        182,
+        185,
+        186
+      ],
+      "reason": "12.6: two factors are responsible for the change of seasons: the tilt of the Earth's axis and revolution of the Earth around the Sun (p. 185); hemispheres in June (p. 186); revolution creates seasons (p. 182)."
+    },
+    "ch12-ex-b12": {
+      "slo_ids": [
+        "S-07-C-01"
+      ],
+      "pages": [
+        178,
+        179
+      ],
+      "reason": "Box: a force that keeps a body in a circular motion is called centripetal force; Fig. 12.2: centripetal and centrifugal, pushing the object out (p. 178); conclusion: gravitational force acts as centripetal force (p. 179).",
+      "answer_risk": "Several words of the centripetal box and the Fig. 12.2 caption are cut at the right page edge; the answer quotes only whole words."
+    },
+    "ch12-ex-c01": {
+      "slo_ids": [
+        "S-07-C-01"
+      ],
+      "pages": [
+        177,
+        178,
+        179
+      ],
+      "reason": "12.1 factors that keep the planets in revolution (p. 177); Fig. 12.2, Newton's thought experiment (p. 178); conclusion: the gravitational force acts as centripetal force and keeps planets in their orbits (p. 179)."
+    },
+    "ch12-ex-c02": {
+      "slo_ids": [
+        "S-07-C-04"
+      ],
+      "pages": [
+        182,
+        183
+      ],
+      "reason": "12.4: revolution takes approximately 365.25 days, one year, seasons, oval-shaped orbit (p. 182); Aphelion and Perihelion, Fig. 12.6 and 12.7 (p. 183)."
+    },
+    "ch12-ex-c03": {
+      "slo_ids": [
+        "S-07-C-03"
+      ],
+      "pages": [
+        180,
+        181,
+        182,
+        187
+      ],
+      "reason": "12.3 lunar tides (p. 180); tides due to the gravity of the Moon, spring tides, Fig. 12.4, neap tides (p. 181); Fig. 12.5 (p. 182); key points (p. 187).",
+      "answer_risk": "A drawing question; the answer describes the diagrams of Fig. 12.4 (a) and 12.5 (a)."
+    },
+    "ch12-ex-c04": {
+      "slo_ids": [
+        "S-07-C-05",
+        "S-07-C-04"
+      ],
+      "pages": [
+        184,
+        185,
+        186
+      ],
+      "reason": "12.5 tilt and unequal sunlight (p. 184); 12.6 formation of seasons, effect of tilt, effect of revolution (p. 185); June, spring and autumn, Fig. 12.11 (p. 186)."
+    }
+  }
+}

@@ -1,0 +1,1015 @@
+{
+  "chapter": 12,
+  "title": "Earth and Space",
+  "source": "Transcribed by Claude from page images; spot-checked by Izan",
+  "blocks": [
+    {
+      "id": "ch12-p176-b01",
+      "printed_page": 176,
+      "pdf_page": 179,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "Chapter 12",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p176-b02",
+      "printed_page": 176,
+      "pdf_page": 179,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "Earth and Space",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p176-b03",
+      "printed_page": 176,
+      "pdf_page": 179,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "After studying this chapter, students will be able to:",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p176-b04",
+      "printed_page": 176,
+      "pdf_page": 179,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "[?ecognize] that the force of gravity keeps planets and Moons in their orbits.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p176-b05",
+      "printed_page": 176,
+      "pdf_page": 179,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "[?ifferentiate] between mass and weight, using examples of weightlessness [?xperienced] by astronauts on the surface of the Moon.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p176-b06",
+      "printed_page": 176,
+      "pdf_page": 179,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "[?ecognize] that tides are caused by the gravitational pull of the Moon.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p176-b07",
+      "printed_page": 176,
+      "pdf_page": 179,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "[?escribe] the effects of the Earth’s annual revolution around the Sun, given the tilt [?f] its axis (e.g., different seasons, different constellations visible at different times [?f] the year).",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p176-b08",
+      "printed_page": 176,
+      "pdf_page": 179,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "[?escribe] how seasons in Earth’s Northern and Southern Hemispheres are related [?o] Earth annual movement around the Sun.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p176-b09",
+      "printed_page": 176,
+      "pdf_page": 179,
+      "part": "slo_list",
+      "kind": "figure",
+      "text": "Picture of the Moon and the Earth seen from space (no caption)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p177-b01",
+      "printed_page": 177,
+      "pdf_page": 180,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "In the previous grades, we have learnt characteristics of the planets [in?] [?] Solar system. In this grade, we will expand our knowledge about the [s?] [?] system and find the answers to the questions such as why planets [revol?] [?] their orbits, and how the gravity of the Moon affects the Earth. [Wha?] [?] the effects of rotation and revolution on the Earth? etc.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p177-b02",
+      "printed_page": 177,
+      "pdf_page": 180,
+      "part": "content",
+      "kind": "heading",
+      "text": "12.1 What keeps planets revolving?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p177-b03",
+      "printed_page": 177,
+      "pdf_page": 180,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "As we have learned earlier that the gravitational force of the Sun keeps the planets in orbits in space. The factors that keep the planets in revolution are:",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p177-b04",
+      "printed_page": 177,
+      "pdf_page": 180,
+      "part": "content",
+      "kind": "list_item",
+      "text": "a. Gravitational forces between the planets and the Sun.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p177-b05",
+      "printed_page": 177,
+      "pdf_page": 180,
+      "part": "content",
+      "kind": "list_item",
+      "text": "b. Revolution speed of planets.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p177-b06",
+      "printed_page": 177,
+      "pdf_page": 180,
+      "part": "content",
+      "kind": "list_item",
+      "text": "c. Distance between the planets and the Sun.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p177-b07",
+      "printed_page": 177,
+      "pdf_page": 180,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The gravitational force of the planets depends upon the speed of revolution and the distance between the planets and the Sun.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p177-b08",
+      "printed_page": 177,
+      "pdf_page": 180,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Interesting information] The gravity is [direc?] proportional to the masses [of?] [?] bodies in contact and [inver?] proportional to the square [ra?] [?] and the distance between [ther?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p177-b09",
+      "printed_page": 177,
+      "pdf_page": 180,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 12.1 Planets revolve around the Sun. Labels: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, [Neptun?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p178-b01",
+      "printed_page": 178,
+      "pdf_page": 181,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?The gravitational force of the Sun on a planet] weakens as the distance between them increases, but the planet will still follow its orbit. The angular speed of a planet’s revolution is determined by its distance from the Sun and the gravitational force acting on it. [Gravitatio?] force keeps objects in orbit around larger bodies. This is [described?] [?] Newton’s thought experiment with a cannonball being fired to a [cer?] altitude and continue to orbit the Earth due to gravitational attraction.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p178-b02",
+      "printed_page": 178,
+      "pdf_page": 181,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX ?] A force that keeps a [b?] [?] in a circular [motio?] [?] called centripetal [forc?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p178-b03",
+      "printed_page": 178,
+      "pdf_page": 181,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 12.2 The action of gravity. Labels: Gravity attracts any object to the planet and vice versa. Object continues to try to move forward, but is pulled inward by gravity. The result is a balance of [f?] (centripetal and [centrifu?] pushing the object out and [p?] it in making a circular orbit.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p178-b04",
+      "printed_page": 178,
+      "pdf_page": 181,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Newton’s thought experiment] Newton imagined firing a cannonball at the highest point on the Earth at [differe?] speeds and forces. Let us see if the cannonball falls, or stays in its orbit. 1. Red line is the path of the cannonball fired at normal force. The speed of the ball is lower than the orbital speed so, the ball falls. 2. Red line (c) is the path of the cannonball fired at greater speed therefore, it covers more distance before hitting the ground. 3. Green line is the path of the cannonball fired with extremely great speed and force which is so fast that the ball orbit [arou?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p178-b05",
+      "printed_page": 178,
+      "pdf_page": 181,
+      "part": "content",
+      "kind": "figure",
+      "text": "Picture of the Earth with a cannon on top and the red, green and blue paths of the cannonball; label c (no caption)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p179-b01",
+      "printed_page": 179,
+      "pdf_page": 182,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Newton’s thought experiment (continued)] the Earth and never falls. The air resistance could not slow it down. It has become a satellite. [?] The blue path of the cannonball fired with the speed that it moves out of the gravitational field of the Earth. [?nclusion] [?] Moon and the cannonball both move around the Earth by the same force likewise, [?] planets revolve around the Sun. In our solar system, this gravitational force acts as [?ntripetal] force and keeps planets in their orbits.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p179-b02",
+      "printed_page": 179,
+      "pdf_page": 182,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Homework] [?] Find out the revolution speed of all the planets in the solar system using the internet or books, etc. Arrange your findings in tabular form. [?] Find out the distance of each planet from the Sun using books or the internet. Arrange your findings in a table. [?] Make a line graph (Distance on X-axis and orbital speed on Y-axis) based on your both of the findings. [?] Interpret your chart. Write your conclusion in one or two paragraphs. Discuss it in class the next day.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p179-b03",
+      "printed_page": 179,
+      "pdf_page": 182,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?2] Gravity, Mass, and Weight",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p179-b04",
+      "printed_page": 179,
+      "pdf_page": 182,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?ass] is the amount of matter in a body. It is constant, [?] is measured in kilograms (kg). It does not change with a [?ge] in gravity. Weight is the pull of the Earth’s magnitude [?avitational] force. Therefore, it changes with the change [?avitational] force. Since weight is a force, it is measured in newton (N). In [?e], as there is no gravitational force to pull the object that is the reason, [?nauts] feel no weight in space. They float in the space. This situation is [?d] weightlessness. If we know the mass of an object, we can measure its [?ht] and hence gravitation at force acting on it.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p180-b01",
+      "printed_page": 180,
+      "pdf_page": 183,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Worked Example-1] Find the weight of grapes having mass of 635g on the Earth. As you can see: Mass of grapes = (m) = 0.635kg = 635g Gravity on earth = (g) = 10 N/kg The weight of grapes = (w) = ? Weight = mass x Earth’s pull OR W = m x g By putting values we have: W = 0.635 x 10 W = 6.35N (on Earth) Since gravity is different on other planets. One can calculate the weight on other planets using the above-mentioned formula. For this, you must know the mass and gravity of the planet.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p180-b02",
+      "printed_page": 180,
+      "pdf_page": 183,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 12.3 Weight of grapes (grapes on a digital scale showing 635)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p180-b03",
+      "printed_page": 180,
+      "pdf_page": 183,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Worked Example-2] Find the weight of grapes on the Moon We know that: Mass of grapes = (m) = 635g = 0.635 kg Gravity on Moon = (gₘ) = 1.62 N/kg Weight on Moon = wₘ = ? Using formula Weight on Moon = mass × gₘ Wm = 0.635 × 1.62 Wm = 1.03N The gravity on the Moon is about 17 % of the gravity on the earth. Therefore, one feels 83% less weight than that of the Moon.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p180-b04",
+      "printed_page": 180,
+      "pdf_page": 183,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?2.3] Gravitational Force of the Moon",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p180-b05",
+      "printed_page": 180,
+      "pdf_page": 183,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The Moon, although has a gravitational force of 17% to [?at] of the Earth, yet affects the Earth positively. The most [?portant] affect is the ‘lunar tides’. The tides in oceans",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p181-b01",
+      "printed_page": 181,
+      "pdf_page": 184,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "(on Earth) happen due to the gravity of the Moon. As the Moon is [mu?] smaller than the Earth, therefore, different locations on the Earth may [ha?] different distances from the Moon. The tides on the Earth are affected [?] two aspects of the Moon:",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p181-b02",
+      "printed_page": 181,
+      "pdf_page": 184,
+      "part": "content",
+      "kind": "list_item",
+      "text": "i. Gravity",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p181-b03",
+      "printed_page": 181,
+      "pdf_page": 184,
+      "part": "content",
+      "kind": "list_item",
+      "text": "ii. Elliptical orbit of the Moon (the distance between the Sun and [t?] Moon.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p181-b04",
+      "printed_page": 181,
+      "pdf_page": 184,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "A full Moon is when the Moon is opposite of the Earth, relative to [t?] Sun. The new Moon is when the Moon is on the same side of the Earth as [t?] Sun. Quarter Moons are on either side of the Earth, 90 degrees from [t?] position of full or new Moons.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p181-b05",
+      "printed_page": 181,
+      "pdf_page": 184,
+      "part": "content",
+      "kind": "heading",
+      "text": "Spring Tides",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p181-b06",
+      "printed_page": 181,
+      "pdf_page": 184,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Spring tides happen when the Sun, Earth, and the Moon are lined [u?] During the full and new Moons, the gravitational forces of the Sun and [t?] Moon add up and enhance the tidal effect. As a result, water on the [Eart?] fields has high tides which are known as spring tides.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p181-b07",
+      "printed_page": 181,
+      "pdf_page": 184,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 12.4 (a) Spring tides. Labels: Lunar Tide, Solar Tide, New Moon, Full Moon",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p181-b08",
+      "printed_page": 181,
+      "pdf_page": 184,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 12.4 (b) High tides",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p181-b09",
+      "printed_page": 181,
+      "pdf_page": 184,
+      "part": "content",
+      "kind": "heading",
+      "text": "Neap Tides",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p181-b10",
+      "printed_page": 181,
+      "pdf_page": 184,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Neap tides generate when the Sun and the Moon are at right angles to each other, during quarter Moons. In this",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p181-b11",
+      "printed_page": 181,
+      "pdf_page": 184,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Homework] Does the tidal phenomenon [bene?] us? Search and demonstrate in [t?] next class.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p182-b01",
+      "printed_page": 182,
+      "pdf_page": 185,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?] [?ther] partially and show lesser effect. It causes neap or low tides. Remember [?hat] the effect of the Sun’s gravity also reduces due to the increased distance [?etween] the Sun and the Earth.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p182-b02",
+      "printed_page": 182,
+      "pdf_page": 185,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 12.5 (a) Neap tides. Labels: Third Quarter Moon, First Quarter Moon",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p182-b03",
+      "printed_page": 182,
+      "pdf_page": 185,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 12.5 (b) Low tides",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p182-b04",
+      "printed_page": 182,
+      "pdf_page": 185,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?2.4] Earth’s Movement and its Effects",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p182-b05",
+      "printed_page": 182,
+      "pdf_page": 185,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The Earth is not stationary. It spins on its axis and [?evolves] around the Sun. The spinning movement creates day [?nd] night, while the revolution of the Earth around the Sun [?reates] seasons.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p182-b06",
+      "printed_page": 182,
+      "pdf_page": 185,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The red line in Fig. 12.6 represents the axis of the Earth. The rotation of the Earth on its axis is like spinning the wheel of a bicycle. The Earth rotates from west to east, due to which the Sun appears to rise from the east. The side of the Earth facing the Sun experiences daytime, while the side away [fro?] the Sun experiences night time. This spinning movement completes [i?] approximately 24 hours.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p182-b07",
+      "printed_page": 182,
+      "pdf_page": 185,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Interesting information] The axis of the Earth is an imaginary line that pierces it from the North of the Prime Meridian to the South of it.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p182-b08",
+      "printed_page": 182,
+      "pdf_page": 185,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The revolution of the Earth around the Sun takes approximately [365.2?] days to complete, which creates one year and the different seasons such [a?] winter, summer, spring, and autumn. It is important to note that the [Earth?] orbit around the Sun is not circular, but rather oval-shaped. Because of [th?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p183-b01",
+      "printed_page": 183,
+      "pdf_page": 186,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 12.6 Description of Earth’s dual movement. Labels: Rotation (Spin) 24 hrs, Revolution (Orbit) 365.25 days, Sun",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p183-b02",
+      "printed_page": 183,
+      "pdf_page": 186,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "shape, there are two regions of the Earth’s orbit around the Sun: [Aphelio?] and Perihelion. When the Earth is in the Perihelion region, it is closer to [t?] Sun, and when it moves across the Aphelion region, the distance [betwee?] the Sun and the Earth increases.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p183-b03",
+      "printed_page": 183,
+      "pdf_page": 186,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "One interesting fact is that, in the Northern Hemisphere, we [experienc?] summer (i.e., July) when the Earth is farther from the Sun, and [w?] experience winter when the Earth is closer to the Sun (i.e., January).",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p183-b04",
+      "printed_page": 183,
+      "pdf_page": 186,
+      "part": "content",
+      "kind": "figure",
+      "text": "Figure 12.7 This is how the orbit of the Earth looks like. Labels: 94.5 million miles, Earth Aphelion July 4,2011 10am CDT(19z), Sun, 91.4 million miles, Earth Perihelion January 3,2011 1pm CST(19z)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p183-b05",
+      "printed_page": 183,
+      "pdf_page": 186,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Key] CDT: Central daylight time CST: Central Standard time",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p184-b01",
+      "printed_page": 184,
+      "pdf_page": 187,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX ?] Our Moon is 384,400 km away from the Earth. First man in space was a Soviet Astronaut Yuri Gogerin who was sent to space in 1958. The first man to land on Moon was Armstrong of U.S.A on July 1969.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p184-b02",
+      "printed_page": 184,
+      "pdf_page": 187,
+      "part": "content",
+      "kind": "figure",
+      "text": "Picture of the Earth with the Moon on its orbit (no caption)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p184-b03",
+      "printed_page": 184,
+      "pdf_page": 187,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?2.5] The Effect of the Earth’s Rotation on the Length [o?] Days and Nights",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p184-b04",
+      "printed_page": 184,
+      "pdf_page": 187,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The Earth move in space without any support, much like a [?alloon] in the air. The Earth is tilted 23.5° on its axis, as [?hown] by the bent arrow in Fig. 12.8, which is slightly tilted [?owards] the Sun.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p184-b05",
+      "printed_page": 184,
+      "pdf_page": 187,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Because of this tilt, the [?orthern] and Southern [?emispheres] do not receive [?qual] sunlight at the same time. [?ather], only one hemisphere [?eceives] direct sunlight while the [?ther] hemisphere receives [?lanting] rays. The vertical rays [?] Fig. 12.8 reach relatively directly to the Northern Hemisphere without [?aving] to go through extra layers of air and water particles in the [?tmosphere]. As a result, the rays stay hot and reach the Earth quickly. [?herever] the vertical rays reach the Earth, the temperature increases.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p184-b06",
+      "printed_page": 184,
+      "pdf_page": 187,
+      "part": "content",
+      "kind": "figure",
+      "text": "Figure 12.8 The tilt angle. Labels: Earth’s spin axis tilted 23.5°, Sun",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p184-b07",
+      "printed_page": 184,
+      "pdf_page": 187,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?2.6] Formation of Seasons",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p184-b08",
+      "printed_page": 184,
+      "pdf_page": 187,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Temperature on the Earth does not remain the same throughout the",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p185-b01",
+      "printed_page": 185,
+      "pdf_page": 188,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "year. It keeps changing, causing the formation of four seasons. These four seasons are: winter, spring, summer and autumn. Two factors are responsible for the change of seasons on the Earth.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p185-b02",
+      "printed_page": 185,
+      "pdf_page": 188,
+      "part": "content",
+      "kind": "list_item",
+      "text": "i. The tilt of the Earth’s axis",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p185-b03",
+      "printed_page": 185,
+      "pdf_page": 188,
+      "part": "content",
+      "kind": "list_item",
+      "text": "ii. Revolution of the Earth around the Sun",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p185-b04",
+      "printed_page": 185,
+      "pdf_page": 188,
+      "part": "content",
+      "kind": "heading",
+      "text": "1. Effect of the Earth’s Tilt",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p185-b05",
+      "printed_page": 185,
+      "pdf_page": 188,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Due to the tilt, only one hemisphere of the Earth directly faces the Sun at a time, bringing summer to the hemisphere that faces the Sun relatively directly. In Fig. 12.9, the Northern Hemisphere is receiving direct sunlight, so it is experiencing the summer season. In Fig. 12.10, the Northern Hemisphere is receiving slanting rays while the sunlight is falling directly on the Southern Hemisphere. As a result, the Northern Hemisphere experiences winter due to the lack of hot Sun rays, while the Southern Hemisphere experiences the summer season.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p185-b06",
+      "printed_page": 185,
+      "pdf_page": 188,
+      "part": "content",
+      "kind": "figure",
+      "text": "Figure 12.9 Summer in the North [an?] winter in the South. Labels: North Pole, South Pole, Sun",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p185-b07",
+      "printed_page": 185,
+      "pdf_page": 188,
+      "part": "content",
+      "kind": "figure",
+      "text": "Figure 12.10 Summer in the South [a?] winter in the North. Labels: North Pole, South Pole, Sun",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p185-b08",
+      "printed_page": 185,
+      "pdf_page": 188,
+      "part": "content",
+      "kind": "heading",
+      "text": "2. Effect of revolution",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p185-b09",
+      "printed_page": 185,
+      "pdf_page": 188,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The other factor that influences the formation of seasons is [t?] revolution of the Earth. The tilt angle changes its inclination towards the [S?] throughout the year (see Fig. 12.10). During the month of January, [t?]",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p186-b01",
+      "printed_page": 186,
+      "pdf_page": 189,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?] [?emisphere] and summer in the Southern Hemisphere.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p186-b02",
+      "printed_page": 186,
+      "pdf_page": 189,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "After the Earth has revolved half of its path around the Sun (i.e., in the [?onth] of June), the Southern Hemisphere moves away from the Sun and the [?orthern] Hemisphere directly faces the sunlight. In that case, the Northern [?emisphere] experiences summer and the Southern Hemisphere experiences [?inter]. Spring and autumn occur during the transition from cold to hot and [?ot] to cold, respectively.This is shown in Fig.12.11.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p186-b03",
+      "printed_page": 186,
+      "pdf_page": 189,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 12.11 Formation of seasons. Labels: September 23 Autumnal Equinox (Length of day and night is same), June 22 Summer Solstice (Days are longer), March 21 Vernal Equinox, December 22 Winter Solstice (Days are shorter), 23.5° (tilt angle)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p186-b04",
+      "printed_page": 186,
+      "pdf_page": 189,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Point to ponder] What if there where no seasons on the Earth?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p187-b01",
+      "printed_page": 187,
+      "pdf_page": 190,
+      "part": "key_points",
+      "kind": "heading",
+      "text": "Key Points",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p187-b02",
+      "printed_page": 187,
+      "pdf_page": 190,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "As the Earth rotates on its axis and revolves around the Sun, several [differen?] effects are produced.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p187-b03",
+      "printed_page": 187,
+      "pdf_page": 190,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Mass is amount of matter in an object.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p187-b04",
+      "printed_page": 187,
+      "pdf_page": 190,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Weight is gravitational pull applied on the Earth.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p187-b05",
+      "printed_page": 187,
+      "pdf_page": 190,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "The Moon orbits Earth. Tides are produced on the earth due to the [gravitationa?] pull of the Moon.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p187-b06",
+      "printed_page": 187,
+      "pdf_page": 190,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "The Sun produces a smaller solar tide. When the solar and lunar tides align, at [ne?] and full Moons, we experience higher than normal tidal ranges, called spring tides.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p187-b07",
+      "printed_page": 187,
+      "pdf_page": 190,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "At first and last quarter Moons, the solar tide and lunar tide interfere with [eac?] other, producing lower than normal tidal ranges called neap tides.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch12-p187-b08",
+      "printed_page": 187,
+      "pdf_page": 190,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "Exercise",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p187-b09",
+      "printed_page": 187,
+      "pdf_page": 190,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "A Choose the correct option against each statement.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p187-b10",
+      "printed_page": 187,
+      "pdf_page": 190,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "1. The gravitational force of Earth on a body of 1kg mass is: a. 10 N b. 5 N c. 10.8 N d. 12 N",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p187-b11",
+      "printed_page": 187,
+      "pdf_page": 190,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "2. Gravity of Jupiter is more than that of Earth. The feature that will change with the change in gravity as compared to Earth is: a. mass b. height c. colour d. weight",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p187-b12",
+      "printed_page": 187,
+      "pdf_page": 190,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "3. Earth’s movement around the Sun is called: a. spinning b. rotation c. circulation d. revolution",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p187-b13",
+      "printed_page": 187,
+      "pdf_page": 190,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "4. How many types of movement the Earth has? a. 1 b. 2 c. 3 d. 5",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p187-b14",
+      "printed_page": 187,
+      "pdf_page": 190,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "5. Movement of the Earth around its axis is called as: a. revolution b. cycle c. vibration d. rotation",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p187-b15",
+      "printed_page": 187,
+      "pdf_page": 190,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "6. The movement of the Earth around the Sun in a fixed path or orbit is called: a. revolution b. circular cycle c. vibration d. rotation",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p188-b01",
+      "printed_page": 188,
+      "pdf_page": 191,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "7. The plane formed by the axis of earth and orbit is known as the a. symmetric plane b. spherical plane c. orbital plane d. none of these",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p188-b02",
+      "printed_page": 188,
+      "pdf_page": 191,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "8. The angle of axis of the Earth is: a. 23 Degree b. 20 Degree c. 23.5 Degree d. 24 Degree",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p188-b03",
+      "printed_page": 188,
+      "pdf_page": 191,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "B Answer the following questions briefly.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p188-b04",
+      "printed_page": 188,
+      "pdf_page": 191,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "1. Define gravity.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p188-b05",
+      "printed_page": 188,
+      "pdf_page": 191,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "2. Give one effect of the gravity of the Moon and Sun.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p188-b06",
+      "printed_page": 188,
+      "pdf_page": 191,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "3. Calculate the weight of an object having 75kg Mass on Mars. The gravitational force of Mars is 3.7 N/kg.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p188-b07",
+      "printed_page": 188,
+      "pdf_page": 191,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "4. Differentiate between mass and weight. Give their units.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p188-b08",
+      "printed_page": 188,
+      "pdf_page": 191,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "5. Define one year on Earth.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p188-b09",
+      "printed_page": 188,
+      "pdf_page": 191,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "6. What are spring tides?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p188-b10",
+      "printed_page": 188,
+      "pdf_page": 191,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "7. What are Neap tides?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p188-b11",
+      "printed_page": 188,
+      "pdf_page": 191,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "8. Why do southern and northern hemispheres have different seasons at the same time?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p188-b12",
+      "printed_page": 188,
+      "pdf_page": 191,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "9. Differentiate between revolution and rotation.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p188-b13",
+      "printed_page": 188,
+      "pdf_page": 191,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "10. What is the effect of rotation of the Earth?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p188-b14",
+      "printed_page": 188,
+      "pdf_page": 191,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "11. Why do the seasons change?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p188-b15",
+      "printed_page": 188,
+      "pdf_page": 191,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "12. Differentiate between centrifugal and centripetal force.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p188-b16",
+      "printed_page": 188,
+      "pdf_page": 191,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "C Answer the following questions in detail.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p188-b17",
+      "printed_page": 188,
+      "pdf_page": 191,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "1. How does the gravity of the Sun keep the planets in orbit?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p188-b18",
+      "printed_page": 188,
+      "pdf_page": 191,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "2. Describe the revolutionary movement of the Earth.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p188-b19",
+      "printed_page": 188,
+      "pdf_page": 191,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "3. Explain the formation of tides by drawing diagrams.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch12-p188-b20",
+      "printed_page": 188,
+      "pdf_page": 191,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "4. How are season formed?",
+      "has_gaps": false
+    }
+  ]
+}

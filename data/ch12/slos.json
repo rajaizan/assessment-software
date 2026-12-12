@@ -1,0 +1,78 @@
+{
+  "chapter": 12,
+  "title": "Earth and Space",
+  "printed_page": 176,
+  "source": "Statements from the book's SLO list (chapter's first page); codes and levels from the client's coded SLO list, docs/client-slo-list.md",
+  "pages_status": "confirmed",
+  "slos": [
+    {
+      "id": "ch12-slo01",
+      "number": 1,
+      "text": "Recognize that the force of gravity keeps planets and Moons in their orbits.",
+      "code": "S-07-C-01",
+      "level": "Knowledge",
+      "client_level": "Knowledge",
+      "pages": [
+        177,
+        178,
+        179
+      ]
+    },
+    {
+      "id": "ch12-slo02",
+      "number": 2,
+      "text": "Differentiate between mass and weight, using examples of weightlessness experienced by astronauts on the surface of the Moon.",
+      "code": "S-07-C-02",
+      "level": "Application",
+      "client_level": "Analyze",
+      "pages": [
+        179,
+        180,
+        187
+      ]
+    },
+    {
+      "id": "ch12-slo03",
+      "number": 3,
+      "text": "Recognize that tides are caused by the gravitational pull of the Moon.",
+      "code": "S-07-C-03",
+      "level": "Knowledge",
+      "client_level": "Knowledge",
+      "pages": [
+        180,
+        181,
+        182,
+        187
+      ]
+    },
+    {
+      "id": "ch12-slo04",
+      "number": 4,
+      "text": "Describe the effects of the Earth’s annual revolution around the Sun, given the tilt of its axis (e.g., different seasons, different constellations visible at different times of the year).",
+      "code": "S-07-C-04",
+      "level": "Knowledge",
+      "client_level": "Knowledge",
+      "pages": [
+        182,
+        183,
+        184,
+        185,
+        186,
+        187
+      ]
+    },
+    {
+      "id": "ch12-slo05",
+      "number": 5,
+      "text": "Describe how seasons in Earth’s Northern and Southern Hemispheres are related to Earth annual movement around the Sun.",
+      "code": "S-07-C-05",
+      "level": "Application",
+      "client_level": "Application",
+      "pages": [
+        184,
+        185,
+        186
+      ]
+    }
+  ]
+}

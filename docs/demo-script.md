@@ -25,7 +25,7 @@ words; the **bold** parts are what to click.
 | # | Time | Do | Say |
 |---|---|---|---|
 | 1 | 0:00 | Show step 1 | "This makes a test paper from the official Class 7 General Science book in a few clicks. The teacher goes through five steps, shown on the left." |
-| 2 | 0:30 | **Science Grade 7**, **Chapter 1 Plant System**, **Next** | "Chapter 1 is ready in this prototype; the other chapters are added one by one after your approval." |
+| 2 | 0:30 | **Science Grade 7**, **Chapter 1 Plant System**, **Next** | "All 12 chapters of the book are ready; a paper is made from one chapter at a time." |
 | 3 | 1:00 | Point at one SLO card | "These are the chapter's 8 SLOs with your codes and cognitive levels. Each shows how many questions the bank has for it." |
 | 4 | 1:30 | **Select all 8** → "36 questions available", **Next** | "The bank is the book's own exercise – all 12 MCQs, 12 short and 4 long questions – plus one extra MCQ per SLO. Every answer comes from the chapter, with its page number." |
 | 5 | 2:15 | **Balanced**, point at the level panel, **Next** | "The teacher picks the difficulty: 40 % Knowledge, 40 % Understanding, 10 % Application, 10 % Practical. The app says honestly when the book doesn't have enough questions at a level." |
