@@ -1,0 +1,17 @@
+{
+  "chapter": 11,
+  "status": "confirmed",
+  "notes": [
+    "Printed book pages that teach each SLO. Made by Claude from the transcripts and checked against the page images (2026-12-11).",
+    "A question's source page must be in its SLO's list. Pages may appear under more than one SLO.",
+    "Key Points are on pages 173-174; exercise pages 174-175 are never a question source.",
+    "The practical codes (S-07-B-54, 56, 57) are taught by the book's own activities, printed BEFORE the exercise: Independent Activity # 1 (sprinkler, pp. 168-169), Project - 1 and Supervised Activity (drip model, p. 170), Independent Activity # 3 (stethoscope, p. 172), Independent Activity # 4 (hand sanitizer, p. 173). No '## After Exercise' part is needed.",
+    "Many lines in this scan are cut at the left or right page edge; those words are marked [?..] in the transcripts and are never quoted."
+  ],
+  "pages": {
+    "ch11-slo01": {"pages": [168, 169, 170, 173], "why": "11.1 irrigation, drip and sprinkler methods, i. sprinkler irrigation system, Fig. 11.1, Independent Activity # 1 make your own sprinkler (p. 168); activity procedure, ii. drip irrigation system, Fig. 11.2 (a)-(c) structure of drip irrigation system (p. 169); Project - 1 design a model of a drip irrigation system, Supervised Activity sprinkler or drip presentation (p. 170); key point drip irrigation saves water (p. 173)"},
+    "ch11-slo02": {"pages": [170, 171, 172, 173], "why": "11.2 food preservation techniques: 1. juicing, refrigeration, thermal pasteurization (p. 170); iii. preservatives, 2. making jam, 3. pickling (p. 171); pickles, correct proportions of vegetables, salt, vinegar (p. 172); key point pickling (p. 173)"},
+    "ch11-slo03": {"pages": [172, 173], "why": "11.3 make your own stethoscope, how it works, Independent Activity # 3 make your own workable stethoscope, extended activities (p. 172); key point stethoscope (p. 173)"},
+    "ch11-slo04": {"pages": [173, 174], "why": "11.4 make your own hand sanitizer, 60-80% alcohol, Independent Activity # 4 how to make hand sanitizer (p. 173); key point sanitizer (p. 174)"}
+  }
+}

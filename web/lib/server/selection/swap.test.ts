@@ -72,3 +72,13 @@ describe("swap (task 2.5)", () => {
     expect(changed).toBeGreaterThan(10);
   });
 });
+
+describe("swap with questions of the same words", () => {
+  it("does not offer a question whose words are already on the paper", () => {
+    const out = byId.get("ch01-q005")!;
+    const twin = { ...byId.get("ch01-q902")!, text: "Same words as the short question." };
+    const short = { ...byId.get("ch01-q101")!, text: "Same words as the short question." };
+    const copy = { ...data, questions: data.questions.map((q) => (q.id === twin.id ? twin : q.id === short.id ? short : q)) };
+    expect(swapCandidates(out.id, [out, short], ["S-07-A-02", ...short.slo_ids], copy).map((q) => q.id)).not.toContain(twin.id);
+  });
+});

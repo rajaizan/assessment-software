@@ -149,3 +149,25 @@ describe("generatePaper (task 2.4)", () => {
     ).toThrow(/More MCQ questions are locked/);
   });
 });
+
+describe("questions with the same words (Ch11: MCQ 6 and short 5 are printed alike)", () => {
+  // a copy of chapter 1 where short question B1 has the same words as MCQ A1
+  const mcq = data.questions.find((q) => q.id === "ch01-q001")!;
+  const twin = { ...data.questions.find((q) => q.id === "ch01-q101")!, text: mcq.text };
+  const twins = { ...data, questions: data.questions.map((q) => (q.id === twin.id ? twin : q)) };
+  const words = (paper: Paper) => questions(paper).map((q) => q.text.trim().toLowerCase());
+
+  it("never puts both on one paper while the bank has another question", () => {
+    for (const seed of SEEDS) {
+      const paper = generatePaper(input({ seed }), twins);
+      expect(new Set(words(paper)).size).toBe(questions(paper).length);
+    }
+  });
+
+  it("still fills a paper that needs every question", () => {
+    const { byType } = availability(ALL, twins);
+    const counts = { mcq: byType.mcq.total, short: byType.short.total, long: byType.long.total };
+    const paper = generatePaper(input({ counts }), twins);
+    expect(questions(paper).length).toBe(counts.mcq + counts.short + counts.long);
+  });
+});

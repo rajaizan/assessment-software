@@ -4,7 +4,7 @@ import type { ChapterData } from "../bank/load";
 import type { Question } from "../bank/schema";
 import { BadRequestError } from "../errors";
 import { notice } from "../notice";
-import { checkSelection, groupOf, pool } from "./availability";
+import { checkSelection, groupOf, pool, wording } from "./availability";
 import type { PaperQuestion } from "./generate";
 import { newSeed, pickOne, seededRng } from "./rng";
 
@@ -30,8 +30,10 @@ export function swapCandidates(outId: string, paper: Question[], slos: string[],
   const inPaper = new Set(paper.map((q) => q.id));
   const before = coveredCodes(paper, selected);
   const rest = paper.filter((q) => q.id !== outId);
+  const restText = new Set(rest.map(wording));
   return pool(slos, data).filter((q) => {
     if (inPaper.has(q.id) || q.type !== out.type || q.cognitive_level !== out.cognitive_level) return false;
+    if (restText.has(wording(q))) return false; // same words already on the paper
     if (!q.slo_ids.some((c) => selected.has(c) && out.slo_ids.includes(c))) return false;
     const after = coveredCodes([...rest, q], selected);
     return [...before].every((c) => after.has(c));

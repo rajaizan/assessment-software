@@ -1,0 +1,304 @@
+{
+  "chapter": 11,
+  "source": "Copied from the chapter exercise in text.json",
+  "items": [
+    {
+      "id": "ch11-ex-a01",
+      "section": "A",
+      "number": 1,
+      "type": "mcq",
+      "text": "Choose the most appropriate method of irrigation for sandy soils where water retention capacity is very less.",
+      "lead": "",
+      "options": [
+        "canal irrigation",
+        "river irrigation",
+        "drip irrigation",
+        "sprinkler irrigation"
+      ],
+      "question_page": 174,
+      "figure": null
+    },
+    {
+      "id": "ch11-ex-a02",
+      "section": "A",
+      "number": 2,
+      "type": "mcq",
+      "text": "A farmer develops his lawn. Choose the most suitable system to water plants for the lawn.",
+      "lead": "",
+      "options": [
+        "drip irrigation",
+        "sprinkler irrigation",
+        "canal irrigation",
+        "surface irrigation"
+      ],
+      "question_page": 174,
+      "figure": null
+    },
+    {
+      "id": "ch11-ex-a03",
+      "section": "A",
+      "number": 3,
+      "type": "mcq",
+      "text": "Which of the following processes preserves vegetables in pickling?",
+      "lead": "",
+      "options": [
+        "add spice",
+        "baking",
+        "salting and dehydration",
+        "refrigeration"
+      ],
+      "question_page": 174,
+      "figure": null
+    },
+    {
+      "id": "ch11-ex-a04",
+      "section": "A",
+      "number": 4,
+      "type": "mcq",
+      "text": "Making jam is a technique to preserve fruit. It works by:",
+      "lead": "",
+      "options": [
+        "adding salt",
+        "pickling",
+        "adding sugar",
+        "adding lactic acid"
+      ],
+      "question_page": 174,
+      "figure": null
+    },
+    {
+      "id": "ch11-ex-a05",
+      "section": "A",
+      "number": 5,
+      "type": "mcq",
+      "text": "The reason for food spoilage is:",
+      "lead": "",
+      "options": [
+        "microorganisms, air and moisture",
+        "microorganisms only",
+        "low quality of food",
+        "improper preservation"
+      ],
+      "question_page": 174,
+      "figure": null
+    },
+    {
+      "id": "ch11-ex-a06",
+      "section": "A",
+      "number": 6,
+      "type": "mcq",
+      "text": "How does the juicing technique work?",
+      "lead": "",
+      "options": [
+        "by adding sugar",
+        "by rupturing fruit cells",
+        "by heating fruit",
+        "by chilling fruit"
+      ],
+      "question_page": 174,
+      "figure": null
+    },
+    {
+      "id": "ch11-ex-a07",
+      "section": "A",
+      "number": 7,
+      "type": "mcq",
+      "text": "Juicing is achieved by:",
+      "lead": "",
+      "options": [
+        "squeezing fruit",
+        "heating on low flame",
+        "centrifugal spinning",
+        "‘a’ and ’c’"
+      ],
+      "question_page": 174,
+      "figure": null
+    },
+    {
+      "id": "ch11-ex-a08",
+      "section": "A",
+      "number": 8,
+      "type": "mcq",
+      "text": "The active ingredient in hand sanitizers is:",
+      "lead": "",
+      "options": [
+        "water",
+        "aloe vera gel",
+        "soap",
+        "alcohol"
+      ],
+      "question_page": 174,
+      "figure": null
+    },
+    {
+      "id": "ch11-ex-a09",
+      "section": "A",
+      "number": 9,
+      "type": "mcq",
+      "text": "Which of the following will minimize the hand sanitizer’s effectiveness?",
+      "lead": "",
+      "options": [
+        "grease",
+        "alcohol",
+        "painted hands",
+        "clean hands"
+      ],
+      "question_page": 175,
+      "figure": null
+    },
+    {
+      "id": "ch11-ex-b01",
+      "section": "B",
+      "number": 1,
+      "type": "short",
+      "text": "Define irrigation and give two methods.",
+      "lead": "",
+      "options": [],
+      "question_page": 175,
+      "figure": null
+    },
+    {
+      "id": "ch11-ex-b02",
+      "section": "B",
+      "number": 2,
+      "type": "short",
+      "text": "Differentiate between drip and sprinkler irrigation system.",
+      "lead": "",
+      "options": [],
+      "question_page": 175,
+      "figure": null
+    },
+    {
+      "id": "ch11-ex-b03",
+      "section": "B",
+      "number": 3,
+      "type": "short",
+      "text": "What are the drawbacks of drip and sprinkler irrigation systems.",
+      "lead": "",
+      "options": [],
+      "question_page": 175,
+      "figure": null
+    },
+    {
+      "id": "ch11-ex-b04",
+      "section": "B",
+      "number": 4,
+      "type": "short",
+      "text": "How will you preserve the following? Raw mangoes, carrots, orange, apple",
+      "lead": "",
+      "options": [],
+      "question_page": 175,
+      "figure": null
+    },
+    {
+      "id": "ch11-ex-b05",
+      "section": "B",
+      "number": 5,
+      "type": "short",
+      "text": "How does the juicing technique work?",
+      "lead": "",
+      "options": [],
+      "question_page": 175,
+      "figure": null
+    },
+    {
+      "id": "ch11-ex-b06",
+      "section": "B",
+      "number": 6,
+      "type": "short",
+      "text": "Why do the fresh homemade juices have shorter shelf-life?",
+      "lead": "",
+      "options": [],
+      "question_page": 175,
+      "figure": null
+    },
+    {
+      "id": "ch11-ex-b07",
+      "section": "B",
+      "number": 7,
+      "type": "short",
+      "text": "What is a stethoscope?",
+      "lead": "",
+      "options": [],
+      "question_page": 175,
+      "figure": null
+    },
+    {
+      "id": "ch11-ex-b08",
+      "section": "B",
+      "number": 8,
+      "type": "short",
+      "text": "How does a stethoscope work?",
+      "lead": "",
+      "options": [],
+      "question_page": 175,
+      "figure": null
+    },
+    {
+      "id": "ch11-ex-b09",
+      "section": "B",
+      "number": 9,
+      "type": "short",
+      "text": "Define sanitizer.",
+      "lead": "",
+      "options": [],
+      "question_page": 175,
+      "figure": null
+    },
+    {
+      "id": "ch11-ex-b10",
+      "section": "B",
+      "number": 10,
+      "type": "short",
+      "text": "Why do we need sanitizers when there are soap already available?",
+      "lead": "",
+      "options": [],
+      "question_page": 175,
+      "figure": null
+    },
+    {
+      "id": "ch11-ex-b11",
+      "section": "B",
+      "number": 11,
+      "type": "short",
+      "text": "Alcohol in sanitizers leaves skin dry. What will you add in a sanitizer to overcome the deficiency?",
+      "lead": "",
+      "options": [],
+      "question_page": 175,
+      "figure": null
+    },
+    {
+      "id": "ch11-ex-c01",
+      "section": "C",
+      "number": 1,
+      "type": "long",
+      "text": "Draw a sketch to show the working of drip irrigation method.",
+      "lead": "",
+      "options": [],
+      "question_page": 175,
+      "figure": null
+    },
+    {
+      "id": "ch11-ex-c02",
+      "section": "C",
+      "number": 2,
+      "type": "long",
+      "text": "Design a structure to water your plants in your room through drip irrigation method.",
+      "lead": "",
+      "options": [],
+      "question_page": 175,
+      "figure": null
+    },
+    {
+      "id": "ch11-ex-c03",
+      "section": "C",
+      "number": 3,
+      "type": "long",
+      "text": "You are assigned a project to manufacture hand sanitizers to sale at a big store. a. What will be the ingredients of your sanitizers? b. How will you prepare your sanitizer? c. How will you test the efficiency of your sanitizer?",
+      "lead": "",
+      "options": [],
+      "question_page": 175,
+      "figure": null
+    }
+  ]
+}

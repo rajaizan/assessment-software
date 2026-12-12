@@ -1,0 +1,114 @@
+{
+  "chapter": 11,
+  "note": "Review status per question. build_bank.py copies it into bank.json.",
+  "questions": {
+    "ch11-q001": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11; judgement call: sandy soils not in the chapter, drip = most water-efficient (sprinkler also used on sand in practice, FAO)"
+    },
+    "ch11-q002": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11; judgement call: the chapter puts the sprinkler in a garden/lawn"
+    },
+    "ch11-q003": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch11-q004": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11; judgement call: jam = pectin and sugar, works by removing water"
+    },
+    "ch11-q005": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11; answer not stated in the chapter (air), checked online (ADR 0008)"
+    },
+    "ch11-q006": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch11-q007": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11; answer not stated in the chapter, checked online (ADR 0008)"
+    },
+    "ch11-q008": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch11-q009": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11; answer not stated in the chapter, checked online (CDC, ADR 0008)"
+    },
+    "ch11-q101": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch11-q102": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch11-q103": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11; drip drawbacks not in the chapter, checked online (ADR 0008)"
+    },
+    "ch11-q104": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11; judgement call: raw mangoes and carrots taken as pickling"
+    },
+    "ch11-q105": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch11-q106": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11; judgement call: 'homemade' not in the chapter; reasons from juice spoilage and preservation"
+    },
+    "ch11-q107": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch11-q108": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch11-q109": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch11-q110": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch11-q111": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch11-q201": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch11-q202": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11; judgement call: the book gives only video links for the model"
+    },
+    "ch11-q203": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11; part c (testing) not in the chapter, checked online (ADR 0008)"
+    },
+    "ch11-q901": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch11-q902": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch11-q903": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    },
+    "ch11-q904": {
+      "status": "approved",
+      "note": "Checked by Claude against the page images, 2026-12-11"
+    }
+  }
+}

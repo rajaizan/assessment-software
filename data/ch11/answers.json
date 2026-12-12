@@ -1,0 +1,505 @@
+{
+  "chapter": 11,
+  "note": "Answers to the exercise, written by Claude only from the chapter text and checked by Claude against the page images, 2026-12-11. Each source = printed page + exact words. Many lines in this scan are cut at the page edge; quotes never include a cut word. Answers the chapter never states keep not_in_book (ADR 0008).",
+  "answers": {
+    "ch11-ex-a01": {
+      "answer": "drip irrigation",
+      "answer_sources": [
+        {
+          "page": 169,
+          "excerpt": "Drip irrigation is the most water-efficient method used now a days."
+        },
+        {
+          "page": 169,
+          "excerpt": "It provides water drop by drop, directly to the roots."
+        },
+        {
+          "page": 169,
+          "excerpt": "Thus, evaporation losses are minimized to a great extent."
+        },
+        {
+          "page": 168,
+          "excerpt": "is high in sprinkler irrigation method and it is not suitable"
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11. Judgement call: the chapter never mentions sandy soils. Soil that holds little water needs water given slowly and with little loss: the chapter calls drip irrigation the most water-efficient method and says water consumption is high in sprinkler irrigation, so c (drip). FAO recommends sprinkler or drip on coarse sandy soils, so d is not wrong in practice; the chapter's answer is c."
+    },
+    "ch11-ex-a02": {
+      "answer": "sprinkler irrigation",
+      "answer_sources": [
+        {
+          "page": 168,
+          "excerpt": "A system to water lawns, landscape, plants and crops"
+        },
+        {
+          "page": 169,
+          "excerpt": "the sprinkler in your garden/lawn etc."
+        },
+        {
+          "page": 168,
+          "excerpt": "The sprinkler system acts like rain."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11. Judgement call: the chapter places the sprinkler in a garden/lawn (Independent Activity # 1) and says the sprinkler acts like rain and the water reaches to the maximum of the land. A word after 'plants' in the question is cut at the page edge (Claude's reading: 'in'). Cut word 'for' typed by Izan from the physical book, 2026-12-12."
+    },
+    "ch11-ex-a03": {
+      "answer": "salting and dehydration",
+      "answer_sources": [
+        {
+          "page": 171,
+          "excerpt": "Acid solution and salt dehydrate the food and insulate it against the attack of microorganisms"
+        },
+        {
+          "page": 171,
+          "excerpt": "Pickling is a process of preserving edible products by storing them in an acid solution usually vinegar, or in a salt solution (brine)."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11."
+    },
+    "ch11-ex-a04": {
+      "answer": "adding sugar",
+      "answer_sources": [
+        {
+          "page": 171,
+          "excerpt": "The gelatinous nature of jams is due to pectin and sugar."
+        },
+        {
+          "page": 171,
+          "excerpt": "It works by removing water from fruit."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11. Judgement call: the chapter says jam works by removing water from fruit and contains pectin and sugar; of the options only sugar is part of jam (salt and lactic acid belong to pickling; pickling is another technique). Option d is cut at the page edge ('adding lactic a', Claude's reading: 'acid')."
+    },
+    "ch11-ex-a05": {
+      "answer": "microorganisms, air and moisture",
+      "answer_sources": [
+        {
+          "page": 170,
+          "excerpt": "due to fungus (mainly yeast) and bacteria."
+        },
+        {
+          "page": 171,
+          "excerpt": "from spoilage by ceasing microbial growth."
+        },
+        {
+          "page": 171,
+          "excerpt": "Dehydration protects the food"
+        }
+      ],
+      "not_in_book": {
+        "note": "The chapter says food (juice) gets spoiled due to fungus (mainly yeast) and bacteria (p. 170), preservatives stop microbial growth and dehydration protects food from bacteria and fungi (p. 171); it never names air as a cause of spoilage. Checked online: microorganisms need moisture to grow, and air (oxygen) also spoils food (aerobic microbes, rancidity), so option a is the full answer; 'microorganisms only' is too narrow.",
+        "sources": [
+          {
+            "title": "How Food Spoils - University of Nebraska-Lincoln Food",
+            "url": "https://food.unl.edu/how-food-spoils"
+          },
+          {
+            "title": "The Spoilers - Penn State Extension",
+            "url": "https://extension.psu.edu/the-spoilers"
+          }
+        ]
+      },
+      "check_note": "Checked by Claude against the page images, 2026-12-11. The chapter gives microorganisms (fungus, bacteria) as the cause and dehydration (removing water) as protection, but never names air."
+    },
+    "ch11-ex-a06": {
+      "answer": "by rupturing fruit cells",
+      "answer_sources": [
+        {
+          "page": 170,
+          "excerpt": "vegetable cells rupture and release the liquid contained in"
+        },
+        {
+          "page": 170,
+          "excerpt": "Juicing is a technique to extract natural liquid (called"
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11."
+    },
+    "ch11-ex-a07": {
+      "answer": "‘a’ and ’c’",
+      "answer_sources": [
+        {
+          "page": 170,
+          "excerpt": "Juicing is a technique to extract natural liquid (called"
+        },
+        {
+          "page": 170,
+          "excerpt": "vegetable cells rupture and release the liquid contained in"
+        }
+      ],
+      "not_in_book": {
+        "note": "The chapter says juicing extracts the natural liquid of fruit and vegetables, whose cells rupture and release it (p. 170); it never says how (squeezing or spinning). Checked online: juice is extracted by squeezing/pressing (citrus and masticating/cold-press juicers) and by centrifugal juicers that spin at high speed, so both a and c are right: answer d ('a' and 'c').",
+        "sources": [
+          {
+            "title": "3 types of juicers - Breville",
+            "url": "https://www.breville.com/en-us/blog/beverages/3-types-of-juicers"
+          },
+          {
+            "title": "Masticating vs. centrifugal juicer - Breville",
+            "url": "https://www.breville.com/en-us/blog/beverages/masticating-vs-centrifugal-juicer"
+          }
+        ]
+      },
+      "check_note": "Checked by Claude against the page images, 2026-12-11. The chapter only says juicing extracts the liquid by rupturing the cells; heating (b) is not juicing."
+    },
+    "ch11-ex-a08": {
+      "answer": "alcohol",
+      "answer_sources": [
+        {
+          "page": 173,
+          "excerpt": "It contains 60-80% alcohol that"
+        },
+        {
+          "page": 173,
+          "excerpt": "of alcohol-based sanitizer may be used."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11."
+    },
+    "ch11-ex-a09": {
+      "answer": "grease",
+      "answer_sources": [
+        {
+          "page": 173,
+          "excerpt": "Washing hands with soap and water is the most effective"
+        }
+      ],
+      "not_in_book": {
+        "note": "The chapter never says what lowers a hand sanitizer's effectiveness. Checked online: the CDC says hand sanitizers may not be as effective when hands are visibly dirty or greasy; alcohol is the active ingredient and clean hands do not reduce it, so the answer is a (grease).",
+        "sources": [
+          {
+            "title": "Hand Sanitizer Facts - CDC",
+            "url": "https://www.cdc.gov/clean-hands/data-research/facts-stats/hand-sanitizer-facts.html"
+          },
+          {
+            "title": "Hand Sanitizer Guidelines and Recommendations - CDC",
+            "url": "https://www.cdc.gov/clean-hands/about/hand-sanitizer.html"
+          }
+        ]
+      },
+      "check_note": "Checked by Claude against the page images, 2026-12-11. Option c 'painted hands' is odd but not supported; CDC names greasy (and visibly dirty) hands."
+    },
+    "ch11-ex-b01": {
+      "answer": "A system to water lawns, landscape, plants and crops etc. is called irrigation. Two methods of irrigation are drip irrigation and sprinkler irrigation.",
+      "answer_sources": [
+        {
+          "page": 168,
+          "excerpt": "A system to water lawns, landscape, plants and crops"
+        },
+        {
+          "page": 168,
+          "excerpt": ", is called irrigation."
+        },
+        {
+          "page": 168,
+          "excerpt": "cost efficient methods such as: drip irrigation and"
+        },
+        {
+          "page": 168,
+          "excerpt": "irrigation, surface, and subsurface irrigation system."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11. 'sprinkler' at the start of the line 'sprinkler irrigation, surface, ...' is cut at the left edge; the heading 'Sprinkler Irrigation System' on the same page names it in full."
+    },
+    "ch11-ex-b02": {
+      "answer": "Sprinkler irrigation acts like rain: pipes carry sprinklers that shower water to the field. It is ideally used on uneven lands, but it uses more water. Drip irrigation provides water drop by drop, directly to the roots: the pipes have small holes instead of sprinklers. It is the most water-efficient method and evaporation losses are minimized.",
+      "answer_sources": [
+        {
+          "page": 168,
+          "excerpt": "The sprinkler system acts like rain."
+        },
+        {
+          "page": 168,
+          "excerpt": "The pipes carry sprinklers that shower"
+        },
+        {
+          "page": 168,
+          "excerpt": "It is ideally used on uneven lands."
+        },
+        {
+          "page": 168,
+          "excerpt": "is high in sprinkler irrigation method and it is not suitable"
+        },
+        {
+          "page": 169,
+          "excerpt": "It provides water drop by drop, directly to the roots."
+        },
+        {
+          "page": 169,
+          "excerpt": "These pipes have small holes instead of sprinklers."
+        },
+        {
+          "page": 169,
+          "excerpt": "Drip irrigation is the most water-efficient method used now a days."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11."
+    },
+    "ch11-ex-b03": {
+      "answer": "Sprinkler irrigation: water consumption is high and it is not suitable for rice and jute. Drip irrigation: the small holes (emitters) can get clogged, so the water must be filtered, and its starting cost is higher than other methods.",
+      "answer_sources": [
+        {
+          "page": 168,
+          "excerpt": "is high in sprinkler irrigation method and it is not suitable"
+        },
+        {
+          "page": 169,
+          "excerpt": "Drip irrigation is the most water-efficient method used now a days."
+        }
+      ],
+      "not_in_book": {
+        "note": "The chapter gives the drawbacks of sprinkler irrigation (high water consumption, not suitable for rice and jute, p. 168) but none for drip irrigation; it asks students to search for the disadvantages (Supervised Activity, p. 170). Checked online: drip emitters clog easily (water needs filtering) and drip systems have a higher initial cost.",
+        "sources": [
+          {
+            "title": "Drip Irrigation for Vegetable Production - Penn State Extension",
+            "url": "https://extension.psu.edu/drip-irrigation-for-vegetable-production"
+          },
+          {
+            "title": "Irrigation Water Management: Irrigation Methods, Chapter 7 Choosing an irrigation method - FAO",
+            "url": "https://www.fao.org/4/s8684e/s8684e08.htm"
+          }
+        ]
+      },
+      "check_note": "Checked by Claude against the page images, 2026-12-11. Sprinkler drawbacks are from the chapter; the chapter leaves drip drawbacks to the Supervised Activity (p. 170)."
+    },
+    "ch11-ex-b04": {
+      "answer": "Raw mangoes and carrots: by pickling, storing them in an acid solution (vinegar) or a salt solution (brine) with the correct proportions of salt, vinegar and spices. Orange: by juicing, then keeping the juice by refrigeration (2 to 5°C), thermal pasteurization (90-95°C for 4 to 10 seconds) or preservatives (sodium benzoate). Apple: by making jam from the crushed fruit with sugar, stored at a cool place away from direct sunlight.",
+      "answer_sources": [
+        {
+          "page": 171,
+          "excerpt": "Preserve vegetables in the form of pickling has roots in ancient times."
+        },
+        {
+          "page": 171,
+          "excerpt": "Pickling is a process of preserving edible products by storing them in an acid solution usually vinegar, or in a salt solution (brine)."
+        },
+        {
+          "page": 172,
+          "excerpt": "important to use the correct proportions of vegetables, salt, vinegar,"
+        },
+        {
+          "page": 170,
+          "excerpt": "Freezing juice at temperatures ranging from 2 to 5°C"
+        },
+        {
+          "page": 170,
+          "excerpt": "90-95°C for 4 to 10 seconds."
+        },
+        {
+          "page": 171,
+          "excerpt": "preservatives used for fruit juices are sodium benzoate and"
+        },
+        {
+          "page": 171,
+          "excerpt": "Fruit such as apples, mangoes, oranges, berries, etc. are mostly used to make jam."
+        },
+        {
+          "page": 171,
+          "excerpt": "Jam is stored at cool place away"
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11. Judgement call: the chapter names neither raw mangoes nor carrots; both are taken as pickling (vegetables, edible products), orange as juice and apple as jam, following the chapter's SLO 'orange juice, apple jam and pickles'. Mangoes and oranges can also be made into jam (p. 171)."
+    },
+    "ch11-ex-b05": {
+      "answer": "In juicing, the fruit and vegetable cells rupture and release the liquid (juice) contained in them. So the natural liquid of the fruit is extracted.",
+      "answer_sources": [
+        {
+          "page": 170,
+          "excerpt": "vegetable cells rupture and release the liquid contained in"
+        },
+        {
+          "page": 170,
+          "excerpt": "Juicing is a technique to extract natural liquid (called"
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11."
+    },
+    "ch11-ex-b06": {
+      "answer": "Fresh homemade juices are not preserved by refrigeration, thermal pasteurization or preservatives. These methods keep juice from spoilage. So fungus (mainly yeast) and bacteria act on them, and high temperature aggravates the action of these microorganisms.",
+      "answer_sources": [
+        {
+          "page": 170,
+          "excerpt": "due to fungus (mainly yeast) and bacteria. The high"
+        },
+        {
+          "page": 170,
+          "excerpt": "and aggravates the action of microorganisms."
+        },
+        {
+          "page": 170,
+          "excerpt": "Thermal Pasteurization: Pasteurization technique is defined"
+        },
+        {
+          "page": 171,
+          "excerpt": "preservatives used for fruit juices are sodium benzoate and"
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11. Judgement call: the chapter does not say 'homemade'; the answer uses its reasons for juice spoilage and its preservation methods."
+    },
+    "ch11-ex-b07": {
+      "answer": "A stethoscope is an instrument used by doctors and nurses to listen to the sound of your heartbeat or your breathing rate.",
+      "answer_sources": [
+        {
+          "page": 172,
+          "excerpt": "A stethoscope is an instrument used by doctors and nurses to listen to the sound of your heartbeat or your breathing rate."
+        },
+        {
+          "page": 173,
+          "excerpt": "A stethoscope is a medical instrument used by doctors and nurses to listen to the"
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11."
+    },
+    "ch11-ex-b08": {
+      "answer": "The disc and the tube of the stethoscope amplify small sounds such as the sound of the lungs and heart, making them sound louder. The amplified sounds travel up the stethoscope's tube to the earpiece that the doctor or nurse listen through.",
+      "answer_sources": [
+        {
+          "page": 172,
+          "excerpt": "The disc and the tube of the stethoscope amplify small sounds such as the sound of your lungs and heart, making them sound louder."
+        },
+        {
+          "page": 172,
+          "excerpt": "stethoscope's tube to the earpiece that the doctor or nurse listen through."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11."
+    },
+    "ch11-ex-b09": {
+      "answer": "Sanitizer, also called hand antiseptic or hand rub agent, is applied to the hands for the purpose of removing common pathogens.",
+      "answer_sources": [
+        {
+          "page": 174,
+          "excerpt": "Sanitizer, also called hand antiseptic, hand rub agent, etc. applied to the hands"
+        },
+        {
+          "page": 174,
+          "excerpt": "the purpose of removing common pathogens."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11."
+    },
+    "ch11-ex-b10": {
+      "answer": "Washing hands with soap and water is the most effective way to clean the hands, but when soap and water are not available, alcohol-based sanitizer may be used. Sanitizer does not need water; its 60-80% alcohol removes the germs and evaporates quickly.",
+      "answer_sources": [
+        {
+          "page": 173,
+          "excerpt": "Washing hands with soap and water is the most effective"
+        },
+        {
+          "page": 173,
+          "excerpt": "In case of unavailability of these, the"
+        },
+        {
+          "page": 173,
+          "excerpt": "Washing hands with sanitizer do not need"
+        },
+        {
+          "page": 173,
+          "excerpt": "It contains 60-80% alcohol that"
+        },
+        {
+          "page": 173,
+          "excerpt": "the germs and evaporates quickly."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11."
+    },
+    "ch11-ex-b11": {
+      "answer": "Aloe vera. The aloe vera will add thickness and moisturize the skin.",
+      "answer_sources": [
+        {
+          "page": 173,
+          "excerpt": "The aloe vera will add thickness and moisturize your skin."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11."
+    },
+    "ch11-ex-c01": {
+      "answer": "Sketch (Fig. 11.2 c): the pipes carry water from the mainline through a valve, backflow preventer, pressure regulator, filter and tubing adapter into the drip tubing that runs along the plants. The drip tubing has small holes (emitters) at a distance from each other and an end cap. Water seeps through these holes drop by drop, directly to the roots, so evaporation losses are minimized.",
+      "answer_sources": [
+        {
+          "page": 169,
+          "excerpt": "Fig. 11.2 (c) Structure of commercially used drip irrigation system. Labels: Valve, Backflow Preventer, Pressure Regulator, Filter, Tubing Adapter, Drip Tubing"
+        },
+        {
+          "page": 169,
+          "excerpt": "These pipes have small holes instead of sprinklers."
+        },
+        {
+          "page": 169,
+          "excerpt": "It provides water drop by drop, directly to the roots."
+        },
+        {
+          "page": 169,
+          "excerpt": "Thus, evaporation losses are minimized to a great extent."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11. A drawing question: the answer lists the parts of Fig. 11.2 (c) (Valve, Backflow Preventer, Pressure Regulator, Filter, Tubing Adapter, Drip Tubing, Emitter, End Cap, Mainline) and the working from p. 169."
+    },
+    "ch11-ex-c02": {
+      "answer": "Keep a bottle of water (or an IV medical device) above the plants, joined to a pipe or tube (rope and bottle can also be used). The pipe runs to each plant and has small holes instead of sprinklers. Water seeps through these holes drop by drop, directly to the roots of the plants, so evaporation losses are minimized and water is saved.",
+      "answer_sources": [
+        {
+          "page": 170,
+          "excerpt": "Design a model of a drip irrigation system."
+        },
+        {
+          "page": 170,
+          "excerpt": "(with IV medical device)"
+        },
+        {
+          "page": 170,
+          "excerpt": "(with rope and bottle)"
+        },
+        {
+          "page": 169,
+          "excerpt": "These pipes have small holes instead of sprinklers."
+        },
+        {
+          "page": 169,
+          "excerpt": "It provides water drop by drop, directly to the roots."
+        }
+      ],
+      "check_note": "Checked by Claude against the page images, 2026-12-11. Judgement call: the book gives only two video links for the model (Project - 1, p. 170); the design is built from the chapter's drip irrigation text (p. 169) and the link notes (IV medical device, rope and bottle)."
+    },
+    "ch11-ex-c03": {
+      "answer": "a. Ingredients: 2/3 cup of rubbing alcohol, 1/3 cup of aloe vera and 5-10 drop of essential oil (e.g. lavender or lemon). b. Pour the rubbing alcohol and aloe vera in a bowl and stir until completely blended. Add several drops of essential oil and blend. Whisk all ingredients together, pour into a container and label the hand sanitizer with an adhesive strip. c. Check that the sanitizer has 60-80% alcohol (at least 60%). Press unwashed fingers on an agar plate, rub the sanitizer on the hands until dry, press the fingers on a second plate, keep both plates warm for 1-2 days and compare the germs (colonies) that grow.",
+      "answer_sources": [
+        {
+          "page": 173,
+          "excerpt": "2/3 cup of rubbing alcohol, 1/3 cup of aloe vera, 5-10 drop of"
+        },
+        {
+          "page": 173,
+          "excerpt": "Pour the rubbing alcohol and aloe vera in a bowl and stir until completely"
+        },
+        {
+          "page": 173,
+          "excerpt": "of essential oil and blend."
+        },
+        {
+          "page": 173,
+          "excerpt": "together and pour into a container. Make sure to label your hand sanitizer"
+        },
+        {
+          "page": 173,
+          "excerpt": "It contains 60-80% alcohol that"
+        }
+      ],
+      "not_in_book": {
+        "note": "Parts a and b are in the chapter (Independent Activity # 4, p. 173), and it says sanitizer contains 60-80% alcohol. The chapter never says how to test a sanitizer's efficiency. Checked online: CDC says a sanitizer should contain at least 60% alcohol; school labs test it by pressing fingers on agar plates before and after using sanitizer and comparing the bacteria colonies that grow after 24-48 hours.",
+        "sources": [
+          {
+            "title": "Hand Sanitizer Guidelines and Recommendations - CDC",
+            "url": "https://www.cdc.gov/clean-hands/about/hand-sanitizer.html"
+          },
+          {
+            "title": "How Well Do Disinfectants Work? - Science Buddies",
+            "url": "https://www.sciencebuddies.org/science-fair-projects/project-ideas/MicroBio_p012/microbiology/how-well-do-disinfectants-work"
+          }
+        ]
+      },
+      "check_note": "Checked by Claude against the page images, 2026-12-11. Parts a and b are from Independent Activity # 4; part c is checked online."
+    }
+  }
+}

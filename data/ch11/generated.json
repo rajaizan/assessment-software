@@ -1,0 +1,114 @@
+{
+  "chapter": 11,
+  "note": "The exercise covers all four codes (S-07-B-54 ... S-07-B-57), so 1 extra MCQ per code, written by Claude only from the chapter's own activity and text and checked against the page images, 2026-12-11.",
+  "questions": [
+    {
+      "id": "ch11-q901",
+      "chapter": 11,
+      "type": "mcq",
+      "text": "In the activity to make your own sprinkler, holes are drilled in the bottle at opposing sides in how many rows?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "10"
+      ],
+      "answer": "5",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-54"
+      ],
+      "cognitive_level": "P-M Mechanism",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-54, extra MCQ)",
+      "question_page": 169,
+      "answer_sources": [
+        {
+          "page": 169,
+          "excerpt": "Drill holes in the bottle at opposing sides in 5 rows."
+        }
+      ]
+    },
+    {
+      "id": "ch11-q902",
+      "chapter": 11,
+      "type": "mcq",
+      "text": "In thermal pasteurization, what temperature is used for fruit juices?",
+      "options": [
+        "90-95°C",
+        "2 to 5°C",
+        "60-80°C",
+        "4 to 10°C"
+      ],
+      "answer": "90-95°C",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-55"
+      ],
+      "cognitive_level": "Application",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-55, extra MCQ)",
+      "question_page": 170,
+      "answer_sources": [
+        {
+          "page": 170,
+          "excerpt": "90-95°C for 4 to 10 seconds."
+        }
+      ]
+    },
+    {
+      "id": "ch11-q903",
+      "chapter": 11,
+      "type": "mcq",
+      "text": "When you make your own stethoscope, the open ends of the funnels are covered with:",
+      "options": [
+        "duct tape",
+        "balloons",
+        "plastic tubing",
+        "scissors"
+      ],
+      "answer": "balloons",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-56"
+      ],
+      "cognitive_level": "P-M Guided Response",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-56, extra MCQ)",
+      "question_page": 172,
+      "answer_sources": [
+        {
+          "page": 172,
+          "excerpt": "Cover the open ends of the funnels with the balloons."
+        }
+      ]
+    },
+    {
+      "id": "ch11-q904",
+      "chapter": 11,
+      "type": "mcq",
+      "text": "To make hand sanitizer in the activity, how much rubbing alcohol is used?",
+      "options": [
+        "1/3 cup",
+        "5-10 drop",
+        "1 cup",
+        "2/3 cup"
+      ],
+      "answer": "2/3 cup",
+      "marks": 1,
+      "slo_ids": [
+        "S-07-B-57"
+      ],
+      "cognitive_level": "P-M Guided Response",
+      "source": "generated",
+      "generated_note": "(Newly generated - SLO S-07-B-57, extra MCQ)",
+      "question_page": 173,
+      "answer_sources": [
+        {
+          "page": 173,
+          "excerpt": "2/3 cup of rubbing alcohol, 1/3 cup of aloe vera, 5-10 drop of"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "chapter": 11,
+  "status": "approved",
+  "note": "Made by Claude from the chapter text; checked by Claude against the page images, 2026-12-11. First code = main code (sets the level). pages = book pages that teach it.",
+  "items": {
+    "ch11-ex-a01": {
+      "slo_ids": [
+        "S-07-B-54"
+      ],
+      "pages": [
+        169
+      ],
+      "reason": "ii. Drip irrigation system: the most water-efficient method; water drop by drop directly to the roots; evaporation losses minimized.",
+      "answer_risk": "The chapter never mentions sandy soils; drip is the chapter's most water-efficient method. Sprinkler irrigation is also used on sandy soils in practice (FAO), but the chapter says its water consumption is high."
+    },
+    "ch11-ex-a02": {
+      "slo_ids": [
+        "S-07-B-54"
+      ],
+      "pages": [
+        168,
+        169
+      ],
+      "reason": "Irrigation is a system to water lawns (p. 168); Independent Activity # 1: place the sprinkler in your garden/lawn (p. 169).",
+      "answer_risk": "The chapter never names one system as 'most suitable' for a lawn; the sprinkler is the one it places in a lawn."
+    },
+    "ch11-ex-a03": {
+      "slo_ids": [
+        "S-07-B-55"
+      ],
+      "pages": [
+        171
+      ],
+      "reason": "3. Pickling: acid solution and salt dehydrate the food and insulate it against the attack of microorganisms."
+    },
+    "ch11-ex-a04": {
+      "slo_ids": [
+        "S-07-B-55"
+      ],
+      "pages": [
+        171
+      ],
+      "reason": "2. Making jam: the gelatinous nature of jams is due to pectin and sugar; it works by removing water from fruit.",
+      "answer_risk": "The chapter says jam works by removing water and contains sugar; it does not say in so many words that adding sugar removes the water."
+    },
+    "ch11-ex-a05": {
+      "slo_ids": [
+        "S-07-B-55"
+      ],
+      "pages": [
+        170,
+        171
+      ],
+      "reason": "Juice gets spoiled due to fungus and bacteria (p. 170); dehydration protects food from bacteria and fungi; preservatives cease microbial growth (p. 171).",
+      "answer_risk": "The chapter names microorganisms (and water, through dehydration) but never air as a cause of spoilage; answer checked online (ADR 0008)."
+    },
+    "ch11-ex-a06": {
+      "slo_ids": [
+        "S-07-B-55"
+      ],
+      "pages": [
+        170
+      ],
+      "reason": "1. Juicing: fruit and vegetable cells rupture and release the liquid contained in them."
+    },
+    "ch11-ex-a07": {
+      "slo_ids": [
+        "S-07-B-55"
+      ],
+      "pages": [
+        170
+      ],
+      "reason": "1. Juicing: a technique to extract natural liquid (juice) from fruit and vegetables.",
+      "answer_risk": "The chapter never says how the juice is extracted (squeezing or spinning); answer checked online (ADR 0008)."
+    },
+    "ch11-ex-a08": {
+      "slo_ids": [
+        "S-07-B-57"
+      ],
+      "pages": [
+        173
+      ],
+      "reason": "11.4: hand sanitizer contains 60-80% alcohol that disinfects the germs; alcohol-based sanitizer."
+    },
+    "ch11-ex-a09": {
+      "slo_ids": [
+        "S-07-B-57"
+      ],
+      "pages": [
+        173
+      ],
+      "reason": "11.4 Make your own hand sanitizer (alcohol-based sanitizer; washing hands with soap and water is the most effective).",
+      "answer_risk": "The chapter never says what lowers a sanitizer's effectiveness; answer checked online (ADR 0008)."
+    },
+    "ch11-ex-b01": {
+      "slo_ids": [
+        "S-07-B-54"
+      ],
+      "pages": [
+        168,
+        169
+      ],
+      "reason": "11.1: a system to water lawns, landscape, plants and crops is called irrigation; methods such as drip irrigation and sprinkler irrigation (p. 168); drip irrigation (p. 169)."
+    },
+    "ch11-ex-b02": {
+      "slo_ids": [
+        "S-07-B-54"
+      ],
+      "pages": [
+        168,
+        169
+      ],
+      "reason": "i. Sprinkler irrigation system (p. 168) and ii. drip irrigation system (p. 169)."
+    },
+    "ch11-ex-b03": {
+      "slo_ids": [
+        "S-07-B-54"
+      ],
+      "pages": [
+        168,
+        169
+      ],
+      "reason": "Sprinkler: water consumption is high, not suitable for rice and jute (p. 168); drip irrigation (p. 169).",
+      "answer_risk": "The chapter gives drawbacks of the sprinkler system only; drip drawbacks are left to the Supervised Activity (p. 170) and checked online (ADR 0008)."
+    },
+    "ch11-ex-b04": {
+      "slo_ids": [
+        "S-07-B-55"
+      ],
+      "pages": [
+        170,
+        171,
+        172
+      ],
+      "reason": "Juicing and its preservation (p. 170); jam from apples, mangoes, oranges; pickling vegetables (p. 171); pickles: proportions of vegetables, salt, vinegar (p. 172).",
+      "answer_risk": "The chapter does not name raw mangoes or carrots; they are taken as pickling (vegetables, edible products), orange as juice and apple as jam, as in the chapter's SLO ('orange juice, apple jam and pickles')."
+    },
+    "ch11-ex-b05": {
+      "slo_ids": [
+        "S-07-B-55"
+      ],
+      "pages": [
+        170
+      ],
+      "reason": "1. Juicing: fruit and vegetable cells rupture and release the liquid contained in them."
+    },
+    "ch11-ex-b06": {
+      "slo_ids": [
+        "S-07-B-55"
+      ],
+      "pages": [
+        170
+      ],
+      "reason": "Juice gets spoiled due to fungus (mainly yeast) and bacteria; high temperature aggravates the action of microorganisms; juice is preserved by refrigeration, pasteurization, preservatives.",
+      "answer_risk": "The chapter does not say 'homemade'; the answer uses the chapter's reasons for juice spoilage and its preservation methods."
+    },
+    "ch11-ex-b07": {
+      "slo_ids": [
+        "S-07-B-56"
+      ],
+      "pages": [
+        172,
+        173
+      ],
+      "reason": "11.3: a stethoscope is an instrument used by doctors and nurses to listen to the sound of your heartbeat or breathing rate (p. 172); key point (p. 173)."
+    },
+    "ch11-ex-b08": {
+      "slo_ids": [
+        "S-07-B-56"
+      ],
+      "pages": [
+        172
+      ],
+      "reason": "11.3: the disc and the tube amplify small sounds; the amplified sounds travel up the tube to the earpiece."
+    },
+    "ch11-ex-b09": {
+      "slo_ids": [
+        "S-07-B-57"
+      ],
+      "pages": [
+        174
+      ],
+      "reason": "Key point: sanitizer, also called hand antiseptic, hand rub agent, applied to the hands for removing common pathogens."
+    },
+    "ch11-ex-b10": {
+      "slo_ids": [
+        "S-07-B-57"
+      ],
+      "pages": [
+        173
+      ],
+      "reason": "11.4: in case of unavailability of soap and water, alcohol-based sanitizer may be used; it does not need water."
+    },
+    "ch11-ex-b11": {
+      "slo_ids": [
+        "S-07-B-57"
+      ],
+      "pages": [
+        173
+      ],
+      "reason": "Independent Activity # 4: the aloe vera will add thickness and moisturize your skin."
+    },
+    "ch11-ex-c01": {
+      "slo_ids": [
+        "S-07-B-54"
+      ],
+      "pages": [
+        169
+      ],
+      "reason": "ii. Drip irrigation system and Fig. 11.2 (b), (c): structure of commercially used drip irrigation system.",
+      "answer_risk": "A drawing question; the answer describes the parts and working shown in Fig. 11.2 (c)."
+    },
+    "ch11-ex-c02": {
+      "slo_ids": [
+        "S-07-B-54"
+      ],
+      "pages": [
+        169,
+        170
+      ],
+      "reason": "Drip irrigation: pipes with small holes, water seeps drop into roots (p. 169); Project - 1: design a model of a drip irrigation system, with IV medical device or rope and bottle (p. 170).",
+      "answer_risk": "The book gives only links for the model; the answer is built from the chapter's drip irrigation text and Project - 1."
+    },
+    "ch11-ex-c03": {
+      "slo_ids": [
+        "S-07-B-57"
+      ],
+      "pages": [
+        173
+      ],
+      "reason": "Independent Activity # 4: materials and method for hand sanitizer; 60-80% alcohol.",
+      "answer_risk": "Parts a and b are in the chapter; part c (testing the efficiency) is not, so it was checked online (ADR 0008)."
+    }
+  }
+}

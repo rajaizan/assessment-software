@@ -1,0 +1,736 @@
+{
+  "chapter": 11,
+  "title": "Technology in Everyday Life",
+  "source": "Transcribed by Claude from page images; spot-checked by Izan",
+  "blocks": [
+    {
+      "id": "ch11-p167-b01",
+      "printed_page": 167,
+      "pdf_page": 170,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "Chapter 11",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p167-b02",
+      "printed_page": 167,
+      "pdf_page": 170,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "Technology in Everyday Life",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p167-b03",
+      "printed_page": 167,
+      "pdf_page": 170,
+      "part": "slo_list",
+      "kind": "heading",
+      "text": "After studying this chapter, students will be able to:",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p167-b04",
+      "printed_page": 167,
+      "pdf_page": 170,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Design a model to demonstrate drip and sprinkler irrigation system for conservation of water.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p167-b05",
+      "printed_page": 167,
+      "pdf_page": 170,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Use different techniques of preserving foods like orange juice, apple jam and pickles.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p167-b06",
+      "printed_page": 167,
+      "pdf_page": 170,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Make a simple stethoscope.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p167-b07",
+      "printed_page": 167,
+      "pdf_page": 170,
+      "part": "slo_list",
+      "kind": "list_item",
+      "text": "Make a sanitizer using suitable substances.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p167-b08",
+      "printed_page": 167,
+      "pdf_page": 170,
+      "part": "slo_list",
+      "kind": "figure",
+      "text": "Photo of a sprinkler watering a field beside an apple tree (no caption)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p168-b01",
+      "printed_page": 168,
+      "pdf_page": 171,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?] [?ability] to use scientific knowledge to solve problems makes one a [scientist?] The activities and experiments given in the following chapter are a [littl?] [?attempt] towards this where you will know and practice the ways to [improv?] [?agriculture], health, and food sectors.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p168-b02",
+      "printed_page": 168,
+      "pdf_page": 171,
+      "part": "content",
+      "kind": "heading",
+      "text": "11.1 Irrigation System Technology",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p168-b03",
+      "printed_page": 168,
+      "pdf_page": 171,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "A system to water lawns, landscape, plants and crops [?tc.], is called irrigation. Modern technology has developed it [?rom] conventional irrigation, (that uses canals, and karez) to [?odern] irrigation (in terms of labour and water irrigation) [?nd] cost efficient methods such as: drip irrigation and [?prinkler] irrigation, surface, and subsurface irrigation system.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p168-b04",
+      "printed_page": 168,
+      "pdf_page": 171,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?i.] Sprinkler Irrigation System",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p168-b05",
+      "printed_page": 168,
+      "pdf_page": 171,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "The sprinkler system acts like rain. In this system, the pipes [carryin?] [?ater] run throughout the field. The pipes carry sprinklers that shower [wate?] [?o] the field. In this way the water reaches to the maximum of the land and [i?] [?ess] laborious. It is ideally used on uneven lands. However, [wate?] [?onsumption] is high in sprinkler irrigation method and it is not suitable [fo?] [?ice] and jute.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p168-b06",
+      "printed_page": 168,
+      "pdf_page": 171,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 11.1 (a) Sprinkler irrigation system",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p168-b07",
+      "printed_page": 168,
+      "pdf_page": 171,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 11.1 (b) Side role sprinkler",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p168-b08",
+      "printed_page": 168,
+      "pdf_page": 171,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 11.1 (c) A type of sprinkler",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p168-b09",
+      "printed_page": 168,
+      "pdf_page": 171,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Independent Activity # 1] Make your own sprinkler. Materials required: A strong bottle, tape, pipe hose",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p169-b01",
+      "printed_page": 169,
+      "pdf_page": 172,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Independent Activity # 1 (continued)] Procedure 1. Drill holes in the bottle at opposing sides in 5 rows. 2. Remove the cap from the bottle. Make it leak-proof using duct tape. The sprinkler is ready. 3. Connect the pipe to the water source and place the sprinkler in your garden/lawn etc.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p169-b02",
+      "printed_page": 169,
+      "pdf_page": 172,
+      "part": "content",
+      "kind": "figure",
+      "text": "Photo of a bottle sprinkler on a lawn (no caption)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p169-b03",
+      "printed_page": 169,
+      "pdf_page": 172,
+      "part": "content",
+      "kind": "heading",
+      "text": "ii. Drip irrigation system",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p169-b04",
+      "printed_page": 169,
+      "pdf_page": 172,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Drip irrigation is the most water-efficient method used now a days. It provides water drop by drop, directly to the roots. Thus, evaporation losses are minimized to a great extent. Similar to a sprinkler system, water pipes carry water to the [field?] These pipes have small holes instead of sprinklers. The water seeps [throug?] these holes drop into roots.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p169-b05",
+      "printed_page": 169,
+      "pdf_page": 172,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 11.2 (a) Drip irrigation method",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p169-b06",
+      "printed_page": 169,
+      "pdf_page": 172,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 11.2 (b) Drip-water penetration to [roo?]. Labels: Drip tube",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p169-b07",
+      "printed_page": 169,
+      "pdf_page": 172,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 11.2 (c) Structure of commercially used drip irrigation system. Labels: Valve, Backflow Preventer, Pressure Regulator, Filter, Tubing Adapter, Drip Tubing, Distance Between Emitters Varies, Mainline, Emitter, End Cap",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p170-b01",
+      "printed_page": 170,
+      "pdf_page": 173,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Project - 1] Design a model of a drip irrigation system. Demonstrate it in a science fair or tutorial. You may seek help from the following links as well. https://www.youtube.com/watch?v=FDEtBeHEyCY (with IV medical device) https://www.youtube.com/watch?v=mghgxpMeHHA (with rope and bottle)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p170-b02",
+      "printed_page": 170,
+      "pdf_page": 173,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Supervised Activity] Divide the class into two group. Each group will work on one of the sprinkler or drip irrigation systems. Each group will search for its assigned method and prepare a presentation that must include: Purpose of the method, Working, Advantages, Disadvantages, Working model",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p170-b03",
+      "printed_page": 170,
+      "pdf_page": 173,
+      "part": "content",
+      "kind": "heading",
+      "text": "11.2 Food Preservation Techniques",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p170-b04",
+      "printed_page": 170,
+      "pdf_page": 173,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?.] Juicing",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p170-b05",
+      "printed_page": 170,
+      "pdf_page": 173,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Juicing is a technique to extract natural liquid (called [?uice)] contained in fruit and vegetables. In this technique, fruit [?nd] vegetable cells rupture and release the liquid contained in [?hem]. Juicing is considered as preservation technique because [?he] shelf-life of juice is relatively greater than natural fruit. However, it [get?] [?poiled] due to fungus (mainly yeast) and bacteria. The high [temperatur?] [?nitiates] and aggravates the action of microorganisms. It is preserved [usin?] [?he] following methods.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p170-b06",
+      "printed_page": 170,
+      "pdf_page": 173,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?] Refrigeration: Freezing juice at temperatures ranging from 2 to 5°C [?eases] the activity of microorganisms. Thus, keeping them from spoilage.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p170-b07",
+      "printed_page": 170,
+      "pdf_page": 173,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?i.] Thermal Pasteurization: Pasteurization technique is defined [a?] [?eating] at high temperature for a few seconds. Fruit juices are [pasteurize?] [?t] 90-95°C for 4 to 10 seconds. This technique makes some of the [bacteri?] [?eactivate] and protects the juice from spoilage.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p171-b01",
+      "printed_page": 171,
+      "pdf_page": 174,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "iii. Preservatives: Preservatives are the compounds that preserve the [foo?] from spoilage by ceasing microbial growth. Preservatives perform their [jo?] by changing the pH and preventing microorganisms to reproduce. [Th?] preservatives used for fruit juices are sodium benzoate and [potassiu?] sorbate.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p171-b02",
+      "printed_page": 171,
+      "pdf_page": 174,
+      "part": "content",
+      "kind": "heading",
+      "text": "2. Making Jam",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p171-b03",
+      "printed_page": 171,
+      "pdf_page": 174,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Making jam from fruit is another technique to preserve food. Jams are made from crushed fruit and have a thick consistency. The gelatinous nature of jams is due to pectin and sugar. Fruit such as apples, mangoes, oranges, berries, etc. are mostly used to make jam. Making jam is a food preserving technique because it increases the shelf-life of [foo?] It works by removing water from fruit. Dehydration protects the food [fro?] the attack of bacteria and fungi. Jam is stored at cool place away [fro?] direct sunlight.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p171-b04",
+      "printed_page": 171,
+      "pdf_page": 174,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 11.3 Jam",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p171-b05",
+      "printed_page": 171,
+      "pdf_page": 174,
+      "part": "content",
+      "kind": "heading",
+      "text": "3. Pickling",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p171-b06",
+      "printed_page": 171,
+      "pdf_page": 174,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Preserve vegetables in the form of pickling has roots in ancient times. Pickling is a process of preserving edible products by storing them in an acid solution usually vinegar, or in a salt solution (brine). Acid solution and salt dehydrate the food and insulate it against the attack of microorganisms, thus preserving the food. Pickles can",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p171-b07",
+      "printed_page": 171,
+      "pdf_page": 174,
+      "part": "content",
+      "kind": "figure",
+      "text": "Fig. 11.4 Pickle",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p172-b01",
+      "printed_page": 172,
+      "pdf_page": 175,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "[?dd] [?] special [?lavour] to [?ood] by themselves or mixed with other [?oods]. It [?] important to use the correct proportions of vegetables, salt, vinegar, [ar?] spices along with a suitable container.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p172-b02",
+      "printed_page": 172,
+      "pdf_page": 175,
+      "part": "content",
+      "kind": "heading",
+      "text": "11.3 Make Your Own Stethoscope",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p172-b03",
+      "printed_page": 172,
+      "pdf_page": 175,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "A stethoscope is an instrument used by doctors and nurses to listen to the sound of your heartbeat or your breathing rate. The disc and the tube of the stethoscope amplify small sounds such as the sound of your lungs and heart, making them sound louder. The amplified sounds travel up [t?] stethoscope's tube to the earpiece that the doctor or nurse listen through.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p172-b04",
+      "printed_page": 172,
+      "pdf_page": 175,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Independent Activity # 3] Make your own workable stethoscope. Materials required: 2 plastic funnels: 1 large and 1 small, plastic tubing, a pen that [ca?] write on plastic, pair of scissors or a knife, electrical tape or duct tape, 2 balloons. Procedure 1. Cut the plastic tubing enough to reach from your heart to your ear. 2. Put a small funnel in one end of the tubing, and a large funnel in the other end. 3. Cut the open ends of the two balloons. 4. Cover the open ends of the funnels with the balloons. 5. Secure the balloon to the funnels and the funnels to the tube by applying a tape. Make sure that the tape is holding the funnel and tubing together tightly. 6. Stethoscope is ready.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p172-b05",
+      "printed_page": 172,
+      "pdf_page": 175,
+      "part": "content",
+      "kind": "figure",
+      "text": "Photo of a homemade stethoscope: two funnels covered with red balloons joined by a plastic tube (no caption)",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p172-b06",
+      "printed_page": 172,
+      "pdf_page": 175,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Extended activities] 1. Check the heartbeat of your friend for one minute. You may use a stopwatch as well. 2. Check the heartbeat of your family members. 3. Check the heartbeat for one minute after 10-minute walking, running, cycling, or [an?] other physical workout. 4. Note your findings in tabular form. Demonstrate it in class.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p173-b01",
+      "printed_page": 173,
+      "pdf_page": 176,
+      "part": "content",
+      "kind": "heading",
+      "text": "[?1.4] Make Your Own Hand Sanitizer",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p173-b02",
+      "printed_page": 173,
+      "pdf_page": 176,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Washing hands with soap and water is the most effective [?ay] to clean the hands. In case of unavailability of these, the [?e] of alcohol-based sanitizer may be used.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p173-b03",
+      "printed_page": 173,
+      "pdf_page": 176,
+      "part": "content",
+      "kind": "paragraph",
+      "text": "Washing hands with sanitizer do not need [?ater]. It contains 60-80% alcohol that [?sinfects] the germs and evaporates quickly. [?ur] hands become dry. You can make your [?wn] hand sanitizer by following procedure given in activity # 4.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p173-b04",
+      "printed_page": 173,
+      "pdf_page": 176,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Brain Storming] Why does alcohol evaporate out quickly?",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p173-b05",
+      "printed_page": 173,
+      "pdf_page": 176,
+      "part": "content",
+      "kind": "box",
+      "text": "[BOX Independent Activity # 4] How to make hand sanitizer. [?aterials] required: 2/3 cup of rubbing alcohol, 1/3 cup of aloe vera, 5-10 drop of [?ssential] oil. [?ethod]: Pour the rubbing alcohol and aloe vera in a bowl and stir until completely [?lended]. The aloe vera will add thickness and moisturize your skin. Add in several [?rops] of essential oil and blend. Essential oils will help mask the smell of alcohol. Our [?avorites] are lavender or citrus-scented oils such as lemon or orange. Next, whisk all [?ngredients] together and pour into a container. Make sure to label your hand sanitizer [?ith] an adhesive strip.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p173-b06",
+      "printed_page": 173,
+      "pdf_page": 176,
+      "part": "key_points",
+      "kind": "heading",
+      "text": "Key Points",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p173-b07",
+      "printed_page": 173,
+      "pdf_page": 176,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Drip irrigation is one of the best solutions that have been developed to save water. This is a micro irrigation system where the water is allowed to drip slowly to the roots of the plants.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p173-b08",
+      "printed_page": 173,
+      "pdf_page": 176,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Pickling is defined as the process of preserving a food either by anaerobic fermentation in brine or immersion in vinegar.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p173-b09",
+      "printed_page": 173,
+      "pdf_page": 176,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "A stethoscope is a medical instrument used by doctors and nurses to listen to the action of your heartbeat or your breathing rate.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p174-b01",
+      "printed_page": 174,
+      "pdf_page": 177,
+      "part": "key_points",
+      "kind": "list_item",
+      "text": "Sanitizer, also called hand antiseptic, hand rub agent, etc. applied to the hands for the purpose of removing common pathogens.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p174-b02",
+      "printed_page": 174,
+      "pdf_page": 177,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "Exercise",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p174-b03",
+      "printed_page": 174,
+      "pdf_page": 177,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "A Choose the correct option against each statement.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p174-b04",
+      "printed_page": 174,
+      "pdf_page": 177,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "1. Choose the most appropriate method of irrigation for sandy soils where water retention capacity is very less. a. canal irrigation b. river irrigation c. drip irrigation d. sprinkler irrigation",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p174-b05",
+      "printed_page": 174,
+      "pdf_page": 177,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "2. A farmer develops his lawn. Choose the most suitable system to water plants for the lawn. a. drip irrigation b. sprinkler irrigation c. canal irrigation d. surface irrigation",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p174-b06",
+      "printed_page": 174,
+      "pdf_page": 177,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "3. Which of the following processes preserves vegetables in pickling? a. add spice b. baking c. salting and dehydration d. refrigeration",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p174-b07",
+      "printed_page": 174,
+      "pdf_page": 177,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "4. Making jam is a technique to preserve fruit. It works by: a. adding salt b. pickling c. adding sugar d. adding lactic acid",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p174-b08",
+      "printed_page": 174,
+      "pdf_page": 177,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "5. The reason for food spoilage is: a. microorganisms, air and moisture b. microorganisms only c. low quality of food d. improper preservation",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p174-b09",
+      "printed_page": 174,
+      "pdf_page": 177,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "6. How does the juicing technique work? a. by adding sugar b. by rupturing fruit cells c. by heating fruit d. by chilling fruit",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p174-b10",
+      "printed_page": 174,
+      "pdf_page": 177,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "7. Juicing is achieved by: a. squeezing fruit b. heating on low flame c. centrifugal spinning d. ‘a’ and ’c’",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p174-b11",
+      "printed_page": 174,
+      "pdf_page": 177,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "8. The active ingredient in hand sanitizers is: a. water b. aloe vera gel c. soap d. alcohol",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p175-b01",
+      "printed_page": 175,
+      "pdf_page": 178,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?] Which of the following will minimize the hand sanitizer’s effectiveness? a. grease b. alcohol c. painted hands d. clean hands",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p175-b02",
+      "printed_page": 175,
+      "pdf_page": 178,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "B Answer the following questions briefly.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p175-b03",
+      "printed_page": 175,
+      "pdf_page": 178,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?] Define irrigation and give two methods.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p175-b04",
+      "printed_page": 175,
+      "pdf_page": 178,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?] Differentiate between drip and sprinkler irrigation system.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p175-b05",
+      "printed_page": 175,
+      "pdf_page": 178,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?] What are the drawbacks of drip and sprinkler irrigation systems.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p175-b06",
+      "printed_page": 175,
+      "pdf_page": 178,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?] How will you preserve the following? Raw mangoes, carrots, orange, apple",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p175-b07",
+      "printed_page": 175,
+      "pdf_page": 178,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?] How does the juicing technique work?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p175-b08",
+      "printed_page": 175,
+      "pdf_page": 178,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?] Why do the fresh homemade juices have shorter shelf-life?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p175-b09",
+      "printed_page": 175,
+      "pdf_page": 178,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?] What is a stethoscope?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p175-b10",
+      "printed_page": 175,
+      "pdf_page": 178,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?] How does a stethoscope work?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p175-b11",
+      "printed_page": 175,
+      "pdf_page": 178,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?] Define sanitizer.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p175-b12",
+      "printed_page": 175,
+      "pdf_page": 178,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?] Why do we need sanitizers when there are soap already available?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p175-b13",
+      "printed_page": 175,
+      "pdf_page": 178,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?] Alcohol in sanitizers leaves skin dry. What will you add in a sanitizer to overcome the deficiency?",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p175-b14",
+      "printed_page": 175,
+      "pdf_page": 178,
+      "part": "exercise",
+      "kind": "heading",
+      "text": "C Answer the following questions in detail.",
+      "has_gaps": false
+    },
+    {
+      "id": "ch11-p175-b15",
+      "printed_page": 175,
+      "pdf_page": 178,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?] Draw a sketch to show the working of drip irrigation method.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p175-b16",
+      "printed_page": 175,
+      "pdf_page": 178,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?] Design a structure to water your plants in your room through drip irrigation method.",
+      "has_gaps": true
+    },
+    {
+      "id": "ch11-p175-b17",
+      "printed_page": 175,
+      "pdf_page": 178,
+      "part": "exercise",
+      "kind": "list_item",
+      "text": "[?] You are assigned a project to manufacture hand sanitizers to sale at a big store. a. What will be the ingredients of your sanitizers? b. How will you prepare your sanitizer? c. How will you test the efficiency of your sanitizer?",
+      "has_gaps": true
+    }
+  ]
+}

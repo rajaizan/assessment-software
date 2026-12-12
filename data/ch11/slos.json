@@ -1,0 +1,61 @@
+{
+  "chapter": 11,
+  "title": "Technology in Everyday Life",
+  "printed_page": 167,
+  "source": "Statements from the book's SLO list (chapter's first page); codes and levels from the client's coded SLO list, docs/client-slo-list.md",
+  "pages_status": "confirmed",
+  "slos": [
+    {
+      "id": "ch11-slo01",
+      "number": 1,
+      "text": "Design a model to demonstrate drip and sprinkler irrigation system for conservation of water.",
+      "code": "S-07-B-54",
+      "level": "P-M Mechanism",
+      "client_level": "P-M Mechanism",
+      "pages": [
+        168,
+        169,
+        170,
+        173
+      ]
+    },
+    {
+      "id": "ch11-slo02",
+      "number": 2,
+      "text": "Use different techniques of preserving foods like orange juice, apple jam and pickles.",
+      "code": "S-07-B-55",
+      "level": "Application",
+      "client_level": "Application",
+      "pages": [
+        170,
+        171,
+        172,
+        173
+      ]
+    },
+    {
+      "id": "ch11-slo03",
+      "number": 3,
+      "text": "Make a simple stethoscope.",
+      "code": "S-07-B-56",
+      "level": "P-M Guided Response",
+      "client_level": "P-M Guided Response",
+      "pages": [
+        172,
+        173
+      ]
+    },
+    {
+      "id": "ch11-slo04",
+      "number": 4,
+      "text": "Make a sanitizer using suitable substances.",
+      "code": "S-07-B-57",
+      "level": "P-M Guided Response",
+      "client_level": "P-M Guided Response",
+      "pages": [
+        173,
+        174
+      ]
+    }
+  ]
+}

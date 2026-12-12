@@ -3,7 +3,7 @@ import "server-only";
 import type { ChapterData } from "../bank/load";
 import { LEVEL_GROUPS, MARKS, QUESTION_TYPES, type LevelGroup, type Question, type QuestionType } from "../bank/schema";
 import { BadRequestError } from "../errors";
-import { checkSelection, groupOf, pool } from "./availability";
+import { checkSelection, groupOf, pool, wording } from "./availability";
 import { assertNoErrors, checkRequest, type Counts } from "./check";
 import { nearestGroups, type Difficulty } from "./difficulty";
 import { notice, type Notice } from "../notice";
@@ -74,11 +74,14 @@ export function generatePaper(input: GenerateInput, data: ChapterData): Paper {
 
   const chosen: Question[] = [];
   const used = new Set<string>();
+  // the book may print the same words as an MCQ and as a short question (Ch11 A6 / B5): one paper shows them once
+  const usedText = new Set<string>();
   const have = zero();
   const free = { ...input.counts };
   const take = (q: Question) => {
     chosen.push(q);
     used.add(q.id);
+    usedText.add(wording(q));
     have[group.get(q.id)!] += 1;
     free[q.type] -= 1;
   };
@@ -94,7 +97,11 @@ export function generatePaper(input: GenerateInput, data: ChapterData): Paper {
     take(q);
   }
 
-  const unused = () => available.filter((q) => !used.has(q.id) && free[q.type] > 0);
+  const unused = () => {
+    const open = available.filter((q) => !used.has(q.id) && free[q.type] > 0);
+    const fresh = open.filter((q) => !usedText.has(wording(q)));
+    return fresh.length > 0 ? fresh : open; // only when the bank has nothing else left
+  };
   const deficit = (g: LevelGroup) => (target ? target[g] - have[g] : 0);
   /** Keep only candidates of the type with the most free slots (coverage should not use up scarce slots). */
   const plentiful = (candidates: Question[]): Question[] => {
@@ -159,7 +166,11 @@ export function generatePaper(input: GenerateInput, data: ChapterData): Paper {
         const gOut = group.get(out.id)!;
         if (locked.has(out.id)) continue;
         const incoming = available.filter(
-          (q) => !used.has(q.id) && q.type === out.type && over(gOut) - over(group.get(q.id)!) >= 2,
+          (q) =>
+            !used.has(q.id) &&
+            (wording(q) === wording(out) || !usedText.has(wording(q))) &&
+            q.type === out.type &&
+            over(gOut) - over(group.get(q.id)!) >= 2,
         );
         const swap = shuffled(incoming, rng).find((q) => {
           const after = coveredBy([...chosen.filter((c) => c.id !== out.id), q]);
@@ -169,6 +180,8 @@ export function generatePaper(input: GenerateInput, data: ChapterData): Paper {
         chosen.splice(chosen.indexOf(out), 1, swap);
         used.delete(out.id);
         used.add(swap.id);
+        usedText.delete(wording(out));
+        usedText.add(wording(swap));
         have[gOut] -= 1;
         have[group.get(swap.id)!] += 1;
         improved = true;

@@ -64,3 +64,7 @@ export function availability(codes: string[], data: ChapterData): Availability {
   }
   return { slos: [...codes], total: questions.length, byType, byGroup };
 }
+
+/** A question's words, to keep two questions with the same wording off one paper
+ *  (the book may print the same words as an MCQ and as a short question, e.g. Ch11 A6 / B5). */
+export const wording = (q: Question): string => q.text.trim().replace(/\s+/g, " ").toLowerCase();

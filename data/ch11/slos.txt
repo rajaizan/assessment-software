@@ -1,0 +1,16 @@
+# Chapter 11 – Technology in Everyday Life – SLOs (book page 167)
+# Typed by Claude from the book page image (data/pages/p170.png), exactly as printed, one per line,
+# and from the client's coded SLO list (docs/client-slo-list.md) for the code and level.
+# Each line: number and a full stop, then the statement, then | client code | cognitive level.
+# Codes and levels come from the client's coded SLO list (the book prints none). The client's list
+# prints this chapter as "Chapter. # 09"; in the book it is Chapter 11 (pp. 167-175).
+# Here each book SLO has its own code (S-07-B-54 ... S-07-B-57), in the same order; matched by meaning.
+# The SLO list on page 167 is fully readable (no cut words).
+# The book's wording is kept (book: "drip and sprinkler", "Make a simple stethoscope";
+# client: "drip & sprinkler", "Stethoscope").
+# Lines starting with # are ignored.
+
+1. Design a model to demonstrate drip and sprinkler irrigation system for conservation of water. | S-07-B-54 | P-M Mechanism
+2. Use different techniques of preserving foods like orange juice, apple jam and pickles. | S-07-B-55 | Application
+3. Make a simple stethoscope. | S-07-B-56 | P-M Guided Response
+4. Make a sanitizer using suitable substances. | S-07-B-57 | P-M Guided Response

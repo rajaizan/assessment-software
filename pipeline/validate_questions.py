@@ -224,14 +224,16 @@ def check_bank(questions: list[dict], ctx: Context) -> dict[str, list[str]]:
     all_covered = not uncovered
     extra_mcqs: Counter[str] = Counter()
     seen_ids: set[str] = set()
-    seen_text: set[str] = set()
+    seen_text: set[tuple[str, str]] = set()
     seen_fact: set[tuple[str, str]] = set()
     for i, raw in enumerate(questions):
         qid = str(raw.get("id", f"#{i + 1}"))
         problems = check_question(raw, ctx)
         if qid in seen_ids:
             problems.append("duplicate id")
-        text = normalize(str(raw.get("text", ""))).lower()
+        # the book may print the same words as two question types (Ch11: MCQ 6 and short 5);
+        # the same words twice within one type is an error
+        text = (str(raw.get("type", "")), normalize(str(raw.get("text", ""))).lower())
         if text in seen_text:
             problems.append("duplicate question text")
         seen_ids.add(qid)

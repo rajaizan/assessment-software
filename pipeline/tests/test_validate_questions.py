@@ -286,6 +286,12 @@ def test_rejects_duplicate_id_and_text(ctx):
     assert "duplicate question text" in report["ch01-q009"]
 
 
+def test_same_words_as_two_question_types_is_allowed(ctx):
+    # Ch11 prints "How does the juicing technique work?" as MCQ 6 and as short question 5
+    report = check_bank([EX_MCQ, changed(EX_SHORT, text=EX_MCQ["text"])], ctx)
+    assert all("duplicate question text" not in problems for problems in report.values())
+
+
 def test_all_covered_allows_one_extra_mcq_per_code(ctx):
     assert check_bank([EX_MCQ, GEN_MCQ], one_code_ctx(ctx)) == {}
 
