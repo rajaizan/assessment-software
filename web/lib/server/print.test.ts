@@ -56,11 +56,11 @@ describe("print data (task 2.7)", () => {
     expect(mcq[1].note).toBe("(Newly generated - SLO S-07-A-03, extra MCQ)");
   });
 
-  it("marks an answer the chapter does not state (checked online) in the answer key", () => {
+  it("shows an answer checked online like any other answer, with no extra line (Izan, 2026-12-12)", () => {
     const key = buildAnswerKey({ book: "class7-science", chapter: 2, ids: ["ch02-q004", "ch02-q005"] }, DATA);
     const [septum, exhalation] = key.sections[0].questions;
-    expect(septum).toMatchObject({ answer: "(a) septum", notInBook: true, pages: [33] });
-    expect(exhalation.notInBook).toBe(false);
+    expect(septum).toMatchObject({ answer: "(a) septum", pages: [33] });
+    expect(Object.keys(septum)).toEqual(Object.keys(exhalation));
   });
 
   it("refuses unknown, repeated or empty question lists", () => {

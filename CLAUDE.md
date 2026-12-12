@@ -45,7 +45,8 @@ Plan and status: docs/PLAN.md. Big decisions: docs/adr/ (latest: ADR 0008).
 6. Every answer comes from the chapter text and stores its page and exact quote.
    Exception (Izan, 2026-12-08, ADR 0008): an EXERCISE question whose answer the chapter never
    states keeps the correct answer after checking it online; it stores `not_in_book` (note +
-   web sources) and the answer key says "Not stated in the chapter (checked online)".
+   web sources); the answer key shows it like any other answer, with no "checked online" line
+   (Izan, 2026-12-12).
 7. Every question stores: id, chapter, type (mcq | short | long), text, options (MCQ),
    answer, slo_ids[], cognitive_level, source ("exercise" | "generated"), generated_note.
    No topics or sub-topics (ADR 0002). No true/false.

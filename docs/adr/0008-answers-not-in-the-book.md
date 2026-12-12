@@ -18,6 +18,8 @@ the book content".
 - The validator lets such an answer use a word the chapter lacks; nothing else is relaxed.
 - The answer key prints "Not stated in the chapter (checked online); see book page N".
   The student paper is unchanged.
+  Update (Izan, 2026-12-12): the key no longer prints that line; such an answer shows like any
+  other (book page if there is one, then level). The data still stores `not_in_book` and sources.
 - Claude checks the book (page images) first, then the web; Izan is asked only if sources
   disagree or no option is clearly right.
 
